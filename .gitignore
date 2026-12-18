@@ -1,0 +1,12 @@
+node_modules/
+.nuxt/
+.output/
+.env
+.env.*
+!.env.example
+playwright-report/
+test-results/
+.firebase/
+*-debug.log
+*.log
+.verification/
