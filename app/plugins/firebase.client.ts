@@ -1,0 +1,79 @@
+import { initializeApp } from 'firebase/app'
+import {
+  EmailAuthProvider, connectAuthEmulator, createUserWithEmailAndPassword, getAuth, reauthenticateWithCredential,
+  sendPasswordResetEmail, signInWithEmailAndPassword, signOut, updatePassword
+} from 'firebase/auth'
+import type { User } from 'firebase/auth'
+import { connectFirestoreEmulator, doc, getDoc, getFirestore, writeBatch } from 'firebase/firestore'
+import type { AccountDriver, CustomerData, Identity } from '~/types/session'
+
+function identity(user: User): Identity { return { id: user.uid, email: user.email ?? '' } }
+
+export default defineNuxtPlugin(nuxt => {
+  const authStore = useAuthStore()
+  const config = useRuntimeConfig().public.firebase
+  if (config.mode !== 'local') {
+    const emulator = config.mode === 'emulator'
+    const projectId = config.projectId || (emulator ? 'demo-bursastore' : '')
+    const apiKey = config.apiKey || (emulator ? 'demo-only' : '')
+    if (!projectId || !apiKey) {
+      authStore.failure = 'Firebase proje kimliği ve API anahtarı eksik.'
+      const unavailable = async (): Promise<never> => { throw Error('Firebase yapılandırması eksik.') }
+      authStore.setDriver({ restore: unavailable, login: unavailable, register: unavailable, logout: unavailable, reset: unavailable, password: unavailable, remove: unavailable, load: unavailable, write: unavailable }, config.mode)
+    } else {
+      const app = initializeApp({ projectId, apiKey, authDomain: config.authDomain || projectId + '.firebaseapp.com', appId: config.appId || undefined })
+      const auth = getAuth(app)
+      const db = getFirestore(app)
+      if (emulator) {
+        connectAuthEmulator(auth, config.authEmulator, { disableWarnings: true })
+        const firestore = new URL('http://' + config.firestoreEmulator)
+        connectFirestoreEmulator(db, firestore.hostname, Number(firestore.port))
+      }
+
+      const fields = ['addresses', 'cart', 'favorites', 'orders', 'reviews'] as const
+      const root = (id: string) => doc(db, 'users', id)
+      const detail = (id: string, collection: typeof fields[number]) => doc(db, 'users', id, collection, 'default')
+      const driver: AccountDriver = {
+        async restore() { await auth.authStateReady(); return auth.currentUser ? identity(auth.currentUser) : null },
+        async login(data) { return identity((await signInWithEmailAndPassword(auth, data.email, data.password)).user) },
+        async register(data) {
+          const user = (await createUserWithEmailAndPassword(auth, data.email, data.password)).user
+          return { ...identity(user), firstName: data.firstName, lastName: data.lastName }
+        },
+        async logout() { await signOut(auth) },
+        async reset(email) {
+          try { await sendPasswordResetEmail(auth, email) }
+          catch (error) { if ((error as { code?: string }).code !== 'auth/user-not-found') throw error }
+        },
+        async password(current, next) {
+          const user = auth.currentUser
+          if (!user?.email) throw Error('Oturum gerekli.')
+          await reauthenticateWithCredential(user, EmailAuthProvider.credential(user.email, current))
+          await updatePassword(user, next)
+        },
+        async remove() {
+          const user = auth.currentUser
+          if (!user) return
+          throw Error('Firebase hesabını silmeden önce yeniden doğrulama gerekir. Profil bölümünde şifrenizi doğrulayın.')
+        },
+        async load(user) {
+          const [profile, ...documents] = await Promise.all([getDoc(root(user.id)), ...fields.map(field => getDoc(detail(user.id, field)))])
+          return {
+            profile: profile.data() as CustomerData['profile'] | undefined,
+            ...Object.fromEntries(documents.flatMap((snapshot, index) => snapshot.exists() ? [[fields[index], snapshot.data().value]] : []))
+          }
+        },
+        async write(data) {
+          const id = data.profile.id
+          if (auth.currentUser?.uid !== id) throw Error('Oturum değişti.')
+          const batch = writeBatch(db)
+          batch.set(root(id), data.profile)
+          for (const field of fields) batch.set(detail(id, field), { value: data[field] })
+          await batch.commit()
+        }
+      }
+      authStore.setDriver(driver, config.mode)
+    }
+  }
+  nuxt.hook('app:mounted', () => authStore.init())
+})

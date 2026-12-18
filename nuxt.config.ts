@@ -4,7 +4,7 @@ export default defineNuxtConfig({
   serverDir: 'server/',
   modules: ['@pinia/nuxt'],
   typescript: { strict: true },
-  runtimeConfig: { catalogOrigin: 'http://127.0.0.1:3001' },
+  runtimeConfig: { catalogOrigin: 'http://127.0.0.1:3001', public: { firebase: { mode: 'local', apiKey: '', authDomain: '', projectId: '', appId: '', authEmulator: 'http://127.0.0.1:9099', firestoreEmulator: '127.0.0.1:8080' } } },
   devtools: { enabled: false },
   components: [{ path: '~/components', pathPrefix: false }],
   css: ['@fontsource-variable/manrope', '@fontsource/bebas-neue', '~/assets/css/variables.css', '~/assets/css/base.css'],
