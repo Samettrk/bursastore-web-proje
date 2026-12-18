@@ -1,0 +1,63 @@
+<script setup lang="ts">
+import type { Product } from '~/types/catalog'
+import type { Personalization } from '~/types/customer'
+const props = defineProps<{ product: Product }>()
+const emit = defineEmits<{ personalize: [value: Personalization | null] }>()
+const cart = useCartStore(), favorites = useFavoritesStore(), ui = useUiStore()
+const size = ref(''), quantity = ref(1), custom = ref(false), name = ref(''), number = ref(''), error = ref(''), chart = ref(false)
+const stock = computed(() => props.product.sizes.find(item => item.label === size.value)?.stock ?? (props.product.sizes.length ? 0 : props.product.stock))
+const imprint = computed(() => custom.value ? { name:name.value.trim().toLocaleUpperCase('tr'), number:number.value } : null)
+watch(imprint, value => emit('personalize',value))
+watch(() => props.product.slug, () => { size.value = ''; quantity.value = 1; custom.value = false; name.value = ''; number.value = ''; error.value = '' })
+function add() {
+  error.value = ''
+  if (props.product.sizes.length && !size.value) { error.value = 'Lütfen beden seçin.'; return }
+  if (imprint.value && (!/^[\p{L} ]{1,10}$/u.test(imprint.value.name) || !/^\d{1,2}$/.test(imprint.value.number))) { error.value = 'Baskı için 1–10 harf ve 1–2 haneli numara yazın.'; return }
+  if (!cart.add(props.product,size.value,quantity.value,imprint.value)) { error.value = 'Seçilen adet stok sınırını aşıyor.'; return }
+  ui.notify('Ürün sepetinize eklendi.')
+  ui.show('cart')
+}
+async function share() {
+  if (navigator.share) {
+    try { await navigator.share({ title:props.product.name, url:location.href }); return } catch (error) { if (error instanceof DOMException && error.name === 'AbortError') return }
+  }
+  await navigator.clipboard.writeText(location.href)
+  ui.notify('Ürün bağlantısı kopyalandı.')
+}
+</script>
+<template>
+  <section class="purchase flow">
+    <BaseBadge v-if="product.archive">Katalog Arşivi</BaseBadge>
+    <h1>{{ product.name }}</h1>
+    <div class="row"><BaseRating :model-value="product.rating" /><a href="#yorumlar">{{ product.reviews.length }} değerlendirme</a></div>
+    <BasePrice :value="product.price" :old-value="product.oldPrice || undefined" size="lg" />
+    <p v-if="product.color">Renk · <strong>{{ product.color }}</strong></p>
+    <div v-if="product.sizes.length" class="flow">
+      <div class="between"><strong>Beden Seçiniz</strong><button class="plain-button" type="button" @click="chart = true"><BaseIcon name="ruler" :size="15" /> Beden Tablosu</button></div>
+      <VariantPills :variants="product.sizes" :selected="size" @select="size = $event; quantity = 1; error = ''" />
+    </div>
+    <div v-if="product.personalizable && product.stock > 0" class="sheet form-stack">
+      <BaseCheckbox v-model="custom">Kendim Tasarlamak istiyorum (+249 TL)</BaseCheckbox>
+      <div v-if="custom" class="flow">
+        <BaseLabel for="print-name">Baskı adı</BaseLabel><BaseInput id="print-name" v-model="name" maxlength="10" show-counter />
+        <BaseLabel for="print-number">Baskı numarası</BaseLabel><BaseInput id="print-number" v-model="number" maxlength="2" inputmode="numeric" />
+      </div>
+    </div>
+    <div class="row">
+      <QuantityStepper v-if="product.stock > 0" :value="quantity" :max="Math.max(stock,1)" @change="quantity = $event" />
+      <BaseButton icon-left="bag" :disabled="product.stock <= 0" @click="add">{{ product.stock > 0 ? 'Sepete Ekle' : 'Stokta Yok' }}</BaseButton>
+      <FavoriteToggle :active="favorites.has(product.id)" @toggle="ui.notify(favorites.toggle(product.id) ? 'Favorilere eklendi.' : 'Favorilerden çıkarıldı.')" />
+      <button class="circle-button" type="button" aria-label="Ürünü paylaş" @click="share"><BaseIcon name="share" :size="18" /></button>
+    </div>
+    <p v-if="error" class="field-error" role="alert">{{ error }}</p>
+    <p><BaseIcon name="truck" :size="18" /> 3.500 TL ve üzeri sepetlerde kargo ücretsiz.</p>
+  </section>
+  <ShopDialog v-if="chart" title="Beden Tablosu" @close="chart = false">
+    <p>Örnek ölçüler cm cinsindendir.</p>
+    <table><thead><tr><th>Beden</th><th>Göğüs</th><th>Boy</th></tr></thead><tbody><tr v-for="(item,i) in product.sizes" :key="item.label"><th>{{ item.label }}</th><td>{{ 83 + i * 5 }}</td><td>{{ 60 + i * 2 }}</td></tr></tbody></table>
+  </ShopDialog>
+</template>
+<style scoped>
+.purchase h1 { font-size:clamp(22px,3vw,37px); line-height:1.1; }.plain-button { display:inline-flex; align-items:center; gap:4px; border:0; padding:0; background:none; color:#0b6337; }.purchase > p:last-child { display:flex; gap:6px; align-items:center; }.purchase > :deep(.badge) { justify-self:start; }
+table { width:100%; text-align:left; } td,th { padding:5px; border-bottom:1px solid var(--color-border); }
+</style>

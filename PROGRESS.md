@@ -42,3 +42,4 @@ Kaynak proje üst klasördedir. Güncel adımlar bu tabloda, kalan teslim kontro
 | 36 | Sunucu filtreleri, sıralama ve sayfalamayı gezintiyle birleştir. Filtre formu derlendi ve Express sorgu testi geçti |
 | 37 | Kategori ağacı ve arama için SSR sayfalarını oluştur. Kategori ve arama sayfalarının Vue SFC derlemesi |
 | 38 | Ürün galerisini küçük resim ve büyütme diyaloğuyla yaz. Galeri bileşeni derlendi |
+| 39 | Varyant seçimi, forma baskısı ve stok kontrolünü bağla. Satın alma paneli derlendi ve stok sözleşmesi doğrulandı |
