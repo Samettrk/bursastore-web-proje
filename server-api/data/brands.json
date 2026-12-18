@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "tribun-atolyesi",
+    "name": "Tribün Atölyesi",
+    "description": "Tribün Atölyesi örnek taraftar koleksiyonu."
+  },
+  {
+    "slug": "yesil-hat",
+    "name": "Yeşil Hat",
+    "description": "Yeşil Hat örnek taraftar koleksiyonu."
+  },
+  {
+    "slug": "bursa-spor-lab",
+    "name": "Bursa Spor Lab",
+    "description": "Bursa Spor Lab örnek taraftar koleksiyonu."
+  },
+  {
+    "slug": "marmara-form",
+    "name": "Marmara Form",
+    "description": "Marmara Form örnek taraftar koleksiyonu."
+  },
+  {
+    "slug": "nilufer-studio",
+    "name": "Nilüfer Studio",
+    "description": "Nilüfer Studio örnek taraftar koleksiyonu."
+  },
+  {
+    "slug": "setbasi-outdoor",
+    "name": "Setbaşı Outdoor",
+    "description": "Setbaşı Outdoor örnek taraftar koleksiyonu."
+  },
+  {
+    "slug": "kozahan-basic",
+    "name": "Kozahan Basic",
+    "description": "Kozahan Basic örnek taraftar koleksiyonu."
+  },
+  {
+    "slug": "ova-kolektif",
+    "name": "Ova Kolektif",
+    "description": "Ova Kolektif örnek taraftar koleksiyonu."
+  }
+]
