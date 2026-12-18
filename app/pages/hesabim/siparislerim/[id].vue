@@ -1,0 +1,35 @@
+<script setup lang="ts">
+definePageMeta({layout:'account',middleware:'auth'})
+const route = useRoute(), orders = useOrdersStore(), ui = useUiStore()
+const order = computed(() => orders.get(String(route.params.id)))
+const dialog = ref<'cancel'|'return'|null>(null), note = ref(''), error = ref('')
+function submit() {
+  if (!order.value) return
+  const ok = dialog.value === 'cancel' ? orders.cancel(order.value.id) : orders.returnOrder(order.value.id,note.value)
+  if (!ok) { error.value = 'İşlem tamamlanamadı. İade açıklaması en az 5 karakter olmalı.'; return }
+  ui.notify(dialog.value === 'cancel' ? 'Sipariş iptal edildi.' : 'İade talebi kaydedildi.')
+  dialog.value = null
+}
+</script>
+<template>
+  <AccountFrame title="Sipariş Detayı">
+    <StatePanel v-if="!order" title="Sipariş bulunamadı"><BaseButton to="/hesabim/siparislerim">Siparişlerim</BaseButton></StatePanel>
+    <template v-else>
+      <article class="sheet flow">
+        <div class="between"><h2>{{ order.id }}</h2><BaseBadge>{{ order.status }}</BaseBadge></div>
+        <p>{{ dateLabel(order.createdAt) }} · {{ order.shipping.name }} · {{ money(order.total) }}</p>
+        <p>Ödeme yöntemi · {{ order.method === 'cash' ? 'Kapıda ödeme' : order.method === 'transfer' ? 'Havale / EFT' : 'Demo kart' }}</p>
+        <p v-if="order.note">İade açıklaması · {{ order.note }}</p>
+        <ul><li v-for="line in order.lines" :key="line.key"><BaseLink :to="'/urun/' + line.product.slug">{{ line.product.name }}</BaseLink> × {{ line.quantity }} <span v-if="line.size">· {{ line.size }}</span></li></ul>
+        <div class="row"><BaseButton v-if="order.status === 'Hazırlanıyor'" variant="danger" @click="dialog = 'cancel'; error = ''">Siparişi İptal Et</BaseButton><BaseButton v-if="order.status === 'Teslim edildi' && order.lines.some(line => !line.personalization)" variant="secondary" @click="dialog = 'return'; error = ''">İade Talebi Oluştur</BaseButton></div>
+      </article>
+      <AddressCard :address="order.address" />
+    </template>
+    <ShopDialog v-if="dialog" :title="dialog === 'cancel' ? 'İptali Onayla' : 'İade Talebi'" @close="dialog = null">
+      <form class="form-stack" @submit.prevent="submit">
+        <FormField v-if="dialog === 'return'" id="return-note" label="İade açıklaması" :error="error"><BaseTextarea id="return-note" v-model="note" :maxlength="300" /></FormField>
+        <p v-else>Siparişi iptal etmek istiyor musunuz?</p><BaseButton type="submit">Onayla</BaseButton>
+      </form>
+    </ShopDialog>
+  </AccountFrame>
+</template>
