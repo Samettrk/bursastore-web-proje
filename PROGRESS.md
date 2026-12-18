@@ -21,3 +21,4 @@ Kaynak proje üst klasördedir. Güncel adımlar bu tabloda, kalan teslim kontro
 | 15 | Yerel tipografiyi ve responsive tasarım değişkenlerini bağla. Her iki stil dosyası ve Nuxt CSS girişleri kontrol edildi |
 | 16 | Vue bileşenleri için derleme ön kontrolü ekle. Nuxt kök SFC betiği ve şablonu derlendi |
 | 17 | Düğme, marka, simge ve bağlantı atomlarını tipli hale getir. Atomların Vue derlemesi |
+| 18 | Giriş ve form seçim atomlarını tipli hale getir. Atomların Vue derlemesi |
