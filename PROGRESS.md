@@ -68,3 +68,4 @@ Kaynak proje üst klasördedir. Güncel adımlar bu tabloda, kalan teslim kontro
 | 62 | Eski ve yeni yerel site için karşılaştırma aracını ekle. 506 rota denetimi ve üç boyutta ekran görüntüsü çalıştırıldı |
 | 63 | Kurulum rehberini, yapay zekâ günlüğünü ve kısa raporu hazırla. README yolları ve bir sayfalık PDF görsel olarak gözden geçirildi |
 | 64 | Yan yana demo videosunu ve 222 görsel karşılaştırmayı paketle. Video çözümlendi, rotalar ve görsel dosya sayıları doğrulandı |
+| 65 | Firebase sahiplik ve vitrin regresyon denetimlerini teslim et. 16 Express ucu, 6 koleksiyon ve 6 Playwright senaryosu geçti |
