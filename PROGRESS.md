@@ -31,3 +31,4 @@ Kaynak proje üst klasördedir. Güncel adımlar bu tabloda, kalan teslim kontro
 | 25 | Sipariş ve yorum geçmişine tipli durum geçişleri ekle. Teslim edilmiş siparişlerde iade sınırı test edildi |
 | 26 | Giriş, kayıt ve kullanıcıya ayrılmış demo oturumunu kur. Oturum modülü Node TypeScript ayrıştırması |
 | 27 | Firebase Auth ve Firestore sürücüsünü istemciye bağla. Firebase SDK dışa aktarımları ve istemci modülü doğrulandı |
+| 28 | Hesap, misafir ve boş sepet rota korumalarını ekle. Üç middleware modülü TypeScript ayrıştırmasından geçti |
