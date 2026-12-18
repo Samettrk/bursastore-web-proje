@@ -43,5 +43,8 @@ export interface Order {
   method: PaymentMethod
   status: OrderStatus
   note?: string
+  returnReason?: string
+  paymentFee?: number
+  installments?: number
 }
 export interface CustomerReview { id: string; slug: string; name: string; rating: number; comment: string; date: string }

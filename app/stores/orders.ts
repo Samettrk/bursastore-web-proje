@@ -21,7 +21,7 @@ export const useOrdersStore = defineStore('orders', () => {
     const order = get(id)
     if (!order || order.status !== 'Teslim edildi' || note.trim().length < 5 || !order.lines.some(line => !line.personalization)) return false
     order.status = 'İade talebi'
-    order.note = note.trim()
+    order.returnReason = note.trim()
     return true
   }
   function addReview(review: Omit<CustomerReview, 'id' | 'date'>) {

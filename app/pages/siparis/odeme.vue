@@ -6,8 +6,12 @@ usePageMeta('Ödeme','Demo ödeme yöntemini seçin ve örnek siparişi onaylay�
 const draft = useCheckoutDraft(), cart = useCartStore(), orders = useOrdersStore()
 const form = reactive<{method:PaymentMethod; accepted:boolean; holder:string; installments:string}>({method:'demo-card',accepted:false,holder:'',installments:'1'})
 const { errors, validate } = useFormValidation(form)
-const working = ref(false)
+const working = ref(false), disclosure = ref(false)
 const shippingPrice = computed(() => cart.subtotal - cart.discount >= 3500 ? 0 : (shippingOptions.find(option => option.id === draft.shipping.value?.id)?.price ?? 0))
+const plans = [{ count:1, rate:0 },{ count:2, rate:0 },{ count:3, rate:.039 },{ count:6, rate:.079 },{ count:9, rate:.119 }]
+const paymentFee = computed(() => form.method === 'cash' ? 49.9 : form.method === 'demo-card' ? Math.round((cart.total + shippingPrice.value) * (plans.find(plan => String(plan.count) === form.installments)?.rate ?? 0) * 100) / 100 : 0)
+const total = computed(() => Math.round((cart.total + shippingPrice.value + paymentFee.value) * 100) / 100)
+const feeLabel = computed(() => form.method === 'cash' ? 'Kapıda Ödeme Hizmet Bedeli' : 'Taksit Vade Farkı')
 onMounted(async () => {
   draft.restore()
   if (!draft.address.value) { await navigateTo('/siparis/teslimat'); return }
@@ -21,7 +25,7 @@ async function submit() {
     address:{...draft.address.value},
     shipping:{...draft.shipping.value,price:shippingPrice.value},
     lines:JSON.parse(JSON.stringify(cart.lines)),
-    total:cart.total + shippingPrice.value, method:form.method
+    total:total.value, method:form.method, note:draft.note.value, paymentFee:paymentFee.value, installments:form.method === 'demo-card' ? Number(form.installments) : 1
   })
   cart.clear(); draft.clear()
   await navigateTo('/siparis/sonuc/' + order.id)
@@ -39,16 +43,22 @@ async function submit() {
         <template v-if="form.method === 'demo-card'">
           <p>Örnek kart kullanılır. Kart numarası veya banka bilgisi girmeyin.</p>
           <FormField id="card-holder" label="Örnek kart sahibi" :error="errors.holder"><BaseInput id="card-holder" v-model="form.holder" placeholder="Deniz Örnek" /></FormField>
-          <FormField id="installments" label="Taksit"><BaseSelect id="installments" v-model="form.installments" :options="[{value:'1',label:'Tek çekim'},{value:'2',label:'2 taksit'},{value:'3',label:'3 taksit'}]" /></FormField>
+          <FormField id="installments" label="Taksit"><BaseSelect id="installments" v-model="form.installments" :options="plans.map(plan => ({value:String(plan.count),label: plan.count === 1 ? 'Tek çekim' : plan.count + ' taksit'}))" /></FormField>
         </template>
         <p v-else-if="form.method === 'transfer'">Havale kaydı simüle edilir. Bir banka hesabına para göndermeyin.</p>
         <p v-else>Kapıda ödeme seçimi örnek siparişe işlenir.</p>
         <BaseCheckbox v-model="form.accepted">Mesafeli Satış Sözleşmesini okudum ve kabul ediyorum.</BaseCheckbox>
+        <BaseButton variant="secondary" @click="disclosure = true">Ön Bilgilendirme Formu</BaseButton>
         <BaseLink to="/mesafeli-satis-sozlesmesi">Sözleşmeyi aç</BaseLink>
         <p v-if="errors.accepted" role="alert" class="field-error">{{ errors.accepted }}</p>
         <div class="row"><BaseButton to="/siparis/kargo" variant="secondary">Kargoya Dön</BaseButton><BaseButton type="submit" :loading="working">Siparişi Onayla</BaseButton></div>
       </form>
-      <BasketSummary :shipping="shippingPrice" />
+      <BasketSummary :shipping="shippingPrice" :payment-fee="paymentFee" :fee-label="feeLabel" />
     </div>
   </div>
+  <ShopDialog v-if="disclosure" title="Ön Bilgilendirme Formu" @close="disclosure = false">
+    <p>Örnek teslimat · {{ draft.shipping.value?.name }} · {{ draft.address.value?.district }} / {{ draft.address.value?.city }}</p>
+    <BasketSummary :shipping="shippingPrice" :payment-fee="paymentFee" :fee-label="feeLabel" />
+    <p>Bu işlem örnek sipariş kaydı oluşturur.</p>
+  </ShopDialog>
 </template>

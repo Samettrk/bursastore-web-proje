@@ -4,8 +4,8 @@ import type { Address } from '~/types/customer'
 definePageMeta({layout:'checkout',middleware:['auth','cart-not-empty']})
 usePageMeta('Teslimat Adresi','Örnek sipariş için teslimat adresini seçin.')
 const auth = useAuthStore(), draft = useCheckoutDraft(), ui = useUiStore()
-const selected = ref(''), editor = ref(false), error = ref('')
-onMounted(() => { draft.restore(); selected.value = draft.address.value?.id ?? auth.addresses.find(item => item.isDefault)?.id ?? '' })
+const selected = ref(''), message = ref(''), editor = ref(false), error = ref('')
+onMounted(() => { draft.restore(); selected.value = draft.address.value?.id ?? auth.addresses.find(item => item.isDefault)?.id ?? ''; message.value = draft.note.value })
 function save(address: Address) {
   auth.saveAddress({ ...address, id:address.id || crypto.randomUUID() })
   selected.value = auth.addresses.at(-1)?.id ?? ''
@@ -15,7 +15,7 @@ function save(address: Address) {
 function next() {
   const address = auth.addresses.find(item => item.id === selected.value)
   if (!address) { error.value = 'Teslimat adresi seçin.'; return }
-  draft.setAddress(address)
+  draft.setAddress(address,message.value)
   return navigateTo('/siparis/kargo')
 }
 </script>
@@ -26,6 +26,7 @@ function next() {
       <section class="flow">
         <AddressCard v-for="address in auth.addresses" :key="address.id" :address="address"><BaseRadio v-model="selected" name="shipping-address" :value="address.id">Bu adresi seç</BaseRadio></AddressCard>
         <StatePanel v-if="!auth.addresses.length" title="Kayıtlı adresiniz yok" />
+        <FormField id="checkout-note" label="Sipariş Notu (isteğe bağlı)"><BaseTextarea id="checkout-note" v-model="message" :maxlength="200" /></FormField>
         <div class="row"><BaseButton variant="secondary" icon-left="plus" @click="editor = true">Yeni Adres Ekle</BaseButton><BaseButton icon-right="arrow-right" @click="next">Kargoya Geç</BaseButton></div>
         <p v-if="error" role="alert" class="field-error">{{ error }}</p>
       </section>

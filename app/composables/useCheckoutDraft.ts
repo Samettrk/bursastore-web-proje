@@ -8,16 +8,18 @@ export const shippingOptions: ShippingOption[] = [
 export function useCheckoutDraft() {
   const address = useState<Address | null>('checkoutAddress', () => null)
   const shipping = useState<ShippingOption | null>('checkoutShipping', () => null)
+  const note = useState<string>('checkoutNote', () => '')
   const auth = useAuthStore()
   const key = () => 'checkout:' + (auth.profile?.id ?? 'guest')
   function restore() {
-    const data = readLocal<{ address:Address|null; shipping:ShippingOption|null }>(key(), {address:null,shipping:null})
+    const data = readLocal<{ address:Address|null; shipping:ShippingOption|null; note?:string }>(key(), {address:null,shipping:null})
     address.value = data.address && auth.addresses.some(item => item.id === data.address?.id) ? data.address : null
     shipping.value = address.value ? data.shipping : null
+    note.value = data.note ?? ''
   }
-  function setAddress(value: Address) { address.value = value; shipping.value = null; save() }
+  function setAddress(value: Address, message = '') { address.value = value; shipping.value = null; note.value = message.trim().slice(0,200); save() }
   function setShipping(value: ShippingOption) { shipping.value = value; save() }
-  function save() { writeLocal(key(), {address:address.value,shipping:shipping.value}) }
-  function clear() { address.value = null; shipping.value = null; save() }
-  return { address, shipping, restore, setAddress, setShipping, clear }
+  function save() { writeLocal(key(), {address:address.value,shipping:shipping.value,note:note.value}) }
+  function clear() { address.value = null; shipping.value = null; note.value = ''; save() }
+  return { address, shipping, note, restore, setAddress, setShipping, clear }
 }

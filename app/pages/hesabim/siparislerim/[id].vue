@@ -21,7 +21,10 @@ function submit() {
         <p>{{ dateLabel(order.createdAt) }} · {{ order.shipping.name }} · {{ money(order.total) }}</p>
         <p>Ödeme yöntemi · {{ order.method === 'cash' ? 'Kapıda ödeme' : order.method === 'transfer' ? 'Havale / EFT' : 'Demo kart' }}</p>
         <OrderStatusTrail :status="order.status" />
-        <p v-if="order.note">İade açıklaması · {{ order.note }}</p>
+        <p v-if="order.note">Sipariş Notu · {{ order.note }}</p>
+        <p v-if="order.returnReason">İade açıklaması · {{ order.returnReason }}</p>
+        <p v-if="order.paymentFee">{{ order.method === 'cash' ? 'Kapıda Ödeme Hizmet Bedeli' : 'Taksit Vade Farkı' }} · {{ money(order.paymentFee) }}</p>
+        <p v-if="order.installments && order.installments > 1">Taksit · {{ order.installments }}</p>
         <ul><li v-for="line in order.lines" :key="line.key"><BaseLink :to="'/urun/' + line.product.slug">{{ line.product.name }}</BaseLink> × {{ line.quantity }} <span v-if="line.size">· {{ line.size }}</span></li></ul>
         <div class="row"><BaseButton v-if="order.status === 'Hazırlanıyor'" variant="danger" @click="dialog = 'cancel'; error = ''">Siparişi İptal Et</BaseButton><BaseButton v-if="order.status === 'Teslim edildi' && order.lines.some(line => !line.personalization)" variant="secondary" @click="dialog = 'return'; error = ''">İade Talebi Oluştur</BaseButton></div>
       </article>
