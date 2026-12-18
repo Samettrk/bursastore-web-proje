@@ -1,0 +1,73 @@
+import { readFileSync } from 'node:fs';
+
+const json = name => JSON.parse(readFileSync(new URL(`data/${name}.json`, import.meta.url), 'utf8'));
+export const active = json('products');
+export const archived = json('archive');
+export const products = [...active, ...archived];
+export const categories = json('categories');
+export const brands = json('brands');
+export const banners = json('banners');
+const order = json('category-order');
+const bySlug = new Map(products.map(p => [p.slug, p]));
+const byId = new Map(products.map(p => [p.id, p]));
+export const lookup = slug => bySlug.get(slug);
+
+export const card = ({ description, details, images, reviews, primaryCategory, ...product }) => ({
+  ...product, image: images[0], hoverImage: images[1] ?? null
+});
+
+export const campaigns = json('campaigns').map(({ slugs, ...section }) => ({
+  ...section, products: slugs.map(lookup).filter(Boolean).map(card)
+}));
+
+const normalize = value => String(value ?? '').toLocaleLowerCase('tr').replaceAll('ı', 'i')
+  .normalize('NFD').replace(/\p{M}/gu, '').replace(/[^a-z0-9 ]/g, ' ').trim();
+const text = value => typeof value === 'string' ? value : '';
+const positive = (value, fallback) => /^\d+$/.test(text(value)) ? Math.max(1, Number(value)) : fallback;
+const minOr = (value, fallback) => text(value) && Number.isFinite(Number(value)) ? Number(value) : fallback;
+
+const sorters = {
+  'price-asc': (a, b) => a.price - b.price,
+  'price-desc': (a, b) => b.price - a.price,
+  'newest': (a, b) => b.createdAt.localeCompare(a.createdAt),
+  'bestsellers': (a, b) => b.sales - a.sales,
+  'rating': (a, b) => b.rating - a.rating
+};
+
+export function queryProducts(query = {}) {
+  const category = text(query.category);
+  const ids = text(query.ids);
+  let matches = query.archive === '1' ? archived : active;
+  if (category) {
+    if (query.archive === undefined && Object.hasOwn(order, category)) matches = order[category].map(lookup).filter(Boolean);
+    else {
+      matches = matches.filter(p => p.categories.includes(category));
+      if (query.archive === undefined && !matches.length) matches = archived.filter(p => p.categories.includes(category));
+    }
+  }
+  if (ids) matches = [...new Set(ids.split(',').map(Number))].map(id => byId.get(id)).filter(Boolean);
+  const brand = text(query.brand), words = normalize(query.q).split(/\s+/).filter(Boolean);
+  const size = text(query.size), color = text(query.color), feature = text(query.feature);
+  const min = minOr(query.min, 0), max = minOr(query.max, Infinity);
+  matches = matches.filter(p => {
+    if (p.price < min || p.price > max || (brand && p.brand !== brand)) return false;
+    if (size && !size.split(',').some(label => p.sizes.some(s => s.label === label && s.stock > 0))) return false;
+    if (color && !color.split(',').includes(p.color)) return false;
+    if (feature && !p.features.includes(feature)) return false;
+    if (query.available === '1' && p.stock <= 0) return false;
+    const index = normalize([p.name, p.color, p.categories.join(' '), p.brand].join(' '));
+    return words.every(word => index.includes(word));
+  });
+  const sort = text(query.sort);
+  if (Object.hasOwn(sorters, sort)) matches.sort(sorters[sort]);
+  const limit = Math.min(500, positive(query.limit, 24));
+  const page = Math.min(100000, positive(query.page, 1));
+  const start = (page - 1) * limit;
+  return { total: matches.length, page, limit, items: matches.slice(start, start + limit).map(card) };
+}
+
+export const related = slug => {
+  const product = lookup(slug);
+  if (!product) return null;
+  return active.filter(p => p.slug !== slug && p.categories.includes(product.categories.at(0))).slice(0, 8).map(card);
+};
