@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { ref } from 'vue'
 import type { Order } from '~/types/customer'
 usePageMeta('Kargom Nerede?','Örnek sipariş numaranızla kargo durumunu sorgulayın.')
 const auth = useAuthStore(), orders = useOrdersStore()

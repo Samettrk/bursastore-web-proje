@@ -10,7 +10,7 @@ const emit = defineEmits<{ favorite: []; preview: [] }>()
       <BaseImage v-if="product.hoverImage" class="rollover" :src="product.hoverImage" alt="" fit="contain" />
     </NuxtLink>
     <div class="product-badges">
-      <BaseBadge v-if="product.tags.includes('yeni')" variant="success">Yeni</BaseBadge>
+      <BaseBadge v-if="product.tags.includes('yeni')" variant="primary">Yeni</BaseBadge>
       <BaseBadge v-else-if="product.archive">Arşiv</BaseBadge>
       <BaseBadge v-else-if="!product.stock">Tükendi</BaseBadge>
     </div>

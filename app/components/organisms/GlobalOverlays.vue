@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { watch } from 'vue'
 const ui = useUiStore()
 const cart = useCartStore()
 const route = useRoute()

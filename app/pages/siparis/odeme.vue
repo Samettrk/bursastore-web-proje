@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { computed, onMounted, reactive, ref } from 'vue'
 import type { PaymentMethod } from '~/types/customer'
 definePageMeta({layout:'checkout',middleware:['auth','cart-not-empty']})
 usePageMeta('Ödeme','Demo ödeme yöntemini seçin ve örnek siparişi onaylayın.')

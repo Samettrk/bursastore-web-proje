@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { computed, watch } from 'vue'
 import type { ProductCard, PageResult } from '~/types/catalog'
 const favorites = useFavoritesStore(), auth = useAuthStore()
 usePageMeta('Favorilerim','Favori taraftar ürünlerinizi inceleyin.')

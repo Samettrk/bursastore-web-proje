@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { ref } from 'vue'
 import type { Banner } from '~/types/catalog'
 const props = defineProps<{ slides: Banner[] }>()
 const current = ref(0)

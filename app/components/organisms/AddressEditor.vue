@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { reactive } from 'vue'
 import type { Address } from '~/types/customer'
 const props = defineProps<{ value?: Address; prefix: string }>()
 const emit = defineEmits<{ save: [address: Address] }>()

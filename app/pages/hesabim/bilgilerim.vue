@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { reactive, ref, watch } from 'vue'
 definePageMeta({layout:'account',middleware:'auth'})
 const auth = useAuthStore(), ui = useUiStore()
 const form = reactive({firstName:'',lastName:'',phone:'',birthDate:'',email:false,sms:false})

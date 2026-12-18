@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { computed } from 'vue'
 definePageMeta({layout:'checkout',middleware:'auth'})
 usePageMeta('Sipariş Onayı','Örnek siparişinizin onay sayfası.')
 const route = useRoute(), store = useOrdersStore()

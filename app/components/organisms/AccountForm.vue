@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { computed, reactive, ref } from 'vue'
 const props = withDefaults(defineProps<{ mode: 'login' | 'register' | 'reset'; prefix?: string }>(),{prefix:'auth'})
 const emit = defineEmits<{ success: [] }>()
 const auth = useAuthStore(), ui = useUiStore()

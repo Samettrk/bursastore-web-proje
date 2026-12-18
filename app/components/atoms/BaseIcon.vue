@@ -13,12 +13,12 @@ const props = defineProps({
 })
 
 // Yardımcı fonksiyonlar: daire ve yuvarlatılmış dikdörtgen path'leri üretir
-const circle = (cx, cy, r) => `M${cx - r} ${cy}a${r} ${r} 0 1 0 ${2 * r} 0a${r} ${r} 0 1 0 ${-2 * r} 0`
-const rect = (x, y, w, h, r = 0) =>
+const circle = (cx: number, cy: number, r: number) => `M${cx - r} ${cy}a${r} ${r} 0 1 0 ${2 * r} 0a${r} ${r} 0 1 0 ${-2 * r} 0`
+const rect = (x: number, y: number, w: number, h: number, r = 0) =>
   `M${x + r} ${y}h${w - 2 * r}a${r} ${r} 0 0 1 ${r} ${r}v${h - 2 * r}a${r} ${r} 0 0 1 ${-r} ${r}h${-(w - 2 * r)}a${r} ${r} 0 0 1 ${-r} ${-r}v${-(h - 2 * r)}a${r} ${r} 0 0 1 ${r} ${-r}z`
 
 // Çizgi (stroke) tabanlı ikonlar
-const strokeIcons = {
+const strokeIcons: Record<string,string> = {
   menu: 'M3 6h18M3 12h18M3 18h18',
   search: `${circle(11, 11, 7)}M16.5 16.5L21 21`,
   close: 'M6 6l12 12M18 6L6 18',
@@ -84,7 +84,7 @@ const strokeIcons = {
 }
 
 // Dolgu (fill) tabanlı ikonlar (logolar ve dolu yıldız)
-const fillIcons = {
+const fillIcons: Record<string,string> = {
   'star-filled': 'M12 2.8l2.9 6 6.6.8-4.9 4.6 1.3 6.6L12 17.6l-5.9 3.2 1.3-6.6-4.9-4.6 6.6-.8z',
   'heart-filled': 'M12 20.5s-8-5-8-10.7A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 8 2.8c0 5.7-8 10.7-8 10.7z',
   facebook: 'M14 8h3V4h-3a4 4 0 0 0-4 4v2H8v4h2v8h4v-8h3l1-4h-4V8.5c0-.3.2-.5.5-.5z',

@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { computed, ref, watch } from 'vue'
 import type { Product } from '~/types/catalog'
 import type { Personalization } from '~/types/customer'
 const props = defineProps<{ product: Product }>()

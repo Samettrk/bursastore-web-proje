@@ -1,3 +1,4 @@
+import { shallowRef } from 'vue'
 export function useFormValidation<T extends Record<string, unknown>>(values: T) {
   type Name = Extract<keyof T, string>
   const errors = shallowRef<Partial<Record<Name,string>>>({})

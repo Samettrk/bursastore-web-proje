@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { onMounted, ref } from 'vue'
 import type { Address } from '~/types/customer'
 definePageMeta({layout:'checkout',middleware:['auth','cart-not-empty']})
 usePageMeta('Teslimat Adresi','Örnek sipariş için teslimat adresini seçin.')

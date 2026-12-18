@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { computed, ref } from 'vue'
 import type { Product, ProductCard } from '~/types/catalog'
 import type { Personalization } from '~/types/customer'
 const route = useRoute()

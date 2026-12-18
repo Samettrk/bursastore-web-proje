@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { computed } from 'vue'
 import type { Campaign } from '~/types/catalog'
 const props = defineProps<{ slug: string }>()
 const endpoint = computed(() => '/api/campaigns/' + encodeURIComponent(props.slug))

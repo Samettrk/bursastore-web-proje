@@ -1,6 +1,8 @@
 <script setup lang="ts">
+import { computed } from 'vue'
 import type { Brand } from '~/types/catalog'
-const slug = computed(() => String(useRoute().params.slug))
+const route = useRoute()
+const slug = computed(() => String(route.params.slug))
 const endpoint = computed(() => '/api/brands/' + encodeURIComponent(slug.value))
 const { data:brand,pending:brandPending,error:brandError,refresh:refreshBrand } = await useFetch<Brand>(endpoint)
 if (brandError.value?.statusCode === 404) throw createError({statusCode:404,statusMessage:'Marka bulunamadı',fatal:true})

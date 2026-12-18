@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { ref } from 'vue'
 const email = ref('')
 const done = ref(false)
 const sections = [

@@ -4,12 +4,13 @@
 // - Görsel yüklenemezse yer tutucu (placeholder) gösterir, bozuk görsel ikonu çıkmaz
 // - "ratio" ile sabit en-boy oranı korunur (sayfa kayması olmaz)
 import { ref, watch } from 'vue'
+import type { CSSProperties, PropType } from 'vue'
 
 const props = defineProps({
   src: { type: String, required: true },
   alt: { type: String, required: true },
   ratio: { type: String, default: '1 / 1' },
-  fit: { type: String, default: 'contain' }, // contain | cover
+  fit: { type: String as PropType<CSSProperties['objectFit']>, default: 'contain' }, // contain | cover
   eager: { type: Boolean, default: false }, // İlk ekranda görünen görseller için hemen yükle
   rounded: { type: Boolean, default: false }
 })

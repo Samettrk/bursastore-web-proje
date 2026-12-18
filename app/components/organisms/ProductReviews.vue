@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { computed, ref } from 'vue'
 import type { Review } from '~/types/catalog'
 import type { CustomerReview } from '~/types/customer'
 const props = defineProps<{ slug: string; reviews: Review[] }>()

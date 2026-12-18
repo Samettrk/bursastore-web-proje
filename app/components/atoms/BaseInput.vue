@@ -2,6 +2,7 @@
 // BaseInput (Atom): Metin, e-posta, şifre, telefon gibi tüm input alanları.
 // v-model desteği: "modelValue" prop'u ile değer alınır, "update:modelValue" olayı ile üst bileşene gönderilir.
 import { ref, computed } from 'vue'
+import type { InputHTMLAttributes, PropType } from 'vue'
 
 const props = defineProps({
   modelValue: { type: [String, Number], default: '' },
@@ -14,7 +15,7 @@ const props = defineProps({
   readonly: { type: Boolean, default: false },
   maxlength: { type: [Number, String], default: undefined },
   autocomplete: { type: String, default: undefined },
-  inputmode: { type: String, default: undefined },
+  inputmode: { type: String as PropType<InputHTMLAttributes['inputmode']>, default: undefined },
   describedby: { type: String, default: undefined },
   ariaLabel: { type: String, default: undefined },
   showCounter: { type: Boolean, default: false }, // "0 / 10" karakter sayacı

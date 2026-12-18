@@ -4,7 +4,7 @@ defineProps({
   variant: {
     type: String,
     default: 'primary',
-    validator: (v) => ['primary', 'danger', 'dark', 'muted', 'warning', 'count', 'outline'].includes(v)
+    validator: (v: string) => ['primary', 'danger', 'dark', 'muted', 'warning', 'count', 'outline'].includes(v)
   },
   size: { type: String, default: 'md' } // sm | md
 })

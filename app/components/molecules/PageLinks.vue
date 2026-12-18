@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { computed } from 'vue'
 const props = defineProps<{ page: number; pages: number }>()
 const emit = defineEmits<{ page: [value: number] }>()
 const range = computed(() => Array.from({length:Math.min(5,props.pages)},(_,i) => Math.max(1,Math.min(props.page - 2, props.pages - 4)) + i))

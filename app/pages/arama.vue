@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { computed, ref, watch } from 'vue'
 const route = useRoute()
 const term = ref(String(route.query.q ?? ''))
 watch(() => route.query.q, value => { term.value = String(value ?? '') })

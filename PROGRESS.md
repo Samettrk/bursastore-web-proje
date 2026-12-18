@@ -56,3 +56,4 @@ Kaynak proje üst klasördedir. Güncel adımlar bu tabloda, kalan teslim kontro
 | 50 | Bilgilendirme içeriklerini ve hata ekranlarını yeniden yaz. Statik içerik, 404 ve genel hata bileşenleri derlendi |
 | 51 | Mağaza ayrıntıları ve demo iletişim formunu tamamla. Mağaza ve iletişim sayfaları derlendi |
 | 52 | Örnek sipariş takibini ve render stratejisini tanımla. Açık SSR, SSG ve CSR kuralları ile sayfa derlemesi |
+| 53 | Strict tip denetimini ve SSR liste yüklemesini düzelt. Nuxt typecheck, SFC ve 9 canlı HTTP rota kontrolü |

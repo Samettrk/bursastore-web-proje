@@ -1,3 +1,4 @@
+import { toValue } from 'vue'
 import type { MaybeRefOrGetter } from 'vue'
 
 export function usePageMeta(title: MaybeRefOrGetter<string>, description: MaybeRefOrGetter<string>, image?: MaybeRefOrGetter<string>) {

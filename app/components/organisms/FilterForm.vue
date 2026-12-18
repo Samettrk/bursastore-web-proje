@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { ref, watch } from 'vue'
 import type { ProductQuery } from '~/types/catalog'
 const props = defineProps<{ filter: ProductQuery }>()
 const emit = defineEmits<{ apply: [values: {size?:string; color?:string; feature?:string; available?:string; min?:string; max?:string}] }>()

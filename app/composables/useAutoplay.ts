@@ -1,3 +1,4 @@
+import { onBeforeUnmount, onMounted, ref, watch } from 'vue'
 export function useAutoplay(callback: () => void, delay = 6500) {
   const paused = ref(false)
   let timer: ReturnType<typeof setInterval> | undefined

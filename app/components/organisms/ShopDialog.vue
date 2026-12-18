@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { nextTick, onMounted, ref } from 'vue'
 const props = defineProps<{ title: string; drawer?: boolean }>()
 const dialog = ref<HTMLDialogElement>()
 const emit = defineEmits<{ close: [] }>()

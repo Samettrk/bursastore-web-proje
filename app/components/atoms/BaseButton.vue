@@ -8,7 +8,7 @@ const props = defineProps({
   variant: {
     type: String,
     default: 'primary',
-    validator: (v) => ['primary', 'outline', 'ghost', 'dark', 'danger', 'light', 'soft'].includes(v)
+    validator: (v: string) => ['primary', 'outline', 'secondary', 'ghost', 'dark', 'danger', 'light', 'soft'].includes(v)
   },
   size: { type: String, default: 'md' }, // sm | md | lg
   to: { type: [String, Object], default: null },
@@ -16,7 +16,8 @@ const props = defineProps({
   block: { type: Boolean, default: false }, // Tam genişlik
   loading: { type: Boolean, default: false },
   disabled: { type: Boolean, default: false },
-  icon: { type: String, default: '' }, // Sol ikon adı
+  icon: { type: String, default: '' },
+  iconLeft: { type: String, default: '' }, // Sol ikon adı
   iconRight: { type: String, default: '' },
   round: { type: Boolean, default: false } // Sadece ikon içeren yuvarlak buton
 })
@@ -49,7 +50,7 @@ function handleClick (event: MouseEvent) {
     @click="handleClick"
   >
     <BaseSpinner v-if="loading" :size="16" class="btn__spinner" />
-    <BaseIcon v-else-if="icon" :name="icon" :size="size === 'sm' ? 16 : 20" />
+    <BaseIcon v-else-if="icon || iconLeft" :name="icon || iconLeft" :size="size === 'sm' ? 16 : 20" />
     <span v-if="$slots.default" class="btn__text"><slot /></span>
     <BaseIcon v-if="iconRight && !loading" :name="iconRight" :size="18" />
   </component>
@@ -93,7 +94,7 @@ function handleClick (event: MouseEvent) {
 .btn--primary { background: var(--color-primary); color: #fff; }
 .btn--primary:hover:not(:disabled) { background: var(--color-primary-dark); }
 
-.btn--outline { background: #fff; color: var(--color-primary); border-color: var(--color-primary); }
+.btn--outline,.btn--secondary { background: #fff; color: var(--color-primary); border-color: var(--color-primary); }
 .btn--outline:hover:not(:disabled) { background: var(--color-primary); color: #fff; }
 
 .btn--ghost { background: transparent; color: var(--color-text); border-color: var(--color-border); font-weight: 500; }

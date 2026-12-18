@@ -1,9 +1,10 @@
 <script setup lang="ts">
+import type { PropType } from 'vue'
 // BaseSelect (Atom): Açılır seçim kutusu (sıralama, il seçimi, taksit seçimi).
 // options: [{ value: 'price-asc', label: 'Fiyata Göre (Artan)' }]
 defineProps({
   modelValue: { type: [String, Number], default: '' },
-  options: { type: Array, required: true },
+  options: { type: Array as PropType<{ value: string | number; label: string }[]>, required: true },
   id: { type: String, default: undefined },
   placeholder: { type: String, default: '' },
   icon: { type: String, default: '' },

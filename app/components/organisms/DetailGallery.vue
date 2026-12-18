@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { computed, ref, watch } from 'vue'
 const props = defineProps<{ images: string[]; title: string; personalization?: { name: string; number: string } | null }>()
 const index = defineModel<number>({ default:0 })
 const zoom = ref(false)

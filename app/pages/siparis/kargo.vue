@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { computed, onMounted, ref } from 'vue'
 const draft = useCheckoutDraft(), cart = useCartStore()
 definePageMeta({layout:'checkout',middleware:['auth','cart-not-empty']})
 usePageMeta('Kargo Seçimi','Örnek siparişiniz için kargo yöntemini seçin.')

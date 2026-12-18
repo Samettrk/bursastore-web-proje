@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { ref } from 'vue'
 import type { ProductCard } from '~/types/catalog'
 const props = withDefaults(defineProps<{ products: ProductCard[]; carousel?: boolean; perView?: number; dense?: boolean }>(), { perView:4 })
 const favorites = useFavoritesStore()

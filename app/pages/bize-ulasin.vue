@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { reactive, ref } from 'vue'
 usePageMeta('Bize Ulaşın','Eğitim amaçlı iletişim formu ve yardım bağlantıları.')
 const form = reactive({name:'',email:'',subject:'',body:''})
 const {errors,validate} = useFormValidation(form)

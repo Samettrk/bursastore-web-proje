@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { ref } from 'vue'
 import type { PageResult, ProductCard, ProductQuery } from '~/types/catalog'
 import type { CatalogChange } from '~/composables/useProductList'
 defineProps<{ data?: PageResult<ProductCard> | null; pending?: boolean; error?: boolean; query: ProductQuery }>()

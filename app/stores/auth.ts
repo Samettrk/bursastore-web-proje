@@ -1,3 +1,4 @@
+import { ref, watch } from 'vue'
 import { defineStore } from 'pinia'
 import type { Address, Credentials, Registration, UserProfile } from '~/types/customer'
 import type { AccountDriver, CustomerData, Identity } from '~/types/session'
