@@ -14,3 +14,4 @@ Kaynak proje üst klasördedir. Güncel adımlar bu tabloda, kalan teslim kontro
 | 8 | Banner ve vitrin tanımlarını katalog kaynağına taşı. Kampanya ve banner yönlendirmeleri doğrulandı |
 | 9 | Sekiz örnek marka ve ürün ilişkilerini oluştur. Marka referansları doğrulandı |
 | 10 | Yerel özgün ürün galerilerini teslim paketine ekle. Her galeri yolu yerel dosya ile eşleştirildi |
+| 11 | Özgün kampanya ve kategori görsellerini ekle. Beş banner ve yerel amblem dosyası doğrulandı |

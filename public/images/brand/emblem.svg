@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 140" width="120" height="140">
+  <!-- Demo amblem: resmi kulüp arması değildir -->
+  <path d="M60 4 112 18v46c0 36-24 60-52 72C32 124 8 100 8 64V18z" fill="#fff"/>
+  <path d="M60 14 102 25v39c0 30-20 50-42 61C38 114 18 94 18 64V25z" fill="#0b5530"/>
+  <path d="M30 40h60M30 52h60M30 64h60" stroke="#fff" stroke-width="5" opacity=".9"/>
+  <text x="60" y="100" font-family="Impact, Arial Black, sans-serif" font-size="26" fill="#fff" text-anchor="middle" letter-spacing="1">DEMO</text>
+</svg>
