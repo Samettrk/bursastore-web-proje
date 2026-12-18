@@ -1,0 +1,27 @@
+<script setup lang="ts">
+const ui = useUiStore()
+const cart = useCartStore()
+const route = useRoute()
+watch(() => route.fullPath, () => ui.show(null))
+</script>
+<template>
+  <ShopDialog v-if="ui.overlay === 'cart'" title="Sepetim" drawer @close="ui.show(null)">
+    <StatePanel v-if="!cart.count" title="Sepetiniz boş" />
+    <template v-else>
+      <CartLine v-for="line in cart.lines" :key="line.key" :line="line" @quantity="cart.update(line.key,$event)" @remove="cart.remove(line.key)" />
+      <div class="between"><strong>Ara toplam</strong><BasePrice :value="cart.total" /></div>
+      <BaseButton to="/sepet" @click="ui.show(null)">Sepete Git</BaseButton>
+    </template>
+  </ShopDialog>
+  <ShopDialog v-if="ui.overlay === 'login'" title="Üye Girişi" @close="ui.show(null)"><AccountForm prefix="modal-auth" mode="login" @success="ui.show(null)" /></ShopDialog>
+  <ShopDialog v-if="ui.overlay === 'quick' && ui.preview" title="Hızlı Ürün Önizleme" @close="ui.show(null)">
+    <div class="split quick-preview">
+      <BaseImage :src="ui.preview.image" :alt="ui.preview.name" fit="contain" eager />
+      <div class="flow"><h3>{{ ui.preview.name }}</h3><BasePrice :value="ui.preview.price" /><p>{{ ui.preview.color || 'Örnek katalog' }}</p><BaseRating :model-value="ui.preview.rating" /><BaseButton :to="'/urun/' + ui.preview.slug">Ürünü İncele</BaseButton></div>
+    </div>
+  </ShopDialog>
+  <Teleport to="body"><div class="toast-region" role="status" aria-live="polite"><p v-if="ui.notice"><BaseIcon name="check-circle" :size="17" /> {{ ui.notice }}</p></div></Teleport>
+</template>
+<style scoped>
+.quick-preview { grid-template-columns:minmax(0,1fr) minmax(0,1fr); }.toast-region { position:fixed; right:20px; bottom:76px; z-index:120; pointer-events:none; }.toast-region p { color:white; background:#11442d; padding:11px 16px; border-radius:20px; display:flex; gap:8px; align-items:center; box-shadow:var(--shadow-md); }
+</style>
