@@ -1,0 +1,84 @@
+/*
+  Merkezi tasarım değişkenleri (Design Tokens)
+  Değerler referans siteden (bursastore.com) tarayıcı üzerinden ölçülerek alınmıştır.
+  Bileşenler renk/boşluk değerlerini doğrudan yazmak yerine bu değişkenleri kullanır.
+*/
+:root {
+  /* Renkler */
+  --color-primary: #169247;          /* Ana yeşil (butonlar, aktif menü, fiyat vurguları) */
+  --color-primary-dark: #0f7438;     /* Hover durumundaki koyu yeşil */
+  --color-primary-light: #e8f4ec;    /* Açık yeşil arka plan */
+  --color-logo: #0b5530;             /* Logo yazı rengi */
+  --color-topbar: #eaf0ea;           /* Üst bilgi çubuğu / sayfa üst gradyanı */
+  --color-text: #272727;             /* Ana metin rengi */
+  --color-text-soft: #48453e;        /* İkincil metin */
+  --color-muted: #7b7b7b;            /* Soluk metin, placeholder */
+  --color-border: #ebebeb;           /* Kart ve buton kenarlıkları */
+  --color-border-strong: #d6d6d6;
+  --color-bg: #ffffff;
+  --color-bg-soft: #f7f7f7;          /* Açık gri alanlar */
+  --color-danger: #d72128;           /* OUTLET menüsü, hata ve indirim rengi */
+  --color-danger-soft: #fdecec;
+  --color-warning: #f59e0b;
+  --color-warning-soft: #fff6e5;
+  --color-info: #1f6feb;
+  --color-star: #169247;             /* Değerlendirme yıldızları */
+  --color-overlay: rgba(0, 0, 0, 0.45);
+
+  /* Yazı tipleri */
+  --font-body: 'Manrope Variable', 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-logo: 'Bebas Neue', 'Oswald', 'Arial Narrow', sans-serif;
+
+  /* Yazı boyutları */
+  --fs-xs: 11px;
+  --fs-sm: 12px;
+  --fs-base: 14px;
+  --fs-md: 16px;
+  --fs-lg: 18px;
+  --fs-xl: 24px;
+  --fs-2xl: 30px;
+  --fs-3xl: 36px;
+
+  /* Köşe yuvarlaklıkları */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-card: 30px;               /* Ürün kartı köşesi (referans: 30px) */
+  --radius-pill: 100px;              /* Hap biçimli buton ve inputlar */
+
+  /* Boşluklar */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+
+  /* Yerleşim */
+  --page-padding: 40px;              /* Masaüstü sayfa kenar boşluğu */
+  --container-max: 1360px;           /* Header ve slider genişliği */
+  --content-max: 1180px;             /* Ana sayfa ürün şeritleri genişliği */
+  --header-height: 85px;
+
+  /* Gölgeler ve geçişler */
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.06);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.08);
+  --shadow-lg: 0 16px 40px rgba(0, 0, 0, 0.14);
+  --transition: 0.2s ease;
+  --z-header: 50;
+  --z-drawer: 80;
+  --z-modal: 90;
+  --z-toast: 100;
+}
+
+/* Tablet ve mobilde kenar boşlukları küçülür */
+@media (max-width: 1024px) {
+  :root { --page-padding: 20px; --header-height: 66px; }
+}
+@media (max-width: 600px) {
+  :root { --page-padding: 10px; --fs-3xl: 28px; --fs-xl: 20px; }
+}

@@ -7,7 +7,7 @@ export default defineNuxtConfig({
   runtimeConfig: { catalogOrigin: 'http://127.0.0.1:3001' },
   devtools: { enabled: false },
   components: [{ path: '~/components', pathPrefix: false }],
-  css: ['@fontsource-variable/manrope', '@fontsource/bebas-neue'],
+  css: ['@fontsource-variable/manrope', '@fontsource/bebas-neue', '~/assets/css/variables.css', '~/assets/css/base.css'],
   app: {
     head: {
       htmlAttrs: { lang: 'tr' },
