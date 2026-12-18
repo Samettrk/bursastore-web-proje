@@ -43,9 +43,9 @@ export function demoAccountDriver(): AccountDriver {
       const hash = await digest(next, account.salt)
       writeLocal('accounts', accounts().map(item => item.id === account.id ? { ...item, hash } : item))
     },
-    async remove() {
+    async remove(password) {
       const account = current()
-      if (!account) return
+      if (!account || await digest(password, account.salt) !== account.hash) throw Error('Şifre doğrulanamadı.')
       writeLocal('accounts', accounts().filter(item => item.id !== account.id))
       writeLocal('customer:' + account.id, null)
       setSession(null)

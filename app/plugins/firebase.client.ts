@@ -1,6 +1,6 @@
 import { initializeApp } from 'firebase/app'
 import {
-  EmailAuthProvider, connectAuthEmulator, createUserWithEmailAndPassword, getAuth, reauthenticateWithCredential,
+  EmailAuthProvider, connectAuthEmulator, createUserWithEmailAndPassword, deleteUser, getAuth, reauthenticateWithCredential,
   sendPasswordResetEmail, signInWithEmailAndPassword, signOut, updatePassword
 } from 'firebase/auth'
 import type { User } from 'firebase/auth'
@@ -51,10 +51,15 @@ export default defineNuxtPlugin(nuxt => {
           await reauthenticateWithCredential(user, EmailAuthProvider.credential(user.email, current))
           await updatePassword(user, next)
         },
-        async remove() {
+        async remove(password) {
           const user = auth.currentUser
-          if (!user) return
-          throw Error('Firebase hesabını silmeden önce yeniden doğrulama gerekir. Profil bölümünde şifrenizi doğrulayın.')
+          if (!user?.email) throw Error('Oturum gerekli.')
+          await reauthenticateWithCredential(user, EmailAuthProvider.credential(user.email, password))
+          const batch = writeBatch(db)
+          batch.delete(root(user.uid))
+          for (const field of fields) batch.delete(detail(user.uid, field))
+          await batch.commit()
+          await deleteUser(user)
         },
         async load(user) {
           const [profile, ...documents] = await Promise.all([getDoc(root(user.id)), ...fields.map(field => getDoc(detail(user.id, field)))])

@@ -21,7 +21,7 @@ export interface AccountDriver {
   logout(): Promise<void>
   reset(email: string): Promise<void>
   password(current: string, next: string): Promise<void>
-  remove(): Promise<void>
+  remove(password: string): Promise<void>
   load(identity: Identity): Promise<Partial<CustomerData>>
   write(data: CustomerData): Promise<void>
 }

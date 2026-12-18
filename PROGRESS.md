@@ -50,3 +50,4 @@ Kaynak proje üst klasördedir. Güncel adımlar bu tabloda, kalan teslim kontro
 | 44 | Sepet sayfasında indirim, hediye paketi ve adım özetini tamamla. Sepet görünümü ve bileşenleri derlendi |
 | 45 | Adres formunu ve teslimat adresi seçim adımını oluştur. Adres düzenleme ve teslimat sayfası derlendi |
 | 46 | Kargo seçenekleri ve simüle ödeme doğrulamasını çalıştır. Kargo, ödeme ve onay akışı sayfaları derlendi |
+| 47 | Hesap gezintisi, profil, parola ve ayrı adres yönetimini aç. Hesap profil ve adres SFC derlemesi |

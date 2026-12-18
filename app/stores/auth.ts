@@ -132,9 +132,9 @@ export const useAuthStore = defineStore('auth', () => {
     const first = addresses.value[0]
     if (first && !addresses.value.some(address => address.isDefault)) first.isDefault = true
   }
-  async function deleteAccount() {
+  async function deleteAccount(password: string) {
     await queue
-    await driver.remove()
+    await driver.remove(password)
     syncing = true
     try { setGuest() } finally { syncing = false }
   }
