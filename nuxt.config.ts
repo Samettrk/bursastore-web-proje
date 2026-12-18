@@ -4,6 +4,7 @@ export default defineNuxtConfig({
   serverDir: 'server/',
   modules: ['@pinia/nuxt'],
   typescript: { strict: true },
+  runtimeConfig: { catalogOrigin: 'http://127.0.0.1:3001' },
   devtools: { enabled: false },
   components: [{ path: '~/components', pathPrefix: false }],
   css: ['@fontsource-variable/manrope', '@fontsource/bebas-neue'],

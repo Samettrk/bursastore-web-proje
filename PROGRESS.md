@@ -17,3 +17,4 @@ Kaynak proje üst klasördedir. Güncel adımlar bu tabloda, kalan teslim kontro
 | 11 | Özgün kampanya ve kategori görsellerini ekle. Beş banner ve yerel amblem dosyası doğrulandı |
 | 12 | Express katalog sorgu motorunu yaz. Sorgu, limit ve stok filtresi Node üzerinde doğrulandı |
 | 13 | Express API uçlarını ve hata sözleşmesini aç. Geçici portta 15 uç, 400, 404 ve erişim başlıkları test edildi |
+| 14 | Express çalıştırıcısını ve Nuxt API vekilini bağla. Express smoke testi ve vekil TypeScript ayrıştırması |
