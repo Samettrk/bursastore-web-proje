@@ -54,3 +54,4 @@ Kaynak proje üst klasördedir. Güncel adımlar bu tabloda, kalan teslim kontro
 | 48 | Sipariş listesi, detay, iptal, iade ve yorum geçmişini ekle. Hesap geçmiş sayfalarının SFC derlemesi |
 | 49 | Favori vitrini ve misafir koleksiyonunu CSR ekranına bağla. Favori Vue sayfası derlendi |
 | 50 | Bilgilendirme içeriklerini ve hata ekranlarını yeniden yaz. Statik içerik, 404 ve genel hata bileşenleri derlendi |
+| 51 | Mağaza ayrıntıları ve demo iletişim formunu tamamla. Mağaza ve iletişim sayfaları derlendi |
