@@ -35,3 +35,4 @@ Kaynak proje üst klasördedir. Güncel adımlar bu tabloda, kalan teslim kontro
 | 29 | Arama kutusu, hata ve boş durum bileşenlerini hazırla. Vue SFC derlemesi |
 | 30 | Sepet ve ürün kartı etkileşimlerini molekül düzeyine ayır. Vue SFC derlemesi |
 | 31 | Erişilebilir yerel diyalog ve ekran yardımcılarını yaz. Vue SFC ve composable ayrıştırması |
+| 32 | Responsive üst gezinti ve kategori mega menüsünü ekle. Header, arama ve menü SFC derlemesi |
