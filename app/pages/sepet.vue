@@ -4,7 +4,7 @@ const cart = useCartStore()
 const ui = useUiStore()
 definePageMeta({layout:'checkout'})
 usePageMeta('Sepetim','Sepetinizdeki ürünleri düzenleyin ve örnek siparişe geçin.')
-const code = ref(''), invalid = ref(false)
+const code = ref(''), invalid = ref(false), clear = ref(false)
 function apply() { invalid.value = !cart.applyCoupon(code.value); if (!invalid.value) ui.notify('Hediye çeki uygulandı.') }
 </script>
 <template>
@@ -17,9 +17,10 @@ function apply() { invalid.value = !cart.applyCoupon(code.value); if (!invalid.v
         <CartLine v-for="line in cart.lines" :key="line.key" :line="line" @quantity="cart.update(line.key,$event)" @remove="cart.remove(line.key)" />
         <BaseCheckbox v-model="cart.giftWrap">Hediye paketi ekle (+49 TL)</BaseCheckbox>
         <details><summary>Hediye Çeki Kullan</summary><form class="row" @submit.prevent="apply"><BaseInput v-model="code" aria-label="Hediye çeki kodu" placeholder="Örnek kod BURSA10" /><BaseButton type="submit" variant="secondary">Uygula</BaseButton><p v-if="invalid" class="field-error" role="alert">Kod geçerli değil.</p></form></details>
-        <BaseLink to="/">Alışverişe Devam Et</BaseLink>
+        <div class="between"><BaseLink to="/">Alışverişe Devam Et</BaseLink><BaseButton variant="danger" @click="clear = true">Sepeti Temizle</BaseButton></div>
       </section>
-      <BasketSummary><BaseButton to="/siparis/teslimat" icon-right="arrow-right">Siparişi Tamamla</BaseButton></BasketSummary>
+      <BasketSummary><p v-if="cart.subtotal - cart.discount >= 3500">Ücretsiz kargo kazandınız.</p><p v-else>Ücretsiz kargoya {{ money(3500 - cart.subtotal + cart.discount) }} kaldı.</p><BaseButton to="/siparis/teslimat" icon-right="arrow-right">Siparişi Tamamla</BaseButton></BasketSummary>
     </div>
   </div>
+  <ShopDialog v-if="clear" title="Sepeti Temizle" @close="clear = false"><p>Sepetteki tüm ürünler çıkarılsın mı?</p><BaseButton variant="danger" @click="cart.clear(); clear = false">Sepeti Boşalt</BaseButton></ShopDialog>
 </template>

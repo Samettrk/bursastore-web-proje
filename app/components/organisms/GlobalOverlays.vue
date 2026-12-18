@@ -2,6 +2,19 @@
 import { watch } from 'vue'
 const ui = useUiStore()
 const cart = useCartStore()
+const previewProduct = ref<import('~/types/catalog').Product | null>(null)
+const requestFetch = useRequestFetch()
+watch(() => ui.preview?.slug, async (slug, _previous, invalidate) => {
+  let active = true
+  invalidate(() => { active = false })
+  previewProduct.value = null
+  if (!slug) return
+  try { const item = await requestFetch<import('~/types/catalog').Product>('/api/products/' + encodeURIComponent(slug)); if (active) previewProduct.value = item } catch { /* detail remains available */ }
+})
+function quickAdd() {
+  if (!previewProduct.value || !cart.add(previewProduct.value,'',1)) return
+  ui.notify('Ürün sepetinize eklendi.'); ui.show('cart')
+}
 const route = useRoute()
 watch(() => route.fullPath, () => ui.show(null))
 </script>
@@ -18,7 +31,7 @@ watch(() => route.fullPath, () => ui.show(null))
   <ShopDialog v-if="ui.overlay === 'quick' && ui.preview" title="Hızlı Ürün Önizleme" @close="ui.show(null)">
     <div class="split quick-preview">
       <BaseImage :src="ui.preview.image" :alt="ui.preview.name" fit="contain" eager />
-      <div class="flow"><h3>{{ ui.preview.name }}</h3><BasePrice :value="ui.preview.price" /><p>{{ ui.preview.color || 'Örnek katalog' }}</p><BaseRating :model-value="ui.preview.rating" /><BaseButton :to="'/urun/' + ui.preview.slug">Ürünü İncele</BaseButton></div>
+      <div class="flow"><h3>{{ ui.preview.name }}</h3><BasePrice :value="ui.preview.price" /><p>{{ ui.preview.color || 'Örnek katalog' }}</p><BaseRating :model-value="ui.preview.rating" /><BaseButton v-if="previewProduct && !previewProduct.sizes.length && previewProduct.stock" @click="quickAdd">Hızlı Sepete Ekle</BaseButton><BaseButton :to="'/urun/' + ui.preview.slug">Ürünü İncele</BaseButton></div>
     </div>
   </ShopDialog>
   <Teleport to="body"><div class="toast-region" role="status" aria-live="polite"><p v-if="ui.notice"><BaseIcon name="check-circle" :size="17" /> {{ ui.notice }}</p></div></Teleport>

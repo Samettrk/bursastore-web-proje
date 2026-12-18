@@ -10,7 +10,7 @@ export const useCartStore = defineStore('cart', () => {
   const ready = ref(false)
   const count = computed(() => lines.value.reduce((total, line) => total + line.quantity, 0))
   const subtotal = computed(() => lines.value.reduce((total, line) => total + (line.product.price + (line.personalization ? 249 : 0)) * line.quantity, 0))
-  const discount = computed(() => coupon.value === 'BURSA10' ? subtotal.value * .1 : coupon.value === 'TIMSAH100' ? Math.min(subtotal.value, 100) : 0)
+  const discount = computed(() => coupon.value === 'BURSA10' ? Math.round(subtotal.value * 10) / 100 : coupon.value === 'TIMSAH100' && subtotal.value >= 1000 ? 100 : 0)
   const total = computed(() => subtotal.value - discount.value + (giftWrap.value ? 49 : 0))
 
   function add(product: Product, size: string, quantity: number, personalization: Personalization | null = null) {
@@ -38,6 +38,7 @@ export const useCartStore = defineStore('cart', () => {
   function applyCoupon(value: string) {
     const code = value.trim().toUpperCase()
     if (!['BURSA10', 'TIMSAH100'].includes(code)) return false
+    if (code === 'TIMSAH100' && subtotal.value < 1000) return false
     coupon.value = code
     return true
   }
