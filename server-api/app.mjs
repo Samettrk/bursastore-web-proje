@@ -2,7 +2,7 @@ import express from 'express';
 import cors from 'cors';
 import { existsSync } from 'node:fs';
 import { resolve } from 'node:path';
-import { banners, brands, campaigns, categories, lookup, queryProducts, related } from './catalog.mjs';
+import { banners, brands, campaigns, categories, colors, lookup, queryProducts, related } from './catalog.mjs';
 
 export function createApi({ staticDir, origin } = {}) {
   const app = express();
@@ -23,6 +23,7 @@ export function createApi({ staticDir, origin } = {}) {
   router.get('/health', (_req, res) => res.json({ status: 'ok' }));
   router.get('/products', list);
   router.get('/products/:slug', (req, res) => found(res, lookup(req.params.slug)));
+  router.get('/products/:slug/colors', (req, res) => found(res, colors(req.params.slug)));
   router.get('/products/:slug/related', (req, res) => found(res, related(req.params.slug)));
   router.get('/categories', (_req, res) => res.json(categories));
   router.get('/categories/:slug', (req, res) => found(res, categories.find(c => c.slug === req.params.slug)));

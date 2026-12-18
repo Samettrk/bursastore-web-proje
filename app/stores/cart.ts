@@ -21,8 +21,8 @@ export const useCartStore = defineStore('cart', () => {
     if (!Number.isInteger(quantity) || quantity < 1 || quantity + used > max) return false
     if (existing) existing.quantity += quantity
     else {
-      const { id, slug, name, price, images } = product
-      lines.value.push({ key, product: { id, slug, name, price, images }, size, quantity, max, personalization })
+      const { id, slug, name, price, images, color } = product
+      lines.value.push({ key, product: { id, slug, name, price, images, color }, size, quantity, max, personalization })
     }
     return true
   }

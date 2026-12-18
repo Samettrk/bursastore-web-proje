@@ -59,3 +59,4 @@ Kaynak proje üst klasördedir. Güncel adımlar bu tabloda, kalan teslim kontro
 | 53 | Strict tip denetimini ve SSR liste yüklemesini düzelt. Nuxt typecheck, SFC ve 9 canlı HTTP rota kontrolü |
 | 54 | Demo hesaba teslim edilmiş örnek sipariş ve takip kartı ekle. Örnek sipariş veri kaynağı ve sipariş ayrıntısı derlendi |
 | 55 | Nuxt statik görsel yollarını ve ürün yerleşimini düzelt. Banner, ürün, kategori ve yer tutucu görseli HTTP 200 |
+| 56 | Renk varyantlarını ürün ailesi ve sepet satırına geri ekle. 16 Express uç testi ve Vue SFC derlemesi |

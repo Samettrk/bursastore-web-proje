@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed, ref } from 'vue'
-import type { Product, ProductCard } from '~/types/catalog'
+import type { ColorChoice, Product, ProductCard } from '~/types/catalog'
 import type { Personalization } from '~/types/customer'
 const route = useRoute()
 definePageMeta({ key: route => route.path })
@@ -8,6 +8,8 @@ const slug = computed(() => String(route.params.slug))
 const url = computed(() => '/api/products/' + encodeURIComponent(slug.value))
 const { data:product, pending, error, refresh } = await useFetch<Product>(url)
 if (error.value?.statusCode === 404) throw createError({ statusCode:404,statusMessage:'Ürün bulunamadı',fatal:true })
+const colorsUrl = computed(() => url.value + '/colors')
+const { data:colors } = useFetch<ColorChoice[]>(colorsUrl,{lazy:true})
 const relatedUrl = computed(() => url.value + '/related')
 const { data: related, pending: relatedPending, error: relatedError, refresh: refreshRelated } = useFetch<ProductCard[]>(relatedUrl, { lazy:true })
 const index = ref(0), personalization = ref<Personalization | null>(null)
@@ -23,7 +25,7 @@ function updatePrint(value: Personalization | null) { personalization.value = va
     <template v-else>
       <div class="detail-columns">
         <DetailGallery v-model="index" :images="product.images" :title="product.name" :personalization="personalization" />
-        <PurchasePanel :product="product" @personalize="updatePrint" />
+        <PurchasePanel :product="product" :colors="colors ?? []" @personalize="updatePrint" />
       </div>
       <div class="sheet product-details">
         <details open><summary>Ürün Açıklaması</summary><p>{{ product.description }}</p></details>

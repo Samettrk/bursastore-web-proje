@@ -9,6 +9,7 @@ const emit = defineEmits<{ remove: []; quantity: [value: number] }>()
     <div class="line-copy">
       <NuxtLink :to="'/urun/' + line.product.slug"><strong>{{ line.product.name }}</strong></NuxtLink>
       <p v-if="line.size">Beden {{ line.size }}</p>
+      <p v-if="line.product.color">Renk · {{ line.product.color }}</p>
       <p v-if="line.personalization">Baskı {{ line.personalization.name }} {{ line.personalization.number }}</p>
       <BasePrice :value="(line.product.price + (line.personalization ? 249 : 0)) * line.quantity" />
       <div class="actions">

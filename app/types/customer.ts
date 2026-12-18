@@ -24,7 +24,7 @@ export interface Registration extends Credentials { firstName: string; lastName:
 export interface Personalization { name: string; number: string }
 export interface CartItem {
   key: string
-  product: Pick<Product, 'id' | 'slug' | 'name' | 'price' | 'images'>
+  product: Pick<Product, 'id' | 'slug' | 'name' | 'price' | 'images'> & { color?: string | null }
   size: string
   quantity: number
   max: number

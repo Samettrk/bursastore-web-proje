@@ -1,8 +1,10 @@
 import { readFileSync } from 'node:fs';
+import { photographedColors, phoneCaseColor, relatedColors } from './colors.mjs';
 
 const json = name => JSON.parse(readFileSync(new URL(`data/${name}.json`, import.meta.url), 'utf8'));
-export const active = json('products');
-export const archived = json('archive');
+const withColor = product => ({...product,color:photographedColors.get(product.slug) || phoneCaseColor(product.slug) || product.color});
+export const active = json('products').map(withColor);
+export const archived = json('archive').map(withColor);
 export const products = [...active, ...archived];
 export const categories = json('categories');
 export const brands = json('brands');
@@ -11,6 +13,7 @@ const order = json('category-order');
 const bySlug = new Map(products.map(p => [p.slug, p]));
 const byId = new Map(products.map(p => [p.id, p]));
 export const lookup = slug => bySlug.get(slug);
+export const colors = slug => lookup(slug) ? relatedColors(lookup(slug), products) : null;
 
 export const card = ({ description, details, images, reviews, primaryCategory, ...product }) => ({
   ...product, image: images[0], hoverImage: images[1] ?? null

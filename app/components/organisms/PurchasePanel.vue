@@ -1,8 +1,8 @@
 <script setup lang="ts">
 import { computed, ref, watch } from 'vue'
-import type { Product } from '~/types/catalog'
+import type { ColorChoice, Product } from '~/types/catalog'
 import type { Personalization } from '~/types/customer'
-const props = defineProps<{ product: Product }>()
+const props = defineProps<{ product: Product; colors?: ColorChoice[] }>()
 const emit = defineEmits<{ personalize: [value: Personalization | null] }>()
 const cart = useCartStore(), favorites = useFavoritesStore(), ui = useUiStore()
 const size = ref(''), quantity = ref(1), custom = ref(false), name = ref(''), number = ref(''), error = ref(''), chart = ref(false)
@@ -33,6 +33,12 @@ async function share() {
     <div class="row"><BaseRating :model-value="product.rating" /><a href="#yorumlar">{{ product.reviews.length }} değerlendirme</a></div>
     <BasePrice :value="product.price" :old-value="product.oldPrice || undefined" size="lg" />
     <p v-if="product.color">Renk · <strong>{{ product.color }}</strong></p>
+    <nav v-if="colors?.length" class="row color-options" aria-label="Renk seçenekleri">
+      <NuxtLink v-for="item in colors" :key="item.slug" :to="'/urun/' + item.slug" :aria-current="item.slug === product.slug ? 'page' : undefined">
+        <BaseImage :src="item.image" alt="" fit="contain" /><span>{{ item.label }}</span>
+      </NuxtLink>
+    </nav>
+    <p v-if="product.slug.startsWith('kisisellestirilebilir-') && !product.personalizable">Çerçeve baskısı için isteğinizi teslimat adımındaki sipariş notuna ekleyin.</p>
     <div v-if="product.sizes.length" class="flow">
       <div class="between"><strong>Beden Seçiniz</strong><button class="plain-button" type="button" @click="chart = true"><BaseIcon name="ruler" :size="15" /> Beden Tablosu</button></div>
       <VariantPills :variants="product.sizes" :selected="size" @select="size = $event; quantity = 1; error = ''" />
@@ -59,6 +65,7 @@ async function share() {
   </ShopDialog>
 </template>
 <style scoped>
+.color-options a { display:grid; justify-items:center; width:85px; padding:4px; text-align:center; border:1px solid var(--color-border); border-radius:9px; font-size:11px; } .color-options a[aria-current] { border-color:#12763b; }
 .purchase { align-content:start; } .purchase h1 { font-size:clamp(22px,3vw,37px); line-height:1.1; }.plain-button { display:inline-flex; align-items:center; gap:4px; border:0; padding:0; background:none; color:#0b6337; }.purchase > p:last-child { display:flex; gap:6px; align-items:center; }.purchase > :deep(.badge) { justify-self:start; }
 table { width:100%; text-align:left; } td,th { padding:5px; border-bottom:1px solid var(--color-border); }
 </style>
