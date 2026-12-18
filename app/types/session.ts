@@ -1,0 +1,27 @@
+import type { Address, CartItem, Credentials, CustomerReview, Order, Registration, UserProfile } from './customer'
+
+export interface CustomerData {
+  profile: UserProfile
+  addresses: Address[]
+  cart: { lines: CartItem[]; coupon: string; giftWrap: boolean }
+  favorites: number[]
+  orders: Order[]
+  reviews: CustomerReview[]
+}
+export interface Identity {
+  id: string
+  email: string
+  firstName?: string
+  lastName?: string
+}
+export interface AccountDriver {
+  restore(): Promise<Identity | null>
+  login(data: Credentials): Promise<Identity>
+  register(data: Registration): Promise<Identity>
+  logout(): Promise<void>
+  reset(email: string): Promise<void>
+  password(current: string, next: string): Promise<void>
+  remove(): Promise<void>
+  load(identity: Identity): Promise<Partial<CustomerData>>
+  write(data: CustomerData): Promise<void>
+}
