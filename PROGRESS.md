@@ -57,3 +57,4 @@ Kaynak proje üst klasördedir. Güncel adımlar bu tabloda, kalan teslim kontro
 | 51 | Mağaza ayrıntıları ve demo iletişim formunu tamamla. Mağaza ve iletişim sayfaları derlendi |
 | 52 | Örnek sipariş takibini ve render stratejisini tanımla. Açık SSR, SSG ve CSR kuralları ile sayfa derlemesi |
 | 53 | Strict tip denetimini ve SSR liste yüklemesini düzelt. Nuxt typecheck, SFC ve 9 canlı HTTP rota kontrolü |
+| 54 | Demo hesaba teslim edilmiş örnek sipariş ve takip kartı ekle. Örnek sipariş veri kaynağı ve sipariş ayrıntısı derlendi |

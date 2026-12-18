@@ -20,6 +20,7 @@ function submit() {
         <div class="between"><h2>{{ order.id }}</h2><BaseBadge>{{ order.status }}</BaseBadge></div>
         <p>{{ dateLabel(order.createdAt) }} · {{ order.shipping.name }} · {{ money(order.total) }}</p>
         <p>Ödeme yöntemi · {{ order.method === 'cash' ? 'Kapıda ödeme' : order.method === 'transfer' ? 'Havale / EFT' : 'Demo kart' }}</p>
+        <OrderStatusTrail :status="order.status" />
         <p v-if="order.note">İade açıklaması · {{ order.note }}</p>
         <ul><li v-for="line in order.lines" :key="line.key"><BaseLink :to="'/urun/' + line.product.slug">{{ line.product.name }}</BaseLink> × {{ line.quantity }} <span v-if="line.size">· {{ line.size }}</span></li></ul>
         <div class="row"><BaseButton v-if="order.status === 'Hazırlanıyor'" variant="danger" @click="dialog = 'cancel'; error = ''">Siparişi İptal Et</BaseButton><BaseButton v-if="order.status === 'Teslim edildi' && order.lines.some(line => !line.personalization)" variant="secondary" @click="dialog = 'return'; error = ''">İade Talebi Oluştur</BaseButton></div>

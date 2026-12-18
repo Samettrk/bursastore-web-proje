@@ -1,5 +1,6 @@
 import { ref, watch } from 'vue'
 import { defineStore } from 'pinia'
+import { demoOrder } from '~/data/demo-order'
 import type { Address, Credentials, Registration, UserProfile } from '~/types/customer'
 import type { AccountDriver, CustomerData, Identity } from '~/types/session'
 import { demoAccountDriver, demoCredentials } from '~/utils/demo-account'
@@ -116,6 +117,8 @@ export const useAuthStore = defineStore('auth', () => {
       catch { await login(demoCredentials) }
     }
     if (!addresses.value.length) saveAddress({ id: '', title: 'Ev', name: 'Deniz Örnek', phone: '5550000000', city: 'Bursa', district: 'Osmangazi', street: 'Örnek Mahallesi 1. Sokak No 1', isDefault: true })
+    const address = addresses.value[0]
+    if (address && !orders.get('BS-DEMO-001')) orders.orders = [demoOrder(address), ...orders.orders]
   }
   async function logout() {
     await queue
