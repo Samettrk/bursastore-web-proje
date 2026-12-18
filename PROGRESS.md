@@ -40,3 +40,4 @@ Kaynak proje üst klasördedir. Güncel adımlar bu tabloda, kalan teslim kontro
 | 34 | Ürün kartı, karusel ve responsive katalog ızgarasını yaz. Katalog bileşenlerinin Vue SFC derlemesi |
 | 35 | Ana sayfaya kampanya kaydırıcısını ve dokuz vitrini bağla. Ana sayfa ve slider derlemesi, Express vitrin smoke testi |
 | 36 | Sunucu filtreleri, sıralama ve sayfalamayı gezintiyle birleştir. Filtre formu derlendi ve Express sorgu testi geçti |
+| 37 | Kategori ağacı ve arama için SSR sayfalarını oluştur. Kategori ve arama sayfalarının Vue SFC derlemesi |
