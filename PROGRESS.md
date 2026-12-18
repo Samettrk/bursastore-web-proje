@@ -45,3 +45,4 @@ Kaynak proje üst klasördedir. Güncel adımlar bu tabloda, kalan teslim kontro
 | 39 | Varyant seçimi, forma baskısı ve stok kontrolünü bağla. Satın alma paneli derlendi ve stok sözleşmesi doğrulandı |
 | 40 | Ürün detayı SSR, ilgili ürünler ve değerlendirmeleri aç. Ürün rota ve değerlendirme SFC denetimi |
 | 41 | Koleksiyon, marka ve arşiv sayfalarını katalog uçlarına bağla. Marka, kampanya ve arşiv Vue sayfaları derlendi |
+| 42 | Form doğrulaması, ortak alan ve üyelik iş akışını ekle. Giriş, kayıt ve sıfırlama formları derlendi |
