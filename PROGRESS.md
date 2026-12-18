@@ -20,3 +20,4 @@ Kaynak proje üst klasördedir. Güncel adımlar bu tabloda, kalan teslim kontro
 | 14 | Express çalıştırıcısını ve Nuxt API vekilini bağla. Express smoke testi ve vekil TypeScript ayrıştırması |
 | 15 | Yerel tipografiyi ve responsive tasarım değişkenlerini bağla. Her iki stil dosyası ve Nuxt CSS girişleri kontrol edildi |
 | 16 | Vue bileşenleri için derleme ön kontrolü ekle. Nuxt kök SFC betiği ve şablonu derlendi |
+| 17 | Düğme, marka, simge ve bağlantı atomlarını tipli hale getir. Atomların Vue derlemesi |
