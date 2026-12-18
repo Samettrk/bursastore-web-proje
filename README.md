@@ -4,7 +4,7 @@ BursaStore, çok kategorili bir taraftar mağazası, sezon koleksiyonları, ür�
 
 ## Kurulum
 
-Node.js 22 veya üzeri ve npm gerekir. Doğrulama Node.js 26 ve Chrome ile yapıldı. `.env.example` varsayılan değerleri gösterir. Yerel mod için bir `.env` oluşturmanız gerekmez.
+Node.js 22.12 veya üzeri ve npm gerekir. Doğrulama Node.js 26 ve Chrome ile yapıldı. `.env.example` varsayılan değerleri gösterir. Yerel mod için bir `.env` oluşturmanız gerekmez.
 
 ```powershell
 npm ci
@@ -77,6 +77,8 @@ Liste sorguları `q`, `category`, `brand`, `tag`, `size`, `color`, `season`, `fe
 
 ```powershell
 node server-api/smoke.mjs
+# Firebase emülatörleri çalışırken
+node scripts/verify-firebase.mjs
 node scripts/check-components.mjs
 $env:BASE_URL = 'http://127.0.0.1:3000'
 npm run test:e2e -- --project desktop

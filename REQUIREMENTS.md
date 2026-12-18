@@ -1,23 +1,27 @@
-# PDF gereksinimleri
+# PDF gereksinim denetimi
 
-Durum ve doğrulama kanıtları geliştirme sonunda FINAL-REVIEW.md dosyasına işlenir.
+Ölçümler, farklılıklar, kalan işlemler ve puan tahmini [FINAL-REVIEW.md](FINAL-REVIEW.md) dosyasında kayıtlıdır.
 
-- [ ] S. 1. Referansın sayfa ve pencere envanteri, bileşen mimarisi, Composition API, SSR/SSG/CSR, tip güvenliği, Express ve Firebase.
-- [ ] S. 2. Vue 3 ve script setup TS, Nuxt 3 ve dosya tabanlı router, strict ve açık any yasağı, Pinia, middleware, geçişler, modlar, Express JSON ve Firebase.
-- [ ] S. 2. Öğretmen onayı, en az 15 sayfa, hedefteki tüm sayfa ve pencereler, görsel benzerlik ve üç ekran boyutu.
-- [ ] S. 2. Eğitim amaçlı kullanım, simüle ödeme/kargo/stok, özgün örnek içerik, lisanssız varlık ve resmi API/scraping yasağı.
-- [ ] S. 2–3. 15 sayfa, 4 layout/template, 15 atom, 12 molekül, 8 organizma.
-- [ ] S. 3. 5 store (auth, cart, favorites, catalog, ui), 6 composable, 3 middleware, 4 dinamik/iç içe rota.
-- [ ] S. 3. 12 Express endpoint, en az 2 parametrik uç, 4 Firestore koleksiyonu, 6 SSR + 4 SSG + 2 CSR, 12 tip, 3 responsive kırılım, 4 doğrulamalı form, 50 anlamlı commit.
-- [ ] S. 3. Atomlarda bağımsızlık, moleküllerde props/emit, organizma düzeyi veri mantığı, slot tabanlı layout, sayfada veri yükleme, aşağı katmanlara doğru bağımlılık.
-- [ ] S. 4. Açık routeRules, READMЕ render gerekçeleri, herkese açık sayfalarda başlık/açıklama/OG, temiz hydration ve konsol, yükleme/hata/boş durumları, build ve generate.
-- [ ] S. 4. Express CORS, filtreleme/sıralama/sayfalama/arama, hata kodları ve tipli API, en az 100 ürün + 10 kategori + 8 marka.
-- [ ] S. 4. Firebase e-posta/şifre Auth, Firestore erişim kuralları, istemci eklentisi, örnek kullanıcı ve sipariş, env örneği ve iki komutla çalışma.
-- [ ] S. 5. Ana sayfa, kategori, arama, detay (galeri, varyant, yorum, benzerler), marka/mağaza ve kampanya.
-- [ ] S. 5. Sepet, adres/kargo/ödeme adımları, sipariş onayı, giriş/kayıt/sıfırlama, profil, sipariş listesi/detay, adresler, favoriler ve yorumlar.
-- [ ] S. 5. Hakkımızda, SSS, iletişim, gizlilik, iade/değişim, kullanım koşulları, 404 ve genel hata.
-- [ ] S. 5. Mini sepet, mobil menü ve filtre, adres düzenleme, giriş ve ürün önizleme, toast.
-- [ ] S. 5. AGENTS.md, en az 10 gerçek AI-LOG kaydı, büyük işler için plan, geliştirme doğrulaması, gizlilik, küçük commit'ler, öğrenci savunması.
-- [ ] S. 5–6. Uzaktan Git deposu, README, AGENTS.md, AI-LOG.md, env ve örnek veriler, 3–5 dk demo videosu, en çok 2 sayfalık kısa rapor.
-- [ ] S. 6. Rubrik ve uygun bonusların denetimi. Temiz kurulum.
-- [ ] S. 7. Teslim öncesi maddeler nihai raporda ayrı ayrı doğrulanır.
+| PDF | Madde | Sonuç |
+| --- | --- | --- |
+| 1 | Yerel referansın sayfa/pencere kapsamı, Composition API, katmanlı mimari ve iki veri kaynağı | Uygulandı. Birbirine göre kalan yerleşim ve etkileşim farkları raporlandı. |
+| 2 | Vue 3 script setup, Nuxt 3, dosya tabanlı router, strict TS, Pinia, layout, middleware ve geçiş | Uygulandı ve typecheck geçti. |
+| 2 | En az 15 sayfa ve site seçiminin öğretim üyesi onayı | 28 dosya hazır. Öğretim üyesi onayı öğrenciye ait. |
+| 2 | Eğitim amaçlı demo, ödeme/kargo/stok simülasyonu, özgün örnek metin/görsel ve scraping yasağı | Yeni depo yerel örnek veriyle çalışır. Eski kaynak envanterinden özgün olarak belgelenmiş varlıklar seçildi. |
+| 2–3 | 15 sayfa, 4 layout, 15 atom, 12 molekül, 8 organizma | 28 / 4 / 16 / 14 / 17. Ortak ikon ve spinner kullanımı raporda açıklandı. |
+| 3 | 5 store, 6 composable, 3 middleware, 4 dinamik/iç içe rota | 6 / 6 / 3 / 7+ dinamik veya iç içe rota. |
+| 3 | 12 Express ucu, 4 Firestore koleksiyonu, 6 SSR + 4 SSG + 2 CSR | 16 Express ucu, 6 Firestore koleksiyonu ve routeRules’ta asgari modların üzerinde. |
+| 3 | 12 TS tipi, 3 ekran kırılımı, 4 form doğrulaması, 50 commit | Merkezi tip sözleşmeleri, üç ekran boyutu ve dört formun üzerinde. 66 anlamlı commit. |
+| 3 | Katman sorumluluğu ve bağımlılık yönü | Layout slot tabanlı. Moleküller props/emit kullanır. Bazı temel atomlar ortak atom kullanır. |
+| 4 | SSR SEO, Open Graph, SSR/SSG/CSR gerekçesi, yükleme/hata/boş, hydration, build/generate | README, kaynak ve çalışan uygulama denetlendi. Nuxt’un üretim uyarıları raporda belirtilir. |
+| 4 | Express yerel JSON, tipli API, arama/filtre/sıralama/sayfalama, CORS ve hata kodları | 16 uçta smoke testi geçti. 424 ürün, 15 ana kategori ve 8 örnek marka. |
+| 4 | Firebase e-posta/şifre Auth, sahiplik kuralları, istemci plug-in, test kullanıcı ve örnek sipariş | Emülatör kullanımı uygulama ve SDK testlerinden geçti. Canlı Firebase kullanıcı yapılandırması gerektirir. |
+| 4 | Env ve iki komutla çalışma | `.env.example`, `npm run api` ve `npm run dev`. |
+| 5 | Ana sayfa, kategori, arama, galeri, varyant, yorum, benzer ürün, marka/mağaza ve kampanya | Bağlı rotalar, örnek görseller ve katalog E2E akışları. |
+| 5 | Sepet, adres/kargo/ödeme, sipariş, giriş/kayıt/sıfırlama, profil, adres, favori, yorum | Bağlı CSR rotaları, form doğrulaması ve tarayıcı regresyonları. |
+| 5 | Bilgi ve sistem sayfaları | Dokuz bilgi sayfası, 404 ve genel hata görünümü. |
+| 5 | Mini sepet, mobil menü/filtre, adres/giriş, hızlı önizleme ve toast | Uygulandı. Temel açma, kapama ve yönlendirme akışları test edildi. |
+| 5 | AGENTS.md, 10+ AI-LOG kaydı, doğrulama ve anlamlı Git geçmişi | AGENTS.md, 12 AI kaydı ve aşama doğrulamaları hazır. Sözlü savunma öğrenciye ait. |
+| 5–6 | Uzak Git bağlantısı, README, AGENTS, AI-LOG, örnek veri ve env, demo video, kısa rapor | Yerel Git, belgeler, 3:10 video, 1 sayfa rapor hazır. Uzak depo ve erişim teslim sahibine ait. |
+| 6 | Temiz kurulum, değerlendirme ve bonuslar | Kurulum geçti. 87/100 öz değerlendirme var. Bonus ölçümü yapılmadı. |
+| 7 | Son teslim kontrol listesi | Her madde nihai değerlendirmede ayrı satır. |
