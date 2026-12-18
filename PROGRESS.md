@@ -26,3 +26,4 @@ Kaynak proje üst klasördedir. Güncel adımlar bu tabloda, kalan teslim kontro
 | 20 | Tarayıcı depolamasını ve ürün formatlarını güvenli varsayılanlarla kur. Depolama modülü ve fiyat fonksiyonu çalıştırıldı |
 | 21 | Sepet store'unda varyant, stok ve hediye çeki hesaplarını kur. Stok toplama ve indirim tutarları Pinia ile test edildi |
 | 22 | Favori store'una kararlı ürün sırasını ekle. Pinia favori ekleme ve silme doğrulandı |
+| 23 | Katalog store'unda menü verisini bir kez yükle. Store ayrıştırması ve katalog menü API kontrolü |
