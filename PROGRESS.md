@@ -65,3 +65,4 @@ Kaynak proje üst klasördedir. Güncel adımlar bu tabloda, kalan teslim kontro
 | 59 | Başlık hydration eşleşmesini düzelt ve Playwright akışlarını ekle. Playwright 4 masaüstü senaryosu ve 3 ekran boyutu |
 | 60 | Yerel demo parola sıfırlama kodunu ve yeni parola girişini tamamla. Playwright kayıt, sıfırlama ve yeni parola ile giriş |
 | 61 | Sipariş notu, taksit farkı ve ön bilgilendirme penceresini ekle. Strict TypeScript ve Playwright uçtan uca sipariş |
+| 62 | Eski ve yeni yerel site için karşılaştırma aracını ekle. 506 rota denetimi ve üç boyutta ekran görüntüsü çalıştırıldı |
