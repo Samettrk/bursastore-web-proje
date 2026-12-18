@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <rect width="600" height="600" fill="#f7f7f7"/>
+  <path d="M300 200 352 214v50c0 40-24 64-52 76-28-12-52-36-52-76v-50z" fill="none" stroke="#c9c9c9" stroke-width="10"/>
+  <text x="300" y="420" font-family="Arial, sans-serif" font-size="26" fill="#a0a0a0" text-anchor="middle">Görsel bulunamadı</text>
+</svg>
