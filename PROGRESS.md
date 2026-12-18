@@ -52,3 +52,4 @@ Kaynak proje üst klasördedir. Güncel adımlar bu tabloda, kalan teslim kontro
 | 46 | Kargo seçenekleri ve simüle ödeme doğrulamasını çalıştır. Kargo, ödeme ve onay akışı sayfaları derlendi |
 | 47 | Hesap gezintisi, profil, parola ve ayrı adres yönetimini aç. Hesap profil ve adres SFC derlemesi |
 | 48 | Sipariş listesi, detay, iptal, iade ve yorum geçmişini ekle. Hesap geçmiş sayfalarının SFC derlemesi |
+| 49 | Favori vitrini ve misafir koleksiyonunu CSR ekranına bağla. Favori Vue sayfası derlendi |
