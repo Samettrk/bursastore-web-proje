@@ -1,0 +1,17 @@
+import type { MaybeRefOrGetter } from 'vue'
+import type { PageResult, ProductCard, ProductQuery } from '~/types/catalog'
+const selectKeys = ['q','sort','size','color','feature','available','min','max','page'] as const
+export type CatalogChange = Partial<Record<typeof selectKeys[number], string | undefined>>
+
+export function useProductList(defaults: MaybeRefOrGetter<ProductQuery> = {}) {
+  const route = useRoute()
+  const query = computed(() => {
+    const values = Object.fromEntries(selectKeys.flatMap(key => typeof route.query[key] === 'string' && route.query[key] ? [[key, route.query[key]]] : []))
+    return { ...toValue(defaults), ...values }
+  })
+  const result = useFetch<PageResult<ProductCard>>('/api/products', { query, deep: false })
+  function change(values: CatalogChange) {
+    return navigateTo({ query: { ...route.query, page: undefined, ...values } })
+  }
+  return { ...result, query, change }
+}
