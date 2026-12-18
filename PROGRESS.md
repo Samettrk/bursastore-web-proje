@@ -7,3 +7,4 @@ Kaynak proje üst klasördedir. Güncel adımlar bu tabloda, kalan teslim kontro
 | 1 | Ayrı depo, geliştirme kuralları ve teslim envanteri oluşturuldu. Git diff --check. |
 | 2 | Nuxt 3 ve strict TypeScript iskeletini çalıştır. npm install ve Nuxt typecheck |
 | 3 | Katalog sözleşmelerini TypeScript ile tanımla. Katalog modülü strict tip denetimi |
+| 4 | Hesap ve sipariş veri tiplerini ayır. Müşteri modülü TypeScript ayrıştırması |
