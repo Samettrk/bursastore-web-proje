@@ -1,0 +1,47 @@
+<script setup lang="ts">
+import type { Product, ProductCard } from '~/types/catalog'
+import type { Personalization } from '~/types/customer'
+const route = useRoute()
+definePageMeta({ key: route => route.path })
+const slug = computed(() => String(route.params.slug))
+const url = computed(() => '/api/products/' + encodeURIComponent(slug.value))
+const { data:product, pending, error, refresh } = await useFetch<Product>(url)
+if (error.value?.statusCode === 404) throw createError({ statusCode:404,statusMessage:'Ürün bulunamadı',fatal:true })
+const relatedUrl = computed(() => url.value + '/related')
+const { data: related, pending: relatedPending, error: relatedError, refresh: refreshRelated } = useFetch<ProductCard[]>(relatedUrl, { lazy:true })
+const index = ref(0), personalization = ref<Personalization | null>(null)
+const title = computed(() => product.value?.name ?? 'Ürün Detayı')
+usePageMeta(title, () => product.value?.description ?? 'Taraftar ürününün fiyatını, bedenlerini ve görsellerini inceleyin.', () => product.value?.images[0] ?? '/images/placeholder.svg')
+function updatePrint(value: Personalization | null) { personalization.value = value; if (value && product.value && product.value.images.length > 1) index.value = 1 }
+</script>
+<template>
+  <div class="container page-shell flow">
+    <BreadcrumbTrail :items="[{label:product?.primaryCategory.split('/')[0] || 'Ürünler',to:product ? '/kategori/' + product.primaryCategory : undefined},{label:title}]" />
+    <StatePanel v-if="pending" title="Ürün yükleniyor" loading />
+    <StatePanel v-else-if="error || !product" title="Ürün yüklenemedi" error><BaseButton @click="refresh()">Tekrar Dene</BaseButton></StatePanel>
+    <template v-else>
+      <div class="detail-columns">
+        <DetailGallery v-model="index" :images="product.images" :title="product.name" :personalization="personalization" />
+        <PurchasePanel :product="product" @personalize="updatePrint" />
+      </div>
+      <div class="sheet product-details">
+        <details open><summary>Ürün Açıklaması</summary><p>{{ product.description }}</p></details>
+        <details><summary>Ürün Özellikleri</summary><ul><li v-for="detail in product.details" :key="detail">{{ detail }}</li></ul></details>
+        <details><summary>Teslimat ve İade</summary><p>Kargo ve iade işlemleri simülasyondur. <NuxtLink to="/iade-ve-degisim">İade ve değişim</NuxtLink></p></details>
+      </div>
+      <ProductReviews :slug="product.slug" :reviews="product.reviews" />
+      <section class="flow">
+        <h2>Benzer Ürünler</h2>
+        <StatePanel v-if="relatedPending" title="Öneriler yükleniyor" loading />
+        <StatePanel v-else-if="relatedError" title="Öneriler yüklenemedi" error><BaseButton @click="refreshRelated()">Tekrar Dene</BaseButton></StatePanel>
+        <CatalogGrid v-else-if="related?.length" :products="related" carousel />
+        <p v-else>Benzer ürün bulunamadı.</p>
+      </section>
+    </template>
+  </div>
+</template>
+<style scoped>
+.detail-columns { display:grid; grid-template-columns:minmax(0,1.18fr) minmax(0,1fr); gap:clamp(16px,4vw,56px); }
+.product-details details { border-bottom:1px solid var(--color-border); padding:10px 0; }.product-details summary { cursor:pointer; font-weight:800; margin-bottom:5px; }
+@media(max-width:740px) { .detail-columns { grid-template-columns:1fr; } }
+</style>
