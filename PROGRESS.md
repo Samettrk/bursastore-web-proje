@@ -9,3 +9,4 @@ Kaynak proje üst klasördedir. Güncel adımlar bu tabloda, kalan teslim kontro
 | 3 | Katalog sözleşmelerini TypeScript ile tanımla. Katalog modülü strict tip denetimi |
 | 4 | Hesap ve sipariş veri tiplerini ayır. Müşteri modülü TypeScript ayrıştırması |
 | 5 | Kategori ağacını ve liste sırasını JSON kaynağına al. Kategori ağacı ve alt yollar doğrulandı |
+| 6 | Etkin katalog kayıtlarını örnek veri olarak hazırla. En az yüz benzersiz ürün ve galeri doğrulandı |
