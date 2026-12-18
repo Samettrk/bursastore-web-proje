@@ -1,0 +1,67 @@
+export interface Variant { label: string; stock: number }
+export interface Review { author: string; rating: number; date: string; comment: string }
+export interface ProductCard {
+  id: number
+  slug: string
+  name: string
+  brand: string
+  price: number
+  oldPrice: number | null
+  categories: string[]
+  season: string | null
+  color: string | null
+  stock: number
+  sizes: Variant[]
+  features: string[]
+  tags: string[]
+  rating: number
+  sales: number
+  createdAt: string
+  personalizable: boolean
+  archive: boolean
+  image: string
+  hoverImage: string | null
+}
+export interface Product extends Omit<ProductCard, 'image' | 'hoverImage'> {
+  primaryCategory: string
+  description: string
+  details: string[]
+  images: string[]
+  reviews: Review[]
+}
+export interface CategoryChild { slug: string; name: string }
+export interface Category extends CategoryChild {
+  title: string
+  description: string
+  children?: CategoryChild[]
+  image?: string
+}
+export interface Banner {
+  id: string
+  title: string
+  eyebrow: string
+  subtitle: string
+  image: string
+  to: string
+  cta: string
+}
+export interface Brand extends CategoryChild { description: string }
+export interface Campaign { id: string; title: string; to: string; wide?: boolean; perView: number; products: ProductCard[] }
+export interface PageResult<T> { items: T[]; total: number; page: number; limit: number }
+export interface ProductQuery {
+  category?: string
+  brand?: string
+  q?: string
+  ids?: string
+  archive?: string
+  sort?: string
+  size?: string
+  color?: string
+  feature?: string
+  available?: string
+  min?: number
+  max?: number
+  page?: number
+  limit?: number
+}
+export interface ApiError { code: string; message: string }
