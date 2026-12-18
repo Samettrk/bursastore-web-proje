@@ -28,3 +28,4 @@ Kaynak proje üst klasördedir. Güncel adımlar bu tabloda, kalan teslim kontro
 | 22 | Favori store'una kararlı ürün sırasını ekle. Pinia favori ekleme ve silme doğrulandı |
 | 23 | Katalog store'unda menü verisini bir kez yükle. Store ayrıştırması ve katalog menü API kontrolü |
 | 24 | Arayüz store'una çekmece, hızlı bakış ve toast durumlarını ekle. Pinia katman durumu ve bildirim testi |
+| 25 | Sipariş ve yorum geçmişine tipli durum geçişleri ekle. Teslim edilmiş siparişlerde iade sınırı test edildi |
