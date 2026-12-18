@@ -1,6 +1,6 @@
 # BursaStore Demo · Web Programlama
 
-BursaStore, çok kategorili bir taraftar mağazası, sezon koleksiyonları, ürün varyantları, kişiselleştirme ve sipariş akışı sunduğu için seçildi. Bu depo aynı yerel Bursestore projesini görsel ve işlevsel referans alan, eğitim amaçlı yeniden geliştirmedir. Ürün metinleri örnektir. Görseller önceki yerel projenin özgün varlık envanterinden alınmıştır. Ödeme, takip ve kargo işlemleri simülasyondur.
+BursaStore, çok kategorili bir taraftar mağazası, sezon koleksiyonları, ürün varyantları, kişiselleştirme ve sipariş akışı sunduğu için seçildi. Bu depo aynı yerel Bursestore projesini görsel ve işlevsel referans alan, eğitim amaçlı yeniden geliştirmedir. Ürün metinleri örnektir. Katalog, galeri, kategori ve vitrin görselleri yerel çizim şablonlarından yeniden üretilmiş örneklerdir. Forma ve aksesuar görsellerinde resmî arma ve üretici logosu kullanılmaz. Ödeme, takip ve kargo işlemleri simülasyondur.
 
 ## Kurulum
 
@@ -60,7 +60,7 @@ Firestore’da temel `users/{uid}` belgesi ve `addresses`, `cart`, `favorites`, 
 - `app/components/atoms`, `molecules` ve `organisms` arayüz katmanlarını içerir. Dört `app/layouts` düzeni slot tabanlıdır. `app/pages` sayfa rotalarını ve veri yüklemeyi içerir.
 - `app/types` katalog, kimlik, sepet ve sipariş sözleşmelerini içerir. `app/stores`, `app/composables` ve `app/middleware` uygulamanın durumunu, paylaşılan davranışını ve rota korumalarını içerir.
 - `server-api/data` katalog JSON dosyalarını ve vitrin sıralarını içerir. `server-api/app.mjs` Express API’yi sunar. `server/api/[...path].ts` Nuxt içinden aynı kök altında bir vekil sunar.
-- `public/images` yerel özgün varlıkları içerir. Katalog metinleri ve görselleri kayıtlı yerel veri ile çalışır.
+- `public/images` yerel örnek çizimleri içerir. Katalog metinleri ve görselleri kayıtlı yerel veri ile çalışır.
 
 | GET yolu (`/api` altında) | İşlev |
 | --- | --- |
@@ -84,6 +84,6 @@ $env:BASE_URL = 'http://127.0.0.1:3000'
 npm run test:e2e -- --project desktop
 ```
 
-Chrome yerine yüklü Edge için `$env:PLAYWRIGHT_CHANNEL = 'msedge'`. Karşılaştırma için eski yerel siteyi 3110, yeni siteyi 3111 portunda açıp `node scripts/compare-local.mjs` çalıştırın. `OLD_URL` ve `BASE_URL` ile portlar değiştirilebilir. Üretilen ekran görüntüleri ve rota sonuçları `.verification/comparison` altındadır. Firebase web testi için emülatör modundaki Nuxt adresini `FIREBASE_WEB_URL` olarak ayarlayıp `npm run test:e2e -- --project firebase` çalıştırın.
+Chrome yerine yüklü Edge için `$env:PLAYWRIGHT_CHANNEL = 'msedge'`. Karşılaştırma için eski yerel siteyi 3110, yeni siteyi 3111 portunda açıp `node scripts/compare-local.mjs` çalıştırın. `OLD_URL` ve `BASE_URL` ile portlar değiştirilebilir. Referans ekranlarında aynı örnek görseller veya yer tutucular kullanılır. Üretilen ekran görüntüleri ve rota sonuçları `.verification/comparison` altındadır. Firebase web testi için emülatör modundaki Nuxt adresini `FIREBASE_WEB_URL` olarak ayarlayıp `npm run test:e2e -- --project firebase` çalıştırın.
 
-[PDF kontrol listesi](REQUIREMENTS.md), [Aşama günlüğü](PROGRESS.md), [Yapay zekâ günlüğü](AI-LOG.md), [Nihai değerlendirme](FINAL-REVIEW.md). Repo şu anda yerel Git deposu olarak teslim edilir. Öğretmen onayı, erişilebilir GitHub/GitLab bağlantısı ve sözlü savunma ders teslimi aşamasına aittir.
+[PDF kontrol listesi](REQUIREMENTS.md), [Aşama günlüğü](PROGRESS.md), [Yapay zekâ günlüğü](AI-LOG.md), [Nihai değerlendirme](FINAL-REVIEW.md). Teslim dosyaları yerel Git deposunda hazırlanmıştır. Öğretmen onayı, erişilebilir GitHub/GitLab bağlantısı ve sözlü savunma ders teslimi aşamasına aittir.

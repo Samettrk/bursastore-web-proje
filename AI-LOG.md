@@ -16,5 +16,6 @@ Bu oturumda Codex ile geliştirme, PowerShell ve Node.js ile veri/derleme, Poppl
 | 10 | İki yerel uygulamayı aynı boyutta karşılaştır. | 506 ortak HTTP rotası ve üç boyutta ekran görüntüleri alındı. İlk karşılaştırmada Nuxt 3 public dizini ayarı ve logo iç içe bağlantısı düzeltildi. |
 | 11 | Tarayıcı iş akışlarını denetle. | Arama/filtre, ürün/galeri, ödeme, kayıt, iletişim ve mobil gezinme için Playwright senaryoları yazıldı. İlk testte erken hydration ve belirsiz alan seçicileri belirlendi, testler sayfa hazır durumunu bekleyecek biçimde düzenlendi. |
 | 12 | Teslimde gerçek doğrulama ve sınırlamaları belirt. | Temiz kurulum, typecheck, build, generate, Express, tarayıcı sonuçları, yerel Git geçmişi ve açık dış bağımlılıklar nihai değerlendirmeye yazıldı. |
+| 13 | Teslimi logo, ürün görseli ve Atomic Design şartlarına göre düzelt. | Raster katalog görsellerinde görülen marka işaretleri örnek çizimlerle değiştirildi. Galeri adresleri korundu. Beş atomun bileşen bağımlılığı kaldırıldı, rota yan etkisi ortak panel bileşeninde bırakıldı, kampanya verisi sayfalara taşındı ve anasayfaya boş vitrin görünümü eklendi. |
 
 Öğretmen onayı ve öğrencinin sözlü savunması insan tarafından yapılır. Çalışmaya gerçek kişisel veri ve canlı servis anahtarı eklenmedi.

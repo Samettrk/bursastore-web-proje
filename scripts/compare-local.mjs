@@ -1,6 +1,29 @@
 import { chromium, request } from 'playwright';
-import { mkdir, readFile, writeFile } from 'node:fs/promises';
+import { access, mkdir, readFile, writeFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
+
+const publicDirectory = resolve('public');
+const comparisonImages = new Map();
+
+async function useDemoImages(context, origin) {
+  const referenceOrigin = new URL(origin).origin;
+  const placeholder = resolve(publicDirectory, 'images/placeholder.svg');
+  await context.route('**/*', async route => {
+    const request = route.request();
+    const url = new URL(request.url());
+    if (request.resourceType() !== 'image') {
+      return url.origin === referenceOrigin ? route.continue() : route.abort();
+    }
+    const pathname = url.pathname;
+    if (!comparisonImages.has(pathname)) {
+      const relative = /^\/images\/[a-z0-9_./-]+\.(?:svg|webp)$/i.test(pathname) && !pathname.includes('..') ? '.' + pathname : '';
+      const asset = relative ? resolve(publicDirectory, relative) : placeholder;
+      comparisonImages.set(pathname, access(asset).then(() => asset, () => placeholder));
+    }
+    const path = await comparisonImages.get(pathname);
+    await route.fulfill({ path, contentType: path.endsWith('.webp') ? 'image/webp' : 'image/svg+xml' });
+  });
+}
 
 const origins = { old:process.env.OLD_URL || 'http://127.0.0.1:3110', new:process.env.BASE_URL || 'http://127.0.0.1:3111' };
 const dir = resolve('.verification/comparison');
@@ -53,6 +76,7 @@ if(samples.length){
   try {
     for(const [width,height] of [[390,844],[820,1180],[1440,900]]) {
       const devices=await Promise.all(Object.entries(origins).map(async ([key,origin])=>[key,origin,await browser.newContext({viewport:{width,height},locale:'tr-TR',reducedMotion:'reduce'})]));
+      for (const [key, origin, context] of devices) if (key === 'old') await useDemoImages(context, origin);
       const tabs=await Promise.all(devices.map(async ([key,origin,context])=>[key,origin,await context.newPage()]));
       for(const route of samples) {
         await Promise.all(tabs.map(async ([key,origin,page])=>{

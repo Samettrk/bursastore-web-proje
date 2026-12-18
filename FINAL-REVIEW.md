@@ -10,11 +10,11 @@ Bu rapor, önceki yerel Bursestore uygulamasını, yeni `web proje` deposunu ve 
 | Temiz kurulum | Ayrı Git kopyasında `npm ci`, `npm run typecheck`, `npm run build` ve `npm run generate` başarılı. Son yapılandırma ile build ve generate tekrarlandı. |
 | Render | Üretim SSR HTML’sinde ürün başlığı, statik HTML’de dokuz bilgi rotası, statik Express sunumunda dinamik kategori ve ürün gezinmesi tarayıcıda doğrulandı. |
 | Express | 16 GET ucu. Türkçe arama, filtre, sayfalama, fiyat sırası, CORS, 400 ve 404 denetimleri başarılı. |
-| Veri | 424 ürün, 15 ana kategori, alt kategorilerle 52 katalog rotası, sekiz örnek marka, dokuz vitrin ve beş banner. Katalog 348 etkin ve 76 arşiv kaydı içerir. Statik Express çıktısındaki 1.835 farklı ürün görseli HTTP ve MIME denetiminden geçti. |
+| Veri | 424 ürün, 15 ana kategori, alt kategorilerle 52 katalog rotası, sekiz örnek marka, dokuz vitrin ve beş banner. Katalog 348 etkin ve 76 arşiv kaydı içerir. Statik Express çıktısındaki kullanılan ürün görselleri katalog ve galeri adresleri korunarak yeniden üretildi. Kategori kapakları ve bannerlar dahil 1.852 dosyanın üretim sunucusundaki HTTP yanıtı, MIME türü ve dosya içeriği doğrulandı. |
 | Firebase | Auth ve Firestore emülatörlerinde e-posta/parola ve 6 koleksiyon doğrulandı. İkinci hesabın birinci hesaba ait okuma ve yazma denemeleri erişim kuralları tarafından engellendi. Üretim uygulamasının emülatör modunda kayıt, profil yazma, yenileme sonrası oturum geri yükleme ve hesabı silme Playwright ile doğrulandı. |
 | Playwright | 6/6 senaryo geçti. Arama, filtre, sıralama, sayfalama, hızlı bakış, favoriler, galeri, beden/baskı, mini sepet, hızlı sepet, adres, kargo, ödeme, onay, takip, iptal/iade, kayıt, parola sıfırlama, yorum, iletişim, menü, 404 ve yatay taşma kapsandı. |
 | Rota karşılaştırması | 506 ortak HTTP rota çifti. 501 rotada iki proje 200, bilinmeyen rotada iki proje 404 verdi. Eski derlemede 404 olan 4 ürün yeni projede 200 döndü. Bunlar `cocuk-bere-yun-siyah`, `cocuk-bere-yun-yesil`, `anahtarlik-beyaz` ve `masa-bayrak`. |
-| Görsel karşılaştırma | 390 × 844, 820 × 1180 ve 1440 × 900 boyutlarında seçilen ekranlardan 222 görüntü. 105 eski ve 117 yeni görüntü. Kayıt altına alınan ekranlarda ilk görünümde kırık görsel veya yatay taşma bulunmadı. |
+| Görsel karşılaştırma | 390 × 844, 820 × 1180 ve 1440 × 900 boyutlarında seçilen ekranlardan 222 görüntü. 105 referans ve 117 güncel görüntü. Referans ekranlarında güncel örnek görseller veya yer tutucular kullanıldı. Kayıt altına alınan ekranlarda ilk görünümde kırık görsel veya yatay taşma bulunmadı. |
 | Video ve kısa rapor | [3 dakika 10 saniyelik yan yana demo](teslim/BURSASTORE-DEMO.mp4) oynatılabilir H.264 MP4. [Kısa rapor](teslim/KISA-RAPOR.pdf) bir A4 sayfa. |
 | Derleme uyarıları | Vite büyük istemci paketi uyarısı ve Nitro prerender sırasında bir cache-driver yoluna ilişkin uyarı üretti. Build, generate, statik uygulama ve üretim SSR çalıştı. |
 
@@ -22,11 +22,13 @@ Rota ve ekran görüntüsü verileri [Karşılaştırma görüntüleyicisinde](t
 
 ## Eski ve yeni proje arasındaki farklar
 
+- Başlık ve alt bilgi alanlarında metin tabanlı demo logosu, sekmede yeşil zeminli B simgesi kullanılır. Anahtar ürün ve vitrin görselleri özgün çizim olarak yenilendi. Ürün sayfası adresleri ve galeri dosyalarının yolları korundu.
+
 - Kategori ağacı, ürün bağlantıları, ürün renk aileleri, vitrinler, arşiv, marka/mağaza görünümü ve kullanıcı akışları yeniden yapılandırıldı. Marka örnekleri, koleksiyon atamaları ve dinamik marka rotaları eklendi.
 - Yeşil, beyaz ve nötr renk dengesi, Manrope/Bebas Neue tipografisi, hap biçimli gezinme, kampanya yerleşimi, yuvarlak ürün kartları ve mobil alt menü korundu. Kart iç boşlukları, karusel kontrolleri, bazı galeri açıları ve form düzenleri birebir eşleşmez.
 - Ödeme akışında kargo ayrı bir sayfadır. Renk, kupon, hediye paketi, sipariş notu, ödeme hizmet bedeli ve örnek taksit gibi işlemler desteklenir. Yerel parola sıfırlama demo koduyla, Firebase modunda Auth sıfırlama e-postasıyla çalışır.
 - Eski uygulamanın testlerinde görülen bazı küçük davranışlar farklıdır. Liste ilerlemesi numaralı sayfalama kullanır. Arama önerileri bağlantı odaklamasıyla çalışır. Sipariş iade açıklaması kayıt düzeyindedir. Başlıktaki iletişim bağlantıları ve ödeme formunun görünümü önceki sayfalardan farklıdır.
-- Son denetimde eksik Nuxt public yolu, iç içe bağlantı kaynaklı hydration uyarıları, strict tip sorunları, renk varyantları, parola sıfırlama, ödeme notu ve hızlı sepet ele alındı. Görsel dosya kalitesi ve tam birebir eşleşme ürün ve ekran türüne göre değişebilir.
+- Son denetimde eksik Nuxt public yolu, iç içe bağlantı kaynaklı hydration uyarıları, strict tip sorunları, renk varyantları, parola sıfırlama, ödeme notu ve hızlı sepet ele alındı. Yerel referansla renk, yerleşim ve akış karşılaştırılır. Özgün örnek ürün çizimleri renk, desen, açı ve ayrıntı düzeyinde farklılık gösterebilir.
 
 ## Yedinci sayfanın teslim kontrolü
 
@@ -34,8 +36,8 @@ Rota ve ekran görüntüsü verileri [Karşılaştırma görüntüleyicisinde](t
 | --- | --- |
 | Öğretim üyesi hedef site onayı | Kullanıcı/öğretim üyesi işlemi. Yazılı onay bu çalışma alanında bulunamadı. |
 | 15+ sayfa ve hedef kapsamı | 28 Vue sayfa dosyası, 506 ortak HTTP rota denetimi ve yeni marka/kargo/yorum rotaları. Yukarıda belirtilen davranış farkları mevcut. |
-| 4+ layout/template | 4 slot yerleşimi. |
-| 15 atom, 12 molekül, 8 organizma | 16 atom, 14 molekül, 17 organizma. Moleküller props/emit üzerinden çalışır. Bazı eski form ve buton atomları ortak ikon/spinner atomlarını kullanır. |
+| 4+ layout/template | 4 slot yerleşimi. Rota değişiminde pencereyi kapatan kod ortak panel bileşeninde. |
+| 15 atom, 12 molekül, 8 organizma | 16 bağımsız atom, 14 molekül ve 17 organizma. Moleküller props/emit üzerinden çalışır. |
 | 5+ store, 6+ composable | 6 Pinia store, 6 composable. Auth, cart, favorites, catalog, ui ve orders üretim akışlarında bağlı. |
 | 3 middleware, 4 dinamik/iç içe rota | Auth, guest, cart-not-empty. Kategori, ürün, koleksiyon, marka, hesap siparişi, sipariş sonucu ve bilgi rotaları kapsandı. |
 | SSR 6, SSG 4, CSR 2 | SSR, SSG ve CSR dağılımı routeRules ve README’de. Dokuz bilgi rotası statik üretildi. |
@@ -46,18 +48,18 @@ Rota ve ekran görüntüsü verileri [Karşılaştırma görüntüleyicisinde](t
 | Zorunlu modal ve çekmeceler | Mini sepet, mobil menü/filtre, adres, giriş, hızlı ürün ve toast uygulamada bağlı; temel tarayıcı akışları doğrulandı. |
 | Mobil/tablet/masaüstü | Üç ekran boyutunda ekran görüntüsü ve taşma denetimi başarılı. |
 | Gizli anahtarlar ve env örneği | Örnek Firebase ayarları ve sentetik demo giriş bilgileri var. Canlı kimlik bilgisi depoda tutulmaz. |
-| AGENTS.md ve AI-LOG.md | İkisi hazır. Günlük on iki gerçek işlem içerir. |
+| AGENTS.md ve AI-LOG.md | İkisi hazır. Günlük 13 çalışma kaydı içerir. |
 | README, video ve kısa rapor | Depoda hazır. Video 3:10, rapor 1 A4. |
 | 50 anlamlı commit | 66 yerel commit. |
 | Sözlü savunma | Öğrenciye ait ders teslimi adımı. |
 
 GitHub/GitLab bağlantısı için depo sahibi tarafından bir hedef ve öğretim üyesi erişimi belirlenmesi gerekir. Bu teslimde yerel Git geçmişi hazırdır. Canlı Firebase projesinde uçtan uca çalışma ayrıca doğrulanmalıdır.
 
-## Değerlendirme tahmini
+## Ön öz değerlendirme
 
 | PDF kriteri | Tahmin | Kalan puan riski |
 | --- | ---: | --- |
-| Mimari ve Atomic Design | 18/20 | Bazı atomlar ikon/spinner alt öğesi kullanır. |
+| Mimari ve Atomic Design | 18/20 | Katman sorumlulukları ve yeniden kullanım sözlü savunmada değerlendirilebilir. |
 | Nuxt, Router, Pinia, SSR/SSG | 19/20 | Statik dağıtımda dinamik rotalar istemci tarafında açılır. |
 | Benzerlik ve kapsam | 16/20 | Bazı yerleşim, etkileşim ve galeri farkları sürüyor. Her ürün için ayrı görsel/etkileşim testi yok. |
 | Veri katmanı | 14/15 | Firebase emülatörü doğrulandı. Canlı proje bağlantısı kullanıcı yapılandırmasına bağlı. |
