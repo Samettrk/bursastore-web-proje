@@ -16,3 +16,4 @@ Kaynak proje üst klasördedir. Güncel adımlar bu tabloda, kalan teslim kontro
 | 10 | Yerel özgün ürün galerilerini teslim paketine ekle. Her galeri yolu yerel dosya ile eşleştirildi |
 | 11 | Özgün kampanya ve kategori görsellerini ekle. Beş banner ve yerel amblem dosyası doğrulandı |
 | 12 | Express katalog sorgu motorunu yaz. Sorgu, limit ve stok filtresi Node üzerinde doğrulandı |
+| 13 | Express API uçlarını ve hata sözleşmesini aç. Geçici portta 15 uç, 400, 404 ve erişim başlıkları test edildi |
