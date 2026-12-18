@@ -36,3 +36,4 @@ Kaynak proje üst klasördedir. Güncel adımlar bu tabloda, kalan teslim kontro
 | 30 | Sepet ve ürün kartı etkileşimlerini molekül düzeyine ayır. Vue SFC derlemesi |
 | 31 | Erişilebilir yerel diyalog ve ekran yardımcılarını yaz. Vue SFC ve composable ayrıştırması |
 | 32 | Responsive üst gezinti ve kategori mega menüsünü ekle. Header, arama ve menü SFC derlemesi |
+| 33 | Alt gezinmeyi, bülteni ve dört slot yerleşimini kur. Bağlı layout ve footer Vue SFC derlemesi |

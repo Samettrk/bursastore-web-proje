@@ -1,0 +1,6 @@
+<script setup lang="ts">
+const route = useRoute()
+const ui = useUiStore()
+watch(() => route.fullPath, () => ui.show(null))
+</script>
+<template><div class="site-layout"><StoreHeader /><main id="main-content" class="container auth-layout"><slot /></main><StoreFooter /><MobileTabBar /></div></template>
