@@ -24,3 +24,4 @@ Kaynak proje üst klasördedir. Güncel adımlar bu tabloda, kalan teslim kontro
 | 18 | Giriş ve form seçim atomlarını tipli hale getir. Atomların Vue derlemesi |
 | 19 | Görsel, durum ve fiyat atomlarını tipli hale getir. Atomların Vue derlemesi |
 | 20 | Tarayıcı depolamasını ve ürün formatlarını güvenli varsayılanlarla kur. Depolama modülü ve fiyat fonksiyonu çalıştırıldı |
+| 21 | Sepet store'unda varyant, stok ve hediye çeki hesaplarını kur. Stok toplama ve indirim tutarları Pinia ile test edildi |
