@@ -44,9 +44,7 @@ function toggle (event: Event) {
       :aria-describedby="describedby"
       @change="toggle"
     >
-    <span class="checkbox__box" aria-hidden="true">
-      <BaseIcon v-show="isChecked" name="check" :size="16" stroke-width="2.4" />
-    </span>
+    <span class="checkbox__box" aria-hidden="true" />
     <span v-if="$slots.default" class="checkbox__label"><slot /></span>
   </label>
 </template>
@@ -89,6 +87,14 @@ function toggle (event: Event) {
 }
 .checkbox__input:checked + .checkbox__box {
   border-color: var(--color-text);
+}
+.checkbox__input:checked + .checkbox__box::after {
+  content: "";
+  width: 10px;
+  height: 6px;
+  border: solid currentColor;
+  border-width: 0 0 2px 2px;
+  transform: translateY(-1px) rotate(-45deg);
 }
 .checkbox--invalid .checkbox__box {
   border-color: var(--color-danger);

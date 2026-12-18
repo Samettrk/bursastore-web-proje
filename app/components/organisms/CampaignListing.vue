@@ -1,17 +1,13 @@
 <script setup lang="ts">
-import { computed } from 'vue'
 import type { Campaign } from '~/types/catalog'
-const props = defineProps<{ slug: string }>()
-const endpoint = computed(() => '/api/campaigns/' + encodeURIComponent(props.slug))
-const { data, pending, error, refresh } = await useFetch<Campaign>(endpoint)
-if (error.value?.statusCode === 404) throw createError({statusCode:404,statusMessage:'Koleksiyon bulunamadı',fatal:true})
-usePageMeta(() => data.value?.title ?? 'Koleksiyon', 'BursaStore demo vitrininden seçili taraftar ürünleri.')
+defineProps<{ campaign: Campaign | null | undefined; pending: boolean; failed: boolean }>()
+const emit = defineEmits<{ retry: [] }>()
 </script>
 <template>
   <div class="container container--narrow flow page-shell">
-    <BreadcrumbTrail :items="[{label:data?.title || 'Koleksiyon'}]" /><h1>{{ data?.title || 'Koleksiyon' }}</h1>
+    <BreadcrumbTrail :items="[{label:campaign?.title || 'Koleksiyon'}]" /><h1>{{ campaign?.title || 'Koleksiyon' }}</h1>
     <StatePanel v-if="pending" title="Koleksiyon yükleniyor" loading />
-    <StatePanel v-else-if="error" title="Koleksiyon yüklenemedi" error><BaseButton @click="refresh()">Tekrar Dene</BaseButton></StatePanel>
-    <CatalogGrid v-else-if="data?.products.length" :products="data.products" /><StatePanel v-else title="Bu koleksiyonda ürün yok" />
+    <StatePanel v-else-if="failed" title="Koleksiyon yüklenemedi" error><BaseButton @click="emit('retry')">Tekrar Dene</BaseButton></StatePanel>
+    <CatalogGrid v-else-if="campaign?.products.length" :products="campaign.products" /><StatePanel v-else title="Bu koleksiyonda ürün yok" />
   </div>
 </template>

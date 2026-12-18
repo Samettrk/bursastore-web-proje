@@ -10,7 +10,7 @@ function remove() { if (deleting.value) { auth.removeAddress(deleting.value.id);
 </script>
 <template>
   <AccountFrame title="Adreslerim">
-    <div class="row"><BaseButton icon-left="plus" @click="open()">Yeni Adres Ekle</BaseButton></div>
+    <div class="row"><BaseButton @click="open()"><template #leading><BaseIcon name="plus" :size="20" /></template>Yeni Adres Ekle</BaseButton></div>
     <StatePanel v-if="!auth.addresses.length" title="Kayıtlı adresiniz yok" />
     <AddressCard v-for="address in auth.addresses" :key="address.id" :address="address">
       <div class="row"><BaseButton variant="secondary" @click="open(address)">Düzenle</BaseButton><BaseButton v-if="!address.isDefault" variant="secondary" @click="save({...address,isDefault:true})">Varsayılan Yap</BaseButton><BaseButton variant="danger" @click="deleting = address">Sil</BaseButton></div>

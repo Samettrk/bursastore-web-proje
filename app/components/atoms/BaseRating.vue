@@ -35,7 +35,9 @@ function select (value: number) {
       @click="select(star)"
       @mouseenter="interactive && (hovered = star)"
     >
-      <BaseIcon :name="(hovered || Math.round(modelValue)) >= star ? 'star-filled' : 'star'" :size="size" />
+      <svg aria-hidden="true" :width="size" :height="size" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" :fill="(hovered || Math.round(modelValue)) >= star ? 'currentColor' : 'none'">
+        <path d="M12 2.8l2.9 6 6.6.8-4.9 4.6 1.3 6.6L12 17.6l-5.9 3.2 1.3-6.6-4.9-4.6 6.6-.8z" />
+      </svg>
     </component>
   </div>
 </template>

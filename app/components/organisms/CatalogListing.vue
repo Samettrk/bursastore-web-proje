@@ -14,7 +14,7 @@ const sorts = [{value:'default',label:'Önerilen'},{value:'price-asc',label:'Fiy
       <div class="between listing-tools">
         <p aria-live="polite">{{ data?.total ?? 0 }} ürün</p>
         <div class="row">
-          <BaseButton class="mobile-filter" variant="secondary" icon-left="filter" @click="showing = true">Filtrele</BaseButton>
+          <BaseButton class="mobile-filter" variant="secondary" @click="showing = true"><template #leading><BaseIcon name="filter" :size="20" /></template>Filtrele</BaseButton>
           <BaseSelect aria-label="Sırala" :model-value="query.sort || 'default'" :options="sorts" @update:model-value="emit('change', { sort: $event === 'default' ? undefined : $event })" />
           <button class="circle-button" type="button" aria-label="Izgara düzenini değiştir" :aria-pressed="dense" @click="dense = !dense"><BaseIcon :name="dense ? 'grid-3' : 'grid-4'" :size="17" /></button>
         </div>

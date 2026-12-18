@@ -13,10 +13,11 @@ const { data, status, error, refresh } = await useAsyncData('shop-home', async (
     <div class="container">
       <StatePanel v-if="status === 'pending'" title="Vitrin yükleniyor" loading><BaseSkeleton width="100%" height="110px" /></StatePanel>
       <StatePanel v-else-if="error" title="Vitrin yüklenemedi" error><BaseButton @click="refresh()">Tekrar Dene</BaseButton></StatePanel>
-      <HeroCampaign v-else :slides="data?.slides ?? []" />
+      <HeroCampaign v-else-if="data?.slides.length" :slides="data.slides" />
+      <StatePanel v-else-if="!data?.sections.some(section => section.products.length)" title="Şu anda vitrinde ürün yok" />
     </div>
     <nav class="container container--narrow home-links" aria-label="Vitrin kısayolları"><BaseLink to="/en-cok-satanlar">En Çok Satanlar</BaseLink><BaseLink to="/kategori/ev-tekstili/koltuk">VIP Koltuklar</BaseLink></nav>
-    <section v-for="section in data?.sections ?? []" :id="section.id" :key="section.id" class="container collection" :class="{ 'container--narrow':!section.wide }">
+    <section v-for="section in data?.sections.filter(section => section.products.length) ?? []" :id="section.id" :key="section.id" class="container collection" :class="{ 'container--narrow':!section.wide }">
       <div class="between"><h2>{{ section.title }}</h2><NuxtLink :to="section.to">Tümünü Gör <BaseIcon name="chevron-right" :size="14" /></NuxtLink></div>
       <CatalogGrid :products="section.products" carousel :per-view="section.perView" />
     </section>

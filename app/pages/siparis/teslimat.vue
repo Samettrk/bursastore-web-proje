@@ -27,7 +27,7 @@ function next() {
         <AddressCard v-for="address in auth.addresses" :key="address.id" :address="address"><BaseRadio v-model="selected" name="shipping-address" :value="address.id">Bu adresi seç</BaseRadio></AddressCard>
         <StatePanel v-if="!auth.addresses.length" title="Kayıtlı adresiniz yok" />
         <FormField id="checkout-note" label="Sipariş Notu (isteğe bağlı)"><BaseTextarea id="checkout-note" v-model="message" :maxlength="200" /></FormField>
-        <div class="row"><BaseButton variant="secondary" icon-left="plus" @click="editor = true">Yeni Adres Ekle</BaseButton><BaseButton icon-right="arrow-right" @click="next">Kargoya Geç</BaseButton></div>
+        <div class="row"><BaseButton variant="secondary" @click="editor = true"><template #leading><BaseIcon name="plus" :size="20" /></template>Yeni Adres Ekle</BaseButton><BaseButton @click="next"><template #trailing><BaseIcon name="arrow-right" :size="20" /></template>Kargoya Geç</BaseButton></div>
         <p v-if="error" role="alert" class="field-error">{{ error }}</p>
       </section>
       <BasketSummary />

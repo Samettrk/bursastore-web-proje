@@ -52,7 +52,7 @@ async function share() {
     </div>
     <div class="row">
       <QuantityStepper v-if="product.stock > 0" :value="quantity" :max="Math.max(stock,1)" @change="quantity = $event" />
-      <BaseButton icon-left="bag" :disabled="product.stock <= 0" @click="add">{{ product.stock > 0 ? 'Sepete Ekle' : 'Stokta Yok' }}</BaseButton>
+      <BaseButton :disabled="product.stock <= 0" @click="add"><template #leading><BaseIcon name="bag" :size="20" /></template>{{ product.stock > 0 ? 'Sepete Ekle' : 'Stokta Yok' }}</BaseButton>
       <FavoriteToggle :active="favorites.has(product.id)" @toggle="ui.notify(favorites.toggle(product.id) ? 'Favorilere eklendi.' : 'Favorilerden çıkarıldı.')" />
       <button class="circle-button" type="button" aria-label="Ürünü paylaş" @click="share"><BaseIcon name="share" :size="18" /></button>
     </div>

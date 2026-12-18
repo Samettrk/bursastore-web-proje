@@ -16,9 +16,6 @@ const props = defineProps({
   block: { type: Boolean, default: false }, // Tam genişlik
   loading: { type: Boolean, default: false },
   disabled: { type: Boolean, default: false },
-  icon: { type: String, default: '' },
-  iconLeft: { type: String, default: '' }, // Sol ikon adı
-  iconRight: { type: String, default: '' },
   round: { type: Boolean, default: false } // Sadece ikon içeren yuvarlak buton
 })
 
@@ -49,10 +46,10 @@ function handleClick (event: MouseEvent) {
     :class="[`btn--${variant}`, `btn--${size}`, { 'btn--block': block, 'btn--round': round, 'is-loading': loading }]"
     @click="handleClick"
   >
-    <BaseSpinner v-if="loading" :size="16" class="btn__spinner" />
-    <BaseIcon v-else-if="icon || iconLeft" :name="icon || iconLeft" :size="size === 'sm' ? 16 : 20" />
+    <span v-if="loading" class="btn__spinner" aria-hidden="true" />
+    <slot v-else name="leading" />
     <span v-if="$slots.default" class="btn__text"><slot /></span>
-    <BaseIcon v-if="iconRight && !loading" :name="iconRight" :size="18" />
+    <slot v-if="!loading" name="trailing" />
   </component>
 </template>
 
@@ -111,6 +108,17 @@ function handleClick (event: MouseEvent) {
 
 .btn--soft { background: var(--color-primary-light); color: var(--color-primary); }
 .btn--soft:hover:not(:disabled) { background: #d6eddf; }
+
+.btn__spinner {
+  width: 16px;
+  height: 16px;
+  flex: 0 0 16px;
+  border: 2px solid currentColor;
+  border-right-color: transparent;
+  border-radius: 50%;
+  animation: button-spin 0.7s linear infinite;
+}
+@keyframes button-spin { to { transform: rotate(360deg); } }
 
 .btn__text {
   overflow: hidden;

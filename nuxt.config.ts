@@ -43,6 +43,7 @@ export default defineNuxtConfig({
     head: {
       htmlAttrs: { lang: 'tr' },
       title: 'BursaStore Demo',
+      link: [{ rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }],
       meta: [
         { name: 'description', content: 'Yeşil beyaz taraftar ürünlerini keşfedin. Eğitim amaçlı mağaza demosu.' },
         { name: 'robots', content: 'noindex, nofollow' },

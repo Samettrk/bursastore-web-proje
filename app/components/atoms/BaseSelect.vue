@@ -7,7 +7,6 @@ defineProps({
   options: { type: Array as PropType<{ value: string | number; label: string }[]>, required: true },
   id: { type: String, default: undefined },
   placeholder: { type: String, default: '' },
-  icon: { type: String, default: '' },
   invalid: { type: Boolean, default: false },
   rounded: { type: Boolean, default: false },
   ariaLabel: { type: String, default: undefined },
@@ -17,8 +16,7 @@ const emit = defineEmits(['update:modelValue'])
 </script>
 
 <template>
-  <div class="select" :class="{ 'select--invalid': invalid, 'select--rounded': rounded, 'select--icon': icon }">
-    <BaseIcon v-if="icon" :name="icon" :size="20" class="select__icon" />
+  <div class="select" :class="{ 'select--invalid': invalid, 'select--rounded': rounded }">
     <select
       :id="id"
       class="select__field"
@@ -33,7 +31,7 @@ const emit = defineEmits(['update:modelValue'])
         {{ option.label }}
       </option>
     </select>
-    <BaseIcon name="chevron-down" :size="18" class="select__arrow" />
+    <span class="select__arrow" aria-hidden="true" />
   </div>
 </template>
 
@@ -67,19 +65,15 @@ const emit = defineEmits(['update:modelValue'])
   font-size: 15px;
   height: 50px;
 }
-.select--icon .select__field {
-  padding-left: 50px;
-}
-.select__icon {
-  position: absolute;
-  left: 18px;
-  pointer-events: none;
-}
 .select__arrow {
   position: absolute;
-  right: 14px;
+  right: 16px;
+  width: 7px;
+  height: 7px;
+  border: solid var(--color-muted);
+  border-width: 0 1.5px 1.5px 0;
+  transform: translateY(-2px) rotate(45deg);
   pointer-events: none;
-  color: var(--color-muted);
 }
 .select--invalid .select__field {
   border-color: var(--color-danger);

@@ -17,7 +17,7 @@ const swipe = (event: PointerEvent) => { if (Math.abs(event.clientX - start) > 5
     <article v-for="(slide, index) in slides" :key="slide.id" v-show="index === current" class="slide" @pointerdown="start = $event.clientX" @pointerup="swipe">
       <div class="hero-copy">
         <p>{{ slide.eyebrow }}</p><h2>{{ slide.title }}</h2><p class="hero-subtitle">{{ slide.subtitle }}</p>
-        <BaseButton :to="slide.to" variant="secondary" icon-right="arrow-right">{{ slide.cta }}</BaseButton>
+        <BaseButton :to="slide.to" variant="secondary"><template #trailing><BaseIcon name="arrow-right" :size="20" /></template>{{ slide.cta }}</BaseButton>
       </div>
       <img :src="slide.image" alt="" :loading="index ? 'lazy' : 'eager'" :fetchpriority="index === 0 ? 'high' : undefined" width="1200" height="560" />
     </article>

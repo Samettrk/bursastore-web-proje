@@ -19,7 +19,7 @@ function apply() { invalid.value = !cart.applyCoupon(code.value); if (!invalid.v
         <details><summary>Hediye Çeki Kullan</summary><form class="row" @submit.prevent="apply"><BaseInput v-model="code" aria-label="Hediye çeki kodu" placeholder="Örnek kod BURSA10" /><BaseButton type="submit" variant="secondary">Uygula</BaseButton><p v-if="invalid" class="field-error" role="alert">Kod geçerli değil.</p></form></details>
         <div class="between"><BaseLink to="/">Alışverişe Devam Et</BaseLink><BaseButton variant="danger" @click="clear = true">Sepeti Temizle</BaseButton></div>
       </section>
-      <BasketSummary><p v-if="cart.subtotal - cart.discount >= 3500">Ücretsiz kargo kazandınız.</p><p v-else>Ücretsiz kargoya {{ money(3500 - cart.subtotal + cart.discount) }} kaldı.</p><BaseButton to="/siparis/teslimat" icon-right="arrow-right">Siparişi Tamamla</BaseButton></BasketSummary>
+      <BasketSummary><p v-if="cart.subtotal - cart.discount >= 3500">Ücretsiz kargo kazandınız.</p><p v-else>Ücretsiz kargoya {{ money(3500 - cart.subtotal + cart.discount) }} kaldı.</p><BaseButton to="/siparis/teslimat"><template #trailing><BaseIcon name="arrow-right" :size="20" /></template>Siparişi Tamamla</BaseButton></BasketSummary>
     </div>
   </div>
   <ShopDialog v-if="clear" title="Sepeti Temizle" @close="clear = false"><p>Sepetteki tüm ürünler çıkarılsın mı?</p><BaseButton variant="danger" @click="cart.clear(); clear = false">Sepeti Boşalt</BaseButton></ShopDialog>

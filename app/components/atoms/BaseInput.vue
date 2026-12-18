@@ -65,7 +65,10 @@ function onInput (event: Event) {
       :aria-label="isPasswordVisible ? 'Şifreyi gizle' : 'Şifreyi göster'"
       @click="isPasswordVisible = !isPasswordVisible"
     >
-      <BaseIcon :name="isPasswordVisible ? 'eye-off' : 'eye'" :size="20" />
+      <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <path v-if="isPasswordVisible" d="M3 3l18 18M10.6 5.1A10 10 0 0 1 12 5c6.4 0 10 7 10 7a17 17 0 0 1-4.2 4.2M6.6 6.6C3.8 8.4 2 12 2 12s3.6 7 10 7c1.9 0 3.6-.6 5-1.4" />
+        <template v-else><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7-10-7-10-7Z" /><circle cx="12" cy="12" r="3" /></template>
+      </svg>
     </button>
     <span v-if="$slots.suffix" class="input__affix"><slot name="suffix" /></span>
   </div>
