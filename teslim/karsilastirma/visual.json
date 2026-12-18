@@ -481,16 +481,6 @@
   },
   {
     "route": "/kategori/erkek/antrenman",
-    "site": "new",
-    "width": 390,
-    "height": 844,
-    "documentWidth": 390,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "390-new-kategori-erkek-antrenman.jpg"
-  },
-  {
-    "route": "/kategori/erkek/antrenman",
     "site": "old",
     "width": 390,
     "height": 844,
@@ -498,6 +488,16 @@
     "imageErrors": [],
     "status": 200,
     "screenshot": "390-old-kategori-erkek-antrenman.jpg"
+  },
+  {
+    "route": "/kategori/erkek/antrenman",
+    "site": "new",
+    "width": 390,
+    "height": 844,
+    "documentWidth": 390,
+    "imageErrors": [],
+    "status": 200,
+    "screenshot": "390-new-kategori-erkek-antrenman.jpg"
   },
   {
     "route": "/kategori/kadin",
@@ -1481,16 +1481,6 @@
   },
   {
     "route": "/",
-    "site": "new",
-    "width": 1440,
-    "height": 900,
-    "documentWidth": 1440,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "1440-new-anasayfa.jpg"
-  },
-  {
-    "route": "/",
     "site": "old",
     "width": 1440,
     "height": 900,
@@ -1498,6 +1488,16 @@
     "imageErrors": [],
     "status": 200,
     "screenshot": "1440-old-anasayfa.jpg"
+  },
+  {
+    "route": "/",
+    "site": "new",
+    "width": 1440,
+    "height": 900,
+    "documentWidth": 1440,
+    "imageErrors": [],
+    "status": 200,
+    "screenshot": "1440-new-anasayfa.jpg"
   },
   {
     "route": "/arama?q=forma",

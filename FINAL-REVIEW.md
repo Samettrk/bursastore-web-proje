@@ -15,8 +15,10 @@ Bu rapor, önceki yerel Bursestore uygulamasını, yeni `web proje` deposunu ve 
 | Playwright | 6/6 senaryo geçti. Arama, filtre, sıralama, sayfalama, hızlı bakış, favoriler, galeri, beden/baskı, mini sepet, hızlı sepet, adres, kargo, ödeme, onay, takip, iptal/iade, kayıt, parola sıfırlama, yorum, iletişim, menü, 404 ve yatay taşma kapsandı. |
 | Rota karşılaştırması | 506 ortak HTTP rota çifti. 501 rotada iki proje 200, bilinmeyen rotada iki proje 404 verdi. Eski derlemede 404 olan 4 ürün yeni projede 200 döndü. Bunlar `cocuk-bere-yun-siyah`, `cocuk-bere-yun-yesil`, `anahtarlik-beyaz` ve `masa-bayrak`. |
 | Görsel karşılaştırma | 390 × 844, 820 × 1180 ve 1440 × 900 boyutlarında seçilen ekranlardan 222 görüntü. 105 referans ve 117 güncel görüntü. Referans ekranlarında güncel örnek görseller veya yer tutucular kullanıldı. Kayıt altına alınan ekranlarda ilk görünümde kırık görsel veya yatay taşma bulunmadı. |
-| Video ve kısa rapor | [3 dakika 10 saniyelik yan yana demo](teslim/BURSASTORE-DEMO.mp4) oynatılabilir H.264 MP4. [Kısa rapor](teslim/KISA-RAPOR.pdf) bir A4 sayfa. |
+| Video ve kısa rapor | [3 dakika 25 saniyelik yan yana demo](teslim/BURSASTORE-DEMO.mp4) oynatılabilir H.264 MP4. [Kısa rapor](teslim/KISA-RAPOR.pdf) bir A4 sayfa. |
 | Derleme uyarıları | Vite büyük istemci paketi uyarısı ve Nitro prerender sırasında bir cache-driver yoluna ilişkin uyarı üretti. Build, generate, statik uygulama ve üretim SSR çalıştı. |
+
+Canlı BursaStore’un ana sayfası, Forma kategorisi, ürün detayı, üyelik ve iletişim ekranları [ayrı tabloda](teslim/karsilastirma/index.html) kaynak bağlantılarıyla karşılaştırıldı. Ödeme ve oturuma özel adımlar demo ortamında yürütüldü. Ürün detayındaki hazır örnek baskı ve taksit tablosu bu incelemeden sonra eklendi.
 
 Rota ve ekran görüntüsü verileri [Karşılaştırma görüntüleyicisinde](teslim/karsilastirma/index.html) yer alır. Ortak rota denetimi, 424 ürün rotasının HTTP yanıtını ve başlığını kapsar. Piksel ve tarayıcı etkileşimi denetimleri temsilî ekran ve akışlar üzerinden yürütüldü. Kayıtlı mağaza ürünlerinin her biri için ayrı bir etkileşim senaryosu yoktur.
 
@@ -48,12 +50,12 @@ Rota ve ekran görüntüsü verileri [Karşılaştırma görüntüleyicisinde](t
 | Zorunlu modal ve çekmeceler | Mini sepet, mobil menü/filtre, adres, giriş, hızlı ürün ve toast uygulamada bağlı; temel tarayıcı akışları doğrulandı. |
 | Mobil/tablet/masaüstü | Üç ekran boyutunda ekran görüntüsü ve taşma denetimi başarılı. |
 | Gizli anahtarlar ve env örneği | Örnek Firebase ayarları ve sentetik demo giriş bilgileri var. Canlı kimlik bilgisi depoda tutulmaz. |
-| AGENTS.md ve AI-LOG.md | İkisi hazır. Günlük 14 çalışma kaydı içerir. |
-| README, video ve kısa rapor | Depoda hazır. Video 3:10, rapor 1 A4. |
+| AGENTS.md ve AI-LOG.md | İkisi hazır. Günlük 15 çalışma kaydı içerir. |
+| README, video ve kısa rapor | Özel depoda hazır. Video 3:25, rapor 1 A4. |
 | 50 anlamlı commit | 66 yerel commit. |
 | Sözlü savunma | Öğrenciye ait ders teslimi adımı. |
 
-GitHub/GitLab bağlantısı için depo sahibi tarafından bir hedef ve öğretim üyesi erişimi belirlenmesi gerekir. Bu teslimde yerel Git geçmişi hazırdır. Canlı Firebase projesinde uçtan uca çalışma ayrıca doğrulanmalıdır.
+Git geçmişi ve teslim dosyaları [özel GitHub deposuna](https://github.com/Samettrk/bursastore-web-proje) yüklendi. Öğretim üyesinin GitHub kullanıcı adı belli olduğunda depo sahibi erişim verecek. Canlı Firebase projesinde uçtan uca çalışma ayrıca doğrulanmalıdır.
 
 ## Ön öz değerlendirme
 
@@ -65,7 +67,7 @@ GitHub/GitLab bağlantısı için depo sahibi tarafından bir hedef ve öğretim
 | Veri katmanı | 14/15 | Firebase emülatörü doğrulandı. Canlı proje bağlantısı kullanıcı yapılandırmasına bağlı. |
 | TypeScript ve kod kalitesi | 9/10 | İstemci paket boyutu uyarısı. |
 | Yapay zekâ kullanımı ve savunma | 7/10 | Yapay zekâ günlüğü tamam. Sözlü savunma öğrenciye ait. |
-| Dokümantasyon ve teslim | 4/5 | Öğretim üyesine açılmış uzak depo bağlantısı bekliyor. |
+| Dokümantasyon ve teslim | 4/5 | Özel GitHub deposu mevcut. Öğretim üyesi daveti bekliyor. |
 | **Toplam** | **87/100** | Öğretim üyesinin değerlendirmesi farklı olabilir. |
 
 Erişilebilirlik çalışmaları arasında klavye, etiketli alanlar, diyaloglar, azaltılmış hareket tercihi ve ekran boyutu testleri bulunur. Lighthouse eşik puanı ölçülmedi ve bonus puan tahmine eklenmedi.
