@@ -59,6 +59,6 @@ async function share() {
   </ShopDialog>
 </template>
 <style scoped>
-.purchase h1 { font-size:clamp(22px,3vw,37px); line-height:1.1; }.plain-button { display:inline-flex; align-items:center; gap:4px; border:0; padding:0; background:none; color:#0b6337; }.purchase > p:last-child { display:flex; gap:6px; align-items:center; }.purchase > :deep(.badge) { justify-self:start; }
+.purchase { align-content:start; } .purchase h1 { font-size:clamp(22px,3vw,37px); line-height:1.1; }.plain-button { display:inline-flex; align-items:center; gap:4px; border:0; padding:0; background:none; color:#0b6337; }.purchase > p:last-child { display:flex; gap:6px; align-items:center; }.purchase > :deep(.badge) { justify-self:start; }
 table { width:100%; text-align:left; } td,th { padding:5px; border-bottom:1px solid var(--color-border); }
 </style>

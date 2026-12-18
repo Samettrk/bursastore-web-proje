@@ -1,6 +1,7 @@
 export default defineNuxtConfig({
   compatibilityDate: '2026-12-18',
   srcDir: 'app/',
+  dir: { public: '../public' },
   serverDir: 'server/',
   modules: ['@pinia/nuxt'],
   typescript: { strict: true },
