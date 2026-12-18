@@ -1,5 +1,18 @@
 import assert from 'node:assert/strict';
+import { access } from 'node:fs/promises';
 import { createApi } from './app.mjs';
+import { banners, categories, products } from './catalog.mjs';
+
+const imagePaths = new Set([
+  ...products.flatMap(product => product.images),
+  ...categories.flatMap(category => category.image ? [category.image] : []),
+  ...banners.map(banner => banner.image)
+]);
+for (const path of imagePaths) {
+  assert(path.startsWith('/images/'), 'Katalog görseli yerel olmalı: ' + path);
+  await access(new URL('../public' + path, import.meta.url));
+}
+console.log(imagePaths.size + ' yerel katalog görseli bulundu.');
 
 const server = createApi().listen(0, '127.0.0.1');
 try {

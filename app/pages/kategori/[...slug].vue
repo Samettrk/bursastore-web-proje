@@ -12,7 +12,7 @@ const description = computed(() => root.value?.description ?? 'BursaStore demo k
 const cover = computed(() => root.value?.image || '/images/placeholder.svg')
 usePageMeta(title, description, cover)
 const { data, pending, error, refresh, query, change } = await useProductList(() => ({ category:key.value }))
-if (!root.value || parts.value.length > 2 || (parts.value.length === 2 && !child.value)) throw createError({statusCode:404,statusMessage:'Kategori bulunamadı',fatal:true})
+if (!root.value || parts.value.length > 2 || (parts.value.length === 2 && !child.value)) throw createError({statusCode:404,message:'Kategori bulunamadı',fatal:true})
 </script>
 <template>
   <div class="container page-shell">

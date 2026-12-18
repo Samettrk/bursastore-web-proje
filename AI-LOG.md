@@ -17,5 +17,6 @@ Bu oturumda Codex ile geliştirme, PowerShell ve Node.js ile veri/derleme, Poppl
 | 11 | Tarayıcı iş akışlarını denetle. | Arama/filtre, ürün/galeri, ödeme, kayıt, iletişim ve mobil gezinme için Playwright senaryoları yazıldı. İlk testte erken hydration ve belirsiz alan seçicileri belirlendi, testler sayfa hazır durumunu bekleyecek biçimde düzenlendi. |
 | 12 | Teslimde gerçek doğrulama ve sınırlamaları belirt. | Temiz kurulum, typecheck, build, generate, Express, tarayıcı sonuçları, yerel Git geçmişi ve açık dış bağımlılıklar nihai değerlendirmeye yazıldı. |
 | 13 | Teslimi logo, ürün görseli ve Atomic Design şartlarına göre düzelt. | Raster katalog görsellerinde görülen marka işaretleri örnek çizimlerle değiştirildi. Galeri adresleri korundu. Beş atomun bileşen bağımlılığı kaldırıldı, rota yan etkisi ortak panel bileşeninde bırakıldı, kampanya verisi sayfalara taşındı ve anasayfaya boş vitrin görünümü eklendi. |
+| 14 | Teslim ekranlarında arka plan görsellerini de doğrula. | Forma ve Outlet kapaklarının katalogda tanımlı olduğu, ancak dosyalarının eksik kaldığı görüldü. İki örnek kapak eklendi. API denetimine tüm katalog görsel yolları, ekran denetimine CSS arka planları dahil edildi. |
 
 Öğretmen onayı ve öğrencinin sözlü savunması insan tarafından yapılır. Çalışmaya gerçek kişisel veri ve canlı servis anahtarı eklenmedi.

@@ -10,7 +10,7 @@ Bu rapor, önceki yerel Bursestore uygulamasını, yeni `web proje` deposunu ve 
 | Temiz kurulum | Ayrı Git kopyasında `npm ci`, `npm run typecheck`, `npm run build` ve `npm run generate` başarılı. Son yapılandırma ile build ve generate tekrarlandı. |
 | Render | Üretim SSR HTML’sinde ürün başlığı, statik HTML’de dokuz bilgi rotası, statik Express sunumunda dinamik kategori ve ürün gezinmesi tarayıcıda doğrulandı. |
 | Express | 16 GET ucu. Türkçe arama, filtre, sayfalama, fiyat sırası, CORS, 400 ve 404 denetimleri başarılı. |
-| Veri | 424 ürün, 15 ana kategori, alt kategorilerle 52 katalog rotası, sekiz örnek marka, dokuz vitrin ve beş banner. Katalog 348 etkin ve 76 arşiv kaydı içerir. Statik Express çıktısındaki kullanılan ürün görselleri katalog ve galeri adresleri korunarak yeniden üretildi. Kategori kapakları ve bannerlar dahil 1.852 dosyanın üretim sunucusundaki HTTP yanıtı, MIME türü ve dosya içeriği doğrulandı. |
+| Veri | 424 ürün, 15 ana kategori, alt kategorilerle 52 katalog rotası, sekiz örnek marka, dokuz vitrin ve beş banner. Katalog 348 etkin ve 76 arşiv kaydı içerir. Kullanılan ürün görselleri katalog ve galeri adresleri korunarak yeniden üretildi. Kategori kapakları ve bannerlar dahil 1.854 dosyanın üretim sunucusundaki HTTP yanıtı, MIME türü ve dosya içeriği doğrulandı. |
 | Firebase | Auth ve Firestore emülatörlerinde e-posta/parola ve 6 koleksiyon doğrulandı. İkinci hesabın birinci hesaba ait okuma ve yazma denemeleri erişim kuralları tarafından engellendi. Üretim uygulamasının emülatör modunda kayıt, profil yazma, yenileme sonrası oturum geri yükleme ve hesabı silme Playwright ile doğrulandı. |
 | Playwright | 6/6 senaryo geçti. Arama, filtre, sıralama, sayfalama, hızlı bakış, favoriler, galeri, beden/baskı, mini sepet, hızlı sepet, adres, kargo, ödeme, onay, takip, iptal/iade, kayıt, parola sıfırlama, yorum, iletişim, menü, 404 ve yatay taşma kapsandı. |
 | Rota karşılaştırması | 506 ortak HTTP rota çifti. 501 rotada iki proje 200, bilinmeyen rotada iki proje 404 verdi. Eski derlemede 404 olan 4 ürün yeni projede 200 döndü. Bunlar `cocuk-bere-yun-siyah`, `cocuk-bere-yun-yesil`, `anahtarlik-beyaz` ve `masa-bayrak`. |
@@ -48,7 +48,7 @@ Rota ve ekran görüntüsü verileri [Karşılaştırma görüntüleyicisinde](t
 | Zorunlu modal ve çekmeceler | Mini sepet, mobil menü/filtre, adres, giriş, hızlı ürün ve toast uygulamada bağlı; temel tarayıcı akışları doğrulandı. |
 | Mobil/tablet/masaüstü | Üç ekran boyutunda ekran görüntüsü ve taşma denetimi başarılı. |
 | Gizli anahtarlar ve env örneği | Örnek Firebase ayarları ve sentetik demo giriş bilgileri var. Canlı kimlik bilgisi depoda tutulmaz. |
-| AGENTS.md ve AI-LOG.md | İkisi hazır. Günlük 13 çalışma kaydı içerir. |
+| AGENTS.md ve AI-LOG.md | İkisi hazır. Günlük 14 çalışma kaydı içerir. |
 | README, video ve kısa rapor | Depoda hazır. Video 3:10, rapor 1 A4. |
 | 50 anlamlı commit | 66 yerel commit. |
 | Sözlü savunma | Öğrenciye ait ders teslimi adımı. |

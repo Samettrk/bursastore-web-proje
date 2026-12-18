@@ -86,7 +86,17 @@ if(samples.length){
             await page.locator('main').first().waitFor({state:'visible',timeout:8000}).catch(()=>{});
             await page.evaluate(async()=>{ await document.fonts.ready; const visible = [...document.images].filter(img=>img.getBoundingClientRect().top<innerHeight && img.getBoundingClientRect().bottom>0); await Promise.all(visible.map(async img=>{img.loading='eager'; try {await img.decode();} catch {}})); }).catch(()=>{});
             const documentWidth=await page.evaluate(()=>document.documentElement.scrollWidth);
-            const imageErrors=await page.evaluate(()=>[...document.images].filter(img=>img.complete && !img.naturalWidth && img.getBoundingClientRect().width>0 && img.getBoundingClientRect().top<innerHeight).map(img=>img.getAttribute('src')));
+            const imageErrors=await page.evaluate(async () => {
+              const visible = node => { const bounds = node.getBoundingClientRect(); return bounds.width > 0 && bounds.height > 0 && bounds.top < innerHeight && bounds.bottom > 0; };
+              const images = [...document.images].filter(visible);
+              const backgroundPaths = new Set([...document.querySelectorAll('[style]')].filter(visible).flatMap(node =>
+                [...node.style.backgroundImage.matchAll(/url\(["']?([^"')]+)["']?\)/g)].map(match => match[1])));
+              const errors = await Promise.all([...backgroundPaths].map(async src => {
+                const image = new Image(); image.src = src;
+                try { await image.decode(); return null; } catch { return src; }
+              }));
+              return [...images.filter(img => img.complete && !img.naturalWidth).map(img => img.getAttribute('src')), ...errors.filter(Boolean)];
+            });
             const screenshot=resolve(dir,`${width}-${key}-${clean(route)}.jpg`);
             await page.screenshot({path:screenshot,type:'jpeg',quality:78,animations:'disabled',timeout:20000});
             visual.push({route,site:key,width,height,documentWidth,imageErrors,status:response?.status(),screenshot:screenshot.split(/[\\/]/).at(-1)});

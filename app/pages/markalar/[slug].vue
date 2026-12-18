@@ -5,7 +5,7 @@ const route = useRoute()
 const slug = computed(() => String(route.params.slug))
 const endpoint = computed(() => '/api/brands/' + encodeURIComponent(slug.value))
 const { data:brand,pending:brandPending,error:brandError,refresh:refreshBrand } = await useFetch<Brand>(endpoint)
-if (brandError.value?.statusCode === 404) throw createError({statusCode:404,statusMessage:'Marka bulunamadı',fatal:true})
+if (brandError.value?.statusCode === 404) throw createError({statusCode:404,message:'Marka bulunamadı',fatal:true})
 const { data, pending, error, refresh, query, change } = await useProductList(() => ({ brand:slug.value }))
 usePageMeta(() => brand.value?.name ?? 'Marka', () => brand.value?.description ?? 'Örnek marka kataloğu.')
 </script>

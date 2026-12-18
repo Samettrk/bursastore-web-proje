@@ -4,7 +4,7 @@ import { information } from '~/data/information'
 const route = useRoute()
 const slug = computed(() => String(route.params.slug))
 const article = computed(() => Object.hasOwn(information,slug.value) ? information[slug.value] : undefined)
-if (!article.value) throw createError({statusCode:404,statusMessage:'Sayfa bulunamadı',fatal:true})
+if (!article.value) throw createError({statusCode:404,message:'Sayfa bulunamadı',fatal:true})
 usePageMeta(() => article.value?.title ?? 'Bilgilendirme', () => article.value?.description ?? '')
 </script>
 <template>
