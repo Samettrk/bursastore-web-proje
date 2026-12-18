@@ -34,3 +34,4 @@ Kaynak proje üst klasördedir. Güncel adımlar bu tabloda, kalan teslim kontro
 | 28 | Hesap, misafir ve boş sepet rota korumalarını ekle. Üç middleware modülü TypeScript ayrıştırmasından geçti |
 | 29 | Arama kutusu, hata ve boş durum bileşenlerini hazırla. Vue SFC derlemesi |
 | 30 | Sepet ve ürün kartı etkileşimlerini molekül düzeyine ayır. Vue SFC derlemesi |
+| 31 | Erişilebilir yerel diyalog ve ekran yardımcılarını yaz. Vue SFC ve composable ayrıştırması |
