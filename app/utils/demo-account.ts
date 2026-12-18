@@ -13,6 +13,7 @@ async function digest(password: string, salt: string) {
 }
 
 export function demoAccountDriver(): AccountDriver {
+  let challenge: { email:string; code:string; expires:number; attempts:number } | undefined
   const accounts = () => readLocal<DemoAccount[]>('accounts', [])
   const current = () => accounts().find(account => account.id === readLocal<string | null>('session', null))
   const setSession = (id: string | null) => writeLocal('session', id)
@@ -36,7 +37,21 @@ export function demoAccountDriver(): AccountDriver {
       return identity(account)
     },
     async logout() { setSession(null) },
-    async reset() {},
+    async reset(email) {
+      const code = String(100000 + crypto.getRandomValues(new Uint32Array(1))[0]! % 900000)
+      challenge = { email:email.trim().toLowerCase(), code, expires:Date.now() + 300000, attempts:0 }
+      return code
+    },
+    async completeReset(email, code, next) {
+      if (!challenge || challenge.email !== email.trim().toLowerCase() || Date.now() > challenge.expires || challenge.attempts++ >= 5 || challenge.code !== code) throw Error('Kod geçersiz.')
+      const account = accounts().find(item => item.email === challenge?.email)
+      challenge = undefined
+      if (!account) return
+      const salt = crypto.randomUUID()
+      const hash = await digest(next, salt)
+      writeLocal('accounts', accounts().map(item => item.id === account.id ? { ...item, salt, hash } : item))
+      if (current()?.id === account.id) setSession(null)
+    },
     async password(currentPassword, next) {
       const account = current()
       if (!account || await digest(currentPassword, account.salt) !== account.hash) throw Error('Mevcut şifre hatalı.')

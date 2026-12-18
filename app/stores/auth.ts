@@ -145,6 +145,7 @@ export const useAuthStore = defineStore('auth', () => {
   watch([profile, addresses, () => cart.lines, () => cart.coupon, () => cart.giftWrap, () => favorites.ids, () => orders.orders, () => orders.reviews], persist, { deep: true, flush: 'sync' })
   return {
     profile, addresses, ready, mode, failure, init, setDriver, login, register, loginDemo, logout, saveAddress,
-    removeAddress, deleteAccount, reset: (email: string) => driver.reset(email), password: (current: string, next: string) => driver.password(current, next)
+    removeAddress, deleteAccount, reset: (email: string) => driver.reset(email),
+    completeReset: (email: string, code: string, next: string) => driver.completeReset?.(email, code, next), password: (current: string, next: string) => driver.password(current, next)
   }
 })
