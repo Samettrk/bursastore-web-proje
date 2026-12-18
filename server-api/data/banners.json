@@ -1,0 +1,47 @@
+[
+  {
+    "id": "forma",
+    "eyebrow": "Forma koleksiyonu",
+    "title": "2025–2026 Formaları",
+    "subtitle": "Kısa kollu 1.399 TL · Uzun kollu 1.599 TL",
+    "image": "/images/banners/kampanya-forma.webp",
+    "to": "/kategori/forma/2025-2026",
+    "cta": "Koleksiyonu İncele"
+  },
+  {
+    "id": "bebek",
+    "eyebrow": "0–2 yaş",
+    "title": "Çocuk Forma Setleri",
+    "subtitle": "Küçük taraftarlar için forma ve şort setleri.",
+    "image": "/images/banners/kampanya-bebek.webp",
+    "to": "/kategori/bebek",
+    "cta": "Setleri İncele"
+  },
+  {
+    "id": "sweat",
+    "eyebrow": "Yeşil · Beyaz",
+    "title": "Yarım Fermuarlı Sweatshirt",
+    "subtitle": "Tribünden günlük giyime yeşil-beyaz.",
+    "image": "/images/banners/kampanya-sweat.webp",
+    "to": "/urun/sweat-yakali-yarim-fer-bursaspor-yesil",
+    "cta": "Ürünü İncele"
+  },
+  {
+    "id": "seremoni",
+    "eyebrow": "2026–2027",
+    "title": "Seremoni Ceketleri",
+    "subtitle": "Sezon koleksiyonunun haki yeşil ceketi.",
+    "image": "/images/banners/kampanya-seremoni.webp",
+    "to": "/urun/nb-seremoni-ceket-haki-yesil-2026-2027",
+    "cta": "Ceketi İncele"
+  },
+  {
+    "id": "aksesuar",
+    "eyebrow": "Taraftar hediyeleri",
+    "title": "Formanı Sergile",
+    "subtitle": "Kişiselleştirilebilir forma çerçeveleri ve LED stadyum maketi.",
+    "image": "/images/banners/kampanya-aksesuar.webp",
+    "to": "/kategori/aksesuar/hediyelik",
+    "cta": "Hediyelikleri İncele"
+  }
+]

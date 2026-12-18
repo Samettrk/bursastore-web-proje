@@ -11,3 +11,4 @@ Kaynak proje üst klasördedir. Güncel adımlar bu tabloda, kalan teslim kontro
 | 5 | Kategori ağacını ve liste sırasını JSON kaynağına al. Kategori ağacı ve alt yollar doğrulandı |
 | 6 | Etkin katalog kayıtlarını örnek veri olarak hazırla. En az yüz benzersiz ürün ve galeri doğrulandı |
 | 7 | Arşivdeki ürünleri ve ayrıntı rotalarını koru. Arşiv kimlikleri etkin katalogla karşılaştırıldı |
+| 8 | Banner ve vitrin tanımlarını katalog kaynağına taşı. Kampanya ve banner yönlendirmeleri doğrulandı |

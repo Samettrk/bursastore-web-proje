@@ -1,0 +1,199 @@
+[
+  {
+    "title": "YENİ SEZON FORMALARI",
+    "to": "/kategori/forma/2026-2027",
+    "perView": 5,
+    "slugs": [
+      "nb-2026-2027-vizyon-forma",
+      "nb-2026-2027-piksel-forma",
+      "nb-2026-2027-yesil-forma",
+      "nb-2026-2027-bursa-forma",
+      "nb-2026-2027-retro-95-forma",
+      "nb-2026-2027-sampiyon-forma",
+      "nb-2026-2027-700-yil-fetih-formasi"
+    ],
+    "id": "vitrin-1"
+  },
+  {
+    "title": "ÇOCUK FORMALARI",
+    "to": "/kategori/cocuk/forma",
+    "perView": 5,
+    "slugs": [
+      "bebek-nb-2026-2027-fetih-forma-set",
+      "bebek-nb-2026-2027-sampiyon-forma-set",
+      "bebek-nb-2026-2027-vizyon-forma-set",
+      "bebek-nb-2026-2027-piksel-forma-set",
+      "cocuk-nb-2026-2027-vizyon-forma",
+      "cocuk-nb-2026-2027-piksel-forma",
+      "cocuk-nb-2026-2027-yesil-forma",
+      "cocuk-nb-2026-2027-bursa-forma",
+      "cocuk-nb-2026-2027-retro-95-forma",
+      "cocuk-nb-2026-2027-sampiyon-forma",
+      "cocuk-nb-700-yil-fetih-formasi"
+    ],
+    "id": "vitrin-2"
+  },
+  {
+    "title": "KIŞLIK ÜRÜNLER",
+    "to": "/kategori/erkek/mont",
+    "perView": 4,
+    "slugs": [
+      "kapsonlu-uc-ip-sweat-teksas-yesil",
+      "sweat-yakali-yarim-fer-bursaspor-beyaz",
+      "sweat-yakali-yarim-fer-bursaspor-yesil",
+      "kapsonlu-uc-ip-sweat-teksas-siyah",
+      "kapsonlu-uc-ip-sweat-teksas-beyaz",
+      "nb-kamp-yelek-siyah-2026-2027",
+      "nb-kamp-yelek-yesil-2026-2027",
+      "nb-kamp-kaban-mont-gri-2026-2027",
+      "nb-kamp-kaban-mont-siyah-2026-2027",
+      "nb-kamp-kaban-mont-yesil-2026-2027",
+      "yagmurluk-yesil-beyaz",
+      "bursaspor-yelek-yesil",
+      "bursaspor-yelek-beyaz",
+      "sisme-mont-siyah-slim-fit",
+      "retro-ceket-fistik-yesil-slim-fit",
+      "kapsonlu-est-1963-yesil",
+      "kapsonlu-est-1963-siyah",
+      "kapsonlu-est-1963-beyaz",
+      "mont-siyah-logolu-slim-fit"
+    ],
+    "id": "vitrin-3"
+  },
+  {
+    "id": "kamp",
+    "title": "KAMP ÜRÜNLERİ",
+    "to": "/koleksiyon/kamp",
+    "perView": 5,
+    "slugs": [
+      "nb-kamp-hoodie-sweat-kirik-beyaz-2026-2027",
+      "nb-kamp-hoodie-sweat-yesil-2026-2027",
+      "nb-ful-zip-hoodie-turkuaz-2026-2027",
+      "nb-ful-zip-hoodie-mavi-2026-2027",
+      "nb-ful-zip-hoodie-siyah-2026-2027",
+      "nb-ful-zip-hoodie-yesil-2026-2027",
+      "nb-antreman-yagmurluk-neon-yesil-2026-2027",
+      "nb-antreman-yagmurluk-siyah-2026-2027",
+      "nb-antreman-yagmurluk-beyaz-2026-2027",
+      "nb-kamp-fermuarli-sweat-siyah-2026-2027",
+      "nb-kamp-fermuarli-sweat-beyaz-2026-2027",
+      "nb-tek-alt-kamp-yesil-2026-2027",
+      "nb-tek-alt-kamp-koyu-lacivert-2026-2027",
+      "nb-tek-alt-kamp-siyah-2026-2027"
+    ]
+  },
+  {
+    "id": "antrenman",
+    "title": "ANTRENMAN ÜRÜNLERİ",
+    "to": "/koleksiyon/antrenman",
+    "perView": 4,
+    "slugs": [
+      "nb-antreman-yagmurluk-neon-yesil-2026-2027",
+      "nb-antreman-yagmurluk-siyah-2026-2027",
+      "nb-antreman-yagmurluk-beyaz-2026-2027",
+      "nb-antreman-sweat-royal-mavi-2026-2027",
+      "nb-antreman-sweat-neon-yesil-2026-2027",
+      "nb-antreman-sweat-siyah-2026-2027",
+      "nb-antreman-sweat-yesil-2026-2027",
+      "nb-antreman-sweat-beyaz-2026-2027",
+      "nb-kamp-fermuarli-sweat-siyah-2026-2027",
+      "nb-kamp-fermuarli-sweat-beyaz-2026-2027",
+      "nb-tek-alt-kamp-yesil-2026-2027",
+      "nb-tek-alt-kamp-koyu-lacivert-2026-2027",
+      "nb-tek-alt-kamp-siyah-2026-2027",
+      "nb-short-kamp-royal-mavi-2026-2027",
+      "nb-short-kamp-siyah-2026-2027",
+      "nb-short-kamp-yesil-2026-2027",
+      "nb-antreman-t-shirt-siyah-2026-2027",
+      "nb-antreman-t-shirt-beyaz-2026-2027",
+      "nb-kamp-short-yesil"
+    ]
+  },
+  {
+    "title": "T-SHIRT",
+    "to": "/kategori/erkek/tshirt",
+    "perView": 4,
+    "slugs": [
+      "1963-bayrakli-t-shirt-siyah-2026",
+      "t-shirt-0-yaka-timsah-siyah",
+      "t-shirt-arma-1963-siyah-2026",
+      "t-shirt-arma-1963-yesil-2026",
+      "nb-kamp-pamuklu-t-shirt-beyaz-2026-2027",
+      "nb-kamp-pamuklu-t-shirt-yesil-2026-2027",
+      "nb-kamp-pamuklu-t-shirt-siyah-2026-2027",
+      "kolsuz-t-shirt-arma-yesil-2026",
+      "nb-antreman-t-shirt-siyah-2026-2027",
+      "nb-antreman-t-shirt-beyaz-2026-2027",
+      "nb-kamp-t-shirt-siyah-2026-2027",
+      "nb-kamp-t-shirt-beyaz-2026-2027",
+      "nb-kamp-t-shirt-yesil-2026-2027",
+      "t-shirt-gold-since-arma1963-beyaz-2026",
+      "t-shirt-green-army-beyaz-2026",
+      "t-shirt-green-army-siyah-2026",
+      "nb-2025-2026-sampiyon-t-shirt-yesil",
+      "t-shirt-sampiyon-2025-2026-beyaz",
+      "t-shirt-sampiyon-2025-2026-yesil",
+      "t-shirt-timsah-2025-yesil"
+    ],
+    "id": "vitrin-6"
+  },
+  {
+    "title": "ÇOCUK ÜRÜNLERİ",
+    "to": "/kategori/cocuk",
+    "perView": 4,
+    "slugs": [
+      "cocuk-kapsonlu-uc-ip-sweat-teksas-siyah",
+      "cocuk-kapsonlu-uc-ip-sweat-teksas-beyaz",
+      "cocuk-sweat-logo-siyah-2026",
+      "cocuk-sweat-logo-beyaz-2026",
+      "cocuk-nb-seremoni-k-yesil-2026-2027",
+      "cocuk-nb-seremoni-hk-yesil-2026-2027",
+      "cocuk-yumruklu-teksas-t-shirt-siyah-2026",
+      "cocuk-1963-bayrakli-t-shirt-siyah-2026",
+      "cocuk-t-shirt-arma-1963-siyah-2026",
+      "cocuk-t-shirt-arma-1963-yesil-2026",
+      "cocuk-t-shirt-green-army-siyah-2026",
+      "cocuk-t-shirt-green-army-beyaz-2026",
+      "cocuk-yesil-beyaz-yagmurluk-lastikli-kol",
+      "cocuk-yesil-yelek",
+      "cocuk-beyaz-yelek",
+      "cocuk-retro-ceket-fistik-yesil",
+      "cocuk-yagmurluk-yesil-beyaz",
+      "cocuk-mont-siyah",
+      "cocuk-yagmurluk-siyah-yesil"
+    ],
+    "id": "vitrin-7"
+  },
+  {
+    "id": "en-cok-satanlar",
+    "title": "EN ÇOK SATANLAR",
+    "to": "/en-cok-satanlar",
+    "perView": 4,
+    "wide": true,
+    "slugs": [
+      "kisisellestirilebilir-cerceve-forma-bursaspor",
+      "sweat-yakali-yarim-fer-bursaspor-yesil",
+      "sweat-yakali-yarim-fer-bursaspor-beyaz",
+      "timsah-stadyum-isikli-led-stand",
+      "kisisellestirilebilir-led-isikli-forma-bursaspor",
+      "nb-seremoni-ceket-haki-yesil-2026-2027",
+      "nb-antreman-yagmurluk-beyaz-2026-2027",
+      "nb-antreman-yagmurluk-neon-yesil-2026-2027"
+    ]
+  },
+  {
+    "id": "ev-tekstili",
+    "title": "EV TEKSTİLİ",
+    "to": "/kategori/ev-tekstili",
+    "perView": 4,
+    "slugs": [
+      "bursaspor-vip-ikili-koltuk",
+      "bursaspor-vip-tekli-koltuk",
+      "battaniye-tek-kisilik-logo-bursaspor",
+      "nevresim-takimi-besgen-desen-cift-kisilik",
+      "nevresim-takimi-serit-desen-cift-kisilik",
+      "nevresim-takimi-besgen-desen-tek-kisilik",
+      "nevresim-takimi-serit-desen-tek-kisilik"
+    ]
+  }
+]
