@@ -37,3 +37,4 @@ Kaynak proje üst klasördedir. Güncel adımlar bu tabloda, kalan teslim kontro
 | 31 | Erişilebilir yerel diyalog ve ekran yardımcılarını yaz. Vue SFC ve composable ayrıştırması |
 | 32 | Responsive üst gezinti ve kategori mega menüsünü ekle. Header, arama ve menü SFC derlemesi |
 | 33 | Alt gezinmeyi, bülteni ve dört slot yerleşimini kur. Bağlı layout ve footer Vue SFC derlemesi |
+| 34 | Ürün kartı, karusel ve responsive katalog ızgarasını yaz. Katalog bileşenlerinin Vue SFC derlemesi |
