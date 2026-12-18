@@ -1,0 +1,20 @@
+# Yapay zekâ kullanım günlüğü
+
+Bu oturumda Codex ile geliştirme, PowerShell ve Node.js ile veri/derleme, Poppler ile PDF incelemesi, Playwright ile tarayıcı denetimi yapıldı. Önceki yerel Bursestore sitesi de yapay zekâ kullanılarak geliştirilmişti. Eski proje, bileşen örnekleri, tasarım değişkenleri, yerel özgün görseller ve katalog envanteri için referans olarak kullanıldı. Bu depoda yeni Nuxt 3 ve Express temelinin üzerine işlevler aşamalı olarak uygulandı.
+
+| İşlem | İstem veya amaç | Çıktı ve sonradan yapılan düzeltme |
+| --- | --- | --- |
+| 1 | PDF’nin yedi sayfasını eksiksiz incele. | Poppler ile yedi sayfa görüntülendi. PDF içeriği sayısal ve işlevsel teslim kriterlerine dönüştürüldü. |
+| 2 | Eski projeye dokunmadan ayrı bir depo başlat. | Çalışma klasöründe `web proje` kuruldu. Git tarihi doğal gelişim sırasıyla kayıt altına alındı. |
+| 3 | Katalog, kategori ve arşivi koru. | Yerel 424 kaydın ürün, marka, galeri ve kategori ilişkileri denetlendi. Sekiz örnek marka eklendi, açıklamalar demo metniyle oluşturuldu. |
+| 4 | Kaynak ve telif kurallarını uygula. | Önceki görsel envanterinde özgün olarak belgelenmiş yerel varlıkların kullanılan dosyaları seçildi. Resmî hedefe otomatik istek gönderen eski betikler yeni projeye alınmadı. |
+| 5 | Express ile tipli katalog uçları kur. | JSON sorgu motoru, SSR vekili ve CORS/hata testleri eklendi. Ayrı renk varyantı ucu son denetimde eklendi. |
+| 6 | Atomic Design katmanlarını ayrı tut. | Bazı mevcut temel görsel atomlar TS’ye taşındı. Katalog, satır, filtre, galeri, modal ve form bileşenleri yeni veri sözleşmelerine bağlandı. |
+| 7 | Kullanıcı akışlarını proje kurallarına uyarla. | Sentetik hesap, adres, kargo, ödeme ve sipariş işlemleri eklendi. Eski referanstaki kodlu parola sıfırlama ve ödeme ayrıntıları ikinci turda tamamlandı. |
+| 8 | Firestore’u UID temelli tasarla. | İstemci eklentisi, yerel ve Firebase sürücüleri ile altı koleksiyonun sahiplik kuralları yazıldı. Emülatör ve bulut sonuçları nihai raporda ayrı belirtilir. |
+| 9 | Strict TS ve SSR hatalarını düzelt. | useFetch dönüşünün asenkron açılması, route bağlamı ve atom prop tipleri düzeltildi. Strict TypeScript derlemesi geçti. |
+| 10 | İki yerel uygulamayı aynı boyutta karşılaştır. | 506 ortak HTTP rotası ve üç boyutta ekran görüntüleri alındı. İlk karşılaştırmada Nuxt 3 public dizini ayarı ve logo iç içe bağlantısı düzeltildi. |
+| 11 | Tarayıcı iş akışlarını denetle. | Arama/filtre, ürün/galeri, ödeme, kayıt, iletişim ve mobil gezinme için Playwright senaryoları yazıldı. İlk testte erken hydration ve belirsiz alan seçicileri belirlendi, testler sayfa hazır durumunu bekleyecek biçimde düzenlendi. |
+| 12 | Teslimde gerçek doğrulama ve sınırlamaları belirt. | Temiz kurulum, typecheck, build, generate, Express, tarayıcı sonuçları, yerel Git geçmişi ve açık dış bağımlılıklar nihai değerlendirmeye yazıldı. |
+
+Öğretmen onayı ve öğrencinin sözlü savunması insan tarafından yapılır. Çalışmaya gerçek kişisel veri ve canlı servis anahtarı eklenmedi.

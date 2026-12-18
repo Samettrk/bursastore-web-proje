@@ -66,3 +66,4 @@ Kaynak proje üst klasördedir. Güncel adımlar bu tabloda, kalan teslim kontro
 | 60 | Yerel demo parola sıfırlama kodunu ve yeni parola girişini tamamla. Playwright kayıt, sıfırlama ve yeni parola ile giriş |
 | 61 | Sipariş notu, taksit farkı ve ön bilgilendirme penceresini ekle. Strict TypeScript ve Playwright uçtan uca sipariş |
 | 62 | Eski ve yeni yerel site için karşılaştırma aracını ekle. 506 rota denetimi ve üç boyutta ekran görüntüsü çalıştırıldı |
+| 63 | Kurulum rehberini, yapay zekâ günlüğünü ve kısa raporu hazırla. README yolları ve bir sayfalık PDF görsel olarak gözden geçirildi |

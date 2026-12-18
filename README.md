@@ -1,0 +1,87 @@
+# BursaStore Demo · Web Programlama
+
+BursaStore, çok kategorili bir taraftar mağazası, sezon koleksiyonları, ürün varyantları, kişiselleştirme ve sipariş akışı sunduğu için seçildi. Bu depo aynı yerel Bursestore projesini görsel ve işlevsel referans alan, eğitim amaçlı yeniden geliştirmedir. Ürün metinleri örnektir. Görseller önceki yerel projenin özgün varlık envanterinden alınmıştır. Ödeme, takip ve kargo işlemleri simülasyondur.
+
+## Kurulum
+
+Node.js 22 veya üzeri ve npm gerekir. Doğrulama Node.js 26 ve Chrome ile yapıldı. `.env.example` varsayılan değerleri gösterir. Yerel mod için bir `.env` oluşturmanız gerekmez.
+
+```powershell
+npm ci
+npm run api
+```
+
+İkinci terminalde aynı klasörden çalıştırın.
+
+```powershell
+npm run dev
+```
+
+Mağaza [localhost:3000](http://127.0.0.1:3000), Express sağlık ucu [localhost:3001/api/health](http://127.0.0.1:3001/api/health). Site girdilerinde sentetik örnek bilgiler kullanın. Yerel veya emülatör modunda **Demo Kullanıcı ile Giriş** seçeneği bir örnek adres ve teslim edilmiş örnek sipariş ekler. Demo adresi `demo@bursastore.example`, parola `BursaDemo2026!`. Kayıt sayfasında ayrıca farklı örnek hesaplar açılabilir.
+
+## Derleme ve statik çıktı
+
+Express çalışırken aşağıdaki komutları çalıştırın.
+
+```powershell
+npm run typecheck
+npm run build
+npm run start
+```
+
+Statik sürüm için `npm run generate` çalıştırın. Ardından Express’in aynı portta çalıştığı diğer terminali durdurun ve `npm run api -- --static` ile çıktıyı API ile birlikte sunun. `http://127.0.0.1:3001` adresinde bilgi sayfaları üretilmiş HTML’den, dinamik katalog ve hesap rotaları istemci geçişinden açılır. SSR gereken değerlendirme için `npm run build` çıktısını kullanın. Statik ve SSR çıktıları aynı `.output` dizinine yazılır.
+
+## Firebase modları
+
+| Mod | Çalışma |
+| --- | --- |
+| `local` | Varsayılan. Tarayıcıda örnek hesap, ürün favorisi ve sipariş kaydı. Yerel parola sıfırlama adımında demo kodu ekranda görünür. |
+| `emulator` | Firebase Auth ve Firestore yerel emülatörleri. Firebase hesabı veya bulut kimlik bilgisi gerekmez. |
+| `cloud` | Size ait Firebase projesinde e-posta/şifre oturum açma ve UID ile ayrılmış Firestore kayıtları. |
+
+Emülatör için Java ve Firebase CLI gerekir. Üçüncü terminalde `npx --yes firebase-tools emulators:start --project demo-bursastore --only auth,firestore` çalıştırın. Nuxt terminalinde `$env:NUXT_PUBLIC_FIREBASE_MODE = 'emulator'` atayıp Nuxt’u yeniden başlatın. Varsayılan `localhost` portları Auth için 9099 ve Firestore için 8080’dir. Firebase yapılandırması ile Firestore kuralları repo kökünde yer alır. [Firebase Emulator Suite](https://firebase.google.com/docs/emulator-suite/install_and_configure), [Firebase Auth Emulator](https://firebase.google.com/docs/emulator-suite/connect_auth)
+
+Bulut modunda kendi `.env` dosyanızı örnekten üretin. `NUXT_PUBLIC_FIREBASE_MODE=cloud` ve Firebase web uygulamasının proje kimliğini, API anahtarını, auth domain’ini ve app ID’sini girin. Firebase konsolunda e-posta/parola sağlayıcısını ve Firestore’u etkinleştirin. `firestore.rules` dosyasını kendi projenizde kurun. Servis hesabı anahtarı gerekmez. Uygulama bulutta paylaşılan bir demo hesap açmaz.
+
+Firestore’da temel `users/{uid}` belgesi ve `addresses`, `cart`, `favorites`, `orders`, `reviews` alt koleksiyonları vardır. Kullanıcı yalnızca kendi UID yoluna erişir. Misafir sepeti ve favorileri tarayıcıda tutulur. Firebase e-posta sıfırlaması sağlayıcı üzerinden kullanılır.
+
+## Sayfa envanteri ve render modu
+
+| Mod | Rotalar | Gerekçe |
+| --- | --- | --- |
+| SSR | `/`, `/kategori/**`, `/urun/**`, `/arama`, `/markalar`, `/markalar/**`, `/koleksiyon/**`, `/en-cok-satanlar`, `/katalog-arsivi`, `/magazalarimiz` | Katalog ve kampanyalarda güncel Express verisi ile ilk HTML’yi sunar. |
+| SSR | `/kargom-nerede` | İlk HTML yardım ve sorgu formunu sunar. Oturuma özel sonuç tarayıcıda hesaplanır. |
+| SSG | `/hakkimizda`, `/sik-sorulan-sorular`, `/bize-ulasin`, `/gizlilik-ve-guvenlik`, `/iade-ve-degisim`, `/uyelik-sozlesmesi`, `/mesafeli-satis-sozlesmesi`, `/siparis-ve-teslimat`, `/kvkk` | Örnek bilgi metinleri derleme sırasında HTML olarak üretilir. İletişim formu tarayıcıda doğrulanır. |
+| CSR | `/giris`, `/uye-ol`, `/sifremi-unuttum`, `/sepet`, `/favorilerim`, `/hesabim`, `/hesabim/bilgilerim`, `/hesabim/adreslerim`, `/hesabim/yorumlarim`, `/hesabim/siparislerim`, `/hesabim/siparislerim/[id]`, `/siparis/teslimat`, `/siparis/kargo`, `/siparis/odeme`, `/siparis/sonuc/[id]` | Oturum, tarayıcı sepeti, kullanıcı bilgisi veya kişisel sipariş verisi gerektirir. |
+| Sistem | Bilinmeyen rota, ürün ve kategori için 404. Diğer hatalarda ortak hata görünümü. | HTTP durum kodunu koruyup ana sayfaya dönüş verir. |
+
+## Klasörler ve API
+
+- `app/components/atoms`, `molecules` ve `organisms` arayüz katmanlarını içerir. Dört `app/layouts` düzeni slot tabanlıdır. `app/pages` sayfa rotalarını ve veri yüklemeyi içerir.
+- `app/types` katalog, kimlik, sepet ve sipariş sözleşmelerini içerir. `app/stores`, `app/composables` ve `app/middleware` uygulamanın durumunu, paylaşılan davranışını ve rota korumalarını içerir.
+- `server-api/data` katalog JSON dosyalarını ve vitrin sıralarını içerir. `server-api/app.mjs` Express API’yi sunar. `server/api/[...path].ts` Nuxt içinden aynı kök altında bir vekil sunar.
+- `public/images` yerel özgün varlıkları içerir. Katalog metinleri ve görselleri kayıtlı yerel veri ile çalışır.
+
+| GET yolu (`/api` altında) | İşlev |
+| --- | --- |
+| `/health` | Sağlık denetimi |
+| `/products`, `/products/:slug`, `/products/:slug/related`, `/products/:slug/colors` | Ürün listesi, ayrıntı, benzerler, renk ailesi |
+| `/categories`, `/categories/:slug` | Kategori ağacı ve üst kategori |
+| `/brands`, `/brands/:slug`, `/brands/:slug/products` | Marka listesi, marka ve ürünleri |
+| `/campaigns`, `/campaigns/:slug`, `/banners`, `/home` | Vitrinler ve bannerlar |
+| `/search`, `/suggestions` | Türkçe katalog araması ve öneriler |
+
+Liste sorguları `q`, `category`, `brand`, `tag`, `size`, `color`, `season`, `feature`, `available`, `min`, `max`, `sort`, `page` ve `limit` kullanabilir. Örnek: `/api/products?category=forma&min=500&sort=price-asc&page=2&limit=12`.
+
+## Test ve teslim
+
+```powershell
+node server-api/smoke.mjs
+node scripts/check-components.mjs
+$env:BASE_URL = 'http://127.0.0.1:3000'
+npm run test:e2e -- --project desktop
+```
+
+Chrome yerine yüklü Edge için `$env:PLAYWRIGHT_CHANNEL = 'msedge'`. Karşılaştırma için eski yerel siteyi 3110, yeni siteyi 3111 portunda açıp `node scripts/compare-local.mjs` çalıştırın. `OLD_URL` ve `BASE_URL` ile portlar değiştirilebilir. Üretilen ekran görüntüleri ve rota sonuçları `.verification/comparison` altındadır. Firebase web testi için emülatör modundaki Nuxt adresini `FIREBASE_WEB_URL` olarak ayarlayıp `npm run test:e2e -- --project firebase` çalıştırın.
+
+[PDF kontrol listesi](REQUIREMENTS.md), [Aşama günlüğü](PROGRESS.md), [Yapay zekâ günlüğü](AI-LOG.md), [Nihai değerlendirme](FINAL-REVIEW.md). Repo şu anda yerel Git deposu olarak teslim edilir. Öğretmen onayı, erişilebilir GitHub/GitLab bağlantısı ve sözlü savunma ders teslimi aşamasına aittir.
