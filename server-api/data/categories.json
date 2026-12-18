@@ -1,0 +1,272 @@
+[
+  {
+    "slug": "forma",
+    "name": "FORMA",
+    "title": "Forma",
+    "description": "Yeni sezon, geçmiş sezon ve çocuk formaları. Formalara isim ve numara yazdırabilirsiniz.",
+    "children": [
+      {
+        "slug": "2026-2027",
+        "name": "2026-2027"
+      },
+      {
+        "slug": "2025-2026",
+        "name": "2025-2026"
+      },
+      {
+        "slug": "2024-2025",
+        "name": "2024-2025"
+      }
+    ],
+    "image": "/images/categories/forma.webp"
+  },
+  {
+    "slug": "erkek",
+    "name": "ERKEK",
+    "title": "Erkek",
+    "description": "T-shirt, sweat, mont, eşofman ve daha fazlası.",
+    "children": [
+      {
+        "slug": "tshirt",
+        "name": "T-SHIRT"
+      },
+      {
+        "slug": "sweat",
+        "name": "SWEAT"
+      },
+      {
+        "slug": "mont",
+        "name": "MONT & CEKET"
+      },
+      {
+        "slug": "esofman",
+        "name": "EŞOFMAN"
+      },
+      {
+        "slug": "sort",
+        "name": "ŞORT"
+      },
+      {
+        "slug": "yagmurluk",
+        "name": "YAĞMURLUK"
+      },
+      {
+        "slug": "antrenman",
+        "name": "ANTRENMAN"
+      },
+      {
+        "slug": "yelek",
+        "name": "YELEK"
+      }
+    ],
+    "image": "/images/categories/erkek.webp"
+  },
+  {
+    "slug": "kadin",
+    "name": "KADIN",
+    "title": "Kadın",
+    "description": "Kadın taraftarlar için yelek, mont, sweat ve t-shirt modelleri.",
+    "image": "/images/categories/kadin.webp"
+  },
+  {
+    "slug": "cocuk",
+    "name": "ÇOCUK",
+    "title": "Çocuk",
+    "description": "Küçük taraftarlar için forma, t-shirt, sweat ve dış giyim.",
+    "children": [
+      {
+        "slug": "forma",
+        "name": "FORMA"
+      },
+      {
+        "slug": "tshirt",
+        "name": "T-SHIRT"
+      },
+      {
+        "slug": "sweat",
+        "name": "SWEAT"
+      },
+      {
+        "slug": "esofman",
+        "name": "EŞOFMAN"
+      },
+      {
+        "slug": "dis-giyim",
+        "name": "DIŞ GİYİM"
+      },
+      {
+        "slug": "sort",
+        "name": "ŞORT"
+      }
+    ],
+    "image": "/images/categories/cocuk.webp"
+  },
+  {
+    "slug": "bebek",
+    "name": "BEBEK",
+    "title": "Bebek",
+    "description": "0-24 ay bebek forma setleri ve tulumlar.",
+    "children": [
+      {
+        "slug": "tulum",
+        "name": "TULUM"
+      },
+      {
+        "slug": "kundak",
+        "name": "KUNDAK"
+      },
+      {
+        "slug": "yeni-dogan",
+        "name": "YENİ DOĞAN"
+      },
+      {
+        "slug": "onluk",
+        "name": "ÖNLÜK"
+      }
+    ],
+    "image": "/images/categories/bebek.webp"
+  },
+  {
+    "slug": "atki",
+    "name": "ATKI",
+    "title": "Atkı",
+    "description": "Tribünlerin vazgeçilmezi yün ve şal atkılar.",
+    "children": [
+      {
+        "slug": "sal-atki",
+        "name": "ŞAL ATKI"
+      }
+    ],
+    "image": "/images/categories/atki.webp"
+  },
+  {
+    "slug": "aksesuar",
+    "name": "AKSESUAR",
+    "title": "Aksesuar",
+    "description": "Anahtarlık, bileklik, hediyelik eşya ve daha fazlası.",
+    "children": [
+      {
+        "slug": "bileklik",
+        "name": "BİLEKLİK"
+      },
+      {
+        "slug": "hediyelik",
+        "name": "HEDİYELİK"
+      },
+      {
+        "slug": "kitap",
+        "name": "KİTAP"
+      },
+      {
+        "slug": "eldiven",
+        "name": "ELDİVEN"
+      },
+      {
+        "slug": "rozet",
+        "name": "ROZET"
+      },
+      {
+        "slug": "futbol-topu",
+        "name": "FUTBOL TOPU"
+      },
+      {
+        "slug": "anahtarlik",
+        "name": "ANAHTARLIK"
+      },
+      {
+        "slug": "canta",
+        "name": "ÇANTA"
+      },
+      {
+        "slug": "bayrak-flama",
+        "name": "BAYRAK / FLAMA"
+      },
+      {
+        "slug": "zuccaciye",
+        "name": "KUPA VE TERMOS"
+      },
+      {
+        "slug": "diger",
+        "name": "DİĞER"
+      }
+    ],
+    "image": "/images/categories/aksesuar.webp"
+  },
+  {
+    "slug": "havlu",
+    "name": "HAVLU",
+    "title": "Havlu",
+    "description": "Plaj ve banyo havluları.",
+    "image": "/images/categories/havlu.webp"
+  },
+  {
+    "slug": "sapka",
+    "name": "ŞAPKA",
+    "title": "Şapka",
+    "description": "Şapka ve bere modelleri.",
+    "children": [
+      {
+        "slug": "bere",
+        "name": "BERE"
+      }
+    ],
+    "image": "/images/categories/sapka.webp"
+  },
+  {
+    "slug": "bayrak",
+    "name": "BAYRAK",
+    "title": "Bayrak / Flama",
+    "description": "Masa bayrağı ve flamalar.",
+    "image": "/images/categories/bayrak.webp"
+  },
+  {
+    "slug": "gozluk",
+    "name": "GÖZLÜK",
+    "title": "Gözlük",
+    "description": "UV korumalı güneş gözlükleri.",
+    "image": "/images/categories/gozluk.webp"
+  },
+  {
+    "slug": "canta",
+    "name": "ÇANTA",
+    "title": "Çanta",
+    "description": "Sırt çantası, bez çanta ve kozmetik çantaları.",
+    "image": "/images/categories/canta.webp"
+  },
+  {
+    "slug": "ev-tekstili",
+    "name": "EV TEKSTİL",
+    "title": "Ev Tekstili",
+    "description": "Nevresim takımları, battaniye ve VIP koltuklar.",
+    "children": [
+      {
+        "slug": "nevresim-takimi",
+        "name": "NEVRESİM TAKIMI"
+      },
+      {
+        "slug": "koltuk",
+        "name": "KOLTUK"
+      },
+      {
+        "slug": "battaniye",
+        "name": "BATTANİYE"
+      }
+    ],
+    "image": "/images/categories/ev-tekstili.webp"
+  },
+  {
+    "slug": "telefon-kiliflari",
+    "name": "TELEFON KILIFLARI",
+    "title": "Telefon Kılıfları",
+    "description": "iPhone modelleri için desenli kılıflar.",
+    "image": "/images/categories/telefon-kiliflari.webp"
+  },
+  {
+    "slug": "outlet",
+    "name": "OUTLET",
+    "title": "Outlet",
+    "description": "Geçmiş sezon ürünlerinde indirimli fiyatlar.",
+    "highlight": true,
+    "image": "/images/categories/outlet.webp"
+  }
+]
