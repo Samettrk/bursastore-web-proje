@@ -22,3 +22,4 @@ Kaynak proje üst klasördedir. Güncel adımlar bu tabloda, kalan teslim kontro
 | 16 | Vue bileşenleri için derleme ön kontrolü ekle. Nuxt kök SFC betiği ve şablonu derlendi |
 | 17 | Düğme, marka, simge ve bağlantı atomlarını tipli hale getir. Atomların Vue derlemesi |
 | 18 | Giriş ve form seçim atomlarını tipli hale getir. Atomların Vue derlemesi |
+| 19 | Görsel, durum ve fiyat atomlarını tipli hale getir. Atomların Vue derlemesi |
