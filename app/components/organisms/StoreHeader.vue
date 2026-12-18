@@ -37,7 +37,7 @@ function account() {
           <button class="circle-button" type="button" aria-label="Menüyü aç" @click="ui.show('menu')"><BaseIcon name="menu" /></button>
           <button class="circle-button" type="button" aria-label="Aramayı aç" @click="ui.show('search')"><BaseIcon name="search" /></button>
         </div>
-        <NuxtLink to="/" class="brand" aria-label="BursaStore Demo anasayfa"><BaseLogo /></NuxtLink>
+        <BaseLogo class="brand" />
         <nav aria-label="Kategoriler" class="desktop-nav">
           <div v-for="category in catalog.categories" :key="category.slug" class="nav-item">
             <NuxtLink :to="'/kategori/' + category.slug" :class="{ outlet: category.slug === 'outlet' }">{{ category.name }}</NuxtLink>
@@ -94,5 +94,5 @@ function account() {
 .mobile-categories details { border-bottom:1px solid var(--color-border); padding-bottom:8px; }
 .mobile-categories a { display:block; padding:6px; }
 @media(max-width:1190px) { .desktop-nav,.header-search { display:none } .compact { display:flex } .bar { justify-content:space-between } }
-@media(max-width:700px) { .utility { justify-content:center; padding:0; font-size:10px; min-height:36px } .utility a,.header-favorite { display:none } .bar { gap:7px; min-height:66px; padding:0 10px; } .header-actions,.compact { gap:4px } .bar .circle-button { width:37px; height:37px } .brand :deep(.logo) { font-size:clamp(24px,8.8vw,38px) } }
+@media(max-width:700px) { .utility { justify-content:center; padding:0; font-size:10px; min-height:36px } .utility a,.header-favorite { display:none } .bar { gap:7px; min-height:66px; padding:0 10px; } .header-actions,.compact { gap:4px } .bar .circle-button { width:37px; height:37px } .bar .brand { font-size:clamp(24px,8.8vw,38px) } }
 </style>
