@@ -47,3 +47,4 @@ Kaynak proje üst klasördedir. Güncel adımlar bu tabloda, kalan teslim kontro
 | 41 | Koleksiyon, marka ve arşiv sayfalarını katalog uçlarına bağla. Marka, kampanya ve arşiv Vue sayfaları derlendi |
 | 42 | Form doğrulaması, ortak alan ve üyelik iş akışını ekle. Giriş, kayıt ve sıfırlama formları derlendi |
 | 43 | Mini sepet, giriş modalı ve hızlı ürün penceresini siteye bağla. Tüm overlay bileşenleri derlendi |
+| 44 | Sepet sayfasında indirim, hediye paketi ve adım özetini tamamla. Sepet görünümü ve bileşenleri derlendi |
