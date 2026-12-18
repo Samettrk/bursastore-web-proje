@@ -1,0 +1,22 @@
+export default defineNuxtConfig({
+  compatibilityDate: '2026-12-18',
+  srcDir: 'app/',
+  serverDir: 'server/',
+  modules: ['@pinia/nuxt'],
+  typescript: { strict: true },
+  devtools: { enabled: false },
+  components: [{ path: '~/components', pathPrefix: false }],
+  css: ['@fontsource-variable/manrope', '@fontsource/bebas-neue'],
+  app: {
+    head: {
+      htmlAttrs: { lang: 'tr' },
+      title: 'BursaStore Demo',
+      meta: [
+        { name: 'description', content: 'Yeşil beyaz taraftar ürünlerini keşfedin. Eğitim amaçlı mağaza demosu.' },
+        { name: 'robots', content: 'noindex, nofollow' },
+        { name: 'theme-color', content: '#169247' }
+      ]
+    },
+    pageTransition: { name: 'page', mode: 'out-in' }
+  }
+})

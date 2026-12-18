@@ -1,9 +1,8 @@
 # Geliştirme durumu
 
-Kaynak proje üst klasördedir. Çalışma yedi sayfalık PDF'ye göre bu ayrı depoda yürütülür.
+Kaynak proje üst klasördedir. Güncel adımlar bu tabloda, kalan teslim kontrolleri REQUIREMENTS.md dosyasındadır.
 
 | Commit | Tamamlanan aşama ve doğrulama |
 | --- | --- |
 | 1 | Ayrı depo, geliştirme kuralları ve teslim envanteri oluşturuldu. Git diff --check. |
-
-Sıradaki adım Nuxt 3 iskeleti, strict tipler ve katalog verisi. Sonraki aşamalar görsel bileşenler, Express, hesap/sipariş, Firebase, kurulum ve tarayıcı doğrulamalarıdır.
+| 2 | Nuxt 3 ve strict TypeScript iskeletini çalıştır. npm install ve Nuxt typecheck |
