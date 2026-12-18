@@ -5,14 +5,26 @@ import type { Personalization } from '~/types/customer'
 const props = defineProps<{ product: Product; colors?: ColorChoice[] }>()
 const emit = defineEmits<{ personalize: [value: Personalization | null] }>()
 const cart = useCartStore(), favorites = useFavoritesStore(), ui = useUiStore()
-const size = ref(''), quantity = ref(1), custom = ref(false), name = ref(''), number = ref(''), error = ref(''), chart = ref(false)
+const size = ref(''), quantity = ref(1), name = ref(''), number = ref(''), error = ref(''), chart = ref(false)
+const printMode = ref<'plain' | 'preset' | 'custom'>('plain')
+const preset = ref('')
+const printPresets = [
+  { value:'asli', label:'Aslı · 16', name:'ASLI', number:'16' },
+  { value:'toprak', label:'Toprak · 8', name:'TOPRAK', number:'8' }
+]
 const stock = computed(() => props.product.sizes.find(item => item.label === size.value)?.stock ?? (props.product.sizes.length ? 0 : props.product.stock))
-const imprint = computed(() => custom.value ? { name:name.value.trim().toLocaleUpperCase('tr'), number:number.value } : null)
+const imprint = computed<Personalization | null>(() => {
+  if (printMode.value === 'custom') return { name:name.value.trim().toLocaleUpperCase('tr'), number:number.value }
+  if (printMode.value !== 'preset') return null
+  const choice = printPresets.find(item => item.value === preset.value)
+  return choice ? { name:choice.name, number:choice.number } : null
+})
 watch(imprint, value => emit('personalize',value))
-watch(() => props.product.slug, () => { size.value = ''; quantity.value = 1; custom.value = false; name.value = ''; number.value = ''; error.value = '' })
+watch(() => props.product.slug, () => { size.value = ''; quantity.value = 1; printMode.value = 'plain'; preset.value = ''; name.value = ''; number.value = ''; error.value = '' })
 function add() {
   error.value = ''
   if (props.product.sizes.length && !size.value) { error.value = 'Lütfen beden seçin.'; return }
+  if (printMode.value === 'preset' && !imprint.value) { error.value = 'Bir örnek forma baskısı seçin.'; return }
   if (imprint.value && (!/^[\p{L} ]{1,10}$/u.test(imprint.value.name) || !/^\d{1,2}$/.test(imprint.value.number))) { error.value = 'Baskı için 1–10 harf ve 1–2 haneli numara yazın.'; return }
   if (!cart.add(props.product,size.value,quantity.value,imprint.value)) { error.value = 'Seçilen adet stok sınırını aşıyor.'; return }
   ui.notify('Ürün sepetinize eklendi.')
@@ -43,13 +55,19 @@ async function share() {
       <div class="between"><strong>Beden Seçiniz</strong><button class="plain-button" type="button" @click="chart = true"><BaseIcon name="ruler" :size="15" /> Beden Tablosu</button></div>
       <VariantPills :variants="product.sizes" :selected="size" @select="size = $event; quantity = 1; error = ''" />
     </div>
-    <div v-if="product.personalizable && product.stock > 0" class="sheet form-stack">
-      <BaseCheckbox v-model="custom">Kendim Tasarlamak istiyorum (+249 TL)</BaseCheckbox>
-      <div v-if="custom" class="flow">
+    <fieldset v-if="product.personalizable && product.stock > 0" class="sheet form-stack">
+      <legend>Forma baskısı</legend>
+      <BaseRadio v-model="printMode" value="plain" name="shirt-print">Baskısız forma</BaseRadio>
+      <BaseRadio v-model="printMode" value="preset" name="shirt-print">Hazır örnek baskı (+249 TL)</BaseRadio>
+      <BaseRadio v-model="printMode" value="custom" name="shirt-print">Kendim Tasarlamak istiyorum (+249 TL)</BaseRadio>
+      <FormField v-if="printMode === 'preset'" id="print-preset" label="Örnek baskı">
+        <BaseSelect id="print-preset" v-model="preset" :options="printPresets" placeholder="Örnek baskı seçin" />
+      </FormField>
+      <div v-if="printMode === 'custom'" class="flow">
         <BaseLabel for="print-name">Baskı adı</BaseLabel><BaseInput id="print-name" v-model="name" maxlength="10" show-counter />
         <BaseLabel for="print-number">Baskı numarası</BaseLabel><BaseInput id="print-number" v-model="number" maxlength="2" inputmode="numeric" />
       </div>
-    </div>
+    </fieldset>
     <div class="row">
       <QuantityStepper v-if="product.stock > 0" :value="quantity" :max="Math.max(stock,1)" @change="quantity = $event" />
       <BaseButton :disabled="product.stock <= 0" @click="add"><template #leading><BaseIcon name="bag" :size="20" /></template>{{ product.stock > 0 ? 'Sepete Ekle' : 'Stokta Yok' }}</BaseButton>

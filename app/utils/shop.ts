@@ -1,6 +1,11 @@
 export const money = (value: number) => new Intl.NumberFormat('tr-TR', { style:'currency', currency:'TRY' }).format(value)
 export const dateLabel = (value: string) => new Intl.DateTimeFormat('tr-TR', { dateStyle: 'medium', timeZone: 'Europe/Istanbul' }).format(new Date(value))
 
+export const installmentPlans = [
+  { count:1, rate:0 }, { count:2, rate:0 }, { count:3, rate:.039 }, { count:6, rate:.079 }, { count:9, rate:.119 }
+]
+export const installmentFee = (amount: number, rate: number) => Math.round(amount * rate * 100) / 100
+
 const prefix = 'bursa-course:'
 export function readLocal<T>(key: string, fallback: T): T {
   if (!import.meta.client) return fallback

@@ -8,8 +8,7 @@ const form = reactive<{method:PaymentMethod; accepted:boolean; holder:string; in
 const { errors, validate } = useFormValidation(form)
 const working = ref(false), disclosure = ref(false)
 const shippingPrice = computed(() => cart.subtotal - cart.discount >= 3500 ? 0 : (shippingOptions.find(option => option.id === draft.shipping.value?.id)?.price ?? 0))
-const plans = [{ count:1, rate:0 },{ count:2, rate:0 },{ count:3, rate:.039 },{ count:6, rate:.079 },{ count:9, rate:.119 }]
-const paymentFee = computed(() => form.method === 'cash' ? 49.9 : form.method === 'demo-card' ? Math.round((cart.total + shippingPrice.value) * (plans.find(plan => String(plan.count) === form.installments)?.rate ?? 0) * 100) / 100 : 0)
+const paymentFee = computed(() => form.method === 'cash' ? 49.9 : form.method === 'demo-card' ? installmentFee(cart.total + shippingPrice.value, installmentPlans.find(plan => String(plan.count) === form.installments)?.rate ?? 0) : 0)
 const total = computed(() => Math.round((cart.total + shippingPrice.value + paymentFee.value) * 100) / 100)
 const feeLabel = computed(() => form.method === 'cash' ? 'Kapıda Ödeme Hizmet Bedeli' : 'Taksit Vade Farkı')
 onMounted(async () => {
@@ -43,7 +42,7 @@ async function submit() {
         <template v-if="form.method === 'demo-card'">
           <p>Örnek kart kullanılır. Kart numarası veya banka bilgisi girmeyin.</p>
           <FormField id="card-holder" label="Örnek kart sahibi" :error="errors.holder"><BaseInput id="card-holder" v-model="form.holder" placeholder="Deniz Örnek" /></FormField>
-          <FormField id="installments" label="Taksit"><BaseSelect id="installments" v-model="form.installments" :options="plans.map(plan => ({value:String(plan.count),label: plan.count === 1 ? 'Tek çekim' : plan.count + ' taksit'}))" /></FormField>
+          <FormField id="installments" label="Taksit"><BaseSelect id="installments" v-model="form.installments" :options="installmentPlans.map(plan => ({value:String(plan.count),label: plan.count === 1 ? 'Tek çekim' : plan.count + ' taksit'}))" /></FormField>
         </template>
         <p v-else-if="form.method === 'transfer'">Havale kaydı simüle edilir. Bir banka hesabına para göndermeyin.</p>
         <p v-else>Kapıda ödeme seçimi örnek siparişe işlenir.</p>

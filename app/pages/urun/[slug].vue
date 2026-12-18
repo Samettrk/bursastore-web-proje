@@ -30,6 +30,19 @@ function updatePrint(value: Personalization | null) { personalization.value = va
       <div class="sheet product-details">
         <details open><summary>Ürün Açıklaması</summary><p>{{ product.description }}</p></details>
         <details><summary>Ürün Özellikleri</summary><ul><li v-for="detail in product.details" :key="detail">{{ detail }}</li></ul></details>
+        <details>
+          <summary>Ödeme Seçenekleri</summary>
+          <p>Örnek kart planları tek ürün fiyatı üzerinden hesaplanır. Sipariş tutarı sepetteki ürün, indirim ve kargoya göre değişir.</p>
+          <table class="payment-plans">
+            <thead><tr><th scope="col">Plan</th><th scope="col">Örnek toplam</th></tr></thead>
+            <tbody>
+              <tr v-for="plan in installmentPlans" :key="plan.count">
+                <th scope="row">{{ plan.count === 1 ? 'Tek çekim' : plan.count + ' taksit' }}</th>
+                <td>{{ money(product.price + installmentFee(product.price, plan.rate)) }}</td>
+              </tr>
+            </tbody>
+          </table>
+        </details>
         <details><summary>Teslimat ve İade</summary><p>Kargo ve iade işlemleri simülasyondur. <NuxtLink to="/iade-ve-degisim">İade ve değişim</NuxtLink></p></details>
       </div>
       <ProductReviews :slug="product.slug" :reviews="product.reviews" />
@@ -45,6 +58,8 @@ function updatePrint(value: Personalization | null) { personalization.value = va
 </template>
 <style scoped>
 .detail-columns { display:grid; grid-template-columns:minmax(0,1.18fr) minmax(0,1fr); gap:clamp(16px,4vw,56px); }
+.payment-plans { width:100%; text-align:left; margin-top:12px; border-collapse:collapse; }
+.payment-plans th,.payment-plans td { padding:8px 6px; border-bottom:1px solid var(--color-border); }
 .product-details details { border-bottom:1px solid var(--color-border); padding:10px 0; }.product-details summary { cursor:pointer; font-weight:800; margin-bottom:5px; }
 @media(max-width:740px) { .detail-columns { grid-template-columns:1fr; } }
 </style>
