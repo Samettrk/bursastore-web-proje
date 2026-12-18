@@ -1,7 +1,7 @@
 import { computed, toValue } from 'vue'
 import type { MaybeRefOrGetter } from 'vue'
 import type { PageResult, ProductCard, ProductQuery } from '~/types/catalog'
-const selectKeys = ['q','sort','size','color','feature','available','min','max','page'] as const
+const selectKeys = ['q','sort','size','color','feature','tag','season','available','min','max','page'] as const
 export type CatalogChange = Partial<Record<typeof selectKeys[number], string | undefined>>
 
 export async function useProductList(defaults: MaybeRefOrGetter<ProductQuery> = {}) {

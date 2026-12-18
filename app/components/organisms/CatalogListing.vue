@@ -5,7 +5,7 @@ import type { CatalogChange } from '~/composables/useProductList'
 defineProps<{ data?: PageResult<ProductCard> | null; pending?: boolean; error?: boolean; query: ProductQuery }>()
 const emit = defineEmits<{ change: [filter: CatalogChange]; retry: [] }>()
 const showing = ref(false), dense = ref(false)
-const sorts = [{value:'default',label:'Önerilen'},{value:'price-asc',label:'Fiyat artan'},{value:'price-desc',label:'Fiyat azalan'},{value:'newest',label:'En yeniler'},{value:'bestsellers',label:'Çok satanlar'},{value:'rating',label:'En yüksek puan'}]
+const sorts = [{value:'default',label:'Önerilen'},{value:'price-asc',label:'Fiyat artan'},{value:'price-desc',label:'Fiyat azalan'},{value:'newest',label:'En yeniler'},{value:'bestsellers',label:'Çok satanlar'},{value:'rating',label:'En yüksek puan'},{value:'name-asc',label:'Ürün adı A–Z'},{value:'name-desc',label:'Ürün adı Z–A'},{value:'stock',label:'Önce stoktakiler'}]
 </script>
 <template>
   <div class="listing">

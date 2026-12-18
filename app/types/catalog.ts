@@ -59,6 +59,8 @@ export interface ProductQuery {
   size?: string
   color?: string
   feature?: string
+  tag?: string
+  season?: string
   available?: string
   min?: number
   max?: number

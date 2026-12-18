@@ -34,7 +34,10 @@ const sorters = {
   'price-desc': (a, b) => b.price - a.price,
   'newest': (a, b) => b.createdAt.localeCompare(a.createdAt),
   'bestsellers': (a, b) => b.sales - a.sales,
-  'rating': (a, b) => b.rating - a.rating
+  'rating': (a, b) => b.rating - a.rating,
+  'name-asc': (a,b) => a.name.localeCompare(b.name, 'tr'),
+  'name-desc': (a,b) => b.name.localeCompare(a.name, 'tr'),
+  'stock': (a,b) => Number(b.stock > 0) - Number(a.stock > 0)
 };
 
 export function queryProducts(query = {}) {
@@ -51,11 +54,14 @@ export function queryProducts(query = {}) {
   if (ids) matches = [...new Set(ids.split(',').map(Number))].map(id => byId.get(id)).filter(Boolean);
   const brand = text(query.brand), words = normalize(query.q).split(/\s+/).filter(Boolean);
   const size = text(query.size), color = text(query.color), feature = text(query.feature);
+  const tag = text(query.tag), season = text(query.season);
   const min = minOr(query.min, 0), max = minOr(query.max, Infinity);
   matches = matches.filter(p => {
     if (p.price < min || p.price > max || (brand && p.brand !== brand)) return false;
     if (size && !size.split(',').some(label => p.sizes.some(s => s.label === label && s.stock > 0))) return false;
     if (color && !color.split(',').includes(p.color)) return false;
+    if (season && p.season !== season) return false;
+    if (tag && !(tag === 'indirimli' ? p.oldPrice > p.price : p.tags.includes(tag))) return false;
     if (feature && !p.features.includes(feature)) return false;
     if (query.available === '1' && p.stock <= 0) return false;
     const index = normalize([p.name, p.color, p.categories.join(' '), p.brand].join(' '));
