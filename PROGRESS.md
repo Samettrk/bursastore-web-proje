@@ -23,3 +23,4 @@ Kaynak proje üst klasördedir. Güncel adımlar bu tabloda, kalan teslim kontro
 | 17 | Düğme, marka, simge ve bağlantı atomlarını tipli hale getir. Atomların Vue derlemesi |
 | 18 | Giriş ve form seçim atomlarını tipli hale getir. Atomların Vue derlemesi |
 | 19 | Görsel, durum ve fiyat atomlarını tipli hale getir. Atomların Vue derlemesi |
+| 20 | Tarayıcı depolamasını ve ürün formatlarını güvenli varsayılanlarla kur. Depolama modülü ve fiyat fonksiyonu çalıştırıldı |
