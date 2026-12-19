@@ -37,7 +37,7 @@ const shared = [
   '/siparis/teslimat','/siparis/odeme','/siparis/sonuc/BS-ORNEK','/hakkimizda','/sik-sorulan-sorular','/bize-ulasin','/iade-ve-degisim',
   '/gizlilik-ve-guvenlik','/uyelik-sozlesmesi','/mesafeli-satis-sozlesmesi','/siparis-ve-teslimat','/kvkk','/magazalarimiz','/kargom-nerede','/olmayan-sayfa'
 ];
-const newOnly = ['/markalar','/markalar/yesil-hat','/siparis/kargo','/hesabim/yorumlarim'];
+const newOnly = ['/markalar','/markalar/yesil-hat','/siparis/kargo','/hesabim/yorumlarim','/kullanim-kosullari'];
 const clean = route => (route === '/' ? 'anasayfa' : route.slice(1)).replace(/[^a-z0-9]+/gi,'-').slice(0,120);
 const publicRoutes = [...new Set([...shared,...categoryPaths,...products.map(p=>'/urun/'+p.slug)])];
 const contexts = Object.fromEntries(await Promise.all(Object.entries(origins).map(async ([key,baseURL])=>[key,await request.newContext({baseURL,timeout:20000})])));

@@ -1,16 +1,6 @@
 [
   {
     "route": "/",
-    "site": "old",
-    "width": 390,
-    "height": 844,
-    "documentWidth": 390,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "390-old-anasayfa.jpg"
-  },
-  {
-    "route": "/",
     "site": "new",
     "width": 390,
     "height": 844,
@@ -18,6 +8,16 @@
     "imageErrors": [],
     "status": 200,
     "screenshot": "390-new-anasayfa.jpg"
+  },
+  {
+    "route": "/",
+    "site": "old",
+    "width": 390,
+    "height": 844,
+    "documentWidth": 390,
+    "imageErrors": [],
+    "status": 200,
+    "screenshot": "390-old-anasayfa.jpg"
   },
   {
     "route": "/arama?q=forma",
@@ -481,16 +481,6 @@
   },
   {
     "route": "/kategori/erkek/antrenman",
-    "site": "old",
-    "width": 390,
-    "height": 844,
-    "documentWidth": 390,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "390-old-kategori-erkek-antrenman.jpg"
-  },
-  {
-    "route": "/kategori/erkek/antrenman",
     "site": "new",
     "width": 390,
     "height": 844,
@@ -498,6 +488,16 @@
     "imageErrors": [],
     "status": 200,
     "screenshot": "390-new-kategori-erkek-antrenman.jpg"
+  },
+  {
+    "route": "/kategori/erkek/antrenman",
+    "site": "old",
+    "width": 390,
+    "height": 844,
+    "documentWidth": 390,
+    "imageErrors": [],
+    "status": 200,
+    "screenshot": "390-old-kategori-erkek-antrenman.jpg"
   },
   {
     "route": "/kategori/kadin",
@@ -738,6 +738,16 @@
     "imageErrors": [],
     "status": 200,
     "screenshot": "390-new-hesabim-yorumlarim.jpg"
+  },
+  {
+    "route": "/kullanim-kosullari",
+    "site": "new",
+    "width": 390,
+    "height": 844,
+    "documentWidth": 390,
+    "imageErrors": [],
+    "status": 200,
+    "screenshot": "390-new-kullanim-kosullari.jpg"
   },
   {
     "route": "/",
@@ -1480,6 +1490,16 @@
     "screenshot": "820-new-hesabim-yorumlarim.jpg"
   },
   {
+    "route": "/kullanim-kosullari",
+    "site": "new",
+    "width": 820,
+    "height": 1180,
+    "documentWidth": 820,
+    "imageErrors": [],
+    "status": 200,
+    "screenshot": "820-new-kullanim-kosullari.jpg"
+  },
+  {
     "route": "/",
     "site": "old",
     "width": 1440,
@@ -2218,5 +2238,15 @@
     "imageErrors": [],
     "status": 200,
     "screenshot": "1440-new-hesabim-yorumlarim.jpg"
+  },
+  {
+    "route": "/kullanim-kosullari",
+    "site": "new",
+    "width": 1440,
+    "height": 900,
+    "documentWidth": 1440,
+    "imageErrors": [],
+    "status": 200,
+    "screenshot": "1440-new-kullanim-kosullari.jpg"
   }
 ]

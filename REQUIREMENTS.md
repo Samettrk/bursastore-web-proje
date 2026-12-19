@@ -1,27 +1,29 @@
-# PDF gereksinim denetimi
+# PDF teslim kontrolü
 
-Ölçümler, farklılıklar, kalan işlemler ve puan tahmini [FINAL-REVIEW.md](FINAL-REVIEW.md) dosyasında kayıtlıdır.
+Bu tablo, Web Programlama dönem projesi gereksinimleriyle BursaStore Demo’yu karşılaştırır. Test ayrıntıları ve kapsam sınırları [nihai denetimde](FINAL-REVIEW.md) yer alır.
 
-| PDF | Madde | Sonuç |
+| PDF | Gereksinim | Son durum |
 | --- | --- | --- |
-| 1 | Yerel referansın sayfa/pencere kapsamı, Composition API, katmanlı mimari ve iki veri kaynağı | Uygulandı. Birbirine göre kalan yerleşim ve etkileşim farkları raporlandı. |
-| 2 | Vue 3 script setup, Nuxt 3, dosya tabanlı router, strict TS, Pinia, layout, middleware ve geçiş | Uygulandı ve typecheck geçti. |
-| 2 | En az 15 sayfa ve site seçiminin öğretim üyesi onayı | 28 dosya hazır. Öğretim üyesi onayı öğrenciye ait. |
-| 2 | Eğitim amaçlı demo, ödeme/kargo/stok simülasyonu, özgün örnek metin/görsel ve scraping yasağı | Yerel örnek veri ve yeniden üretilmiş 1.854 görsel. Başlıkta metin tabanlı demo logosu, sekmede demo faviconu kullanılır. |
-| 2–3 | 15 sayfa, 4 layout, 15 atom, 12 molekül, 8 organizma | 28 / 4 / 16 / 14 / 17. Atomlar diğer proje bileşenlerini çağırmaz. |
-| 3 | 5 store, 6 composable, 3 middleware, 4 dinamik/iç içe rota | 6 / 6 / 3 / 7+ dinamik veya iç içe rota. |
-| 3 | 12 Express ucu, 4 Firestore koleksiyonu, 6 SSR + 4 SSG + 2 CSR | 16 Express ucu, 6 Firestore koleksiyonu ve routeRules’ta asgari modların üzerinde. |
-| 3 | 12 TS tipi, 3 ekran kırılımı, 4 form doğrulaması, 50 commit | Merkezi tip sözleşmeleri, üç ekran boyutu ve dört formun üzerinde. 66 anlamlı commit. |
-| 3 | Katman sorumluluğu ve bağımlılık yönü | Layout’lar yerleşim ve slot sağlar. Moleküller props/emit kullanır. Kampanya ekranı verisini rota düzeyinde yükler. |
-| 4 | SSR SEO, Open Graph, SSR/SSG/CSR gerekçesi, yükleme/hata/boş, hydration, build/generate | README, kaynak ve çalışan uygulama denetlendi. Nuxt’un üretim uyarıları raporda belirtilir. |
-| 4 | Express yerel JSON, tipli API, arama/filtre/sıralama/sayfalama, CORS ve hata kodları | 16 uçta smoke testi geçti. 424 ürün, 15 ana kategori ve 8 örnek marka. |
-| 4 | Firebase e-posta/şifre Auth, sahiplik kuralları, istemci plug-in, test kullanıcı ve örnek sipariş | Emülatör ve canlı Firebase doğrulandı. Spark projesinde e-posta/parola, 6 koleksiyonda kullanıcıya özel erişim ve tarayıcıda profilin yenileme sonrası korunması test edildi. |
-| 4 | Env ve iki komutla çalışma | `.env.example`, `npm run api` ve `npm run dev`. |
-| 5 | Ana sayfa, kategori, arama, galeri, varyant, yorum, benzer ürün, marka/mağaza ve kampanya | Bağlı rotalar, örnek görseller ve katalog E2E akışları. |
-| 5 | Sepet, adres/kargo/ödeme, sipariş, giriş/kayıt/sıfırlama, profil, adres, favori, yorum | Bağlı CSR rotaları, form doğrulaması ve tarayıcı regresyonları. |
-| 5 | Bilgi ve sistem sayfaları | Dokuz bilgi sayfası, 404 ve genel hata görünümü. |
-| 5 | Mini sepet, mobil menü/filtre, adres/giriş, hızlı önizleme ve toast | Uygulandı. Temel açma, kapama ve yönlendirme akışları test edildi. |
-| 5 | AGENTS.md, 10+ AI-LOG kaydı, doğrulama ve anlamlı Git geçmişi | AGENTS.md, 16 AI kaydı ve aşama doğrulamaları hazır. Sözlü savunma öğrenciye ait. |
-| 5–6 | Uzak Git bağlantısı, README, AGENTS, AI-LOG, örnek veri ve env, demo video, kısa rapor | Özel GitHub deposu, belgeler, 3:25 demo videosu ve 1 sayfa rapor hazır. Öğretim üyesinin özel depoya davet edilmesi bekleniyor. |
-| 6 | Temiz kurulum, değerlendirme ve bonuslar | Kurulum geçti. 87/100 öz değerlendirme var. Bonus ölçümü yapılmadı. |
-| 7 | Son teslim kontrol listesi | Her madde nihai değerlendirmede ayrı satır. |
+| 1–2 | Vue 3 Composition API, Nuxt 3, Vue Router, strict TypeScript, Pinia, Express, Firebase ve Atomic Design | 81 Vue dosyasında TypeScript script setup derlemesi ve strict typecheck başarılı. |
+| 2 | Hedef site ve öğretim üyesi onayı | BursaStore seçildi. Öğretim üyesinin onayı doğrulanmadı. [Onay isteği taslağı](teslim/SAVUNMA.md). |
+| 2 | Eğitim amaçlı benzer arayüz, ödeme/kargo/stok simülasyonu | Temsilî canlı ekranlar ve yerel akışlar karşılaştırıldı. Gerçek hedefin hesaba özel veya ödeme ekranları canlı hesapla denenmedi. |
+| 2 | Logo, ürün fotoğrafı, metin ve API kullanımı | Hedef sitenin logosu, ürün fotoğrafı ve metni doğrudan kopyalanmamalı. Başlıkta metin tabanlı demo logosu ve favicon var. 1.854 vitrin, kategori ve ürün görseli özgün çizimle yenilendi. 997 SVG’de gömülü veya harici fotoğraf yok. Katalog yerel dosyalardan gelir. Ürün açıklamaları örnek metinlerden oluşur; ürün adları ve rota kimlikleri, katalogda ilgili ürünü bulmayı sağlar. |
+| 2–3 | 15 sayfa, 4 layout, 15 atom, 12 molekül, 8 organizma | 28 sayfa dosyası, 4 layout, 16 bağımsız atom, 14 molekül ve 17 organizma. |
+| 3 | 5 store, 6 composable, 3 middleware, 4 dinamik/iç içe rota | 6 store, 6 composable, 3 middleware ve en az 7 ilgili rota. |
+| 3 | 12 Express ucu, en az 2 uçta sorgu seçenekleri, 4 Firestore koleksiyonu | 16 Express ucu. Ürün listesi ve aramada arama, filtre, sıralama ve sayfalama. Canlı Firestore’da 6 koleksiyon. |
+| 3 | 12 TS tipi, 3 ekran boyutu, 4 form, 50 commit | 27 merkezi tip/arayüz. Mobil, tablet ve masaüstü. Giriş, kayıt, adres ve ödeme doğrulamaları. 75 commit. |
+| 3 | Atomic Design bağımlılıkları | Atomlar bağımsız, moleküller props/emit, layout’lar yerleşim ve slot tabanlı. Sayfalar katalog verisini yükler. |
+| 3–4 | 6 SSR, 4 SSG ve 2 CSR, README gerekçesi | Route kuralları eşikleri karşılıyor. Kullanım Koşulları dahil 10 bilgi rotası statik HTML olarak üretildi. |
+| 4 | SEO, Open Graph, hydration, yükleme/hata/boş ve derleme | Genel sayfalarda başlık, açıklama ve Open Graph var. Veri ekranlarının temel durumları mevcut. Build, generate ve test edilen ekranlarda hydration kontrolü geçti. |
+| 4 | Express ve yerel JSON, tipli veri, CORS, hata yanıtları, örnek katalog | 424 ürün, 15 ana kategori, 8 örnek marka. Tipli istemci sözleşmeleri, CORS, 400/404 ve dosya yolu denetimleri başarılı. |
+| 4 | Firebase Auth, kullanıcıya özel kurallar, örnek kullanıcı ve sipariş | Canlı Spark projesinde e-posta/parola ve UID kapsamı test edildi. Teslim hesabı ve örnek sipariş canlı üretim arayüzünde açıldı. Giriş bilgileri yerel ve Git dışında. |
+| 4 | Env örneği, gizli anahtarlar, 1–2 komutla çalışma | `.env.example` takipte, canlı yapılandırma yerelde. Katalog ve web iki komutla başlar. |
+| 5 | Alışveriş sayfaları | Ana sayfa, kategori, arama, ürün galeri/beden/yorum/benzer ürün, marka, mağaza ve kampanya var. |
+| 5 | Satın alma ve kimlik | Sepet, adres → kargo → ödeme, sipariş onayı, giriş, kayıt ve parola sıfırlama var. |
+| 5 | Hesap, bilgi ve hata ekranları | Profil, sipariş listesi/detayı, adres, favori, değerlendirme, 10 bilgi rotası, 404 ve genel hata görünümü var. |
+| 5 | Modal, çekmece ve bildirimler | Mini sepet, mobil menü ve filtre, adres ekleme/düzenleme, giriş, hızlı ürün önizleme ve toast var. |
+| 5 | Yapay zekâ kuralları, doğrulama ve savunma | `AGENTS.md`, 17 `AI-LOG.md` kaydı ve test kanıtları hazır. [Savunma notu](teslim/SAVUNMA.md) hazır. Sözlü savunmayı öğrenci yapar. |
+| 5–6 | Öğretim üyesine erişilebilir Git bağlantısı | [Özel GitHub deposu](https://github.com/Samettrk/bursastore-web-proje) yerel main ile eşleşiyor. Öğretim üyesinin daveti veya erişimi doğrulanmadı. |
+| 6 | README, örnek JSON/env, 3–5 dakika demo, en çok 2 sayfa rapor | README, JSON ve env örneği hazır. [3:39 video](teslim/BURSASTORE-DEMO.mp4) canlı hedefin logosuz giriş formunu demo ile yan yana gösterir ve simüle alışveriş akışını içerir. [Rapor](teslim/KISA-RAPOR.pdf) 1 sayfa. |
+| 6 | Temiz kurulum ve bonuslar | Temiz `npm ci`, typecheck ve Express denetimi tamamlandı. Mevcut Vite ve Nitro uyarıları raporda kayıtlı. Bonuslar zorunlu değildir. |
+| 7 | Son teslim kontrol listesi | [Nihai denetimde](FINAL-REVIEW.md#yedinci-sayfanın-teslim-kontrolü) her madde ayrı satırda. |

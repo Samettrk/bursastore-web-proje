@@ -1,6 +1,6 @@
 # BursaStore Demo · Web Programlama
 
-BursaStore, çok kategorili bir taraftar mağazası, sezon koleksiyonları, ürün varyantları, kişiselleştirme ve sipariş akışı sunduğu için seçildi. Bu depo aynı yerel Bursestore projesini görsel ve işlevsel referans alan, eğitim amaçlı yeniden geliştirmedir. Ürün metinleri örnektir. Katalog, galeri, kategori ve vitrin görselleri yerel çizim şablonlarından yeniden üretilmiş örneklerdir. Forma ve aksesuar görsellerinde resmî arma ve üretici logosu kullanılmaz. Ödeme, takip ve kargo işlemleri simülasyondur.
+[BursaStore](https://www.bursastore.com/), çok kategorili bir taraftar mağazası, sezon koleksiyonları, ürün varyantları, kişiselleştirme ve sipariş akışı sunduğu için seçildi. Bu depo aynı yerel Bursestore projesini görsel ve işlevsel referans alan, eğitim amaçlı yeniden geliştirmedir. Ürün metinleri örnektir. Katalog, galeri, kategori ve vitrin görselleri yerel çizim şablonlarından yeniden üretilmiş örneklerdir. Forma ve aksesuar görsellerinde resmî arma ve üretici logosu kullanılmaz. Ödeme, takip ve kargo işlemleri simülasyondur.
 
 ## Kurulum
 
@@ -43,7 +43,7 @@ Statik sürüm için `npm run generate` çalıştırın. Ardından Express’in 
 
 Emülatör için Java ve Firebase CLI gerekir. Üçüncü terminalde `npx --yes firebase-tools emulators:start --project demo-bursastore --only auth,firestore` çalıştırın. Nuxt terminalinde `$env:NUXT_PUBLIC_FIREBASE_MODE = 'emulator'` atayıp Nuxt’u yeniden başlatın. Varsayılan `localhost` portları Auth için 9099 ve Firestore için 8080’dir. Firebase yapılandırması ile Firestore kuralları repo kökünde yer alır. [Firebase Emulator Suite](https://firebase.google.com/docs/emulator-suite/install_and_configure), [Firebase Auth Emulator](https://firebase.google.com/docs/emulator-suite/connect_auth)
 
-Bulut modunda kendi `.env` dosyanızı örnekten üretin. `NUXT_PUBLIC_FIREBASE_MODE=cloud` ve Firebase web uygulamasının proje kimliğini, API anahtarını, auth domain’ini ve app ID’sini girin. Firebase konsolunda e-posta/parola sağlayıcısını ve Firestore’u etkinleştirin. `firestore.rules` dosyasını kendi projenizde kurun. Servis hesabı anahtarı gerekmez. Uygulama bulutta paylaşılan bir demo hesap açmaz.
+Bulut modunda kendi `.env` dosyanızı örnekten üretin. `NUXT_PUBLIC_FIREBASE_MODE=cloud` ve Firebase web uygulamasının proje kimliğini, API anahtarını, auth domain’ini ve app ID’sini girin. Firebase konsolunda e-posta/parola sağlayıcısını ve Firestore’u etkinleştirin. `firestore.rules` dosyasını kendi projenizde kurun. Servis hesabı anahtarı gerekmez. Ders için ayrılmış canlı örnek hesap ve sipariş mevcut. Proje sahibine ait yerel `.env.teslim-demo` dosyası sentetik hesap bilgilerini içerir. Depoyu klonlayanlar yerel demo hesabıyla aynı akışı çalıştırabilir.
 
 Ders için açılan `bursastore-ders-projesi` Spark projesinde e-posta/parola ve Frankfurt bölgesindeki Firestore Standard doğrulandı. Bulut yapılandırması yerel ve Git tarafından yoksayılan `.env` dosyasındadır. Özel GitHub deposunu klonlayan biri örnek ayarlarla yerel demo modunu kullanabilir.
 
@@ -55,7 +55,7 @@ Firestore’da temel `users/{uid}` belgesi ve `addresses`, `cart`, `favorites`, 
 | --- | --- | --- |
 | SSR | `/`, `/kategori/**`, `/urun/**`, `/arama`, `/markalar`, `/markalar/**`, `/koleksiyon/**`, `/en-cok-satanlar`, `/katalog-arsivi`, `/magazalarimiz` | Katalog ve kampanyalarda güncel Express verisi ile ilk HTML’yi sunar. |
 | SSR | `/kargom-nerede` | İlk HTML yardım ve sorgu formunu sunar. Oturuma özel sonuç tarayıcıda hesaplanır. |
-| SSG | `/hakkimizda`, `/sik-sorulan-sorular`, `/bize-ulasin`, `/gizlilik-ve-guvenlik`, `/iade-ve-degisim`, `/uyelik-sozlesmesi`, `/mesafeli-satis-sozlesmesi`, `/siparis-ve-teslimat`, `/kvkk` | Örnek bilgi metinleri derleme sırasında HTML olarak üretilir. İletişim formu tarayıcıda doğrulanır. |
+| SSG | `/hakkimizda`, `/sik-sorulan-sorular`, `/bize-ulasin`, `/gizlilik-ve-guvenlik`, `/iade-ve-degisim`, `/uyelik-sozlesmesi`, `/kullanim-kosullari`, `/mesafeli-satis-sozlesmesi`, `/siparis-ve-teslimat`, `/kvkk` | Örnek bilgi metinleri derleme sırasında HTML olarak üretilir. İletişim formu tarayıcıda doğrulanır. |
 | CSR | `/giris`, `/uye-ol`, `/sifremi-unuttum`, `/sepet`, `/favorilerim`, `/hesabim`, `/hesabim/bilgilerim`, `/hesabim/adreslerim`, `/hesabim/yorumlarim`, `/hesabim/siparislerim`, `/hesabim/siparislerim/[id]`, `/siparis/teslimat`, `/siparis/kargo`, `/siparis/odeme`, `/siparis/sonuc/[id]` | Oturum, tarayıcı sepeti, kullanıcı bilgisi veya kişisel sipariş verisi gerektirir. |
 | Sistem | Bilinmeyen rota, ürün ve kategori için 404. Diğer hatalarda ortak hata görünümü. | HTTP durum kodunu koruyup ana sayfaya dönüş verir. |
 
@@ -91,3 +91,6 @@ npm run test:e2e -- --project desktop
 Chrome yerine yüklü Edge için `$env:PLAYWRIGHT_CHANNEL = 'msedge'`. Karşılaştırma için eski yerel siteyi 3110, yeni siteyi 3111 portunda açıp `node scripts/compare-local.mjs` çalıştırın. `OLD_URL` ve `BASE_URL` ile portlar değiştirilebilir. Referans ekranlarında aynı örnek görseller veya yer tutucular kullanılır. Üretilen ekran görüntüleri ve rota sonuçları `.verification/comparison` altındadır. Firebase web testi için emülatör veya bulut modundaki Nuxt adresini `FIREBASE_WEB_URL` olarak ayarlayıp `npm run test:e2e -- --project firebase` çalıştırın. Bu test geçici bir örnek hesap oluşturup akış sonunda siler. Diğer tarayıcı senaryoları yerel demo modunda çalıştırılır.
 
 [PDF kontrol listesi](REQUIREMENTS.md), [Aşama günlüğü](PROGRESS.md), [Yapay zekâ günlüğü](AI-LOG.md), [Nihai değerlendirme](FINAL-REVIEW.md). Güncel teslim [özel GitHub deposunda](https://github.com/Samettrk/bursastore-web-proje) yer alır. Öğretim üyesi erişimi, hedef site onayı ve sözlü savunma ders teslimi aşamasına aittir. [Savunma ve onay isteği taslağı](teslim/SAVUNMA.md), [canlı hedef karşılaştırması ve ekran galerisi](teslim/karsilastirma/index.html).
+
+## Bilinen kapsam sınırları
+Canlı hedefin açık ekranları kaynak bağlantılarıyla karşılaştırıldı. Hedef sitenin oturum gerektiren ekranları ve işlem adımları, ders ortamındaki örnek hesap ve sipariş akışıyla gösterilir.
