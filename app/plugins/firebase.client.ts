@@ -1,17 +1,12 @@
-import { initializeApp } from 'firebase/app'
-import {
-  EmailAuthProvider, connectAuthEmulator, createUserWithEmailAndPassword, deleteUser, getAuth, reauthenticateWithCredential,
-  sendPasswordResetEmail, signInWithEmailAndPassword, signOut, updatePassword
-} from 'firebase/auth'
 import type { User } from 'firebase/auth'
-import { connectFirestoreEmulator, doc, getDoc, getFirestore, writeBatch } from 'firebase/firestore'
 import type { AccountDriver, CustomerProfileDocument, Identity } from '~/types/session'
 
 function identity(user: User): Identity { return { id: user.uid, email: user.email ?? '' } }
 
-export default defineNuxtPlugin(() => {
+export default defineNuxtPlugin(async () => {
   const authStore = useAuthStore()
   const config = useRuntimeConfig().public.firebase
+  onNuxtReady(() => { void authStore.init() })
   if (config.mode !== 'local') {
     const emulator = config.mode === 'emulator'
     const projectId = config.projectId || (emulator ? 'demo-bursastore' : '')
@@ -21,6 +16,15 @@ export default defineNuxtPlugin(() => {
       const unavailable = async (): Promise<never> => { throw Error('Firebase yapılandırması eksik.') }
       authStore.setDriver({ restore: unavailable, login: unavailable, register: unavailable, logout: unavailable, reset: unavailable, password: unavailable, remove: unavailable, load: unavailable, write: unavailable }, config.mode)
     } else {
+      const [appSdk, authSdk, firestoreSdk] = await Promise.all([
+        import('firebase/app'), import('firebase/auth'), import('firebase/firestore')
+      ])
+      const { initializeApp } = appSdk
+      const {
+        EmailAuthProvider, connectAuthEmulator, createUserWithEmailAndPassword, deleteUser, getAuth, reauthenticateWithCredential,
+        sendPasswordResetEmail, signInWithEmailAndPassword, signOut, updatePassword
+      } = authSdk
+      const { connectFirestoreEmulator, doc, getDoc, getFirestore, writeBatch } = firestoreSdk
       const app = initializeApp({ projectId, apiKey, authDomain: config.authDomain || projectId + '.firebaseapp.com', appId: config.appId || undefined })
       const auth = getAuth(app)
       const db = getFirestore(app)
@@ -83,5 +87,4 @@ export default defineNuxtPlugin(() => {
       authStore.setDriver(driver, config.mode)
     }
   }
-  onNuxtReady(() => { void authStore.init() })
 })
