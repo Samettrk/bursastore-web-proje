@@ -29,6 +29,8 @@ npm run build
 npm run start
 ```
 
+Üretim sunucusunu başlatan `npm run start` komutu, varsa kökteki `.env` dosyasını yükler.
+
 Statik sürüm için `npm run generate` çalıştırın. Ardından Express’in aynı portta çalıştığı diğer terminali durdurun ve `npm run api -- --static` ile çıktıyı API ile birlikte sunun. `http://127.0.0.1:3001` adresinde bilgi sayfaları üretilmiş HTML’den, dinamik katalog ve hesap rotaları istemci geçişinden açılır. SSR gereken değerlendirme için `npm run build` çıktısını kullanın. Statik ve SSR çıktıları aynı `.output` dizinine yazılır.
 
 ## Firebase modları
@@ -42,6 +44,8 @@ Statik sürüm için `npm run generate` çalıştırın. Ardından Express’in 
 Emülatör için Java ve Firebase CLI gerekir. Üçüncü terminalde `npx --yes firebase-tools emulators:start --project demo-bursastore --only auth,firestore` çalıştırın. Nuxt terminalinde `$env:NUXT_PUBLIC_FIREBASE_MODE = 'emulator'` atayıp Nuxt’u yeniden başlatın. Varsayılan `localhost` portları Auth için 9099 ve Firestore için 8080’dir. Firebase yapılandırması ile Firestore kuralları repo kökünde yer alır. [Firebase Emulator Suite](https://firebase.google.com/docs/emulator-suite/install_and_configure), [Firebase Auth Emulator](https://firebase.google.com/docs/emulator-suite/connect_auth)
 
 Bulut modunda kendi `.env` dosyanızı örnekten üretin. `NUXT_PUBLIC_FIREBASE_MODE=cloud` ve Firebase web uygulamasının proje kimliğini, API anahtarını, auth domain’ini ve app ID’sini girin. Firebase konsolunda e-posta/parola sağlayıcısını ve Firestore’u etkinleştirin. `firestore.rules` dosyasını kendi projenizde kurun. Servis hesabı anahtarı gerekmez. Uygulama bulutta paylaşılan bir demo hesap açmaz.
+
+Ders için açılan `bursastore-ders-projesi` Spark projesinde e-posta/parola ve Frankfurt bölgesindeki Firestore Standard doğrulandı. Bulut yapılandırması yerel ve Git tarafından yoksayılan `.env` dosyasındadır. Özel GitHub deposunu klonlayan biri örnek ayarlarla yerel demo modunu kullanabilir.
 
 Firestore’da temel `users/{uid}` belgesi ve `addresses`, `cart`, `favorites`, `orders`, `reviews` alt koleksiyonları vardır. Kullanıcı yalnızca kendi UID yoluna erişir. Misafir sepeti ve favorileri tarayıcıda tutulur. Firebase e-posta sıfırlaması sağlayıcı üzerinden kullanılır.
 
@@ -84,6 +88,6 @@ $env:BASE_URL = 'http://127.0.0.1:3000'
 npm run test:e2e -- --project desktop
 ```
 
-Chrome yerine yüklü Edge için `$env:PLAYWRIGHT_CHANNEL = 'msedge'`. Karşılaştırma için eski yerel siteyi 3110, yeni siteyi 3111 portunda açıp `node scripts/compare-local.mjs` çalıştırın. `OLD_URL` ve `BASE_URL` ile portlar değiştirilebilir. Referans ekranlarında aynı örnek görseller veya yer tutucular kullanılır. Üretilen ekran görüntüleri ve rota sonuçları `.verification/comparison` altındadır. Firebase web testi için emülatör modundaki Nuxt adresini `FIREBASE_WEB_URL` olarak ayarlayıp `npm run test:e2e -- --project firebase` çalıştırın.
+Chrome yerine yüklü Edge için `$env:PLAYWRIGHT_CHANNEL = 'msedge'`. Karşılaştırma için eski yerel siteyi 3110, yeni siteyi 3111 portunda açıp `node scripts/compare-local.mjs` çalıştırın. `OLD_URL` ve `BASE_URL` ile portlar değiştirilebilir. Referans ekranlarında aynı örnek görseller veya yer tutucular kullanılır. Üretilen ekran görüntüleri ve rota sonuçları `.verification/comparison` altındadır. Firebase web testi için emülatör veya bulut modundaki Nuxt adresini `FIREBASE_WEB_URL` olarak ayarlayıp `npm run test:e2e -- --project firebase` çalıştırın. Bu test geçici bir örnek hesap oluşturup akış sonunda siler. Diğer tarayıcı senaryoları yerel demo modunda çalıştırılır.
 
 [PDF kontrol listesi](REQUIREMENTS.md), [Aşama günlüğü](PROGRESS.md), [Yapay zekâ günlüğü](AI-LOG.md), [Nihai değerlendirme](FINAL-REVIEW.md). Güncel teslim [özel GitHub deposunda](https://github.com/Samettrk/bursastore-web-proje) yer alır. Öğretim üyesi erişimi, hedef site onayı ve sözlü savunma ders teslimi aşamasına aittir. [Savunma ve onay isteği taslağı](teslim/SAVUNMA.md), [canlı hedef karşılaştırması ve ekran galerisi](teslim/karsilastirma/index.html).

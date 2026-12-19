@@ -1,7 +1,7 @@
 import { test, expect } from '@playwright/test'
 
 test('Firebase Auth ve Firestore oturumu tarayıcı yenilemesinden sonra geri yüklenir', async ({page}) => {
-  test.skip(!process.env.FIREBASE_WEB_URL,'Firebase emülatör web sunucusu verilmelidir.')
+  test.skip(!process.env.FIREBASE_WEB_URL,'Firebase etkin web sunucusunun adresi verilmelidir.')
   const email = 'firebase-' + crypto.randomUUID().slice(0,10) + '@example.test'
   await page.goto('/uye-ol')
   await page.getByLabel('Ad',{exact:true}).fill('Deniz')

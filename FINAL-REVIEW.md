@@ -11,7 +11,7 @@ Bu rapor, önceki yerel Bursestore uygulamasını, yeni `web proje` deposunu ve 
 | Render | Üretim SSR HTML’sinde ürün başlığı, statik HTML’de dokuz bilgi rotası, statik Express sunumunda dinamik kategori ve ürün gezinmesi tarayıcıda doğrulandı. |
 | Express | 16 GET ucu. Türkçe arama, filtre, sayfalama, fiyat sırası, CORS, 400 ve 404 denetimleri başarılı. |
 | Veri | 424 ürün, 15 ana kategori, alt kategorilerle 52 katalog rotası, sekiz örnek marka, dokuz vitrin ve beş banner. Katalog 348 etkin ve 76 arşiv kaydı içerir. Kullanılan ürün görselleri katalog ve galeri adresleri korunarak yeniden üretildi. Kategori kapakları ve bannerlar dahil 1.854 dosyanın üretim sunucusundaki HTTP yanıtı, MIME türü ve dosya içeriği doğrulandı. |
-| Firebase | Auth ve Firestore emülatörlerinde e-posta/parola ve 6 koleksiyon doğrulandı. İkinci hesabın birinci hesaba ait okuma ve yazma denemeleri erişim kuralları tarafından engellendi. Üretim uygulamasının emülatör modunda kayıt, profil yazma, yenileme sonrası oturum geri yükleme ve hesabı silme Playwright ile doğrulandı. |
+| Firebase | Auth ve Firestore emülatörlerinde e-posta/parola ve 6 koleksiyon doğrulandı. İkinci hesabın birinci hesaba ait okuma ve yazma denemeleri erişim kuralları tarafından engellendi. Kayıt, profil yazma, yenileme sonrası oturum geri yükleme ve hesabı silme emülatör ve canlı Firebase ile Playwright üzerinden doğrulandı. Canlı SDK testi tüm 6 koleksiyonda erişimi, oturumsuz ve ikinci hesaptan erişim reddini de doğruladı. |
 | Playwright | 6/6 senaryo geçti. Arama, filtre, sıralama, sayfalama, hızlı bakış, favoriler, galeri, beden/baskı, mini sepet, hızlı sepet, adres, kargo, ödeme, onay, takip, iptal/iade, kayıt, parola sıfırlama, yorum, iletişim, menü, 404 ve yatay taşma kapsandı. |
 | Rota karşılaştırması | 506 ortak HTTP rota çifti. 501 rotada iki proje 200, bilinmeyen rotada iki proje 404 verdi. Eski derlemede 404 olan 4 ürün yeni projede 200 döndü. Bunlar `cocuk-bere-yun-siyah`, `cocuk-bere-yun-yesil`, `anahtarlik-beyaz` ve `masa-bayrak`. |
 | Görsel karşılaştırma | 390 × 844, 820 × 1180 ve 1440 × 900 boyutlarında seçilen ekranlardan 222 görüntü. 105 referans ve 117 güncel görüntü. Referans ekranlarında güncel örnek görseller veya yer tutucular kullanıldı. Kayıt altına alınan ekranlarda ilk görünümde kırık görsel veya yatay taşma bulunmadı. |
@@ -46,16 +46,16 @@ Rota ve ekran görüntüsü verileri [Karşılaştırma görüntüleyicisinde](t
 | Build, generate, temiz hydration | Build/generate başarılı. Test edilen ekranlarda hydration ve Vue uyarısı testi geçti. |
 | Strict TypeScript | Typecheck başarılı. Uygulama kodunda açık `any` denetimi yapıldı. Merkezi tip sözleşmeleri var. |
 | 12+ Express ucu ve sorgu desteği | 16 uç, otomatik sorgu ve kod denetimi. |
-| Firebase Auth ve 4+ Firestore koleksiyonu | 6 koleksiyon emülatörde işlevsel. Bulut için kullanıcının Firebase projesi ve yapılandırması gerekir. |
+| Firebase Auth ve 4+ Firestore koleksiyonu | 6 koleksiyon emülatörde ve canlı Spark projesinde doğrulandı. Bulut yapılandırması yerel .env üzerinden yüklenir. |
 | Zorunlu modal ve çekmeceler | Mini sepet, mobil menü/filtre, adres, giriş, hızlı ürün ve toast uygulamada bağlı; temel tarayıcı akışları doğrulandı. |
 | Mobil/tablet/masaüstü | Üç ekran boyutunda ekran görüntüsü ve taşma denetimi başarılı. |
 | Gizli anahtarlar ve env örneği | Örnek Firebase ayarları ve sentetik demo giriş bilgileri var. Canlı kimlik bilgisi depoda tutulmaz. |
-| AGENTS.md ve AI-LOG.md | İkisi hazır. Günlük 15 çalışma kaydı içerir. |
+| AGENTS.md ve AI-LOG.md | İkisi hazır. Günlük 16 çalışma kaydı içerir. |
 | README, video ve kısa rapor | Özel depoda hazır. Video 3:25, rapor 1 A4. |
 | 50 anlamlı commit | 66 yerel commit. |
 | Sözlü savunma | Öğrenciye ait ders teslimi adımı. |
 
-Git geçmişi ve teslim dosyaları [özel GitHub deposuna](https://github.com/Samettrk/bursastore-web-proje) yüklendi. Öğretim üyesinin GitHub kullanıcı adı belli olduğunda depo sahibi erişim verecek. Canlı Firebase projesinde uçtan uca çalışma ayrıca doğrulanmalıdır.
+Git geçmişi ve teslim dosyaları [özel GitHub deposuna](https://github.com/Samettrk/bursastore-web-proje) yüklendi. Öğretim üyesinin GitHub kullanıcı adı belli olduğunda depo sahibi erişim verecek. Canlı Firebase projesinde hesap ve profil akışı uçtan uca doğrulandı. Test kayıtları silindi.
 
 ## Ön öz değerlendirme
 
@@ -64,7 +64,7 @@ Git geçmişi ve teslim dosyaları [özel GitHub deposuna](https://github.com/Sa
 | Mimari ve Atomic Design | 18/20 | Katman sorumlulukları ve yeniden kullanım sözlü savunmada değerlendirilebilir. |
 | Nuxt, Router, Pinia, SSR/SSG | 19/20 | Statik dağıtımda dinamik rotalar istemci tarafında açılır. |
 | Benzerlik ve kapsam | 16/20 | Bazı yerleşim, etkileşim ve galeri farkları sürüyor. Her ürün için ayrı görsel/etkileşim testi yok. |
-| Veri katmanı | 14/15 | Firebase emülatörü doğrulandı. Canlı proje bağlantısı kullanıcı yapılandırmasına bağlı. |
+| Veri katmanı | 14/15 | Yerel, emülatör ve bulut çalışma biçimleri mevcut. Bulut bağlantısı ve erişim kuralları doğrulandı. |
 | TypeScript ve kod kalitesi | 9/10 | İstemci paket boyutu uyarısı. |
 | Yapay zekâ kullanımı ve savunma | 7/10 | Yapay zekâ günlüğü tamam. Sözlü savunma öğrenciye ait. |
 | Dokümantasyon ve teslim | 4/5 | Özel GitHub deposu mevcut. Öğretim üyesi daveti bekliyor. |
