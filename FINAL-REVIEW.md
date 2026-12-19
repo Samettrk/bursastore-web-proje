@@ -1,6 +1,6 @@
 # BursaStore Demo · Nihai denetim
 
-20 Aralık 2026 tarihli denetimde ders gereksinimleri, bildirilen hatalar ve proje davranışı güncel üretim çıktısında karşılaştırıldı. [PDF gereksinim tablosu](REQUIREMENTS.md)
+Son denetimde PDF’nin yedi sayfası, BursaStore’un herkese açık vitrin, kategori, ürün, üyelik ve yardım ekranları ve yerel üretim çıktısı karşılaştırıldı. Denetim `1ec5bad` commit’inden başladı. Düzeltmeler temiz bir kopyada üretilen SSR çıktısında doğrulandı. [PDF gereksinim tablosu](REQUIREMENTS.md)
 
 ## Düzeltilen hatalar
 
@@ -15,17 +15,20 @@
 | Teslim dosyaları | Önceki yerel uygulamanın ekranları galeriden çıkarıldı. Video canlı hedeften alınan iki ekran kesitini ve güncel demo alışverişini gösteriyor. Rapor ve test sayıları yeniden doğrulandı. |
 | Son Baktıklarınız | Son altı ürün, tarayıcı sekmesinin oturumu boyunca en yeni önce olacak biçimde gösteriliyor. Açık ürün listeden çıkarılıyor. Kart bilgileri yerel Express kataloğundan geliyor. |
 | Hızlı önizleme ve bülten | Önizleme beden, adet ve baskıyla sepete eklemeyi destekliyor. Ürün yükleme hatası yeniden denenebiliyor. Demo bülten tercihinin iptali sayfa yenilemesinden sonra korunuyor. |
+| Kategori menüsü ve arama | Masaüstünde alt kategoriler klavyeyle açılıyor. Escape menüyü kapatıp odağı düğmeye döndürüyor. Arama önerileri yalnızca alandaki güncel sorguyla eşleştiğinde gösteriliyor. |
+| Ürün ve sepet tutarı | Seçilen adet ve forma baskısının toplamı ürün sayfası ve hızlı önizlemede gösteriliyor. Önizleme ve sepet aynı fiyat hesabını kullanıyor. |
+| Özel hesap verisi | Profil ve yorum değişiklikleri kalıcı yazma tamamlanınca ekrana işleniyor. Başarısız yorum kaydında metin korunuyor. Firebase kitaplıkları emülatör ve bulut modunda yükleniyor. |
 
 ## Son doğrulama
 
 | Denetim | Sonuç |
 | --- | --- |
-| Kurulum ve derleme | Temiz `npm ci`, 84 Vue dosyası, strict TypeScript, `nuxt generate` ve `nuxt build` başarılı. `.output` güncel SSR çıktısını içerir. |
+| Kurulum ve derleme | Temiz kopyada `npm ci`, 84 Vue dosyasının bileşen denetimi, strict TypeScript, `nuxt generate` ve `nuxt build` başarılı. On bilgi sayfası statik HTML olarak üretildi. |
 | Express ve katalog | 16 GET ucu, CORS, 400/404, fiyat sırası, filtre ve sayfalama geçti. 353 etkin ve 76 arşiv ürünü ile 1.871 yerel WebP dosyası doğrulandı. |
-| Tarayıcı | Chrome’da **15 senaryo geçti**. 14’ü yerel demo, biri Firebase emülatörü. Son bakılan ürünler, bedenli hızlı alışveriş, bülten iptali, filtre, mobil düzen, hesap ve sipariş hatasından toparlanma sınandı. |
-| Firebase | Emülatörde profil, adres, sepet ve sipariş kalıcılığı sınandı. Ayrı kurallar testi altı koleksiyonda UID yalıtımını doğruladı. |
-| HTTP ve görseller | 518 rota kontrol edildi. 515 rota HTTP 200, üç geçersiz rota HTTP 404 verdi. 390, 820 ve 1440 piksel genişlikte 126 ekran görüntüsünde görünür görsel hatası veya yatay taşma kaydedilmedi. |
-| Teslim | H.264 video 3:20 ve baştan sona çözüldü. Kısa rapor bir A4 sayfa. |
+| Tarayıcı | Üretim çıktısında Chrome ile **15 senaryo geçti**. 14’ü yerel demo, biri Firebase emülatörü. Alt kategori menüsü, gecikmeli arama, önizleme ve sepet tutarı, başarısız yazmadan sonra yorum kaydı ve sipariş akışı yeniden sınandı. |
+| Firebase | Emülatörde profil, yorum, adres, sepet ve sipariş kalıcılığı sınandı. Ayrı kurallar testi altı koleksiyonda UID yalıtımını doğruladı. |
+| HTTP ve görseller | 518 rota kontrol edildi. 515 rota HTTP 200, üç geçersiz rota HTTP 404 verdi. Herkese açık 501 rotada ilk HTML, başlık, açıklama ve Open Graph etiketleri doğrulandı. 390, 820 ve 1440 piksel genişlikte 126 ekran kontrolünde bozuk görsel veya yatay taşma kaydedilmedi. |
+| Teslim | 3:20 videoda canlı hedefle yan yana karşılaştırma, arama, ürün, sepet, simüle ödeme ve sipariş onayı görüldü. Kısa rapor bir A4 sayfa. |
 
 [Karşılaştırma galerisi](teslim/karsilastirma/index.html) · [Demo videosu](teslim/BURSASTORE-DEMO.mp4) · [Kısa rapor](teslim/KISA-RAPOR.pdf)
 
@@ -34,3 +37,4 @@
 - Öğretim üyesinin hedef site onayı ve özel GitHub deposuna öğretim üyesi erişimi bekleniyor. [Savunma ve onay taslağı](teslim/SAVUNMA.md)
 - Sözlü savunma, dersin teslim sonrası adımıdır.
 - Canlı hedefle görsel karşılaştırma giriş formu ve Forma liste kontrollerini örnekliyor. Hedefin tüm sayfa ve pencere durumlarının eşdeğerliği doğrulanmadı.
+- `npm audit --omit=dev` 14 orta önem dereceli bağımlılık kaydı raporladı. Bazı kayıtlar için önerilen Nuxt 4 yükseltmesi, dersin Nuxt 3 şartıyla çakışıyor.
