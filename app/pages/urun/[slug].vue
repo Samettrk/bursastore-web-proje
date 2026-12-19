@@ -12,14 +12,25 @@ const colorsUrl = computed(() => url.value + '/colors')
 const { data:colors, pending:colorsPending, error:colorsError, refresh:refreshColors } = useFetch<ColorChoice[]>(colorsUrl,{lazy:true})
 const relatedUrl = computed(() => url.value + '/related')
 const { data: related, pending: relatedPending, error: relatedError, refresh: refreshRelated } = useFetch<ProductCard[]>(relatedUrl, { lazy:true })
+const catalog = useCatalogStore()
 const index = ref(0), personalization = ref<Personalization | null>(null)
 const title = computed(() => product.value?.name ?? 'Ürün Detayı')
+const trail = computed(() => {
+  const [rootSlug, childSlug] = product.value?.primaryCategory.split('/') ?? []
+  const root = catalog.categories.find(item => item.slug === rootSlug)
+  const child = root?.children?.find(item => item.slug === childSlug)
+  return [
+    ...(root ? [{ label:root.title, to:'/kategori/' + root.slug }] : []),
+    ...(root && child ? [{ label:child.name, to:'/kategori/' + root.slug + '/' + child.slug }] : []),
+    { label:title.value }
+  ]
+})
 usePageMeta(title, () => product.value?.description ?? 'Taraftar ürününün fiyatını, bedenlerini ve görsellerini inceleyin.', () => product.value?.images[0] ?? '/images/placeholder.svg')
 function updatePrint(value: Personalization | null) { personalization.value = value; if (value && product.value && product.value.images.length > 1) index.value = 1 }
 </script>
 <template>
   <div class="container page-shell flow">
-    <BreadcrumbTrail :items="[{label:product?.primaryCategory.split('/')[0] || 'Ürünler',to:product ? '/kategori/' + product.primaryCategory : undefined},{label:title}]" />
+    <BreadcrumbTrail :items="trail" />
     <StatePanel v-if="pending" title="Ürün yükleniyor" loading />
     <StatePanel v-else-if="error || !product" title="Ürün yüklenemedi" error><BaseButton @click="refresh()">Tekrar Dene</BaseButton></StatePanel>
     <template v-else>
