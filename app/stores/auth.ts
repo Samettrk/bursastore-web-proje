@@ -1,7 +1,7 @@
 import { ref, watch } from 'vue'
 import { defineStore } from 'pinia'
 import { demoOrder } from '~/data/demo-order'
-import type { Address, Credentials, Order, Registration, SupportTicket, UserProfile } from '~/types/customer'
+import type { Address, Credentials, CustomerReview, Order, Registration, SupportTicket, UserProfile } from '~/types/customer'
 import type { AccountDriver, CustomerData, Identity } from '~/types/session'
 import type { PageResult, ProductCard } from '~/types/catalog'
 import { demoAccountDriver, demoCredentials } from '~/utils/demo-account'
@@ -211,11 +211,8 @@ export const useAuthStore = defineStore('auth', () => {
     try { setGuest() } finally { syncing = false }
   }
   async function updateProfile(details: Pick<UserProfile, 'firstName' | 'lastName' | 'phone' | 'birthDate' | 'permissions'>) {
-    if (!profile.value) return false
-    const id = profile.value.id
-    profile.value = { ...profile.value, ...details }
-    await queue
-    return profile.value?.id === id && !failure.value
+    return commitAccountChange(data => ({ ...data, profile: { ...data.profile, ...details } }),
+      data => { profile.value = data.profile }, 'Profil değişiklikleri kaydedilemedi.')
   }
   function commitAccountChange(update: (data: CustomerData) => CustomerData, apply: (data: CustomerData) => void, errorMessage: string) {
     const uid = activeIdentity
@@ -244,6 +241,17 @@ export const useAuthStore = defineStore('auth', () => {
     const ticket = { ...details, id:crypto.randomUUID(), createdAt:new Date().toISOString() }
     return commitAccountChange(data => ({ ...data, supportTickets:[ticket, ...data.supportTickets] }), data => { supportTickets.value = data.supportTickets }, 'Destek talebi kaydedilemedi.')
   }
+  function commitReviews(update: (current: CustomerReview[]) => CustomerReview[], errorMessage: string) {
+    return commitAccountChange(data => ({ ...data, reviews: update(data.reviews) }),
+      data => { orders.reviews = data.reviews }, errorMessage)
+  }
+  function addReview(details: Omit<CustomerReview, 'id' | 'date'>) {
+    const review = { ...details, id: crypto.randomUUID(), date: new Date().toISOString() }
+    return commitReviews(current => [review, ...current], 'Yorum kaydedilemedi.')
+  }
+  function removeReview(id: string) {
+    return commitReviews(current => current.filter(review => review.id !== id), 'Yorum silinemedi.')
+  }
   async function saveAddress(address: Address) {
     const id = address.id || crypto.randomUUID()
     const saved = await commitAddresses(current => {
@@ -269,7 +277,7 @@ export const useAuthStore = defineStore('auth', () => {
   watch([profile, addresses, () => cart.lines, () => cart.coupon, () => cart.giftWrap, () => favorites.ids, () => orders.orders, () => orders.reviews], persist, { deep: true, flush: 'sync' })
   return {
     profile, addresses, supportTickets, createSupportTicket, ready, mode, failure, init, setDriver, login, register, loginDemo, logout, updateProfile, placeOrder, saveAddress,
-    removeAddress, deleteAccount, reset: (email: string) => driver.reset(email),
+    removeAddress, addReview, removeReview, deleteAccount, reset: (email: string) => driver.reset(email),
     completeReset: (email: string, code: string, next: string) => driver.completeReset?.(email, code, next), password: (current: string, next: string) => driver.password(current, next)
   }
 })

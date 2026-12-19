@@ -22,8 +22,5 @@ export const useOrdersStore = defineStore('orders', () => {
     order.returnReason = note.trim()
     return true
   }
-  function addReview(review: Omit<CustomerReview, 'id' | 'date'>) {
-    reviews.value = [{ ...review, id: crypto.randomUUID(), date: new Date().toISOString() }, ...reviews.value]
-  }
-  return { orders, reviews, get, createOrder, cancel, returnOrder, addReview }
+  return { orders, reviews, get, createOrder, cancel, returnOrder }
 })

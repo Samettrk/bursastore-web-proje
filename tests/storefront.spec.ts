@@ -319,11 +319,24 @@ test('kayıt, profil, yorum, çıkış, hatalı giriş ve şifre sıfırlama', a
   await page.getByRole('link',{name:'Üyelik Bilgilerim'}).click()
   await page.getByLabel('Telefon',{exact:true}).fill('5550000026')
   await page.getByRole('button',{name:'Bilgileri Kaydet'}).click()
+  await expect(page.getByText('Profil güncellendi.',{exact:true})).toBeVisible()
   await page.reload()
   await expect(page.getByLabel('Telefon',{exact:true})).toHaveValue('5550000026')
   await checkPage(page,product,'Uluabat Mavi Forma')
   await expect(page.getByRole('button',{name:'Yorumu Kaydet'})).toBeVisible()
+  await page.evaluate(() => {
+    const setItem = Storage.prototype.setItem
+    Storage.prototype.setItem = function (key, value) {
+      if (!key.startsWith('bursa-course:customer:')) return setItem.call(this, key, value)
+      Storage.prototype.setItem = setItem
+      throw new DOMException('Yazma engellendi.', 'QuotaExceededError')
+    }
+  })
   await page.getByLabel('Yorumunuz').fill('Tarayıcı testi için örnek değerlendirme.')
+  await page.getByRole('button',{name:'Yorumu Kaydet'}).click()
+  await expect(page.getByRole('alert').filter({hasText:'Yorum kaydedilemedi.'})).toBeVisible()
+  await expect(page.getByLabel('Yorumunuz')).toHaveValue('Tarayıcı testi için örnek değerlendirme.')
+  await expect(page.locator('#yorumlar article').getByText('Tarayıcı testi için örnek değerlendirme.')).toHaveCount(0)
   await page.getByRole('button',{name:'Yorumu Kaydet'}).click()
   await expect(page.getByText('Tarayıcı testi için örnek değerlendirme.')).toBeVisible()
   await page.goto('/hesabim/yorumlarim')
