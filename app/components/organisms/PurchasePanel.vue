@@ -68,8 +68,8 @@ async function share() {
     <fieldset v-if="product.personalizable && product.stock > 0" class="sheet form-stack">
       <legend>Forma baskısı</legend>
       <BaseRadio v-model="printMode" value="plain" :name="formId + '-shirt-print'">Baskısız forma</BaseRadio>
-      <BaseRadio v-model="printMode" value="preset" :name="formId + '-shirt-print'">Hazır örnek baskı (+249 TL)</BaseRadio>
-      <BaseRadio v-model="printMode" value="custom" :name="formId + '-shirt-print'">Kendim Tasarlamak istiyorum (+249 TL)</BaseRadio>
+      <BaseRadio v-model="printMode" value="preset" :name="formId + '-shirt-print'">Hazır örnek baskı (+{{ printFee }} TL)</BaseRadio>
+      <BaseRadio v-model="printMode" value="custom" :name="formId + '-shirt-print'">Kendim Tasarlamak istiyorum (+{{ printFee }} TL)</BaseRadio>
       <FormField v-if="printMode === 'preset'" :id="formId + '-preset'" label="Örnek baskı">
         <BaseSelect :id="formId + '-preset'" v-model="preset" :options="printPresets" placeholder="Örnek baskı seçin" />
       </FormField>
@@ -78,6 +78,10 @@ async function share() {
         <BaseLabel :for="formId + '-number'">Baskı numarası</BaseLabel><BaseInput :id="formId + '-number'" v-model="number" maxlength="2" inputmode="numeric" />
       </div>
     </fieldset>
+    <p v-if="stock > 0 && stock <= 3">Stokta {{ stock }} adet kaldı.</p>
+    <output v-if="product.stock > 0 && (quantity > 1 || printMode !== 'plain')" class="row" aria-label="Ürün toplamı">
+      Ürün toplamı <strong>{{ money(lineTotal(product.price, quantity, printMode !== 'plain')) }}</strong>
+    </output>
     <div class="row">
       <QuantityStepper v-if="product.stock > 0" :value="quantity" :max="Math.max(stock,1)" @change="quantity = $event" />
       <BaseButton :disabled="product.stock <= 0" :loading="product.stock > 0 && !cart.ready" @click="add"><template #leading><BaseIcon name="bag" :size="20" /></template>{{ product.stock <= 0 ? 'Stokta Yok' : quick ? 'Hızlı Sepete Ekle' : 'Sepete Ekle' }}</BaseButton>

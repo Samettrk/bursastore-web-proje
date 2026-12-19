@@ -9,7 +9,7 @@ export const useCartStore = defineStore('cart', () => {
   const giftWrap = ref(false)
   const ready = ref(false)
   const count = computed(() => lines.value.reduce((total, line) => total + line.quantity, 0))
-  const subtotal = computed(() => lines.value.reduce((total, line) => total + (line.product.price + (line.personalization ? 249 : 0)) * line.quantity, 0))
+  const subtotal = computed(() => lines.value.reduce((total, line) => total + lineTotal(line.product.price, line.quantity, Boolean(line.personalization)), 0))
   const discount = computed(() => {
     const offer = demoGiftCodes.find(item => item.code === coupon.value)
     if (!offer || subtotal.value < offer.minimum) return 0

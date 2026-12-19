@@ -11,7 +11,7 @@ const emit = defineEmits<{ remove: [] }>()
       <p v-if="line.size">Beden {{ line.size }}</p>
       <p v-if="line.product.color">Renk · {{ line.product.color }}</p>
       <p v-if="line.personalization">Baskı {{ line.personalization.name }} {{ line.personalization.number }}</p>
-      <BasePrice :value="(line.product.price + (line.personalization ? 249 : 0)) * line.quantity" />
+      <BasePrice :value="lineTotal(line.product.price, line.quantity, Boolean(line.personalization))" />
       <div class="actions">
         <slot name="quantity" />
         <button class="circle-button" aria-label="Ürünü sepetten çıkar" type="button" @click="emit('remove')"><BaseIcon name="trash" :size="17" /></button>

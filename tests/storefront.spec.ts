@@ -69,10 +69,13 @@ test('hızlı önizleme yeniden denenir ve bedenli ürünü baskıyla sepete ekl
   await preview.getByRole('button',{name:'M',exact:true}).click()
   await preview.getByLabel(/Hazır örnek baskı/).check()
   await preview.getByLabel('Örnek baskı',{exact:true}).selectOption('toprak')
+  await preview.getByRole('button',{name:'Artır',exact:true}).click()
+  const previewTotal = await preview.getByRole('status',{name:'Ürün toplamı'}).locator('strong').innerText()
   await add.click()
   const basket = page.getByRole('dialog',{name:'Sepetim'})
   await expect(basket.getByText('Beden M')).toBeVisible()
   await expect(basket.getByText('Baskı TOPRAK 8')).toBeVisible()
+  await expect(basket.locator('.basket-line').getByText(previewTotal,{exact:true})).toBeVisible()
   await expect(page).toHaveURL(/\/arama\?/)
 })
 
