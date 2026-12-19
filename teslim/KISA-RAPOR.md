@@ -16,7 +16,7 @@ Codex gereksinim denetimi, bileşen ve veri düzeltmeleri, testler ve teslim dos
 
 ## Doğrulama ve teslim
 
-Temiz kurulum, strict TypeScript, SSR derlemesi, statik üretim, 16 Express ucu ve 15 Playwright senaryosu geçti. Bir senaryo Firebase emülatöründe çalıştı. 3 dakika 20 saniyelik demo, canlı hedefin giriş ve Forma ekranlarını yan yana gösterir. Projedeki akış arama, hızlı önizleme, ürün geçmişi, sepet ve simüle sipariş onayını içerir. [Doğrulama ayrıntıları](../FINAL-REVIEW.md)
+Temiz kurulum, strict TypeScript, SSR derlemesi, statik üretim, 16 Express ucu ve 15 Playwright senaryosu geçti. Bir senaryo Firebase emülatöründe çalıştı. 3 dakika 20 saniyelik videonun 13 bölümünde canlı BursaStore referansı ve demo yan yana görünür. Karşılaştırma kategori, arama, ürün, giriş, sepet ve teslimatı kapsar. Ödeme ve sipariş onayı demo hesabında gösterilir. [Doğrulama ayrıntıları](../FINAL-REVIEW.md)
 
 ## Ders tesliminde açık kalanlar
 

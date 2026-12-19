@@ -28,7 +28,7 @@ Son denetimde PDF’nin yedi sayfası, BursaStore’un herkese açık vitrin, ka
 | Tarayıcı | Üretim çıktısında Chrome ile **15 senaryo geçti**. 14’ü yerel demo, biri Firebase emülatörü. Alt kategori menüsü, gecikmeli arama, önizleme ve sepet tutarı, başarısız yazmadan sonra yorum kaydı ve sipariş akışı yeniden sınandı. |
 | Firebase | Emülatörde profil, yorum, adres, sepet ve sipariş kalıcılığı sınandı. Ayrı kurallar testi altı koleksiyonda UID yalıtımını doğruladı. |
 | HTTP ve görseller | 518 rota kontrol edildi. 515 rota HTTP 200, üç geçersiz rota HTTP 404 verdi. Herkese açık 501 rotada ilk HTML, başlık, açıklama ve Open Graph etiketleri doğrulandı. 390, 820 ve 1440 piksel genişlikte 126 ekran kontrolünde bozuk görsel veya yatay taşma kaydedilmedi. |
-| Teslim | 3:20 videoda canlı hedefle yan yana karşılaştırma, arama, ürün, sepet, simüle ödeme ve sipariş onayı görüldü. Kısa rapor bir A4 sayfa. |
+| Teslim | 3:20 videonun 13 bölümünde BursaStore referansı solda, demo sağda. Kategori, arama, ürün, giriş, sepet ve teslimat kesitleri ile örnek ödeme ve sipariş akışı yer alıyor. Kısa rapor bir A4 sayfa. |
 
 [Karşılaştırma galerisi](teslim/karsilastirma/README.md) · [Demo videosunu indir](teslim/BURSASTORE-DEMO.mp4?raw=true) · [Kısa raporu oku](teslim/KISA-RAPOR.md) · [PDF’yi indir](teslim/KISA-RAPOR.pdf?raw=true)
 
@@ -36,5 +36,5 @@ Son denetimde PDF’nin yedi sayfası, BursaStore’un herkese açık vitrin, ka
 
 - Öğretim üyesinin hedef site onayı ve özel GitHub deposuna öğretim üyesi erişimi bekleniyor. [Savunma ve onay taslağı](teslim/SAVUNMA.md)
 - Sözlü savunma, dersin teslim sonrası adımıdır.
-- Canlı hedefle görsel karşılaştırma giriş formu ve Forma liste kontrollerini örnekliyor. Hedefin tüm sayfa ve pencere durumlarının eşdeğerliği doğrulanmadı.
+- Video, canlı mağazanın herkese açık ekranlarını örnekliyor. Canlı sepetin boş durumu ve teslimat rehberi, demodaki örnek ödeme ve sipariş ekranlarına bağlam sağlıyor. Hedefin tüm sayfa ve pencere durumlarının eşdeğerliği doğrulanmadı.
 - `npm audit --omit=dev` 14 orta önem dereceli bağımlılık kaydı raporladı. Bazı kayıtlar için önerilen Nuxt 4 yükseltmesi, dersin Nuxt 3 şartıyla çakışıyor.

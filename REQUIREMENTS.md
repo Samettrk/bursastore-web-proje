@@ -18,9 +18,9 @@
 | 4 | Firebase Auth, UID kuralları, örnek kullanıcı ve sipariş | Firebase emülatöründe örnek alışveriş ve altı koleksiyonda UID yalıtımı yeniden doğrulandı. Önceki bulut denetiminde Auth, profil ve sepet geri yüklemesi doğrulanmıştı. |
 | 4 | Env örneği ve çalıştırma | Temiz `npm ci` tamamlandı. `.env.example` takipte. Yerel demo için Express ve Nuxt iki komutla başlar. |
 | 5 | Zorunlu sayfa ve pencere listesi | Katalog, ürün, kimlik, sepet, üç adımlı ödeme, sipariş onayı, özel hesap, bilgi, hata ve 404 ekranları mevcut. Mini sepet, hızlı önizleme, masaüstü alt kategori menüsü, mobil menü ve filtre, adres penceresi, giriş ve toast bağlı. |
-| 5 | Yapay zekâ günlüğü ve savunma | `AGENTS.md` ve 28 kayıtlı `AI-LOG.md` hazır. Öğrenci sözlü savunmayı teslimden sonra yapar. [Savunma notu](teslim/SAVUNMA.md) |
+| 5 | Yapay zekâ günlüğü ve savunma | `AGENTS.md` ve 29 kayıtlı `AI-LOG.md` hazır. Öğrenci sözlü savunmayı teslimden sonra yapar. [Savunma notu](teslim/SAVUNMA.md) |
 | 5–6 | Öğretim üyesine erişilebilir Git bağlantısı | Özel GitHub deposuna öğretim üyesi erişimi bekleniyor. [Teslim deposu](https://github.com/Samettrk/bursastore-web-proje) |
-| 6 | README, örnek veri, 3–5 dakika video ve en çok 2 sayfa rapor | README ve yerel JSON/env örneği hazır. 3:20 video canlı hedefin giriş ve Forma sayfası kesitlerini projeyle yan yana gösteriyor ve aramadan simüle siparişe kadar ana akışı içeriyor. Kısa rapor bir A4 sayfa. [Videoyu indir](teslim/BURSASTORE-DEMO.mp4?raw=true) · [Raporu oku](teslim/KISA-RAPOR.md) · [PDF’yi indir](teslim/KISA-RAPOR.pdf?raw=true) |
+| 6 | README, örnek veri, 3–5 dakika video ve en çok 2 sayfa rapor | README ve yerel JSON/env örneği hazır. 3:20 videonun 13 bölümü canlı hedef referansını ve projeyi yan yana gösteriyor. Kategori, arama, ürün, giriş, sepet ve teslimat karşılaştırılıyor. Ödeme ve sipariş onayı demo hesabında gösteriliyor. Kısa rapor bir A4 sayfa. [Videoyu indir](teslim/BURSASTORE-DEMO.mp4?raw=true) · [Raporu oku](teslim/KISA-RAPOR.md) · [PDF’yi indir](teslim/KISA-RAPOR.pdf?raw=true) |
 | 7 | Teslim öncesi kontrol listesi | Açık kalan ders adımları ve doğrulama sonuçları kayda alındı. [Son teslim denetimi](FINAL-REVIEW.md) |
 
 ## Hedef site kapsamı
@@ -32,4 +32,4 @@
 | Sepet, teslimat ve hesap | Yerel ve Firebase emülatörü sipariş akışları uçtan uca doğrulandı. Önceki canlı oturum incelemesi adres, fatura, kargo, üyelik, sipariş grupları ve ödeme adımlarını ödeme onayına kadar kapsıyordu. Canlı ödeme sonrası durumlar bu denetimde doğrulanmadı. [Hedef sepet](https://www.bursastore.com/checkout) · [Hedef hesap](https://www.bursastore.com/Hesabim.aspx/) |
 | Yardım ve bilgilendirme | Hedef alt menüsündeki bilgi ve iletişim sayfalarının proje karşılıkları incelendi. Demo bültenine aboneliği iptal etme ve tercihi yenileme sonrası koruma eklendi. [Hedef ana sayfa](https://www.bursastore.com/) · [Hedef yardım](https://www.bursastore.com/sik-sorulan-sorular) |
 
-Videoda hedef giriş formu ve Forma liste kontrolleri yan yana gösterilir. Canlı oturumun tüm sayfa, ürün ve ödeme sonrası durumları için eşdeğerlik doğrulanmadı. [Karşılaştırma galerisi](teslim/karsilastirma/README.md)
+Videoda canlı hedefe ait herkese açık kesitler ve demo akışı yan yana gösterilir. Canlı oturumun tüm sayfa, ürün ve ödeme sonrası durumları için eşdeğerlik doğrulanmadı. [Video akışı](teslim/README.md#video-akışı) · [Karşılaştırma galerisi](teslim/karsilastirma/README.md)
