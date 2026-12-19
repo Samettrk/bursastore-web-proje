@@ -8,10 +8,10 @@ Bu tablo, Web Programlama dönem projesi gereksinimleriyle BursaStore Demo’yu 
 | 2 | Hedef site ve öğretim üyesi onayı | BursaStore seçildi. Öğretim üyesinin onayı doğrulanmadı. [Onay isteği taslağı](teslim/SAVUNMA.md). |
 | 2 | Eğitim amaçlı benzer arayüz, ödeme/kargo/stok simülasyonu | Hesap, adres, kargo ve ödeme ekranları açık canlı oturumda incelendi. Canlı inceleme ödeme onayından önce bitti. Yerel ödeme, kargo ve stok işlemleri simüle edilir. |
 | 2 | Logo, ürün fotoğrafı, metin ve API kullanımı | Başlıkta metin tabanlı demo logosu ve özgün favicon var. 1.870 yerel WebP görsel, yapay zekâyla üretilen özgün fotoğraf örneklerinden hazırlandı. Ürün fotoğrafları ve kapaklar resmî arma, üretici logosu ve harici görsel bağlantısı içermez. Ürün açıklamaları eğitim amaçlı örnek metinlerdir. |
-| 2–3 | 15 sayfa, 4 layout, 15 atom, 12 molekül, 8 organizma | 29 sayfa dosyası, 4 layout, 16 bağımsız atom, 15 molekül ve 17 organizma. |
+| 2–3 | 15 sayfa, 4 layout, 15 atom, 12 molekül, 8 organizma | 29 sayfa dosyası, 4 layout, 16 bağımsız atom, 15 molekül ve 18 organizma. |
 | 3 | 5 store, 6 composable, 3 middleware, 4 dinamik/iç içe rota | 6 store, 6 composable, 3 middleware ve en az 7 ilgili rota. |
 | 3 | 12 Express ucu, en az 2 uçta sorgu seçenekleri, 4 Firestore koleksiyonu | 16 Express ucu. Ürün listesi ve aramada arama, filtre, sıralama ve sayfalama. Canlı Firestore’da 6 koleksiyon. |
-| 3 | 12 TS tipi, 3 ekran boyutu, 4 form, 50 commit | 31 merkezi tip/arayüz. Mobil, tablet ve masaüstü. Giriş, kayıt, adres ve ödeme doğrulamaları. 79 commit var. |
+| 3 | 12 TS tipi, 3 ekran boyutu, 4 form, 50 commit | 31 merkezi tip/arayüz. Mobil, tablet ve masaüstü. Giriş, kayıt, adres ve ödeme doğrulamaları. 50 commit eşiği aşıldı. |
 | 3 | Atomic Design bağımlılıkları | Atomlar bağımsız, moleküller props/emit, layout’lar yerleşim ve slot tabanlı. Sayfalar katalog verisini yükler. |
 | 3–4 | 6 SSR, 4 SSG ve 2 CSR, README gerekçesi | Route kuralları eşikleri karşılıyor. Kullanım Koşulları dahil 10 bilgi rotası statik HTML olarak üretildi. |
 | 4 | SEO, Open Graph, hydration, yükleme/hata/boş ve derleme | SSR sayfalarında başlık, açıklama ve Open Graph üretildi. Kategori API hatası ile gerçek 404 ayrıldı ve yeniden deneme test edildi. Ürün renk seçenekleri için bekleme ve hata durumu eklendi. |
@@ -24,7 +24,7 @@ Bu tablo, Web Programlama dönem projesi gereksinimleriyle BursaStore Demo’yu 
 | 5 | Modal, çekmece ve bildirimler | Mini sepet, mobil menü ve filtre, adres ekleme/düzenleme, giriş, hızlı ürün önizleme ve toast var. |
 | 5 | Yapay zekâ kuralları, doğrulama ve savunma | `AGENTS.md`, `AI-LOG.md` ve test kanıtları hazır. [Savunma notu](teslim/SAVUNMA.md) hazır. Sözlü savunmayı öğrenci yapar. |
 | 5–6 | Öğretim üyesine erişilebilir Git bağlantısı | [Depo](https://github.com/Samettrk/bursastore-web-proje) özel. GitHub denetiminde sahibi dışında doğrudan erişim ve bekleyen davet bulunmadı. Öğretim üyesi erişimini depo sahibi vermeli. |
-| 6 | README, örnek JSON/env, 3–5 dakika demo, en çok 2 sayfa rapor | README, JSON ve env örneği hazır. [3:39 video](teslim/BURSASTORE-DEMO.mp4) canlı hedefin logosuz giriş formunu demo ile yan yana gösterir ve simüle alışveriş akışını içerir. [Rapor](teslim/KISA-RAPOR.pdf) 1 sayfa. |
+| 6 | README, örnek JSON/env, 3–5 dakika demo, en çok 2 sayfa rapor | README, JSON ve env örneği hazır. [3:39 video](teslim/BURSASTORE-DEMO.mp4) önceki yerel proje ile demoyu yan yana gösterir ve simüle alışveriş akışını içerir. Canlı hedefle yan yana karşılaştırma eksik. [Rapor](teslim/KISA-RAPOR.pdf) 1 sayfa. |
 | 6 | Temiz kurulum ve bonuslar | Temiz `npm ci`, typecheck ve Express denetimi tamamlandı. Mevcut Vite ve Nitro uyarıları raporda kayıtlı. Bonuslar zorunlu değildir. |
 | 7 | Son teslim kontrol listesi | [Nihai denetimde](FINAL-REVIEW.md#yedinci-sayfanın-teslim-kontrolü) her madde ayrı satırda. |
 
@@ -71,6 +71,20 @@ Son doğrulamada 9 Chrome senaryosu geçti. Firebase emülatörü, demo destek k
 ## Canlı Firebase testi
 
 Chrome’da `cloud` moduyla geçici sentetik hesap açıldı. E-posta ve parola ile kayıt ve giriş gerçek Firebase Authentication uçlarında çalıştı. Profil ve sepet belgeleri Cloud Firestore sunucusundan doğrudan okundu. Ürün, yeni Chrome oturumunda giriş yapıldığında sepette tekrar göründü. Sipariş belgesindeki liste boş kaldı ve ödeme adımına geçilmedi. Test hesabı ve altı Firestore belgesi silindi. Belgelerin artık bulunmadığı ve test hesabıyla tekrar giriş yapılamadığı doğrulandı.
+
+## Claude Code ile bağımsız denetim
+
+Depo temiz bir klasöre klonlandı. `npm install`, strict typecheck, `nuxt build`, `nuxt generate`, 16 Express ucu ve Firebase emülatörü testleri yeniden çalıştırıldı. 44 rota üç ekran boyutunda hem üretim hem geliştirme modunda açıldı. Konsol, yatay taşma, kırık görsel ve SEO etiketleri kontrol edildi.
+
+| Bulgu | Düzeltme |
+| --- | --- |
+| `npm run dev` modunda sepet, teslimat ve ödeme sayfaları tek kök öğe uyarısı veriyordu. | Pencereler sayfa köküne alındı. `scripts/check-components.mjs` artık her sayfada tek kök arar. |
+| Express kapalıyken derlenen statik sayfalarda kategori menüsü boş kalıyordu. | Menü boşsa tarayıcıda yeniden yüklenir. |
+| Dört yerleşim birbirinin neredeyse aynısıydı. | Hesap menüsü `account`, adım göstergesi `checkout` yerleşimine taşındı. |
+| Ürün konum yolunda `ev-tekstili` gibi ham adresler görünüyordu. | Kategori adları gösterilir. |
+| Pencere kapanınca klavye odağı kayboluyordu. Liste araçları dar ekranda üç satıra bölünüyordu. | Odak açan düğmeye döner. Araçlar tek satırda kalır. |
+
+Son çalıştırmada 11 Playwright senaryosu geçti. Biri Firebase emülatöründedir.
 
 ## Son teslim durumu
 

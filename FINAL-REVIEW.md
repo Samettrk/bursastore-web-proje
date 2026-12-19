@@ -22,7 +22,7 @@ Canlı oturum açıldıktan sonra adres defteri, ayrı fatura adresi, kargo seç
 | Video ve kısa rapor | [3 dakika 39 saniyelik yan yana demo](teslim/BURSASTORE-DEMO.mp4) güncel görselleri ve sekiz kurgu markanın kapaklarını gösterir. H.264 MP4 baştan sona çözüldü. [Kısa rapor](teslim/KISA-RAPOR.pdf) güncel ve bir A4 sayfa. |
 | Derleme ve bağımlılık uyarıları | Vite istemci paketi boyutunu, Nitro bir cache-driver yolunu bildirdi. `tar` güncellemesi yüksek düzeydeki npm bulgusunu giderdi. Nuxt 3 bağımlılık ağacında 14 orta düzey npm bildirimi sürüyor. PDF, Nuxt 3’ü zorunlu tutuyor. [Nuxt bildirimi](https://github.com/nuxt/nuxt/security/advisories/GHSA-vjh5-4x84-xrqp) |
 
-Canlı BursaStore’un ana sayfası, Forma kategorisi, ürün detayı, üyelik ve iletişim ekranları [ayrı tabloda](teslim/karsilastirma/index.html) kaynak bağlantılarıyla karşılaştırıldı. Sepet ve açık oturumdaki hesap, adres, kargo ve ödeme ekranları da sipariş onayından önceye kadar incelendi. Demo videosu canlı hedefin logosuz giriş formu ile uygulamanın girişini yan yana açar.
+Canlı BursaStore’un ana sayfası, Forma kategorisi, ürün detayı, üyelik ve iletişim ekranları [ayrı tabloda](teslim/karsilastirma/index.html) kaynak bağlantılarıyla karşılaştırıldı. Sepet ve açık oturumdaki hesap, adres, kargo ve ödeme ekranları da sipariş onayından önceye kadar incelendi. Güncel demo videosunda canlı hedefin ekran görüntüsü yok. Video, önceki yerel proje ile bu uygulamayı yan yana gösterir. Hedefin giriş formu yalnızca [karşılaştırma görselinde](teslim/karsilastirma/giris-formu-karsilastirmasi.jpg) bulunur.
 
 Rota ve ekran görüntüsü verileri [Karşılaştırma görüntüleyicisinde](teslim/karsilastirma/index.html) yer alır. Ortak rota denetimi, 424 ürün rotasının HTTP yanıtını ve başlığını kapsar. Piksel ve tarayıcı etkileşimi denetimleri temsilî ekran ve akışlar üzerinden yürütüldü. Kayıtlı mağaza ürünlerinin her biri için ayrı bir etkileşim senaryosu yoktur.
 
@@ -42,8 +42,8 @@ Rota ve ekran görüntüsü verileri [Karşılaştırma görüntüleyicisinde](t
 | --- | --- |
 | Öğretim üyesi hedef site onayı | Kullanıcı/öğretim üyesi işlemi. Yazılı onay bu çalışma alanında bulunamadı. |
 | 15+ sayfa ve hedef kapsamı | 29 Vue sayfa dosyası ve 523 HTTP rota denetimi. PDF’nin çekirdek ekranları mevcut. Canlı karşılaştırma temsilî akışları kapsar. Hedefteki tüm içerik ve durumların eşdeğerliği doğrulanmadı. |
-| 4+ layout/template | 4 slot yerleşimi. Rota değişiminde pencereyi kapatan kod ortak panel bileşeninde. |
-| 15 atom, 12 molekül, 8 organizma | 16 bağımsız atom, 15 molekül ve 17 organizma. Moleküller props/emit üzerinden çalışır. |
+| 4+ layout/template | 4 slot yerleşimi. Hesap yan menüsü `account`, adım göstergesi `checkout` yerleşimindedir. Rota değişiminde pencereyi kapatan kod ortak panel bileşeninde. |
+| 15 atom, 12 molekül, 8 organizma | 16 bağımsız atom, 15 molekül ve 18 organizma. Moleküller props/emit üzerinden çalışır. |
 | 5+ store, 6+ composable | 6 Pinia store, 6 composable. Auth, cart, favorites, catalog, ui ve orders üretim akışlarında bağlı. |
 | 3 middleware, 4 dinamik/iç içe rota | Auth, guest, cart-not-empty. Kategori, ürün, koleksiyon, marka, hesap siparişi, sipariş sonucu ve bilgi rotaları kapsandı. |
 | SSR 6, SSG 4, CSR 2 | SSR, SSG ve CSR dağılımı routeRules ve README’de. On bilgi rotası statik üretildi. |
@@ -54,13 +54,15 @@ Rota ve ekran görüntüsü verileri [Karşılaştırma görüntüleyicisinde](t
 | Zorunlu modal ve çekmeceler | Mini sepet, mobil menü/filtre, adres, giriş, hızlı ürün ve toast uygulamada bağlı; temel tarayıcı akışları doğrulandı. |
 | Mobil/tablet/masaüstü | Üç ekran boyutunda ekran görüntüsü ve taşma denetimi başarılı. |
 | Gizli anahtarlar ve env örneği | Örnek Firebase ayarları ve sentetik demo giriş bilgileri var. Canlı kimlik bilgisi depoda tutulmaz. |
-| AGENTS.md ve AI-LOG.md | İkisi hazır. Günlük 23 çalışma kaydı içerir. |
-| README, video ve kısa rapor | Yerelde mevcut. Video 3:39, güncellenen kısa rapor 1 A4. |
-| 50 anlamlı commit | Mevcut Git geçmişinde 79 commit var. |
+| AGENTS.md ve AI-LOG.md | İkisi hazır. Günlük 24 çalışma kaydı içerir. |
+| README, video ve kısa rapor | Yerelde mevcut. Video 3:39, kısa rapor 1 A4. Video, PDF’nin istediği canlı hedefle yan yana karşılaştırmayı içermiyor. |
+| 50 anlamlı commit | Eşik aşıldı. Güncel sayı `git rev-list --count HEAD` ile görülür. |
 | Sözlü savunma | Öğrenciye ait ders teslimi adımı. |
 
 ## Açık teslim maddeleri
 
+- **Demo videosu.** Canlı hedef site ile projenin yan yana göründüğü 3–5 dakikalık yeni bir kayıt gerekiyor. Kısa rapordaki video cümlesi de yeni kayda göre kontrol edilmeli.
+- **Ürün adları ve fiyatları.** Katalogdaki bazı ad, adres ve fiyatlar hedef siteyle aynı. Örneğin Vizyon Forma iki tarafta da 2.599 TL. PDF, hedef metinlerinin doğrudan kopyalanmamasını istiyor.
 - **Hedef onayı ve depo erişimi.** Öğretim üyesinin hedef onayına ilişkin kayıt bulunamadı. Özel GitHub deposunda sahibi dışında doğrudan erişimi olan hesap ve bekleyen davet sayısı sıfır. [Özel teslim deposu](https://github.com/Samettrk/bursastore-web-proje)
 - **Sözlü savunma.** Savunma öğrenciye ait. Hazırlık notu mevcut. [Savunma notu](teslim/SAVUNMA.md)
 
