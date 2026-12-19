@@ -274,6 +274,15 @@ test('kategori adresleri, katalog filtreleri ve arama önerileri çalışır', a
   await search.fill('uluabat mavi forma')
   await search.press('Tab')
   const suggestions = page.locator('.header-search .suggestions')
+  await expect(suggestions.getByRole('link',{name:'Uluabat Mavi Forma',exact:true})).toBeVisible()
+  let releaseSuggestions = () => {}
+  const slowResponse = new Promise<void>(resolve => { releaseSuggestions = resolve })
+  await page.route('**/api/suggestions?q=ipekyolu*', async route => { await slowResponse; await route.continue() })
+  await search.fill('ipekyolu krem forma')
+  await expect(suggestions).toBeHidden()
+  releaseSuggestions()
+  await expect(suggestions.getByRole('link',{name:'İpekyolu Krem Forma',exact:true})).toBeVisible()
+  await search.fill('uluabat mavi forma')
   await suggestions.getByRole('link',{name:'Uluabat Mavi Forma',exact:true}).click()
   await expect(page).toHaveURL(/\/urun\/uluabat-mavi-forma$/)
   await expect(suggestions).toBeHidden()
@@ -384,7 +393,27 @@ test('bilgi sayfaları, 404, iletişim ve üç ekran boyutu', async ({page}) => 
       await filters.getByRole('button',{name:'Uygula',exact:true}).click()
       await expect(page).toHaveURL(/size=104/)
       await expect(page.locator('.catalog-card')).toHaveCount(4)
+    } else {
+      const toggle = page.getByRole('button',{name:'Forma alt kategorileri',exact:true})
+      await toggle.focus()
+      await page.keyboard.press('Enter')
+      await expect(toggle).toHaveAttribute('aria-expanded','true')
+      const season = page.getByRole('navigation',{name:'Kategoriler',exact:true}).getByRole('link',{name:'2026-2027',exact:true})
+      await expect(season).toBeVisible()
+      await toggle.press('Tab')
+      await page.keyboard.press('Escape')
+      await expect(toggle).toBeFocused()
+      await expect(toggle).toHaveAttribute('aria-expanded','false')
+      await toggle.click()
+      await season.click()
+      await expect(page.getByRole('heading',{name:'2026-2027',exact:true})).toBeVisible()
     }
+  }
+  for (const width of [1320,1920]) {
+    await page.setViewportSize({width,height:900})
+    const bar = await page.locator('.store-header .bar').boundingBox()
+    const actions = await page.locator('.header-actions').boundingBox()
+    expect(bar && actions && actions.x + actions.width <= bar.x + bar.width).toBe(true)
   }
   expect((await page.goto('/urk/olmayan-sayfa'))?.status()).toBe(404)
   await expect(page.getByRole('heading',{name:'404 · Sayfa Bulunamadı'})).toBeVisible()

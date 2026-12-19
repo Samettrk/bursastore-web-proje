@@ -8,13 +8,38 @@ const basket = useCartStore()
 const router = useRouter()
 const query = ref('')
 const debounced = useDebounce(query)
-const suggestUrl = computed(() => '/api/suggestions?q=' + encodeURIComponent(debounced.value))
-const { data: found, execute } = useFetch<{ items: ProductCard[] }>(suggestUrl, { immediate:false, watch:false, server:false })
+const found = ref<{ term: string; items: ProductCard[] }>()
+const suggestions = computed(() => found.value?.term === query.value.trim() ? found.value.items : [])
 const focused = ref(false)
 const notice = ref(true)
-watch(debounced, value => { if (value.trim().length > 1) void execute() })
+const expandedCategory = ref<string>()
+const desktopNav = ref<HTMLElement>()
+watch(debounced, async (value, _previous, onCleanup) => {
+  const term = value.trim()
+  if (term.length < 2) return
+  const request = new AbortController()
+  onCleanup(() => request.abort())
+  const result = await $fetch<{ items: ProductCard[] }>('/api/suggestions', {
+    query: { q: term }, signal: request.signal
+  }).catch(() => undefined)
+  if (!request.signal.aborted) found.value = result && { term, items: result.items }
+})
 
-watch(() => router.currentRoute.value.fullPath, () => { focused.value = false }, { flush:'sync' })
+watch(() => router.currentRoute.value.fullPath, () => {
+  focused.value = false
+  expandedCategory.value = undefined
+}, { flush:'sync' })
+
+function closeCategoryOnFocusOut(event: FocusEvent) {
+  if (!desktopNav.value?.contains(event.relatedTarget as Node | null)) expandedCategory.value = undefined
+}
+
+function closeCategoryOnEscape(event: KeyboardEvent) {
+  if (!expandedCategory.value) return
+  event.preventDefault()
+  desktopNav.value?.querySelector<HTMLButtonElement>('button[aria-expanded="true"]')?.focus()
+  expandedCategory.value = undefined
+}
 
 function dismissSearch() {
   focused.value = false
@@ -45,11 +70,23 @@ function account() {
           <button class="circle-button" type="button" aria-label="Aramayı aç" @click="ui.show('search')"><BaseIcon name="search" /></button>
         </div>
         <BaseLogo class="brand" />
-        <nav aria-label="Kategoriler" class="desktop-nav">
-          <NuxtLink v-for="category in catalog.categories" :key="category.slug" class="nav-item" :class="{ outlet: category.slug === 'outlet' }" :to="'/kategori/' + category.slug">{{ category.name }}</NuxtLink>
+        <nav ref="desktopNav" aria-label="Kategoriler" class="desktop-nav" @focusout="closeCategoryOnFocusOut" @keydown.esc="closeCategoryOnEscape">
+          <div v-for="category in catalog.categories" :key="category.slug" class="nav-category">
+            <NuxtLink class="nav-item" :class="{ outlet: category.slug === 'outlet' }" :to="'/kategori/' + category.slug" @click="expandedCategory = undefined">{{ category.name }}</NuxtLink>
+            <template v-if="category.children?.length">
+              <button type="button" class="nav-toggle" :aria-label="`${category.title} alt kategorileri`" :aria-expanded="expandedCategory === category.slug" :aria-controls="`desktop-category-${category.slug}`" @click="expandedCategory = expandedCategory === category.slug ? undefined : category.slug">
+                <BaseIcon :name="expandedCategory === category.slug ? 'chevron-up' : 'chevron-down'" :size="12" />
+              </button>
+              <ul v-show="expandedCategory === category.slug" :id="`desktop-category-${category.slug}`" class="nav-children">
+                <li v-for="child in category.children" :key="child.slug">
+                  <NuxtLink :to="`/kategori/${category.slug}/${child.slug}`" @click="expandedCategory = undefined">{{ child.name }}</NuxtLink>
+                </li>
+              </ul>
+            </template>
+          </div>
         </nav>
         <div class="header-search" @focusin="focused = true" @focusout="focused = ($event.currentTarget as HTMLElement).contains($event.relatedTarget as Node | null)">
-          <SearchBox v-model="query" :suggestions="focused ? found?.items ?? [] : []" @search="search" @select="dismissSearch" />
+          <SearchBox v-model="query" :suggestions="focused ? suggestions : []" @search="search" @select="dismissSearch" />
         </div>
         <div class="header-actions">
           <button class="circle-button" type="button" :disabled="!auth.ready" :aria-label="auth.profile ? 'Hesabım' : 'Üye girişi'" @click="account"><BaseIcon name="user" /></button>
@@ -68,7 +105,7 @@ function account() {
         <NuxtLink to="/markalar">Markalar</NuxtLink><NuxtLink to="/magazalarimiz">Mağazalarımız</NuxtLink>
       </nav>
     </ShopDialog>
-    <ShopDialog v-if="ui.overlay === 'search'" title="Ürün ara" @close="dismissSearch"><SearchBox v-model="query" :suggestions="found?.items" @search="search" @select="dismissSearch" /></ShopDialog>
+    <ShopDialog v-if="ui.overlay === 'search'" title="Ürün ara" @close="dismissSearch"><SearchBox v-model="query" :suggestions="suggestions" @search="search" @select="dismissSearch" /></ShopDialog>
   </header>
 </template>
 <style scoped>
@@ -77,13 +114,18 @@ function account() {
 .demo-strip button { color:inherit; background:none; border:0; position:absolute; right:8px; top:50%; transform:translateY(-50%); padding:3px; }
 .utility { display:flex; align-items:center; justify-content:space-between; min-height:50px; padding-inline:40px; font-size:12px }
 .utility p,.utility a { display:flex; align-items:center; gap:8px; }
-.bar { min-height:var(--header-height); background:white; border-radius:70px; box-shadow:var(--shadow-sm); display:flex; align-items:center; gap:14px; padding:0 clamp(12px,3vw,44px); }
+.bar { position:relative; min-height:var(--header-height); background:white; border-radius:70px; box-shadow:var(--shadow-sm); display:flex; align-items:center; gap:8px; padding:0 18px; }
 .brand { flex:none; white-space:nowrap; }
-.desktop-nav { display:flex; justify-content:space-between; align-items:stretch; flex:1; align-self:stretch; gap:7px; font-size:clamp(9px,.77vw,12px); font-weight:800; }
+.desktop-nav { display:flex; justify-content:space-between; align-items:stretch; flex:1; align-self:stretch; gap:5px; font-size:clamp(9px,.72vw,10px); font-weight:800; }
+.nav-category { display:flex; }
+.nav-toggle { display:grid; place-items:center; align-self:center; flex:none; width:18px; height:30px; padding:0; border:0; background:transparent; color:var(--color-primary); }
+.nav-children { position:absolute; top:100%; left:10%; right:10%; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:6px 18px; list-style:none; margin:0; padding:18px; border:1px solid var(--color-border); border-radius:16px; background:white; box-shadow:var(--shadow-md); font-size:14px; }
+.nav-children a { display:block; padding:8px; border-radius:6px; }
+.nav-children a:hover,.nav-children a:focus-visible { background:var(--color-topbar); }
 .nav-item { display:flex; align-items:center; text-align:center; line-height:1.22; }
 .nav-item:hover,.nav-item.router-link-active { color:var(--color-primary); }
 .outlet { color:var(--color-danger); }
-.header-search { width:clamp(115px,10.5vw,155px); flex:none; }
+.header-search { width:clamp(105px,9vw,130px); flex:none; }
 .header-actions,.compact { display:flex; align-items:center; gap:8px; }
 .compact { display:none; }
 .bag { position:relative; }
@@ -91,6 +133,6 @@ function account() {
 .mobile-categories { display:grid; gap:12px; }
 .mobile-categories details { border-bottom:1px solid var(--color-border); padding-bottom:8px; }
 .mobile-categories a { display:block; padding:6px; }
-@media(max-width:1190px) { .desktop-nav,.header-search { display:none } .compact { display:flex } .bar { justify-content:space-between } }
+@media(max-width:1319px) { .desktop-nav,.header-search { display:none } .compact { display:flex } .bar { justify-content:space-between } }
 @media(max-width:700px) { .utility { justify-content:center; padding:0; font-size:10px; min-height:36px } .utility a,.header-favorite { display:none } .bar { gap:7px; min-height:66px; padding:0 10px; } .header-actions,.compact { gap:4px } .bar .circle-button { width:37px; height:37px } .bar .brand { font-size:clamp(24px,8.8vw,38px) } }
 </style>
