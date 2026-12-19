@@ -640,17 +640,18 @@
     "screenshot": "390-old-kategori-outlet.jpg"
   },
   {
-    "route": "/urun/nb-2026-2027-700-yil-fetih-formasi",
+    "route": "/urun/uluabat-mavi-forma",
     "site": "new",
     "width": 390,
     "height": 844,
     "documentWidth": 390,
     "imageErrors": [],
     "status": 200,
-    "screenshot": "390-new-urun-nb-2026-2027-700-yil-fetih-formasi.jpg"
+    "screenshot": "390-new-urun-uluabat-mavi-forma.jpg"
   },
   {
-    "route": "/urun/nb-2026-2027-700-yil-fetih-formasi",
+    "route": "/urun/uluabat-mavi-forma",
+    "oldRoute": "/urun/nb-2026-2027-700-yil-fetih-formasi",
     "site": "old",
     "width": 390,
     "height": 844,
@@ -660,17 +661,18 @@
     "screenshot": "390-old-urun-nb-2026-2027-700-yil-fetih-formasi.jpg"
   },
   {
-    "route": "/urun/bursaspor-telefon-kilifi-iphone-11",
+    "route": "/urun/iphone-11-uyumlu-cinar-yapragi-telefon-kilifi",
     "site": "new",
     "width": 390,
     "height": 844,
     "documentWidth": 390,
     "imageErrors": [],
     "status": 200,
-    "screenshot": "390-new-urun-bursaspor-telefon-kilifi-iphone-11.jpg"
+    "screenshot": "390-new-urun-iphone-11-uyumlu-cinar-yapragi-telefon-kilifi.jpg"
   },
   {
-    "route": "/urun/bursaspor-telefon-kilifi-iphone-11",
+    "route": "/urun/iphone-11-uyumlu-cinar-yapragi-telefon-kilifi",
+    "oldRoute": "/urun/bursaspor-telefon-kilifi-iphone-11",
     "site": "old",
     "width": 390,
     "height": 844,
@@ -680,17 +682,18 @@
     "screenshot": "390-old-urun-bursaspor-telefon-kilifi-iphone-11.jpg"
   },
   {
-    "route": "/urun/bursaspor-vip-tekli-koltuk",
+    "route": "/urun/bas-kose-tekli-koltuk",
     "site": "new",
     "width": 390,
     "height": 844,
     "documentWidth": 390,
     "imageErrors": [],
     "status": 200,
-    "screenshot": "390-new-urun-bursaspor-vip-tekli-koltuk.jpg"
+    "screenshot": "390-new-urun-bas-kose-tekli-koltuk.jpg"
   },
   {
-    "route": "/urun/bursaspor-vip-tekli-koltuk",
+    "route": "/urun/bas-kose-tekli-koltuk",
+    "oldRoute": "/urun/bursaspor-vip-tekli-koltuk",
     "site": "old",
     "width": 390,
     "height": 844,
@@ -1390,17 +1393,18 @@
     "screenshot": "820-old-kategori-outlet.jpg"
   },
   {
-    "route": "/urun/nb-2026-2027-700-yil-fetih-formasi",
+    "route": "/urun/uluabat-mavi-forma",
     "site": "new",
     "width": 820,
     "height": 1180,
     "documentWidth": 820,
     "imageErrors": [],
     "status": 200,
-    "screenshot": "820-new-urun-nb-2026-2027-700-yil-fetih-formasi.jpg"
+    "screenshot": "820-new-urun-uluabat-mavi-forma.jpg"
   },
   {
-    "route": "/urun/nb-2026-2027-700-yil-fetih-formasi",
+    "route": "/urun/uluabat-mavi-forma",
+    "oldRoute": "/urun/nb-2026-2027-700-yil-fetih-formasi",
     "site": "old",
     "width": 820,
     "height": 1180,
@@ -1410,17 +1414,18 @@
     "screenshot": "820-old-urun-nb-2026-2027-700-yil-fetih-formasi.jpg"
   },
   {
-    "route": "/urun/bursaspor-telefon-kilifi-iphone-11",
+    "route": "/urun/iphone-11-uyumlu-cinar-yapragi-telefon-kilifi",
     "site": "new",
     "width": 820,
     "height": 1180,
     "documentWidth": 820,
     "imageErrors": [],
     "status": 200,
-    "screenshot": "820-new-urun-bursaspor-telefon-kilifi-iphone-11.jpg"
+    "screenshot": "820-new-urun-iphone-11-uyumlu-cinar-yapragi-telefon-kilifi.jpg"
   },
   {
-    "route": "/urun/bursaspor-telefon-kilifi-iphone-11",
+    "route": "/urun/iphone-11-uyumlu-cinar-yapragi-telefon-kilifi",
+    "oldRoute": "/urun/bursaspor-telefon-kilifi-iphone-11",
     "site": "old",
     "width": 820,
     "height": 1180,
@@ -1430,17 +1435,18 @@
     "screenshot": "820-old-urun-bursaspor-telefon-kilifi-iphone-11.jpg"
   },
   {
-    "route": "/urun/bursaspor-vip-tekli-koltuk",
+    "route": "/urun/bas-kose-tekli-koltuk",
     "site": "new",
     "width": 820,
     "height": 1180,
     "documentWidth": 820,
     "imageErrors": [],
     "status": 200,
-    "screenshot": "820-new-urun-bursaspor-vip-tekli-koltuk.jpg"
+    "screenshot": "820-new-urun-bas-kose-tekli-koltuk.jpg"
   },
   {
-    "route": "/urun/bursaspor-vip-tekli-koltuk",
+    "route": "/urun/bas-kose-tekli-koltuk",
+    "oldRoute": "/urun/bursaspor-vip-tekli-koltuk",
     "site": "old",
     "width": 820,
     "height": 1180,
@@ -2140,17 +2146,18 @@
     "screenshot": "1440-old-kategori-outlet.jpg"
   },
   {
-    "route": "/urun/nb-2026-2027-700-yil-fetih-formasi",
+    "route": "/urun/uluabat-mavi-forma",
     "site": "new",
     "width": 1440,
     "height": 900,
     "documentWidth": 1440,
     "imageErrors": [],
     "status": 200,
-    "screenshot": "1440-new-urun-nb-2026-2027-700-yil-fetih-formasi.jpg"
+    "screenshot": "1440-new-urun-uluabat-mavi-forma.jpg"
   },
   {
-    "route": "/urun/nb-2026-2027-700-yil-fetih-formasi",
+    "route": "/urun/uluabat-mavi-forma",
+    "oldRoute": "/urun/nb-2026-2027-700-yil-fetih-formasi",
     "site": "old",
     "width": 1440,
     "height": 900,
@@ -2160,17 +2167,18 @@
     "screenshot": "1440-old-urun-nb-2026-2027-700-yil-fetih-formasi.jpg"
   },
   {
-    "route": "/urun/bursaspor-telefon-kilifi-iphone-11",
+    "route": "/urun/iphone-11-uyumlu-cinar-yapragi-telefon-kilifi",
     "site": "new",
     "width": 1440,
     "height": 900,
     "documentWidth": 1440,
     "imageErrors": [],
     "status": 200,
-    "screenshot": "1440-new-urun-bursaspor-telefon-kilifi-iphone-11.jpg"
+    "screenshot": "1440-new-urun-iphone-11-uyumlu-cinar-yapragi-telefon-kilifi.jpg"
   },
   {
-    "route": "/urun/bursaspor-telefon-kilifi-iphone-11",
+    "route": "/urun/iphone-11-uyumlu-cinar-yapragi-telefon-kilifi",
+    "oldRoute": "/urun/bursaspor-telefon-kilifi-iphone-11",
     "site": "old",
     "width": 1440,
     "height": 900,
@@ -2180,17 +2188,18 @@
     "screenshot": "1440-old-urun-bursaspor-telefon-kilifi-iphone-11.jpg"
   },
   {
-    "route": "/urun/bursaspor-vip-tekli-koltuk",
+    "route": "/urun/bas-kose-tekli-koltuk",
     "site": "new",
     "width": 1440,
     "height": 900,
     "documentWidth": 1440,
     "imageErrors": [],
     "status": 200,
-    "screenshot": "1440-new-urun-bursaspor-vip-tekli-koltuk.jpg"
+    "screenshot": "1440-new-urun-bas-kose-tekli-koltuk.jpg"
   },
   {
-    "route": "/urun/bursaspor-vip-tekli-koltuk",
+    "route": "/urun/bas-kose-tekli-koltuk",
+    "oldRoute": "/urun/bursaspor-vip-tekli-koltuk",
     "site": "old",
     "width": 1440,
     "height": 900,

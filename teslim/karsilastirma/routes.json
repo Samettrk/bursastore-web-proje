@@ -322,7 +322,7 @@
     "route": "/olmayan-sayfa",
     "new": {
       "status": 404,
-      "title": "Sayfa Bulunamadı"
+      "title": ""
     },
     "old": {
       "status": 404,
@@ -902,10 +902,11 @@
     }
   },
   {
-    "route": "/urun/nb-2026-2027-700-yil-fetih-formasi",
+    "route": "/urun/uluabat-mavi-forma",
+    "oldRoute": "/urun/nb-2026-2027-700-yil-fetih-formasi",
     "new": {
       "status": 200,
-      "title": "NB 2026-2027 700. YIL FETİH FORMASI | BursaStore Demo"
+      "title": "Uluabat Mavi Forma | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -913,10 +914,11 @@
     }
   },
   {
-    "route": "/urun/nb-2026-2027-vizyon-forma",
+    "route": "/urun/ipekyolu-krem-forma",
+    "oldRoute": "/urun/nb-2026-2027-vizyon-forma",
     "new": {
       "status": 200,
-      "title": "NB 2026-2027 VİZYON FORMA | BursaStore Demo"
+      "title": "İpekyolu Krem Forma | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -924,10 +926,11 @@
     }
   },
   {
-    "route": "/urun/nb-2026-2027-sampiyon-forma",
+    "route": "/urun/zirve-beyaz-forma",
+    "oldRoute": "/urun/nb-2026-2027-sampiyon-forma",
     "new": {
       "status": 200,
-      "title": "NB 2026-2027 ŞAMPİYON FORMA | BursaStore Demo"
+      "title": "Zirve Beyaz Forma | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -935,10 +938,11 @@
     }
   },
   {
-    "route": "/urun/nb-2026-2027-retro-95-forma",
+    "route": "/urun/cinar-cizgili-forma",
+    "oldRoute": "/urun/nb-2026-2027-retro-95-forma",
     "new": {
       "status": 200,
-      "title": "NB 2026-2027 RETRO 95 FORMA | BursaStore Demo"
+      "title": "Çınar Çizgili Forma | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -946,10 +950,11 @@
     }
   },
   {
-    "route": "/urun/nb-2026-2027-bursa-forma",
+    "route": "/urun/teleferik-capraz-forma",
+    "oldRoute": "/urun/nb-2026-2027-bursa-forma",
     "new": {
       "status": 200,
-      "title": "NB 2026-2027 BURSA FORMA | BursaStore Demo"
+      "title": "Teleferik Çapraz Forma | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -957,10 +962,11 @@
     }
   },
   {
-    "route": "/urun/nb-2026-2027-yesil-forma",
+    "route": "/urun/ova-yesili-forma",
+    "oldRoute": "/urun/nb-2026-2027-yesil-forma",
     "new": {
       "status": 200,
-      "title": "NB 2026-2027 YEŞİL FORMA | BursaStore Demo"
+      "title": "Ova Yeşili Forma | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -968,10 +974,11 @@
     }
   },
   {
-    "route": "/urun/nb-2026-2027-piksel-forma",
+    "route": "/urun/sabah-ciyi-forma",
+    "oldRoute": "/urun/nb-2026-2027-piksel-forma",
     "new": {
       "status": 200,
-      "title": "NB 2026-2027 PİKSEL FORMA | BursaStore Demo"
+      "title": "Sabah Çiyi Forma | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -979,10 +986,11 @@
     }
   },
   {
-    "route": "/urun/cocuk-nb-700-yil-fetih-formasi",
+    "route": "/urun/cocuk-uluabat-mavi-forma",
+    "oldRoute": "/urun/cocuk-nb-700-yil-fetih-formasi",
     "new": {
       "status": 200,
-      "title": "ÇOCUK NB 700. YIL FETİH FORMASI | BursaStore Demo"
+      "title": "Çocuk Uluabat Mavi Forma | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -990,10 +998,11 @@
     }
   },
   {
-    "route": "/urun/cocuk-nb-2026-2027-vizyon-forma",
+    "route": "/urun/cocuk-ipekyolu-krem-forma",
+    "oldRoute": "/urun/cocuk-nb-2026-2027-vizyon-forma",
     "new": {
       "status": 200,
-      "title": "ÇOCUK NB 2026-2027 VİZYON FORMA | BursaStore Demo"
+      "title": "Çocuk İpekyolu Krem Forma | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1001,10 +1010,11 @@
     }
   },
   {
-    "route": "/urun/cocuk-nb-2026-2027-sampiyon-forma",
+    "route": "/urun/cocuk-zirve-beyaz-forma",
+    "oldRoute": "/urun/cocuk-nb-2026-2027-sampiyon-forma",
     "new": {
       "status": 200,
-      "title": "ÇOCUK NB 2026-2027 ŞAMPİYON FORMA | BursaStore Demo"
+      "title": "Çocuk Zirve Beyaz Forma | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1012,10 +1022,11 @@
     }
   },
   {
-    "route": "/urun/cocuk-nb-2026-2027-retro-95-forma",
+    "route": "/urun/cocuk-cinar-cizgili-forma",
+    "oldRoute": "/urun/cocuk-nb-2026-2027-retro-95-forma",
     "new": {
       "status": 200,
-      "title": "ÇOCUK NB 2026-2027 RETRO 95 FORMA | BursaStore Demo"
+      "title": "Çocuk Çınar Çizgili Forma | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1023,10 +1034,11 @@
     }
   },
   {
-    "route": "/urun/cocuk-nb-2026-2027-bursa-forma",
+    "route": "/urun/cocuk-teleferik-capraz-forma",
+    "oldRoute": "/urun/cocuk-nb-2026-2027-bursa-forma",
     "new": {
       "status": 200,
-      "title": "ÇOCUK NB 2026-2027 BURSA FORMA | BursaStore Demo"
+      "title": "Çocuk Teleferik Çapraz Forma | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1034,10 +1046,11 @@
     }
   },
   {
-    "route": "/urun/cocuk-nb-2026-2027-yesil-forma",
+    "route": "/urun/cocuk-ova-yesili-forma",
+    "oldRoute": "/urun/cocuk-nb-2026-2027-yesil-forma",
     "new": {
       "status": 200,
-      "title": "ÇOCUK NB 2026-2027 YEŞİL FORMA | BursaStore Demo"
+      "title": "Çocuk Ova Yeşili Forma | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1045,10 +1058,11 @@
     }
   },
   {
-    "route": "/urun/cocuk-nb-2026-2027-piksel-forma",
+    "route": "/urun/cocuk-sabah-ciyi-forma",
+    "oldRoute": "/urun/cocuk-nb-2026-2027-piksel-forma",
     "new": {
       "status": 200,
-      "title": "ÇOCUK NB 2026-2027 PİKSEL FORMA | BursaStore Demo"
+      "title": "Çocuk Sabah Çiyi Forma | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1056,10 +1070,11 @@
     }
   },
   {
-    "route": "/urun/nb-2025-2026-uzun-kollu-sampiyon-forma",
+    "route": "/urun/revak-cizgili-uzun-kollu-forma",
+    "oldRoute": "/urun/nb-2025-2026-uzun-kollu-sampiyon-forma",
     "new": {
       "status": 200,
-      "title": "NB 2025-2026 UZUN KOLLU ŞAMPİYON FORMA | BursaStore Demo"
+      "title": "Revak Çizgili Uzun Kollu Forma | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1067,10 +1082,11 @@
     }
   },
   {
-    "route": "/urun/nb-2025-2026-yesil-uzun-kollu-forma",
+    "route": "/urun/cam-golgesi-uzun-kollu-forma",
+    "oldRoute": "/urun/nb-2025-2026-yesil-uzun-kollu-forma",
     "new": {
       "status": 200,
-      "title": "NB 2025-2026 YEŞİL UZUN KOLLU FORMA | BursaStore Demo"
+      "title": "Çam Gölgesi Uzun Kollu Forma | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1078,10 +1094,11 @@
     }
   },
   {
-    "route": "/urun/nb-2025-2026-retro-93-uzun-kollu-forma",
+    "route": "/urun/kestane-yolu-uzun-kollu-forma",
+    "oldRoute": "/urun/nb-2025-2026-retro-93-uzun-kollu-forma",
     "new": {
       "status": 200,
-      "title": "NB 2025-2026 RETRO 93 UZUN KOLLU FORMA | BursaStore Demo"
+      "title": "Kestane Yolu Uzun Kollu Forma | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1089,10 +1106,11 @@
     }
   },
   {
-    "route": "/urun/nb-2025-2026-teksas-taraftar-uzun-kollu-forma",
+    "route": "/urun/nane-reglan-uzun-kollu-forma",
+    "oldRoute": "/urun/nb-2025-2026-teksas-taraftar-uzun-kollu-forma",
     "new": {
       "status": 200,
-      "title": "NB 2025-2026 TEKSAS TARAFTAR UZUN KOLLU FORMA | BursaStore Demo"
+      "title": "Nane Reglan Uzun Kollu Forma | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1100,10 +1118,11 @@
     }
   },
   {
-    "route": "/urun/nb-2025-2026-siyah-uzun-kollu-forma",
+    "route": "/urun/gece-turu-uzun-kollu-forma",
+    "oldRoute": "/urun/nb-2025-2026-siyah-uzun-kollu-forma",
     "new": {
       "status": 200,
-      "title": "NB 2025-2026 SİYAH UZUN KOLLU FORMA | BursaStore Demo"
+      "title": "Gece Turu Uzun Kollu Forma | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1111,10 +1130,11 @@
     }
   },
   {
-    "route": "/urun/nb-2025-2026-retro-intertoto-uzun-kollu-forma",
+    "route": "/urun/koprubasi-uzun-kollu-forma",
+    "oldRoute": "/urun/nb-2025-2026-retro-intertoto-uzun-kollu-forma",
     "new": {
       "status": 200,
-      "title": "NB 2025-2026 RETRO İNTERTOTO UZUN KOLLU FORMA | BursaStore Demo"
+      "title": "Köprübaşı Uzun Kollu Forma | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1122,10 +1142,11 @@
     }
   },
   {
-    "route": "/urun/nb-2025-2026-siyah-forma",
+    "route": "/urun/gece-turu-forma",
+    "oldRoute": "/urun/nb-2025-2026-siyah-forma",
     "new": {
       "status": 200,
-      "title": "NB 2025-2026 SİYAH FORMA | BursaStore Demo"
+      "title": "Gece Turu Forma | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1133,10 +1154,11 @@
     }
   },
   {
-    "route": "/urun/nb-2025-2026-retro-cizgili-forma",
+    "route": "/urun/revak-cizgili-forma",
+    "oldRoute": "/urun/nb-2025-2026-retro-cizgili-forma",
     "new": {
       "status": 200,
-      "title": "NB 2025-2026 RETRO ÇİZGİLİ FORMA | BursaStore Demo"
+      "title": "Revak Çizgili Forma | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1144,10 +1166,11 @@
     }
   },
   {
-    "route": "/urun/nb-retro-taraftar-formasi",
+    "route": "/urun/nostalji-cift-serit-forma",
+    "oldRoute": "/urun/nb-retro-taraftar-formasi",
     "new": {
       "status": 200,
-      "title": "NB RETRO TARAFTAR FORMASI | BursaStore Demo"
+      "title": "Nostalji Çift Şerit Forma | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1155,10 +1178,11 @@
     }
   },
   {
-    "route": "/urun/nb-2025-2026-retro-intertoto-forma",
+    "route": "/urun/koprubasi-bantli-forma",
+    "oldRoute": "/urun/nb-2025-2026-retro-intertoto-forma",
     "new": {
       "status": 200,
-      "title": "NB 2025-2026 RETRO İNTERTOTO FORMA | BursaStore Demo"
+      "title": "Köprübaşı Bantlı Forma | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1166,10 +1190,11 @@
     }
   },
   {
-    "route": "/urun/nb-2025-2026-parcali-forma",
+    "route": "/urun/iki-yaka-forma",
+    "oldRoute": "/urun/nb-2025-2026-parcali-forma",
     "new": {
       "status": 200,
-      "title": "NB 2025-2026 PARÇALI FORMA | BursaStore Demo"
+      "title": "İki Yaka Forma | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1177,10 +1202,11 @@
     }
   },
   {
-    "route": "/urun/nb-2025-2026-yesil-forma",
+    "route": "/urun/cam-golgesi-forma",
+    "oldRoute": "/urun/nb-2025-2026-yesil-forma",
     "new": {
       "status": 200,
-      "title": "NB 2025-2026 YEŞİL FORMA | BursaStore Demo"
+      "title": "Çam Gölgesi Forma | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1188,10 +1214,11 @@
     }
   },
   {
-    "route": "/urun/nb-2025-2026-sampiyon-forma",
+    "route": "/urun/kupa-yolu-forma",
+    "oldRoute": "/urun/nb-2025-2026-sampiyon-forma",
     "new": {
       "status": 200,
-      "title": "NB 2025-2026 ŞAMPİYON FORMA | BursaStore Demo"
+      "title": "Kupa Yolu Forma | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1199,10 +1226,11 @@
     }
   },
   {
-    "route": "/urun/nb-2025-2026-retro-93-forma",
+    "route": "/urun/kestane-yolu-forma",
+    "oldRoute": "/urun/nb-2025-2026-retro-93-forma",
     "new": {
       "status": 200,
-      "title": "NB 2025-2026 RETRO &#x27;93 FORMA | BursaStore Demo"
+      "title": "Kestane Yolu Forma | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1210,10 +1238,11 @@
     }
   },
   {
-    "route": "/urun/nb-2025-2026-kaleci-turuncu-forma",
+    "route": "/urun/siper-kaleci-formasi-turuncu",
+    "oldRoute": "/urun/nb-2025-2026-kaleci-turuncu-forma",
     "new": {
       "status": 200,
-      "title": "NB 2025-2026 KALECİ TURUNCU FORMA | BursaStore Demo"
+      "title": "Siper Kaleci Forması Turuncu | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1221,10 +1250,11 @@
     }
   },
   {
-    "route": "/urun/cocuk-nb-2025-2026-retro-cizgili-forma",
+    "route": "/urun/cocuk-revak-cizgili-forma",
+    "oldRoute": "/urun/cocuk-nb-2025-2026-retro-cizgili-forma",
     "new": {
       "status": 200,
-      "title": "ÇOCUK NB 2025-2026 RETRO ÇİZGİLİ FORMA | BursaStore Demo"
+      "title": "Çocuk Revak Çizgili Forma | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1232,10 +1262,11 @@
     }
   },
   {
-    "route": "/urun/cocuk-nb-2025-2026-siyah-forma",
+    "route": "/urun/cocuk-gece-turu-forma",
+    "oldRoute": "/urun/cocuk-nb-2025-2026-siyah-forma",
     "new": {
       "status": 200,
-      "title": "ÇOCUK NB 2025-2026 SİYAH FORMA | BursaStore Demo"
+      "title": "Çocuk Gece Turu Forma | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1243,10 +1274,11 @@
     }
   },
   {
-    "route": "/urun/cocuk-nb-2025-2026-efsane-forma",
+    "route": "/urun/cocuk-eski-stat-forma",
+    "oldRoute": "/urun/cocuk-nb-2025-2026-efsane-forma",
     "new": {
       "status": 200,
-      "title": "ÇOCUK NB 2025-2026 EFSANE FORMA | BursaStore Demo"
+      "title": "Çocuk Eski Stat Forma | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1254,10 +1286,11 @@
     }
   },
   {
-    "route": "/urun/cocuk-nb-2025-2026-retro-intertoto-forma",
+    "route": "/urun/cocuk-koprubasi-bantli-forma",
+    "oldRoute": "/urun/cocuk-nb-2025-2026-retro-intertoto-forma",
     "new": {
       "status": 200,
-      "title": "ÇOCUK NB 2025-2026 RETRO İNTERTOTO FORMA | BursaStore Demo"
+      "title": "Çocuk Köprübaşı Bantlı Forma | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1265,10 +1298,11 @@
     }
   },
   {
-    "route": "/urun/cocuk-nb-yesil-timsah-taraftar-formasi",
+    "route": "/urun/cocuk-yaprak-dokulu-forma",
+    "oldRoute": "/urun/cocuk-nb-yesil-timsah-taraftar-formasi",
     "new": {
       "status": 200,
-      "title": "ÇOCUK NB YEŞİL TİMSAH TARAFTAR FORMASI | BursaStore Demo"
+      "title": "Çocuk Yaprak Dokulu Forma | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1276,10 +1310,11 @@
     }
   },
   {
-    "route": "/urun/cocuk-nb-2025-2026-parcali-forma",
+    "route": "/urun/cocuk-iki-yaka-forma",
+    "oldRoute": "/urun/cocuk-nb-2025-2026-parcali-forma",
     "new": {
       "status": 200,
-      "title": "ÇOCUK NB 2025-2026 PARÇALI FORMA | BursaStore Demo"
+      "title": "Çocuk İki Yaka Forma | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1287,10 +1322,11 @@
     }
   },
   {
-    "route": "/urun/cocuk-nb-teksas-taraftar-formasi",
+    "route": "/urun/cocuk-sarmasik-desenli-forma",
+    "oldRoute": "/urun/cocuk-nb-teksas-taraftar-formasi",
     "new": {
       "status": 200,
-      "title": "ÇOCUK NB TEKSAS TARAFTAR FORMASI | BursaStore Demo"
+      "title": "Çocuk Sarmaşık Desenli Forma | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1298,10 +1334,11 @@
     }
   },
   {
-    "route": "/urun/cocuk-nb-2025-2026-sampiyon-forma",
+    "route": "/urun/cocuk-kupa-yolu-forma",
+    "oldRoute": "/urun/cocuk-nb-2025-2026-sampiyon-forma",
     "new": {
       "status": 200,
-      "title": "ÇOCUK NB 2025-2026 ŞAMPİYON FORMA | BursaStore Demo"
+      "title": "Çocuk Kupa Yolu Forma | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1309,10 +1346,11 @@
     }
   },
   {
-    "route": "/urun/cocuk-nb-2025-2026-yesil-forma",
+    "route": "/urun/cocuk-cam-golgesi-forma",
+    "oldRoute": "/urun/cocuk-nb-2025-2026-yesil-forma",
     "new": {
       "status": 200,
-      "title": "ÇOCUK NB 2025-2026 YEŞİL FORMA | BursaStore Demo"
+      "title": "Çocuk Çam Gölgesi Forma | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1320,10 +1358,11 @@
     }
   },
   {
-    "route": "/urun/cocuk-nb-2025-2026-retro-93-forma",
+    "route": "/urun/cocuk-kestane-yolu-forma",
+    "oldRoute": "/urun/cocuk-nb-2025-2026-retro-93-forma",
     "new": {
       "status": 200,
-      "title": "ÇOCUK NB 2025-2026 RETRO &#x27;93 FORMA | BursaStore Demo"
+      "title": "Çocuk Kestane Yolu Forma | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1331,10 +1370,11 @@
     }
   },
   {
-    "route": "/urun/forma-puma-lacivert-2024-2025",
+    "route": "/urun/gece-mavisi-reglan-forma",
+    "oldRoute": "/urun/forma-puma-lacivert-2024-2025",
     "new": {
       "status": 200,
-      "title": "Forma Puma Lacivert 2024-2025 | BursaStore Demo"
+      "title": "Gece Mavisi Reglan Forma | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1342,10 +1382,11 @@
     }
   },
   {
-    "route": "/urun/forma-puma-efsane-cubuklu-2024-2025",
+    "route": "/urun/eski-rihtim-cizgili-forma",
+    "oldRoute": "/urun/forma-puma-efsane-cubuklu-2024-2025",
     "new": {
       "status": 200,
-      "title": "Forma Puma Efsane Çubuklu 2024-2025 | BursaStore Demo"
+      "title": "Eski Rıhtım Çizgili Forma | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1353,10 +1394,11 @@
     }
   },
   {
-    "route": "/urun/bebek-nb-2026-2027-piksel-forma-set",
+    "route": "/urun/bebek-sabah-ciyi-forma-seti",
+    "oldRoute": "/urun/bebek-nb-2026-2027-piksel-forma-set",
     "new": {
       "status": 200,
-      "title": "BEBEK NB 2026-2027 PİKSEL FORMA SET | BursaStore Demo"
+      "title": "Bebek Sabah Çiyi Forma Seti | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1364,10 +1406,11 @@
     }
   },
   {
-    "route": "/urun/bebek-nb-2026-2027-vizyon-forma-set",
+    "route": "/urun/bebek-ipekyolu-krem-forma-seti",
+    "oldRoute": "/urun/bebek-nb-2026-2027-vizyon-forma-set",
     "new": {
       "status": 200,
-      "title": "BEBEK NB 2026-2027 VİZYON FORMA SET | BursaStore Demo"
+      "title": "Bebek İpekyolu Krem Forma Seti | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1375,10 +1418,11 @@
     }
   },
   {
-    "route": "/urun/bebek-nb-2026-2027-sampiyon-forma-set",
+    "route": "/urun/bebek-zirve-forma-seti",
+    "oldRoute": "/urun/bebek-nb-2026-2027-sampiyon-forma-set",
     "new": {
       "status": 200,
-      "title": "BEBEK NB 2026-2027 ŞAMPİYON FORMA SET | BursaStore Demo"
+      "title": "Bebek Zirve Forma Seti | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1386,10 +1430,11 @@
     }
   },
   {
-    "route": "/urun/bebek-nb-2026-2027-fetih-forma-set",
+    "route": "/urun/bebek-uluabat-mavi-forma-seti",
+    "oldRoute": "/urun/bebek-nb-2026-2027-fetih-forma-set",
     "new": {
       "status": 200,
-      "title": "BEBEK NB 2026-2027 FETİH FORMA SET | BursaStore Demo"
+      "title": "Bebek Uluabat Mavi Forma Seti | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1397,10 +1442,11 @@
     }
   },
   {
-    "route": "/urun/nb-kaleci-forma-soft-mavi-2026-2027",
+    "route": "/urun/refleks-kaleci-formasi-buz-mavisi",
+    "oldRoute": "/urun/nb-kaleci-forma-soft-mavi-2026-2027",
     "new": {
       "status": 200,
-      "title": "NB KALECİ FORMA SOFT MAVİ 2026-2027 | BursaStore Demo"
+      "title": "Refleks Kaleci Forması Buz Mavisi | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1408,10 +1454,11 @@
     }
   },
   {
-    "route": "/urun/nb-kaleci-forma-neon-yesil-2026-2027",
+    "route": "/urun/refleks-kaleci-formasi-neon-yesil",
+    "oldRoute": "/urun/nb-kaleci-forma-neon-yesil-2026-2027",
     "new": {
       "status": 200,
-      "title": "NB KALECİ FORMA NEON YEŞİL 2026-2027 | BursaStore Demo"
+      "title": "Refleks Kaleci Forması Neon Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1419,10 +1466,11 @@
     }
   },
   {
-    "route": "/urun/nb-kaleci-forma-turuncu-2026-2027",
+    "route": "/urun/refleks-kaleci-formasi-turuncu",
+    "oldRoute": "/urun/nb-kaleci-forma-turuncu-2026-2027",
     "new": {
       "status": 200,
-      "title": "NB KALECİ FORMA TURUNCU 2026-2027 | BursaStore Demo"
+      "title": "Refleks Kaleci Forması Turuncu | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1430,10 +1478,11 @@
     }
   },
   {
-    "route": "/urun/nb-kamp-t-shirt-beyaz-2026-2027",
+    "route": "/urun/patika-tisort-beyaz",
+    "oldRoute": "/urun/nb-kamp-t-shirt-beyaz-2026-2027",
     "new": {
       "status": 200,
-      "title": "NB KAMP T-SHIRT BEYAZ 2026-2027 | BursaStore Demo"
+      "title": "Patika Tişört Beyaz | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1441,10 +1490,11 @@
     }
   },
   {
-    "route": "/urun/nb-kamp-t-shirt-siyah-2026-2027",
+    "route": "/urun/patika-tisort-siyah",
+    "oldRoute": "/urun/nb-kamp-t-shirt-siyah-2026-2027",
     "new": {
       "status": 200,
-      "title": "NB KAMP T-SHIRT SİYAH 2026-2027 | BursaStore Demo"
+      "title": "Patika Tişört Siyah | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1452,10 +1502,11 @@
     }
   },
   {
-    "route": "/urun/nb-kamp-t-shirt-yesil-2026-2027",
+    "route": "/urun/patika-tisort-yesil",
+    "oldRoute": "/urun/nb-kamp-t-shirt-yesil-2026-2027",
     "new": {
       "status": 200,
-      "title": "NB KAMP T-SHIRT YEŞİL 2026-2027 | BursaStore Demo"
+      "title": "Patika Tişört Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1463,10 +1514,11 @@
     }
   },
   {
-    "route": "/urun/nb-antreman-t-shirt-beyaz-2026-2027",
+    "route": "/urun/tempo-antrenman-tisortu-beyaz",
+    "oldRoute": "/urun/nb-antreman-t-shirt-beyaz-2026-2027",
     "new": {
       "status": 200,
-      "title": "NB ANTREMAN T-SHIRT BEYAZ 2026-2027 | BursaStore Demo"
+      "title": "Tempo Antrenman Tişörtü Beyaz | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1474,10 +1526,11 @@
     }
   },
   {
-    "route": "/urun/nb-antreman-t-shirt-siyah-2026-2027",
+    "route": "/urun/tempo-antrenman-tisortu-siyah",
+    "oldRoute": "/urun/nb-antreman-t-shirt-siyah-2026-2027",
     "new": {
       "status": 200,
-      "title": "NB ANTREMAN T-SHIRT SİYAH 2026-2027 | BursaStore Demo"
+      "title": "Tempo Antrenman Tişörtü Siyah | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1485,10 +1538,11 @@
     }
   },
   {
-    "route": "/urun/retro-ceket-fistik-yesil-slim-fit",
+    "route": "/urun/bahar-dali-fermuarli-ceket-fistik-yesili",
+    "oldRoute": "/urun/retro-ceket-fistik-yesil-slim-fit",
     "new": {
       "status": 200,
-      "title": "RETRO CEKET FISTIK YEŞİL (SLIM FIT) | BursaStore Demo"
+      "title": "Bahar Dalı Fermuarlı Ceket Fıstık Yeşili | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1496,10 +1550,11 @@
     }
   },
   {
-    "route": "/urun/yagmurluk-yesil-beyaz",
+    "route": "/urun/lodos-yagmurluk-yesil-beyaz",
+    "oldRoute": "/urun/yagmurluk-yesil-beyaz",
     "new": {
       "status": 200,
-      "title": "YAĞMURLUK YEŞİL BEYAZ | BursaStore Demo"
+      "title": "Lodos Yağmurluk Yeşil-Beyaz | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1507,10 +1562,11 @@
     }
   },
   {
-    "route": "/urun/nb-seremoni-ceket-haki-yesil-2026-2027",
+    "route": "/urun/gezgin-bomber-ceket-haki",
+    "oldRoute": "/urun/nb-seremoni-ceket-haki-yesil-2026-2027",
     "new": {
       "status": 200,
-      "title": "NB SEREMONİ CEKET HAKİ YEŞİL (2026-2027) | BursaStore Demo"
+      "title": "Gezgin Bomber Ceket Haki | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1518,10 +1574,11 @@
     }
   },
   {
-    "route": "/urun/nb-antreman-sweat-royal-mavi-2026-2027",
+    "route": "/urun/isinma-yarim-fermuarli-ust-kobalt-mavi",
+    "oldRoute": "/urun/nb-antreman-sweat-royal-mavi-2026-2027",
     "new": {
       "status": 200,
-      "title": "NB ANTREMAN SWEAT ROYAL MAVİ 2026-2027 | BursaStore Demo"
+      "title": "Isınma Yarım Fermuarlı Üst Kobalt Mavi | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1529,10 +1586,11 @@
     }
   },
   {
-    "route": "/urun/nb-antreman-sweat-neon-yesil-2026-2027",
+    "route": "/urun/isinma-yarim-fermuarli-ust-nane-yesili",
+    "oldRoute": "/urun/nb-antreman-sweat-neon-yesil-2026-2027",
     "new": {
       "status": 200,
-      "title": "NB ANTREMAN SWEAT NEON YEŞİL 2026-2027 | BursaStore Demo"
+      "title": "Isınma Yarım Fermuarlı Üst Nane Yeşili | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1540,10 +1598,11 @@
     }
   },
   {
-    "route": "/urun/nb-antreman-sweat-siyah-2026-2027",
+    "route": "/urun/isinma-yarim-fermuarli-ust-siyah",
+    "oldRoute": "/urun/nb-antreman-sweat-siyah-2026-2027",
     "new": {
       "status": 200,
-      "title": "NB ANTREMAN SWEAT SİYAH 2026-2027 | BursaStore Demo"
+      "title": "Isınma Yarım Fermuarlı Üst Siyah | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1551,10 +1610,11 @@
     }
   },
   {
-    "route": "/urun/nb-antreman-sweat-yesil-2026-2027",
+    "route": "/urun/isinma-yarim-fermuarli-ust-yesil",
+    "oldRoute": "/urun/nb-antreman-sweat-yesil-2026-2027",
     "new": {
       "status": 200,
-      "title": "NB ANTREMAN SWEAT YEŞİL 2026-2027 | BursaStore Demo"
+      "title": "Isınma Yarım Fermuarlı Üst Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1562,10 +1622,11 @@
     }
   },
   {
-    "route": "/urun/nb-antreman-sweat-beyaz-2026-2027",
+    "route": "/urun/isinma-yarim-fermuarli-ust-beyaz",
+    "oldRoute": "/urun/nb-antreman-sweat-beyaz-2026-2027",
     "new": {
       "status": 200,
-      "title": "NB ANTREMAN SWEAT BEYAZ 2026-2027 | BursaStore Demo"
+      "title": "Isınma Yarım Fermuarlı Üst Beyaz | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1573,10 +1634,11 @@
     }
   },
   {
-    "route": "/urun/nb-kamp-fermuarli-sweat-siyah-2026-2027",
+    "route": "/urun/durak-kamp-ustu-siyah",
+    "oldRoute": "/urun/nb-kamp-fermuarli-sweat-siyah-2026-2027",
     "new": {
       "status": 200,
-      "title": "NB KAMP FERMUARLI SWEAT SİYAH 2026-2027 | BursaStore Demo"
+      "title": "Durak Kamp Üstü Siyah | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1584,10 +1646,11 @@
     }
   },
   {
-    "route": "/urun/nb-kamp-fermuarli-sweat-beyaz-2026-2027",
+    "route": "/urun/durak-kamp-ustu-beyaz",
+    "oldRoute": "/urun/nb-kamp-fermuarli-sweat-beyaz-2026-2027",
     "new": {
       "status": 200,
-      "title": "NB KAMP FERMUARLI SWEAT BEYAZ 2026-2027 | BursaStore Demo"
+      "title": "Durak Kamp Üstü Beyaz | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1595,10 +1658,11 @@
     }
   },
   {
-    "route": "/urun/nb-antreman-yagmurluk-beyaz-2026-2027",
+    "route": "/urun/saganak-antrenman-yagmurlugu-beyaz",
+    "oldRoute": "/urun/nb-antreman-yagmurluk-beyaz-2026-2027",
     "new": {
       "status": 200,
-      "title": "NB ANTREMAN YAĞMURLUK BEYAZ 2026-2027 | BursaStore Demo"
+      "title": "Sağanak Antrenman Yağmurluğu Beyaz | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1606,10 +1670,11 @@
     }
   },
   {
-    "route": "/urun/nb-antreman-yagmurluk-siyah-2026-2027",
+    "route": "/urun/saganak-antrenman-yagmurlugu-siyah",
+    "oldRoute": "/urun/nb-antreman-yagmurluk-siyah-2026-2027",
     "new": {
       "status": 200,
-      "title": "NB ANTREMAN YAĞMURLUK SİYAH 2026-2027 | BursaStore Demo"
+      "title": "Sağanak Antrenman Yağmurluğu Siyah | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1617,10 +1682,11 @@
     }
   },
   {
-    "route": "/urun/nb-antreman-yagmurluk-neon-yesil-2026-2027",
+    "route": "/urun/saganak-antrenman-yagmurlugu-nane-yesili",
+    "oldRoute": "/urun/nb-antreman-yagmurluk-neon-yesil-2026-2027",
     "new": {
       "status": 200,
-      "title": "NB ANTREMAN YAĞMURLUK NEON YEŞİL 2026-2027 | BursaStore Demo"
+      "title": "Sağanak Antrenman Yağmurluğu Nane Yeşili | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1628,10 +1694,11 @@
     }
   },
   {
-    "route": "/urun/nb-tek-alt-kamp-yesil-2026-2027",
+    "route": "/urun/rota-esofman-alti-yesil",
+    "oldRoute": "/urun/nb-tek-alt-kamp-yesil-2026-2027",
     "new": {
       "status": 200,
-      "title": "NB TEK ALT KAMP YEŞİL 2026-2027 | BursaStore Demo"
+      "title": "Rota Eşofman Altı Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1639,10 +1706,11 @@
     }
   },
   {
-    "route": "/urun/nb-tek-alt-kamp-koyu-lacivert-2026-2027",
+    "route": "/urun/rota-esofman-alti-lacivert",
+    "oldRoute": "/urun/nb-tek-alt-kamp-koyu-lacivert-2026-2027",
     "new": {
       "status": 200,
-      "title": "NB TEK ALT KAMP KOYU LACİVERT 2026-2027 | BursaStore Demo"
+      "title": "Rota Eşofman Altı Lacivert | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1650,10 +1718,11 @@
     }
   },
   {
-    "route": "/urun/nb-tek-alt-kamp-siyah-2026-2027",
+    "route": "/urun/rota-esofman-alti-siyah",
+    "oldRoute": "/urun/nb-tek-alt-kamp-siyah-2026-2027",
     "new": {
       "status": 200,
-      "title": "NB TEK ALT KAMP SİYAH 2026-2027 | BursaStore Demo"
+      "title": "Rota Eşofman Altı Siyah | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1661,10 +1730,11 @@
     }
   },
   {
-    "route": "/urun/nb-short-kamp-royal-mavi-2026-2027",
+    "route": "/urun/rota-sort-kobalt-mavi",
+    "oldRoute": "/urun/nb-short-kamp-royal-mavi-2026-2027",
     "new": {
       "status": 200,
-      "title": "NB SHORT KAMP ROYAL MAVİ 2026-2027 | BursaStore Demo"
+      "title": "Rota Şort Kobalt Mavi | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1672,10 +1742,11 @@
     }
   },
   {
-    "route": "/urun/nb-short-kamp-siyah-2026-2027",
+    "route": "/urun/rota-sort-siyah",
+    "oldRoute": "/urun/nb-short-kamp-siyah-2026-2027",
     "new": {
       "status": 200,
-      "title": "NB SHORT KAMP SİYAH 2026-2027 | BursaStore Demo"
+      "title": "Rota Şort Siyah | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1683,10 +1754,11 @@
     }
   },
   {
-    "route": "/urun/nb-short-kamp-yesil-2026-2027",
+    "route": "/urun/rota-sort-yesil",
+    "oldRoute": "/urun/nb-short-kamp-yesil-2026-2027",
     "new": {
       "status": 200,
-      "title": "NB SHORT KAMP YEŞİL 2026-2027 | BursaStore Demo"
+      "title": "Rota Şort Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1694,10 +1766,11 @@
     }
   },
   {
-    "route": "/urun/t-shirt-gold-since-arma1963-siyah-2026",
+    "route": "/urun/altin-iz-baskili-tisort-siyah",
+    "oldRoute": "/urun/t-shirt-gold-since-arma1963-siyah-2026",
     "new": {
       "status": 200,
-      "title": "T-SHIRT GOLD SİNCE ARMA1963 SİYAH 2026 | BursaStore Demo"
+      "title": "Altın İz Baskılı Tişört Siyah | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1705,10 +1778,11 @@
     }
   },
   {
-    "route": "/urun/t-shirt-gold-since-arma1963-beyaz-2026",
+    "route": "/urun/altin-iz-baskili-tisort-beyaz",
+    "oldRoute": "/urun/t-shirt-gold-since-arma1963-beyaz-2026",
     "new": {
       "status": 200,
-      "title": "T-SHIRT GOLD SİNCE ARMA1963 BEYAZ 2026 | BursaStore Demo"
+      "title": "Altın İz Baskılı Tişört Beyaz | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1716,10 +1790,11 @@
     }
   },
   {
-    "route": "/urun/t-shirt-green-army-beyaz-2026",
+    "route": "/urun/ova-ruzgari-tisort-beyaz",
+    "oldRoute": "/urun/t-shirt-green-army-beyaz-2026",
     "new": {
       "status": 200,
-      "title": "T-SHIRT GREEN ARMY BEYAZ 2026 | BursaStore Demo"
+      "title": "Ova Rüzgarı Tişört Beyaz | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1727,10 +1802,11 @@
     }
   },
   {
-    "route": "/urun/t-shirt-green-army-siyah-2026",
+    "route": "/urun/ova-ruzgari-tisort-siyah",
+    "oldRoute": "/urun/t-shirt-green-army-siyah-2026",
     "new": {
       "status": 200,
-      "title": "T-SHIRT GREEN ARMY SİYAH 2026 | BursaStore Demo"
+      "title": "Ova Rüzgarı Tişört Siyah | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1738,10 +1814,11 @@
     }
   },
   {
-    "route": "/urun/nb-2025-2026-sampiyon-t-shirt-yesil",
+    "route": "/urun/tribun-cizimi-performans-tisortu-yesil",
+    "oldRoute": "/urun/nb-2025-2026-sampiyon-t-shirt-yesil",
     "new": {
       "status": 200,
-      "title": "NB 2025-2026 ŞAMPİYON T-SHİRT YEŞİL | BursaStore Demo"
+      "title": "Tribün Çizimi Performans Tişörtü Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1749,10 +1826,11 @@
     }
   },
   {
-    "route": "/urun/t-shirt-sampiyon-2025-2026-beyaz",
+    "route": "/urun/mac-gunu-tisort-beyaz",
+    "oldRoute": "/urun/t-shirt-sampiyon-2025-2026-beyaz",
     "new": {
       "status": 200,
-      "title": "T-SHIRT ŞAMPİYON 2025-2026 BEYAZ | BursaStore Demo"
+      "title": "Maç Günü Tişört Beyaz | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1760,10 +1838,11 @@
     }
   },
   {
-    "route": "/urun/t-shirt-sampiyon-2025-2026-yesil",
+    "route": "/urun/mac-gunu-tisort-yesil",
+    "oldRoute": "/urun/t-shirt-sampiyon-2025-2026-yesil",
     "new": {
       "status": 200,
-      "title": "T-SHIRT ŞAMPİYON 2025-2026 YEŞİL | BursaStore Demo"
+      "title": "Maç Günü Tişört Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1771,10 +1850,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-yelek-yesil",
+    "route": "/urun/keci-yolu-sisme-yelek-yesil",
+    "oldRoute": "/urun/bursaspor-yelek-yesil",
     "new": {
       "status": 200,
-      "title": "BURSASPOR YELEK YEŞİL | BursaStore Demo"
+      "title": "Keçi Yolu Şişme Yelek Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1782,10 +1862,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-yelek-beyaz",
+    "route": "/urun/keci-yolu-sisme-yelek-beyaz",
+    "oldRoute": "/urun/bursaspor-yelek-beyaz",
     "new": {
       "status": 200,
-      "title": "BURSASPOR YELEK BEYAZ | BursaStore Demo"
+      "title": "Keçi Yolu Şişme Yelek Beyaz | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1793,10 +1874,11 @@
     }
   },
   {
-    "route": "/urun/sisme-mont-siyah-slim-fit",
+    "route": "/urun/kar-alti-sisme-mont-siyah",
+    "oldRoute": "/urun/sisme-mont-siyah-slim-fit",
     "new": {
       "status": 200,
-      "title": "ŞİŞME MONT SİYAH (SLIM FIT) | BursaStore Demo"
+      "title": "Kar Altı Şişme Mont Siyah | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1804,10 +1886,11 @@
     }
   },
   {
-    "route": "/urun/kapsonlu-est-1963-yesil",
+    "route": "/urun/mahalle-kapusonlu-sweatshirt-yesil",
+    "oldRoute": "/urun/kapsonlu-est-1963-yesil",
     "new": {
       "status": 200,
-      "title": "KAPŞONLU EST 1963 YEŞİL | BursaStore Demo"
+      "title": "Mahalle Kapüşonlu Sweatshirt Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1815,10 +1898,11 @@
     }
   },
   {
-    "route": "/urun/kapsonlu-est-1963-siyah",
+    "route": "/urun/mahalle-kapusonlu-sweatshirt-siyah",
+    "oldRoute": "/urun/kapsonlu-est-1963-siyah",
     "new": {
       "status": 200,
-      "title": "KAPŞONLU EST 1963 SİYAH | BursaStore Demo"
+      "title": "Mahalle Kapüşonlu Sweatshirt Siyah | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1826,10 +1910,11 @@
     }
   },
   {
-    "route": "/urun/kapsonlu-est-1963-beyaz",
+    "route": "/urun/mahalle-kapusonlu-sweatshirt-beyaz",
+    "oldRoute": "/urun/kapsonlu-est-1963-beyaz",
     "new": {
       "status": 200,
-      "title": "KAPŞONLU EST 1963 BEYAZ | BursaStore Demo"
+      "title": "Mahalle Kapüşonlu Sweatshirt Beyaz | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1837,10 +1922,11 @@
     }
   },
   {
-    "route": "/urun/mont-siyah-logolu-slim-fit",
+    "route": "/urun/kar-alti-kapusonlu-mont-siyah",
+    "oldRoute": "/urun/mont-siyah-logolu-slim-fit",
     "new": {
       "status": 200,
-      "title": "MONT SİYAH LOGOLU (SLIM FIT) | BursaStore Demo"
+      "title": "Kar Altı Kapüşonlu Mont Siyah | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1848,10 +1934,11 @@
     }
   },
   {
-    "route": "/urun/nb-esofman-alt-gri",
+    "route": "/urun/dinlenme-gunu-esofman-alti-gri",
+    "oldRoute": "/urun/nb-esofman-alt-gri",
     "new": {
       "status": 200,
-      "title": "NB EŞOFMAN ALT GRİ | BursaStore Demo"
+      "title": "Dinlenme Günü Eşofman Altı Gri | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1859,10 +1946,11 @@
     }
   },
   {
-    "route": "/urun/nb-kamp-esofman-alt-yesil",
+    "route": "/urun/dinlenme-gunu-esofman-alti-yesil",
+    "oldRoute": "/urun/nb-kamp-esofman-alt-yesil",
     "new": {
       "status": 200,
-      "title": "NB KAMP EŞOFMAN ALT YEŞİL | BursaStore Demo"
+      "title": "Dinlenme Günü Eşofman Altı Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1870,10 +1958,11 @@
     }
   },
   {
-    "route": "/urun/nb-kamp-esofman-alt-siyah",
+    "route": "/urun/dinlenme-gunu-esofman-alti-siyah",
+    "oldRoute": "/urun/nb-kamp-esofman-alt-siyah",
     "new": {
       "status": 200,
-      "title": "NB KAMP EŞOFMAN ALT SİYAH | BursaStore Demo"
+      "title": "Dinlenme Günü Eşofman Altı Siyah | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1881,10 +1970,11 @@
     }
   },
   {
-    "route": "/urun/nb-kamp-short-siyah",
+    "route": "/urun/dinlenme-gunu-sort-siyah",
+    "oldRoute": "/urun/nb-kamp-short-siyah",
     "new": {
       "status": 200,
-      "title": "NB KAMP SHORT SİYAH | BursaStore Demo"
+      "title": "Dinlenme Günü Şort Siyah | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1892,10 +1982,11 @@
     }
   },
   {
-    "route": "/urun/nb-kamp-short-yesil",
+    "route": "/urun/dinlenme-gunu-sort-yesil",
+    "oldRoute": "/urun/nb-kamp-short-yesil",
     "new": {
       "status": 200,
-      "title": "NB KAMP SHORT YEŞİL | BursaStore Demo"
+      "title": "Dinlenme Günü Şort Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1903,10 +1994,11 @@
     }
   },
   {
-    "route": "/urun/t-shirt-timsah-2025-yesil",
+    "route": "/urun/eski-tribun-tisort-yesil",
+    "oldRoute": "/urun/t-shirt-timsah-2025-yesil",
     "new": {
       "status": 200,
-      "title": "T-SHIRT TİMSAH 2025 YEŞİL | BursaStore Demo"
+      "title": "Eski Tribün Tişört Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1914,10 +2006,11 @@
     }
   },
   {
-    "route": "/urun/t-shirt-forever-bursaspor-beyaz",
+    "route": "/urun/her-mevsim-tisort-beyaz",
+    "oldRoute": "/urun/t-shirt-forever-bursaspor-beyaz",
     "new": {
       "status": 200,
-      "title": "T-SHIRT FOREVER BURSASPOR BEYAZ | BursaStore Demo"
+      "title": "Her Mevsim Tişört Beyaz | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1925,10 +2018,11 @@
     }
   },
   {
-    "route": "/urun/t-shirt-forever-bursaspor-yesil",
+    "route": "/urun/her-mevsim-tisort-yesil",
+    "oldRoute": "/urun/t-shirt-forever-bursaspor-yesil",
     "new": {
       "status": 200,
-      "title": "T-SHIRT FOREVER BURSASPOR YEŞİL | BursaStore Demo"
+      "title": "Her Mevsim Tişört Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1936,10 +2030,11 @@
     }
   },
   {
-    "route": "/urun/t-shirt-fc-1963-2025-yesil",
+    "route": "/urun/saha-krokisi-tisort-yesil",
+    "oldRoute": "/urun/t-shirt-fc-1963-2025-yesil",
     "new": {
       "status": 200,
-      "title": "T-SHIRT FC. 1963 2025 YEŞİL | BursaStore Demo"
+      "title": "Saha Krokisi Tişört Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1947,10 +2042,11 @@
     }
   },
   {
-    "route": "/urun/t-shirt-forever-bursaspor-siyah",
+    "route": "/urun/her-mevsim-tisort-siyah",
+    "oldRoute": "/urun/t-shirt-forever-bursaspor-siyah",
     "new": {
       "status": 200,
-      "title": "T-SHIRT FOREVER BURSASPOR SİYAH | BursaStore Demo"
+      "title": "Her Mevsim Tişört Siyah | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1958,10 +2054,11 @@
     }
   },
   {
-    "route": "/urun/t-shirt-fc-1963-2025-siyah",
+    "route": "/urun/saha-krokisi-tisort-siyah",
+    "oldRoute": "/urun/t-shirt-fc-1963-2025-siyah",
     "new": {
       "status": 200,
-      "title": "T-SHIRT FC. 1963 2025 SİYAH | BursaStore Demo"
+      "title": "Saha Krokisi Tişört Siyah | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1969,10 +2066,11 @@
     }
   },
   {
-    "route": "/urun/t-shirt-fc-1963-2025-beyaz",
+    "route": "/urun/saha-krokisi-tisort-beyaz",
+    "oldRoute": "/urun/t-shirt-fc-1963-2025-beyaz",
     "new": {
       "status": 200,
-      "title": "T-SHIRT FC. 1963 2025 BEYAZ | BursaStore Demo"
+      "title": "Saha Krokisi Tişört Beyaz | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1980,10 +2078,11 @@
     }
   },
   {
-    "route": "/urun/kolsuz-t-shirt-arma-yesil-2026",
+    "route": "/urun/yaz-maci-tisort-yesil",
+    "oldRoute": "/urun/kolsuz-t-shirt-arma-yesil-2026",
     "new": {
       "status": 200,
-      "title": "KOLSUZ T-SHIRT ARMA YEŞİL 2026 | BursaStore Demo"
+      "title": "Yaz Maçı Tişört Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -1991,10 +2090,11 @@
     }
   },
   {
-    "route": "/urun/t-shirt-0-yaka-bursaspor-beyaz",
+    "route": "/urun/duz-orgu-bisiklet-yaka-tisort-beyaz",
+    "oldRoute": "/urun/t-shirt-0-yaka-bursaspor-beyaz",
     "new": {
       "status": 200,
-      "title": "T-Shirt 0 Yaka Bursaspor Beyaz | BursaStore Demo"
+      "title": "Düz Örgü Bisiklet Yaka Tişört Beyaz | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2002,10 +2102,11 @@
     }
   },
   {
-    "route": "/urun/t-shirt-0-yaka-bursaspor-siyah",
+    "route": "/urun/duz-orgu-bisiklet-yaka-tisort-siyah",
+    "oldRoute": "/urun/t-shirt-0-yaka-bursaspor-siyah",
     "new": {
       "status": 200,
-      "title": "T-Shirt 0 Yaka Bursaspor Siyah | BursaStore Demo"
+      "title": "Düz Örgü Bisiklet Yaka Tişört Siyah | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2013,10 +2114,11 @@
     }
   },
   {
-    "route": "/urun/nb-seremoni-ceket-k-yesil-2026-2027",
+    "route": "/urun/gezgin-fermuarli-ceket-koyu-yesil",
+    "oldRoute": "/urun/nb-seremoni-ceket-k-yesil-2026-2027",
     "new": {
       "status": 200,
-      "title": "NB SEREMONİ CEKET K.YEŞİL (2026-2027) | BursaStore Demo"
+      "title": "Gezgin Fermuarlı Ceket Koyu Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2024,10 +2126,11 @@
     }
   },
   {
-    "route": "/urun/t-shirt-teksas-beyaz-2026-01-12-459",
+    "route": "/urun/kurdele-desen-tisort-beyaz",
+    "oldRoute": "/urun/t-shirt-teksas-beyaz-2026-01-12-459",
     "new": {
       "status": 200,
-      "title": "T-SHIRT TEKSAS BEYAZ 2026 (01.12.459) | BursaStore Demo"
+      "title": "Kurdele Desen Tişört Beyaz | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2035,10 +2138,11 @@
     }
   },
   {
-    "route": "/urun/nb-kamp-pamuklu-t-shirt-siyah-2026-2027",
+    "route": "/urun/pamuk-yolu-tisort-siyah",
+    "oldRoute": "/urun/nb-kamp-pamuklu-t-shirt-siyah-2026-2027",
     "new": {
       "status": 200,
-      "title": "NB KAMP PAMUKLU T-SHIRT SİYAH (2026-2027) | BursaStore Demo"
+      "title": "Pamuk Yolu Tişört Siyah | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2046,10 +2150,11 @@
     }
   },
   {
-    "route": "/urun/nb-kamp-pamuklu-t-shirt-yesil-2026-2027",
+    "route": "/urun/pamuk-yolu-tisort-yesil",
+    "oldRoute": "/urun/nb-kamp-pamuklu-t-shirt-yesil-2026-2027",
     "new": {
       "status": 200,
-      "title": "NB KAMP PAMUKLU T-SHIRT YEŞİL (2026-2027) | BursaStore Demo"
+      "title": "Pamuk Yolu Tişört Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2057,10 +2162,11 @@
     }
   },
   {
-    "route": "/urun/nb-kamp-pamuklu-t-shirt-beyaz-2026-2027",
+    "route": "/urun/pamuk-yolu-tisort-beyaz",
+    "oldRoute": "/urun/nb-kamp-pamuklu-t-shirt-beyaz-2026-2027",
     "new": {
       "status": 200,
-      "title": "NB KAMP PAMUKLU T-SHIRT BEYAZ (2026-2027) | BursaStore Demo"
+      "title": "Pamuk Yolu Tişört Beyaz | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2068,10 +2174,11 @@
     }
   },
   {
-    "route": "/urun/t-shirt-arma-1963-yesil-2026",
+    "route": "/urun/rozet-baskili-tisort-yesil",
+    "oldRoute": "/urun/t-shirt-arma-1963-yesil-2026",
     "new": {
       "status": 200,
-      "title": "T-SHIRT (ARMA) 1963 YEŞİL 2026 | BursaStore Demo"
+      "title": "Rozet Baskılı Tişört Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2079,10 +2186,11 @@
     }
   },
   {
-    "route": "/urun/t-shirt-arma-1963-siyah-2026",
+    "route": "/urun/rozet-baskili-tisort-siyah",
+    "oldRoute": "/urun/t-shirt-arma-1963-siyah-2026",
     "new": {
       "status": 200,
-      "title": "T-SHIRT (ARMA) 1963 SİYAH 2026 | BursaStore Demo"
+      "title": "Rozet Baskılı Tişört Siyah | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2090,10 +2198,11 @@
     }
   },
   {
-    "route": "/urun/nb-ful-zip-hoodie-yesil-2026-2027",
+    "route": "/urun/sis-fermuarli-hoodie-yesil",
+    "oldRoute": "/urun/nb-ful-zip-hoodie-yesil-2026-2027",
     "new": {
       "status": 200,
-      "title": "NB FUL ZIP HOODIE YEŞİL (2026-2027) | BursaStore Demo"
+      "title": "Sis Fermuarlı Hoodie Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2101,10 +2210,11 @@
     }
   },
   {
-    "route": "/urun/nb-ful-zip-hoodie-siyah-2026-2027",
+    "route": "/urun/sis-fermuarli-hoodie-siyah",
+    "oldRoute": "/urun/nb-ful-zip-hoodie-siyah-2026-2027",
     "new": {
       "status": 200,
-      "title": "NB FUL ZIP HOODIE SİYAH (2026-2027) | BursaStore Demo"
+      "title": "Sis Fermuarlı Hoodie Siyah | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2112,10 +2222,11 @@
     }
   },
   {
-    "route": "/urun/nb-ful-zip-hoodie-mavi-2026-2027",
+    "route": "/urun/sis-fermuarli-hoodie-mavi",
+    "oldRoute": "/urun/nb-ful-zip-hoodie-mavi-2026-2027",
     "new": {
       "status": 200,
-      "title": "NB FUL ZIP HOODIE MAVİ (2026-2027) | BursaStore Demo"
+      "title": "Sis Fermuarlı Hoodie Mavi | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2123,10 +2234,11 @@
     }
   },
   {
-    "route": "/urun/nb-ful-zip-hoodie-turkuaz-2026-2027",
+    "route": "/urun/sis-fermuarli-hoodie-turkuaz",
+    "oldRoute": "/urun/nb-ful-zip-hoodie-turkuaz-2026-2027",
     "new": {
       "status": 200,
-      "title": "NB FUL ZIP HOODIE TURKUAZ (2026-2027) | BursaStore Demo"
+      "title": "Sis Fermuarlı Hoodie Turkuaz | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2134,10 +2246,11 @@
     }
   },
   {
-    "route": "/urun/nb-kamp-hoodie-sweat-yesil-2026-2027",
+    "route": "/urun/yayla-kapusonlu-sweatshirt-yesil",
+    "oldRoute": "/urun/nb-kamp-hoodie-sweat-yesil-2026-2027",
     "new": {
       "status": 200,
-      "title": "NB KAMP HOODIE SWEAT YEŞİL 2026-2027 | BursaStore Demo"
+      "title": "Yayla Kapüşonlu Sweatshirt Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2145,10 +2258,11 @@
     }
   },
   {
-    "route": "/urun/nb-kamp-hoodie-sweat-kirik-beyaz-2026-2027",
+    "route": "/urun/yayla-kapusonlu-sweatshirt-krem",
+    "oldRoute": "/urun/nb-kamp-hoodie-sweat-kirik-beyaz-2026-2027",
     "new": {
       "status": 200,
-      "title": "NB KAMP HOODIE SWEAT KIRIK BEYAZ 2026-2027 | BursaStore Demo"
+      "title": "Yayla Kapüşonlu Sweatshirt Krem | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2156,10 +2270,11 @@
     }
   },
   {
-    "route": "/urun/t-shirt-0-yaka-timsah-siyah",
+    "route": "/urun/flama-baskili-tisort-siyah",
+    "oldRoute": "/urun/t-shirt-0-yaka-timsah-siyah",
     "new": {
       "status": 200,
-      "title": "T-SHİRT 0 YAKA TİMSAH SİYAH | BursaStore Demo"
+      "title": "Flama Baskılı Tişört Siyah | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2167,10 +2282,11 @@
     }
   },
   {
-    "route": "/urun/1963-bayrakli-t-shirt-siyah-2026",
+    "route": "/urun/uc-bayrak-tisort-siyah",
+    "oldRoute": "/urun/1963-bayrakli-t-shirt-siyah-2026",
     "new": {
       "status": 200,
-      "title": "1963 BAYRAKLI T-SHIRT SİYAH 2026 | BursaStore Demo"
+      "title": "Üç Bayrak Tişört Siyah | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2178,10 +2294,11 @@
     }
   },
   {
-    "route": "/urun/nb-kamp-kaban-mont-yesil-2026-2027",
+    "route": "/urun/tipi-kamp-kabani-yesil",
+    "oldRoute": "/urun/nb-kamp-kaban-mont-yesil-2026-2027",
     "new": {
       "status": 200,
-      "title": "NB KAMP KABAN MONT YEŞİL (2026-2027) | BursaStore Demo"
+      "title": "Tipi Kamp Kabanı Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2189,10 +2306,11 @@
     }
   },
   {
-    "route": "/urun/nb-kamp-kaban-mont-siyah-2026-2027",
+    "route": "/urun/tipi-kamp-kabani-siyah",
+    "oldRoute": "/urun/nb-kamp-kaban-mont-siyah-2026-2027",
     "new": {
       "status": 200,
-      "title": "NB KAMP KABAN MONT SİYAH (2026-2027) | BursaStore Demo"
+      "title": "Tipi Kamp Kabanı Siyah | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2200,10 +2318,11 @@
     }
   },
   {
-    "route": "/urun/nb-kamp-kaban-mont-gri-2026-2027",
+    "route": "/urun/tipi-kamp-kabani-gri",
+    "oldRoute": "/urun/nb-kamp-kaban-mont-gri-2026-2027",
     "new": {
       "status": 200,
-      "title": "NB KAMP KABAN MONT GRİ (2026-2027) | BursaStore Demo"
+      "title": "Tipi Kamp Kabanı Gri | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2211,10 +2330,11 @@
     }
   },
   {
-    "route": "/urun/nb-kamp-yelek-yesil-2026-2027",
+    "route": "/urun/tipi-kamp-yelegi-yesil",
+    "oldRoute": "/urun/nb-kamp-yelek-yesil-2026-2027",
     "new": {
       "status": 200,
-      "title": "NB KAMP YELEK YEŞİL (2026-2027) | BursaStore Demo"
+      "title": "Tipi Kamp Yeleği Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2222,10 +2342,11 @@
     }
   },
   {
-    "route": "/urun/nb-kamp-yelek-siyah-2026-2027",
+    "route": "/urun/tipi-kamp-yelegi-siyah",
+    "oldRoute": "/urun/nb-kamp-yelek-siyah-2026-2027",
     "new": {
       "status": 200,
-      "title": "NB KAMP YELEK SİYAH (2026-2027) | BursaStore Demo"
+      "title": "Tipi Kamp Yeleği Siyah | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2233,10 +2354,11 @@
     }
   },
   {
-    "route": "/urun/kapsonlu-uc-ip-sweat-teksas-beyaz",
+    "route": "/urun/tezahurat-kapusonlu-sweatshirt-beyaz",
+    "oldRoute": "/urun/kapsonlu-uc-ip-sweat-teksas-beyaz",
     "new": {
       "status": 200,
-      "title": "KAPŞONLU ÜÇ İP SWEAT TEKSAS BEYAZ | BursaStore Demo"
+      "title": "Tezahürat Kapüşonlu Sweatshirt Beyaz | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2244,10 +2366,11 @@
     }
   },
   {
-    "route": "/urun/kapsonlu-uc-ip-sweat-teksas-siyah",
+    "route": "/urun/tezahurat-kapusonlu-sweatshirt-siyah",
+    "oldRoute": "/urun/kapsonlu-uc-ip-sweat-teksas-siyah",
     "new": {
       "status": 200,
-      "title": "KAPŞONLU ÜÇ İP SWEAT TEKSAS SİYAH | BursaStore Demo"
+      "title": "Tezahürat Kapüşonlu Sweatshirt Siyah | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2255,10 +2378,11 @@
     }
   },
   {
-    "route": "/urun/sweat-yakali-yarim-fer-bursaspor-yesil",
+    "route": "/urun/kordon-yarim-fermuarli-sweatshirt-yesil",
+    "oldRoute": "/urun/sweat-yakali-yarim-fer-bursaspor-yesil",
     "new": {
       "status": 200,
-      "title": "SWEAT YAKALI YARIM FER.BURSASPOR YEŞİL | BursaStore Demo"
+      "title": "Kordon Yarım Fermuarlı Sweatshirt Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2266,10 +2390,11 @@
     }
   },
   {
-    "route": "/urun/sweat-yakali-yarim-fer-bursaspor-beyaz",
+    "route": "/urun/kordon-yarim-fermuarli-sweatshirt-beyaz",
+    "oldRoute": "/urun/sweat-yakali-yarim-fer-bursaspor-beyaz",
     "new": {
       "status": 200,
-      "title": "SWEAT YAKALI YARIM FER.BURSASPOR BEYAZ | BursaStore Demo"
+      "title": "Kordon Yarım Fermuarlı Sweatshirt Beyaz | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2277,10 +2402,11 @@
     }
   },
   {
-    "route": "/urun/kapsonlu-uc-ip-sweat-teksas-yesil",
+    "route": "/urun/tezahurat-kapusonlu-sweatshirt-yesil",
+    "oldRoute": "/urun/kapsonlu-uc-ip-sweat-teksas-yesil",
     "new": {
       "status": 200,
-      "title": "KAPŞONLU ÜÇ İP SWEAT TEKSAS YEŞİL | BursaStore Demo"
+      "title": "Tezahürat Kapüşonlu Sweatshirt Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2288,10 +2414,11 @@
     }
   },
   {
-    "route": "/urun/kapsonlu-uc-ip-sweat-iheanacho-siyah",
+    "route": "/urun/golcu-kapusonlu-sweatshirt-siyah",
+    "oldRoute": "/urun/kapsonlu-uc-ip-sweat-iheanacho-siyah",
     "new": {
       "status": 200,
-      "title": "KAPŞONLU ÜÇ İP SWEAT IHEANACHO SİYAH | BursaStore Demo"
+      "title": "Golcü Kapüşonlu Sweatshirt Siyah | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2299,10 +2426,11 @@
     }
   },
   {
-    "route": "/urun/nb-tek-alt-jogger-yesil-2026-2027",
+    "route": "/urun/rampa-jogger-esofman-alti-yesil",
+    "oldRoute": "/urun/nb-tek-alt-jogger-yesil-2026-2027",
     "new": {
       "status": 200,
-      "title": "NB TEK ALT JOGGER YEŞİL 2026-2027 | BursaStore Demo"
+      "title": "Rampa Jogger Eşofman Altı Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2310,10 +2438,11 @@
     }
   },
   {
-    "route": "/urun/nb-tek-alt-jogger-koyu-lacivert-2026-2027",
+    "route": "/urun/rampa-jogger-esofman-alti-lacivert",
+    "oldRoute": "/urun/nb-tek-alt-jogger-koyu-lacivert-2026-2027",
     "new": {
       "status": 200,
-      "title": "NB TEK ALT JOGGER KOYU LACİVERT 2026-2027 | BursaStore Demo"
+      "title": "Rampa Jogger Eşofman Altı Lacivert | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2321,10 +2450,11 @@
     }
   },
   {
-    "route": "/urun/nb-mac-short-beyaz-2026-2027",
+    "route": "/urun/ilk-duduk-mac-sortu-beyaz",
+    "oldRoute": "/urun/nb-mac-short-beyaz-2026-2027",
     "new": {
       "status": 200,
-      "title": "NB MAÇ SHORT BEYAZ (2026-2027) | BursaStore Demo"
+      "title": "İlk Düdük Maç Şortu Beyaz | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2332,10 +2462,11 @@
     }
   },
   {
-    "route": "/urun/nb-mac-short-koyu-yesil-2026-2027",
+    "route": "/urun/ilk-duduk-mac-sortu-koyu-yesil",
+    "oldRoute": "/urun/nb-mac-short-koyu-yesil-2026-2027",
     "new": {
       "status": 200,
-      "title": "NB MAÇ SHORT KOYU YEŞİL (2026-2027) | BursaStore Demo"
+      "title": "İlk Düdük Maç Şortu Koyu Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2343,10 +2474,11 @@
     }
   },
   {
-    "route": "/urun/nb-mac-short-yesil-2026-2027",
+    "route": "/urun/ilk-duduk-mac-sortu-yesil",
+    "oldRoute": "/urun/nb-mac-short-yesil-2026-2027",
     "new": {
       "status": 200,
-      "title": "NB MAÇ SHORT YEŞİL (2026-2027) | BursaStore Demo"
+      "title": "İlk Düdük Maç Şortu Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2354,10 +2486,11 @@
     }
   },
   {
-    "route": "/urun/sweat-tam-fermuar-bursaspor-yesil",
+    "route": "/urun/kordon-tam-fermuarli-sweatshirt-yesil",
+    "oldRoute": "/urun/sweat-tam-fermuar-bursaspor-yesil",
     "new": {
       "status": 200,
-      "title": "SWEAT TAM FERMUAR BURSASPOR YEŞİL | BursaStore Demo"
+      "title": "Kordon Tam Fermuarlı Sweatshirt Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2365,10 +2498,11 @@
     }
   },
   {
-    "route": "/urun/sweat-tam-fermuar-bursaspor-beyaz",
+    "route": "/urun/kordon-tam-fermuarli-sweatshirt-beyaz",
+    "oldRoute": "/urun/sweat-tam-fermuar-bursaspor-beyaz",
     "new": {
       "status": 200,
-      "title": "SWEAT TAM FERMUAR BURSASPOR BEYAZ | BursaStore Demo"
+      "title": "Kordon Tam Fermuarlı Sweatshirt Beyaz | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2376,10 +2510,11 @@
     }
   },
   {
-    "route": "/urun/kapsonlu-uc-ip-sweat-bursaspor-beyaz",
+    "route": "/urun/aksamustu-kapusonlu-sweatshirt-beyaz",
+    "oldRoute": "/urun/kapsonlu-uc-ip-sweat-bursaspor-beyaz",
     "new": {
       "status": 200,
-      "title": "KAPŞONLU ÜÇ İP SWEAT BURSASPOR BEYAZ | BursaStore Demo"
+      "title": "Akşamüstü Kapüşonlu Sweatshirt Beyaz | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2387,10 +2522,11 @@
     }
   },
   {
-    "route": "/urun/kapsonlu-uc-ip-sweat-bursaspor-yesil",
+    "route": "/urun/aksamustu-kapusonlu-sweatshirt-yesil",
+    "oldRoute": "/urun/kapsonlu-uc-ip-sweat-bursaspor-yesil",
     "new": {
       "status": 200,
-      "title": "KAPŞONLU ÜÇ İP SWEAT BURSASPOR YEŞİL | BursaStore Demo"
+      "title": "Akşamüstü Kapüşonlu Sweatshirt Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2398,10 +2534,11 @@
     }
   },
   {
-    "route": "/urun/kadin-mont-siyah-slim-fit",
+    "route": "/urun/kadin-kar-alti-kapitone-mont-siyah",
+    "oldRoute": "/urun/kadin-mont-siyah-slim-fit",
     "new": {
       "status": 200,
-      "title": "KADIN MONT SİYAH (SLIM FIT) | BursaStore Demo"
+      "title": "Kadın Kar Altı Kapitone Mont Siyah | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2409,10 +2546,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-kadin-yelek-yesil",
+    "route": "/urun/kadin-keci-yolu-sisme-yelek-yesil",
+    "oldRoute": "/urun/bursaspor-kadin-yelek-yesil",
     "new": {
       "status": 200,
-      "title": "BURSASPOR KADIN YELEK YEŞİL | BursaStore Demo"
+      "title": "Kadın Keçi Yolu Şişme Yelek Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2420,10 +2558,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-kadin-yelek-beyaz",
+    "route": "/urun/kadin-keci-yolu-sisme-yelek-beyaz",
+    "oldRoute": "/urun/bursaspor-kadin-yelek-beyaz",
     "new": {
       "status": 200,
-      "title": "BURSASPOR KADIN YELEK BEYAZ | BursaStore Demo"
+      "title": "Kadın Keçi Yolu Şişme Yelek Beyaz | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2431,10 +2570,11 @@
     }
   },
   {
-    "route": "/urun/kadin-yagmurluk-yesil-beyaz",
+    "route": "/urun/kadin-lodos-yagmurluk-yesil-beyaz",
+    "oldRoute": "/urun/kadin-yagmurluk-yesil-beyaz",
     "new": {
       "status": 200,
-      "title": "KADIN YAĞMURLUK YEŞİL BEYAZ | BursaStore Demo"
+      "title": "Kadın Lodos Yağmurluk Yeşil-Beyaz | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2442,10 +2582,11 @@
     }
   },
   {
-    "route": "/urun/kadin-kapsonlu-est-1963-beyaz",
+    "route": "/urun/kadin-mahalle-kapusonlu-sweatshirt-beyaz",
+    "oldRoute": "/urun/kadin-kapsonlu-est-1963-beyaz",
     "new": {
       "status": 200,
-      "title": "KADIN KAPŞONLU EST 1963 BEYAZ | BursaStore Demo"
+      "title": "Kadın Mahalle Kapüşonlu Sweatshirt Beyaz | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2453,10 +2594,11 @@
     }
   },
   {
-    "route": "/urun/kadin-kapsonlu-est-1963-siyah",
+    "route": "/urun/kadin-mahalle-kapusonlu-sweatshirt-siyah",
+    "oldRoute": "/urun/kadin-kapsonlu-est-1963-siyah",
     "new": {
       "status": 200,
-      "title": "KADIN KAPŞONLU EST 1963 SİYAH | BursaStore Demo"
+      "title": "Kadın Mahalle Kapüşonlu Sweatshirt Siyah | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2464,10 +2606,11 @@
     }
   },
   {
-    "route": "/urun/kadin-kapsonlu-est-1963-yesil",
+    "route": "/urun/kadin-mahalle-kapusonlu-sweatshirt-yesil",
+    "oldRoute": "/urun/kadin-kapsonlu-est-1963-yesil",
     "new": {
       "status": 200,
-      "title": "KADIN KAPŞONLU EST 1963 YEŞİL | BursaStore Demo"
+      "title": "Kadın Mahalle Kapüşonlu Sweatshirt Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2475,10 +2618,11 @@
     }
   },
   {
-    "route": "/urun/nb-kamp-fermuarli-esofman-ust-gri-kadin",
+    "route": "/urun/kadin-dinlenme-gunu-spor-ust-gri",
+    "oldRoute": "/urun/nb-kamp-fermuarli-esofman-ust-gri-kadin",
     "new": {
       "status": 200,
-      "title": "NB KAMP FERMUARLI EŞOFMAN ÜST GRİ KADIN | BursaStore Demo"
+      "title": "Kadın Dinlenme Günü Spor Üst Gri | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2486,10 +2630,11 @@
     }
   },
   {
-    "route": "/urun/kadin-t-shirt-sampiyon-2025-2026-yesil",
+    "route": "/urun/kadin-mac-gunu-tisort-yesil",
+    "oldRoute": "/urun/kadin-t-shirt-sampiyon-2025-2026-yesil",
     "new": {
       "status": 200,
-      "title": "KADIN T-SHIRT ŞAMPİYON 2025-2026 YEŞİL | BursaStore Demo"
+      "title": "Kadın Maç Günü Tişört Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2497,10 +2642,11 @@
     }
   },
   {
-    "route": "/urun/kadin-t-shirt-sampiyon-2025-2026-beyaz",
+    "route": "/urun/kadin-mac-gunu-tisort-beyaz",
+    "oldRoute": "/urun/kadin-t-shirt-sampiyon-2025-2026-beyaz",
     "new": {
       "status": 200,
-      "title": "KADIN T-SHIRT ŞAMPİYON 2025-2026 BEYAZ | BursaStore Demo"
+      "title": "Kadın Maç Günü Tişört Beyaz | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2508,10 +2654,11 @@
     }
   },
   {
-    "route": "/urun/kadin-nb-2025-2026-sampiyon-t-shirt-yesil",
+    "route": "/urun/kadin-tribun-cizimi-performans-tisortu-yesil",
+    "oldRoute": "/urun/kadin-nb-2025-2026-sampiyon-t-shirt-yesil",
     "new": {
       "status": 200,
-      "title": "KADIN NB 2025-2026 ŞAMPİYON T-SHİRT YEŞİL | BursaStore Demo"
+      "title": "Kadın Tribün Çizimi Performans Tişörtü Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2519,10 +2666,11 @@
     }
   },
   {
-    "route": "/urun/c-t-shirt-1963-bursa-siyah-2026",
+    "route": "/urun/cocuk-mahalle-takimi-tisort-siyah",
+    "oldRoute": "/urun/c-t-shirt-1963-bursa-siyah-2026",
     "new": {
       "status": 200,
-      "title": "Ç. T-SHİRT 1963 BURSA SİYAH 2026 | BursaStore Demo"
+      "title": "Çocuk Mahalle Takımı Tişört Siyah | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2530,10 +2678,11 @@
     }
   },
   {
-    "route": "/urun/c-t-shirt-reflektor-bursaspor-siyah-2026",
+    "route": "/urun/cocuk-far-isigi-yansimali-tisort-siyah",
+    "oldRoute": "/urun/c-t-shirt-reflektor-bursaspor-siyah-2026",
     "new": {
       "status": 200,
-      "title": "Ç. T-SHİRT REFLEKTÖR BURSASPOR SİYAH 2026 | BursaStore Demo"
+      "title": "Çocuk Far Işığı Yansımalı Tişört Siyah | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2541,10 +2690,11 @@
     }
   },
   {
-    "route": "/urun/c-t-shirt-reflektor-bursaspor-beyaz-2026",
+    "route": "/urun/cocuk-far-isigi-yansimali-tisort-beyaz",
+    "oldRoute": "/urun/c-t-shirt-reflektor-bursaspor-beyaz-2026",
     "new": {
       "status": 200,
-      "title": "Ç. T-SHİRT REFLEKTÖR BURSASPOR BEYAZ 2026 | BursaStore Demo"
+      "title": "Çocuk Far Işığı Yansımalı Tişört Beyaz | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2552,10 +2702,11 @@
     }
   },
   {
-    "route": "/urun/c-t-shirt-gold-since-arma-1963-beyaz-2026",
+    "route": "/urun/cocuk-altin-iz-baskili-tisort-beyaz",
+    "oldRoute": "/urun/c-t-shirt-gold-since-arma-1963-beyaz-2026",
     "new": {
       "status": 200,
-      "title": "Ç. T-SHİRT GOLD SİNCE ARMA 1963 BEYAZ 2026 | BursaStore Demo"
+      "title": "Çocuk Altın İz Baskılı Tişört Beyaz | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2563,10 +2714,11 @@
     }
   },
   {
-    "route": "/urun/c-t-shirt-gold-since-arma-1963-siyah-2026",
+    "route": "/urun/cocuk-altin-iz-baskili-tisort-siyah",
+    "oldRoute": "/urun/c-t-shirt-gold-since-arma-1963-siyah-2026",
     "new": {
       "status": 200,
-      "title": "Ç. T-SHİRT GOLD SİNCE ARMA 1963 SİYAH 2026 | BursaStore Demo"
+      "title": "Çocuk Altın İz Baskılı Tişört Siyah | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2574,10 +2726,11 @@
     }
   },
   {
-    "route": "/urun/cocuk-t-shirt-green-army-siyah-2026",
+    "route": "/urun/cocuk-ova-ruzgari-tisort-siyah",
+    "oldRoute": "/urun/cocuk-t-shirt-green-army-siyah-2026",
     "new": {
       "status": 200,
-      "title": "ÇOCUK T-SHİRT GREEN ARMY SİYAH 2026 | BursaStore Demo"
+      "title": "Çocuk Ova Rüzgarı Tişört Siyah | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2585,10 +2738,11 @@
     }
   },
   {
-    "route": "/urun/cocuk-t-shirt-green-army-beyaz-2026",
+    "route": "/urun/cocuk-ova-ruzgari-tisort-beyaz",
+    "oldRoute": "/urun/cocuk-t-shirt-green-army-beyaz-2026",
     "new": {
       "status": 200,
-      "title": "ÇOCUK T-SHİRT GREEN ARMY BEYAZ 2026 | BursaStore Demo"
+      "title": "Çocuk Ova Rüzgarı Tişört Beyaz | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2596,10 +2750,11 @@
     }
   },
   {
-    "route": "/urun/cocuk-nb-2025-2026-sampiyon-t-shirt-yesil",
+    "route": "/urun/cocuk-tribun-cizimi-performans-tisortu-yesil",
+    "oldRoute": "/urun/cocuk-nb-2025-2026-sampiyon-t-shirt-yesil",
     "new": {
       "status": 200,
-      "title": "ÇOCUK NB 2025-2026 ŞAMPİYON T-SHİRT YEŞİL | BursaStore Demo"
+      "title": "Çocuk Tribün Çizimi Performans Tişörtü Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2607,10 +2762,11 @@
     }
   },
   {
-    "route": "/urun/cocuk-t-shirt-sampiyon-beyaz",
+    "route": "/urun/cocuk-mac-gunu-tisort-beyaz",
+    "oldRoute": "/urun/cocuk-t-shirt-sampiyon-beyaz",
     "new": {
       "status": 200,
-      "title": "ÇOCUK T-SHİRT ŞAMPİYON BEYAZ | BursaStore Demo"
+      "title": "Çocuk Maç Günü Tişört Beyaz | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2618,10 +2774,11 @@
     }
   },
   {
-    "route": "/urun/cocuk-t-shirt-sampiyon-yesil",
+    "route": "/urun/cocuk-mac-gunu-tisort-yesil",
+    "oldRoute": "/urun/cocuk-t-shirt-sampiyon-yesil",
     "new": {
       "status": 200,
-      "title": "ÇOCUK T-SHİRT ŞAMPİYON YEŞİL | BursaStore Demo"
+      "title": "Çocuk Maç Günü Tişört Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2629,10 +2786,11 @@
     }
   },
   {
-    "route": "/urun/cocuk-yesil-beyaz-yagmurluk-lastikli-kol",
+    "route": "/urun/cocuk-lodos-lastikli-yagmurluk-yesil-beyaz",
+    "oldRoute": "/urun/cocuk-yesil-beyaz-yagmurluk-lastikli-kol",
     "new": {
       "status": 200,
-      "title": "ÇOCUK YEŞİL BEYAZ YAĞMURLUK LASTİKLİ KOL | BursaStore Demo"
+      "title": "Çocuk Lodos Lastikli Yağmurluk Yeşil-Beyaz | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2640,10 +2798,11 @@
     }
   },
   {
-    "route": "/urun/cocuk-yesil-yelek",
+    "route": "/urun/cocuk-keci-yolu-sisme-yelek-yesil",
+    "oldRoute": "/urun/cocuk-yesil-yelek",
     "new": {
       "status": 200,
-      "title": "ÇOCUK YEŞİL YELEK | BursaStore Demo"
+      "title": "Çocuk Keçi Yolu Şişme Yelek Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2651,10 +2810,11 @@
     }
   },
   {
-    "route": "/urun/cocuk-beyaz-yelek",
+    "route": "/urun/cocuk-keci-yolu-sisme-yelek-beyaz",
+    "oldRoute": "/urun/cocuk-beyaz-yelek",
     "new": {
       "status": 200,
-      "title": "ÇOCUK BEYAZ YELEK | BursaStore Demo"
+      "title": "Çocuk Keçi Yolu Şişme Yelek Beyaz | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2662,10 +2822,11 @@
     }
   },
   {
-    "route": "/urun/cocuk-retro-ceket-fistik-yesil",
+    "route": "/urun/cocuk-bahar-dali-fermuarli-ceket-fistik-yesili",
+    "oldRoute": "/urun/cocuk-retro-ceket-fistik-yesil",
     "new": {
       "status": 200,
-      "title": "ÇOCUK RETRO CEKET FISTIK YEŞİL | BursaStore Demo"
+      "title": "Çocuk Bahar Dalı Fermuarlı Ceket Fıstık Yeşili | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2673,10 +2834,11 @@
     }
   },
   {
-    "route": "/urun/cocuk-yagmurluk-yesil-beyaz",
+    "route": "/urun/cocuk-lodos-yagmurluk-yesil-beyaz",
+    "oldRoute": "/urun/cocuk-yagmurluk-yesil-beyaz",
     "new": {
       "status": 200,
-      "title": "ÇOCUK YAĞMURLUK YEŞİL BEYAZ | BursaStore Demo"
+      "title": "Çocuk Lodos Yağmurluk Yeşil-Beyaz | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2684,10 +2846,11 @@
     }
   },
   {
-    "route": "/urun/cocuk-mont-siyah",
+    "route": "/urun/cocuk-kar-alti-sisme-mont-siyah",
+    "oldRoute": "/urun/cocuk-mont-siyah",
     "new": {
       "status": 200,
-      "title": "ÇOCUK MONT SİYAH | BursaStore Demo"
+      "title": "Çocuk Kar Altı Şişme Mont Siyah | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2695,10 +2858,11 @@
     }
   },
   {
-    "route": "/urun/cocuk-yagmurluk-siyah-yesil",
+    "route": "/urun/cocuk-lodos-yagmurluk-siyah",
+    "oldRoute": "/urun/cocuk-yagmurluk-siyah-yesil",
     "new": {
       "status": 200,
-      "title": "ÇOCUK YAĞMURLUK SİYAH-YEŞİL | BursaStore Demo"
+      "title": "Çocuk Lodos Yağmurluk Siyah | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2706,10 +2870,11 @@
     }
   },
   {
-    "route": "/urun/cocuk-esofman-tek-alt-lastikli-siyah",
+    "route": "/urun/cocuk-teneffus-esofman-alti-siyah",
+    "oldRoute": "/urun/cocuk-esofman-tek-alt-lastikli-siyah",
     "new": {
       "status": 200,
-      "title": "Çocuk Eşofman Tek Alt Lastikli Siyah | BursaStore Demo"
+      "title": "Çocuk Teneffüs Eşofman Altı Siyah | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2717,10 +2882,11 @@
     }
   },
   {
-    "route": "/urun/cocuk-esofman-tek-alt-lastikli-fume",
+    "route": "/urun/cocuk-teneffus-esofman-alti-gri",
+    "oldRoute": "/urun/cocuk-esofman-tek-alt-lastikli-fume",
     "new": {
       "status": 200,
-      "title": "Çocuk Eşofman Tek Alt Lastikli Füme | BursaStore Demo"
+      "title": "Çocuk Teneffüs Eşofman Altı Gri | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2728,10 +2894,11 @@
     }
   },
   {
-    "route": "/urun/cocuk-t-shirt-arma-1963-yesil-2026",
+    "route": "/urun/cocuk-rozet-baskili-tisort-yesil",
+    "oldRoute": "/urun/cocuk-t-shirt-arma-1963-yesil-2026",
     "new": {
       "status": 200,
-      "title": "ÇOCUK T-SHIRT (ARMA) 1963 YEŞİL 2026 | BursaStore Demo"
+      "title": "Çocuk Rozet Baskılı Tişört Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2739,10 +2906,11 @@
     }
   },
   {
-    "route": "/urun/cocuk-t-shirt-arma-1963-siyah-2026",
+    "route": "/urun/cocuk-rozet-baskili-tisort-siyah",
+    "oldRoute": "/urun/cocuk-t-shirt-arma-1963-siyah-2026",
     "new": {
       "status": 200,
-      "title": "ÇOCUK T-SHIRT (ARMA) 1963 SİYAH 2026 | BursaStore Demo"
+      "title": "Çocuk Rozet Baskılı Tişört Siyah | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2750,10 +2918,11 @@
     }
   },
   {
-    "route": "/urun/cocuk-1963-bayrakli-t-shirt-siyah-2026",
+    "route": "/urun/cocuk-uc-bayrak-tisort-siyah",
+    "oldRoute": "/urun/cocuk-1963-bayrakli-t-shirt-siyah-2026",
     "new": {
       "status": 200,
-      "title": "ÇOCUK 1963 BAYRAKLI T-SHIRT SİYAH 2026 | BursaStore Demo"
+      "title": "Çocuk Üç Bayrak Tişört Siyah | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2761,10 +2930,11 @@
     }
   },
   {
-    "route": "/urun/cocuk-yumruklu-teksas-t-shirt-siyah-2026",
+    "route": "/urun/cocuk-flama-baskili-tisort-siyah",
+    "oldRoute": "/urun/cocuk-yumruklu-teksas-t-shirt-siyah-2026",
     "new": {
       "status": 200,
-      "title": "ÇOCUK YUMRUKLU TEKSAS T-SHIRT SİYAH 2026 | BursaStore Demo"
+      "title": "Çocuk Flama Baskılı Tişört Siyah | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2772,10 +2942,11 @@
     }
   },
   {
-    "route": "/urun/cocuk-nb-seremoni-hk-yesil-2026-2027",
+    "route": "/urun/cocuk-gezgin-kapusonlu-mont-haki",
+    "oldRoute": "/urun/cocuk-nb-seremoni-hk-yesil-2026-2027",
     "new": {
       "status": 200,
-      "title": "ÇOCUK NB SEREMONİ HK.YEŞİL (2026-2027) | BursaStore Demo"
+      "title": "Çocuk Gezgin Kapüşonlu Mont Haki | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2783,10 +2954,11 @@
     }
   },
   {
-    "route": "/urun/cocuk-nb-seremoni-k-yesil-2026-2027",
+    "route": "/urun/cocuk-gezgin-kapusonlu-mont-koyu-yesil",
+    "oldRoute": "/urun/cocuk-nb-seremoni-k-yesil-2026-2027",
     "new": {
       "status": 200,
-      "title": "ÇOCUK NB SEREMONİ K.YEŞİL (2026-2027) | BursaStore Demo"
+      "title": "Çocuk Gezgin Kapüşonlu Mont Koyu Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2794,10 +2966,11 @@
     }
   },
   {
-    "route": "/urun/cocuk-sweat-logo-beyaz-2026",
+    "route": "/urun/cocuk-teneffus-sweatshirt-beyaz",
+    "oldRoute": "/urun/cocuk-sweat-logo-beyaz-2026",
     "new": {
       "status": 200,
-      "title": "ÇOCUK SWEAT LOGO BEYAZ 2026 | BursaStore Demo"
+      "title": "Çocuk Teneffüs Sweatshirt Beyaz | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2805,10 +2978,11 @@
     }
   },
   {
-    "route": "/urun/cocuk-sweat-logo-siyah-2026",
+    "route": "/urun/cocuk-teneffus-sweatshirt-siyah",
+    "oldRoute": "/urun/cocuk-sweat-logo-siyah-2026",
     "new": {
       "status": 200,
-      "title": "ÇOCUK SWEAT LOGO SİYAH 2026 | BursaStore Demo"
+      "title": "Çocuk Teneffüs Sweatshirt Siyah | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2816,10 +2990,11 @@
     }
   },
   {
-    "route": "/urun/cocuk-kapsonlu-uc-ip-sweat-teksas-beyaz",
+    "route": "/urun/cocuk-tezahurat-kapusonlu-sweatshirt-beyaz",
+    "oldRoute": "/urun/cocuk-kapsonlu-uc-ip-sweat-teksas-beyaz",
     "new": {
       "status": 200,
-      "title": "ÇOCUK KAPŞONLU ÜÇ İP SWEAT TEKSAS BEYAZ | BursaStore Demo"
+      "title": "Çocuk Tezahürat Kapüşonlu Sweatshirt Beyaz | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2827,10 +3002,11 @@
     }
   },
   {
-    "route": "/urun/cocuk-kapsonlu-uc-ip-sweat-teksas-siyah",
+    "route": "/urun/cocuk-tezahurat-kapusonlu-sweatshirt-siyah",
+    "oldRoute": "/urun/cocuk-kapsonlu-uc-ip-sweat-teksas-siyah",
     "new": {
       "status": 200,
-      "title": "ÇOCUK KAPŞONLU ÜÇ İP SWEAT TEKSAS SİYAH | BursaStore Demo"
+      "title": "Çocuk Tezahürat Kapüşonlu Sweatshirt Siyah | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2838,10 +3014,11 @@
     }
   },
   {
-    "route": "/urun/cocuk-arma-tek-alt-siyah",
+    "route": "/urun/cocuk-bahce-esofman-alti-siyah",
+    "oldRoute": "/urun/cocuk-arma-tek-alt-siyah",
     "new": {
       "status": 200,
-      "title": "ÇOCUK ARMA TEK ALT SİYAH | BursaStore Demo"
+      "title": "Çocuk Bahçe Eşofman Altı Siyah | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2849,10 +3026,11 @@
     }
   },
   {
-    "route": "/urun/cocuk-arma-tek-alt-beyaz",
+    "route": "/urun/cocuk-bahce-esofman-alti-beyaz",
+    "oldRoute": "/urun/cocuk-arma-tek-alt-beyaz",
     "new": {
       "status": 200,
-      "title": "ÇOCUK ARMA TEK ALT BEYAZ | BursaStore Demo"
+      "title": "Çocuk Bahçe Eşofman Altı Beyaz | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2860,10 +3038,11 @@
     }
   },
   {
-    "route": "/urun/cocuk-esofman-ust-bursaspor-f-yesil",
+    "route": "/urun/cocuk-okul-yolu-sweatshirt-yesil",
+    "oldRoute": "/urun/cocuk-esofman-ust-bursaspor-f-yesil",
     "new": {
       "status": 200,
-      "title": "ÇOCUK EŞOFMAN ÜST BURSASPOR F.YEŞİL | BursaStore Demo"
+      "title": "Çocuk Okul Yolu Sweatshirt Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2871,10 +3050,11 @@
     }
   },
   {
-    "route": "/urun/cocuk-bursaspor-tek-alt-siyah-2026",
+    "route": "/urun/cocuk-okul-yolu-esofman-alti-siyah",
+    "oldRoute": "/urun/cocuk-bursaspor-tek-alt-siyah-2026",
     "new": {
       "status": 200,
-      "title": "ÇOCUK BURSASPOR TEK ALT SİYAH 2026 | BursaStore Demo"
+      "title": "Çocuk Okul Yolu Eşofman Altı Siyah | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2882,10 +3062,11 @@
     }
   },
   {
-    "route": "/urun/cocuk-kapsonlu-uc-ip-sweat-teksas-yesil",
+    "route": "/urun/cocuk-tezahurat-kapusonlu-sweatshirt-yesil",
+    "oldRoute": "/urun/cocuk-kapsonlu-uc-ip-sweat-teksas-yesil",
     "new": {
       "status": 200,
-      "title": "ÇOCUK KAPŞONLU ÜÇ İP SWEAT TEKSAS YEŞİL | BursaStore Demo"
+      "title": "Çocuk Tezahürat Kapüşonlu Sweatshirt Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2893,10 +3074,11 @@
     }
   },
   {
-    "route": "/urun/cocuk-kapsonlu-uc-ip-sweat-iheanacho-siyah",
+    "route": "/urun/cocuk-golcu-kapusonlu-sweatshirt-siyah",
+    "oldRoute": "/urun/cocuk-kapsonlu-uc-ip-sweat-iheanacho-siyah",
     "new": {
       "status": 200,
-      "title": "ÇOCUK KAPŞONLU ÜÇ İP SWEAT IHEANACHO SİYAH | BursaStore Demo"
+      "title": "Çocuk Golcü Kapüşonlu Sweatshirt Siyah | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2904,10 +3086,11 @@
     }
   },
   {
-    "route": "/urun/cocuk-nb-full-zip-hoodie-siyah-2026-2027",
+    "route": "/urun/cocuk-sis-fermuarli-hoodie-siyah",
+    "oldRoute": "/urun/cocuk-nb-full-zip-hoodie-siyah-2026-2027",
     "new": {
       "status": 200,
-      "title": "ÇOCUK NB FULL ZIP HOODİE SİYAH ( 2026-2027 ) | BursaStore Demo"
+      "title": "Çocuk Sis Fermuarlı Hoodie Siyah | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2915,10 +3098,11 @@
     }
   },
   {
-    "route": "/urun/cocuk-nb-full-zip-hoodie-yesil-2026-2027",
+    "route": "/urun/cocuk-sis-fermuarli-hoodie-yesil",
+    "oldRoute": "/urun/cocuk-nb-full-zip-hoodie-yesil-2026-2027",
     "new": {
       "status": 200,
-      "title": "ÇOCUK NB FULL ZIP HOODİE YEŞİL ( 2026-2027 ) | BursaStore Demo"
+      "title": "Çocuk Sis Fermuarlı Hoodie Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2926,10 +3110,11 @@
     }
   },
   {
-    "route": "/urun/cocuk-kapsonlu-uc-ip-sweat-bursaspor-beyaz",
+    "route": "/urun/cocuk-aksamustu-kapusonlu-sweatshirt-beyaz",
+    "oldRoute": "/urun/cocuk-kapsonlu-uc-ip-sweat-bursaspor-beyaz",
     "new": {
       "status": 200,
-      "title": "ÇOCUK KAPŞONLU ÜÇ İP SWEAT BURSASPOR BEYAZ | BursaStore Demo"
+      "title": "Çocuk Akşamüstü Kapüşonlu Sweatshirt Beyaz | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2937,10 +3122,11 @@
     }
   },
   {
-    "route": "/urun/cocuk-kapsonlu-uc-ip-sweat-bursaspor-yesil",
+    "route": "/urun/cocuk-aksamustu-kapusonlu-sweatshirt-yesil",
+    "oldRoute": "/urun/cocuk-kapsonlu-uc-ip-sweat-bursaspor-yesil",
     "new": {
       "status": 200,
-      "title": "ÇOCUK KAPŞONLU ÜÇ İP SWEAT BURSASPOR YEŞİL | BursaStore Demo"
+      "title": "Çocuk Akşamüstü Kapüşonlu Sweatshirt Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2948,10 +3134,11 @@
     }
   },
   {
-    "route": "/urun/bebek-bahcivan-tulum-takim-yesilbeyaz-2026",
+    "route": "/urun/bebek-fidan-bahcivan-tulum-takimi",
+    "oldRoute": "/urun/bebek-bahcivan-tulum-takim-yesilbeyaz-2026",
     "new": {
       "status": 200,
-      "title": "BEBEK BAHÇIVAN TULUM TAKIM YEŞİLBEYAZ 2026 | BursaStore Demo"
+      "title": "Bebek Fidan Bahçıvan Tulum Takımı | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2959,10 +3146,11 @@
     }
   },
   {
-    "route": "/urun/atki-sal-bursaspor-turkiye",
+    "route": "/urun/cift-yon-sal-atki-yesil",
+    "oldRoute": "/urun/atki-sal-bursaspor-turkiye",
     "new": {
       "status": 200,
-      "title": "ATKI ŞAL BURSASPOR-TÜRKİYE | BursaStore Demo"
+      "title": "Çift Yön Şal Atkı Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2970,10 +3158,11 @@
     }
   },
   {
-    "route": "/urun/atki-kelechi-iheanacho-2026-yesil",
+    "route": "/urun/golcu-atki-yesil",
+    "oldRoute": "/urun/atki-kelechi-iheanacho-2026-yesil",
     "new": {
       "status": 200,
-      "title": "ATKI KELECHİ İHEANACHO 2026 YEŞİL | BursaStore Demo"
+      "title": "Golcü Atkı Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2981,10 +3170,11 @@
     }
   },
   {
-    "route": "/urun/atki-yun-yesil-beyaz",
+    "route": "/urun/kis-orgusu-yun-atki-yesil-beyaz",
+    "oldRoute": "/urun/atki-yun-yesil-beyaz",
     "new": {
       "status": 200,
-      "title": "ATKI YÜN YEŞİL BEYAZ | BursaStore Demo"
+      "title": "Kış Örgüsü Yün Atkı Yeşil-Beyaz | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -2992,10 +3182,11 @@
     }
   },
   {
-    "route": "/urun/atki-yun-yesil-ince-cizgili",
+    "route": "/urun/kis-orgusu-yun-atki-ince-cizgili-yesil",
+    "oldRoute": "/urun/atki-yun-yesil-ince-cizgili",
     "new": {
       "status": 200,
-      "title": "ATKI YÜN YEŞİL İNCE ÇİZGİLİ | BursaStore Demo"
+      "title": "Kış Örgüsü Yün Atkı İnce Çizgili Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3003,10 +3194,11 @@
     }
   },
   {
-    "route": "/urun/atki-yun-yesil-cizgili",
+    "route": "/urun/kis-orgusu-yun-atki-cizgili-yesil",
+    "oldRoute": "/urun/atki-yun-yesil-cizgili",
     "new": {
       "status": 200,
-      "title": "ATKI YÜN YEŞİL ÇİZGİLİ | BursaStore Demo"
+      "title": "Kış Örgüsü Yün Atkı Çizgili Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3014,10 +3206,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-kartlik-siyah",
+    "route": "/urun/ince-dikis-kartlik-siyah",
+    "oldRoute": "/urun/bursaspor-kartlik-siyah",
     "new": {
       "status": 200,
-      "title": "Bursaspor Kartlık Siyah | BursaStore Demo"
+      "title": "İnce Dikiş Kartlık Siyah | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3025,10 +3218,11 @@
     }
   },
   {
-    "route": "/urun/anahtarlik-metal-bursaspor-logo",
+    "route": "/urun/altigen-metal-anahtarlik-yesil",
+    "oldRoute": "/urun/anahtarlik-metal-bursaspor-logo",
     "new": {
       "status": 200,
-      "title": "ANAHTARLIK METAL BURSASPOR LOGO | BursaStore Demo"
+      "title": "Altıgen Metal Anahtarlık Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3036,10 +3230,11 @@
     }
   },
   {
-    "route": "/urun/bez-toka-beyaz-2026",
+    "route": "/urun/dalga-bez-toka-beyaz",
+    "oldRoute": "/urun/bez-toka-beyaz-2026",
     "new": {
       "status": 200,
-      "title": "BEZ TOKA BEYAZ 2026 | BursaStore Demo"
+      "title": "Dalga Bez Toka Beyaz | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3047,10 +3242,11 @@
     }
   },
   {
-    "route": "/urun/bez-toka-siyah-2026",
+    "route": "/urun/dalga-bez-toka-siyah",
+    "oldRoute": "/urun/bez-toka-siyah-2026",
     "new": {
       "status": 200,
-      "title": "BEZ TOKA SİYAH 2026 | BursaStore Demo"
+      "title": "Dalga Bez Toka Siyah | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3058,10 +3254,11 @@
     }
   },
   {
-    "route": "/urun/bileklik-bursaspor-2026-gold",
+    "route": "/urun/burgu-zincir-bileklik-altin",
+    "oldRoute": "/urun/bileklik-bursaspor-2026-gold",
     "new": {
       "status": 200,
-      "title": "BİLEKLİK BURSASPOR 2026 GOLD | BursaStore Demo"
+      "title": "Burgu Zincir Bileklik Altın | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3069,10 +3266,11 @@
     }
   },
   {
-    "route": "/urun/anahtarlik-metal-nb-fetih",
+    "route": "/urun/mini-forma-anahtarlik-uluabat",
+    "oldRoute": "/urun/anahtarlik-metal-nb-fetih",
     "new": {
       "status": 200,
-      "title": "ANAHTARLIK METAL NB FETİH | BursaStore Demo"
+      "title": "Mini Forma Anahtarlık Uluabat | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3080,10 +3278,11 @@
     }
   },
   {
-    "route": "/urun/anahtarlik-metal-nb-vizyon",
+    "route": "/urun/mini-forma-anahtarlik-ipekyolu",
+    "oldRoute": "/urun/anahtarlik-metal-nb-vizyon",
     "new": {
       "status": 200,
-      "title": "ANAHTARLIK METAL NB VİZYON | BursaStore Demo"
+      "title": "Mini Forma Anahtarlık İpekyolu | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3091,10 +3290,11 @@
     }
   },
   {
-    "route": "/urun/anahtarlik-metal-nb-bursa",
+    "route": "/urun/mini-forma-anahtarlik-teleferik",
+    "oldRoute": "/urun/anahtarlik-metal-nb-bursa",
     "new": {
       "status": 200,
-      "title": "ANAHTARLIK METAL NB BURSA | BursaStore Demo"
+      "title": "Mini Forma Anahtarlık Teleferik | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3102,10 +3302,11 @@
     }
   },
   {
-    "route": "/urun/anahtarlik-metal-nb-sampiyon",
+    "route": "/urun/mini-forma-anahtarlik-zirve",
+    "oldRoute": "/urun/anahtarlik-metal-nb-sampiyon",
     "new": {
       "status": 200,
-      "title": "ANAHTARLIK METAL NB ŞAMPİYON | BursaStore Demo"
+      "title": "Mini Forma Anahtarlık Zirve | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3113,10 +3314,11 @@
     }
   },
   {
-    "route": "/urun/anahtarlik-metal-nb-cizgili",
+    "route": "/urun/mini-forma-anahtarlik-cinar",
+    "oldRoute": "/urun/anahtarlik-metal-nb-cizgili",
     "new": {
       "status": 200,
-      "title": "ANAHTARLIK METAL NB ÇİZGİLİ | BursaStore Demo"
+      "title": "Mini Forma Anahtarlık Çınar | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3124,10 +3326,11 @@
     }
   },
   {
-    "route": "/urun/oto-ayna-koku-ciceksi",
+    "route": "/urun/cam-agaci-oto-kokusu-ciceksi",
+    "oldRoute": "/urun/oto-ayna-koku-ciceksi",
     "new": {
       "status": 200,
-      "title": "OTO AYNA KOKU (ÇİÇEKSİ) | BursaStore Demo"
+      "title": "Çam Ağacı Oto Kokusu Çiçeksi | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3135,10 +3338,11 @@
     }
   },
   {
-    "route": "/urun/bileklik-bursaspor-2026-gold-cocuk",
+    "route": "/urun/cocuk-burgu-zincir-bileklik-altin",
+    "oldRoute": "/urun/bileklik-bursaspor-2026-gold-cocuk",
     "new": {
       "status": 200,
-      "title": "BİLEKLİK BURSASPOR 2026 GOLD ÇOCUK | BursaStore Demo"
+      "title": "Çocuk Burgu Zincir Bileklik Altın | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3146,10 +3350,11 @@
     }
   },
   {
-    "route": "/urun/bileklik-bursaspor-2026-gri-cocuk",
+    "route": "/urun/cocuk-burgu-zincir-bileklik-gri",
+    "oldRoute": "/urun/bileklik-bursaspor-2026-gri-cocuk",
     "new": {
       "status": 200,
-      "title": "BİLEKLİK BURSASPOR 2026 GRİ ÇOCUK | BursaStore Demo"
+      "title": "Çocuk Burgu Zincir Bileklik Gri | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3157,10 +3362,11 @@
     }
   },
   {
-    "route": "/urun/bileklik-timsah-2026-gold",
+    "route": "/urun/yesil-tasli-bileklik-altin",
+    "oldRoute": "/urun/bileklik-timsah-2026-gold",
     "new": {
       "status": 200,
-      "title": "BİLEKLİK TİMSAH 2026 GOLD | BursaStore Demo"
+      "title": "Yeşil Taşlı Bileklik Altın | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3168,10 +3374,11 @@
     }
   },
   {
-    "route": "/urun/timsah-stadyum-isikli-led-stand",
+    "route": "/urun/isikli-stadyum-maketi",
+    "oldRoute": "/urun/timsah-stadyum-isikli-led-stand",
     "new": {
       "status": 200,
-      "title": "TİMSAH STADYUM IŞIKLI LED STAND | BursaStore Demo"
+      "title": "Işıklı Stadyum Maketi | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3179,10 +3386,11 @@
     }
   },
   {
-    "route": "/urun/sarj-2-li-set-bursaspor",
+    "route": "/urun/devre-arasi-ikili-sarj-seti",
+    "oldRoute": "/urun/sarj-2-li-set-bursaspor",
     "new": {
       "status": 200,
-      "title": "ŞARJ 2 Lİ SET BURSASPOR | BursaStore Demo"
+      "title": "Devre Arası İkili Şarj Seti | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3190,10 +3398,11 @@
     }
   },
   {
-    "route": "/urun/sarj-basligi-bursaspor",
+    "route": "/urun/devre-arasi-sarj-basligi",
+    "oldRoute": "/urun/sarj-basligi-bursaspor",
     "new": {
       "status": 200,
-      "title": "ŞARJ BAŞLIĞI BURSASPOR | BursaStore Demo"
+      "title": "Devre Arası Şarj Başlığı | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3201,10 +3410,11 @@
     }
   },
   {
-    "route": "/urun/5000-mah-powerbank-bursaspor-taraftar",
+    "route": "/urun/devre-arasi-powerbank-5000-mah",
+    "oldRoute": "/urun/5000-mah-powerbank-bursaspor-taraftar",
     "new": {
       "status": 200,
-      "title": "5000 mAH POWERBANK BURSASPOR TARAFTAR | BursaStore Demo"
+      "title": "Devre Arası Powerbank 5000 mAh | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3212,10 +3422,11 @@
     }
   },
   {
-    "route": "/urun/35x50-tuval-kanvas-tablo-yesil-forma",
+    "route": "/urun/suluboya-forma-kanvas-tablo-35x50",
+    "oldRoute": "/urun/35x50-tuval-kanvas-tablo-yesil-forma",
     "new": {
       "status": 200,
-      "title": "35X50 TUVAL KANVAS TABLO YEŞİL FORMA | BursaStore Demo"
+      "title": "Suluboya Forma Kanvas Tablo 35x50 | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3223,10 +3434,11 @@
     }
   },
   {
-    "route": "/urun/35x50-tuval-kanvas-tablo-bursaspor",
+    "route": "/urun/firca-izi-kanvas-tablo-35x50",
+    "oldRoute": "/urun/35x50-tuval-kanvas-tablo-bursaspor",
     "new": {
       "status": 200,
-      "title": "35X50 TUVAL KANVAS TABLO BURSASPOR | BursaStore Demo"
+      "title": "Fırça İzi Kanvas Tablo 35x50 | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3234,10 +3446,11 @@
     }
   },
   {
-    "route": "/urun/buyuk-granurlu-isikli-tablo-bursaspor",
+    "route": "/urun/tribun-manzarali-isikli-tablo-buyuk",
+    "oldRoute": "/urun/buyuk-granurlu-isikli-tablo-bursaspor",
     "new": {
       "status": 200,
-      "title": "BÜYÜK GRANÜRLÜ IŞIKLI TABLO BURSASPOR | BursaStore Demo"
+      "title": "Tribün Manzaralı Işıklı Tablo Büyük | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3245,10 +3458,11 @@
     }
   },
   {
-    "route": "/urun/kucuk-granurlu-isikli-tablo-bursaspor",
+    "route": "/urun/tribun-manzarali-isikli-tablo-kucuk",
+    "oldRoute": "/urun/kucuk-granurlu-isikli-tablo-bursaspor",
     "new": {
       "status": 200,
-      "title": "KÜÇÜK GRANÜRLÜ IŞIKLI TABLO BURSASPOR | BursaStore Demo"
+      "title": "Tribün Manzaralı Işıklı Tablo Küçük | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3256,10 +3470,11 @@
     }
   },
   {
-    "route": "/urun/25x35-tuval-kanvas-tablo-sampiyon-forma",
+    "route": "/urun/zirve-forma-kanvas-tablo-25x35",
+    "oldRoute": "/urun/25x35-tuval-kanvas-tablo-sampiyon-forma",
     "new": {
       "status": 200,
-      "title": "25X35 TUVAL KANVAS TABLO ŞAMPİYON FORMA | BursaStore Demo"
+      "title": "Zirve Forma Kanvas Tablo 25x35 | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3267,10 +3482,11 @@
     }
   },
   {
-    "route": "/urun/25x35-tuval-kanvas-tablo-yesil-forma",
+    "route": "/urun/suluboya-forma-kanvas-tablo-25x35",
+    "oldRoute": "/urun/25x35-tuval-kanvas-tablo-yesil-forma",
     "new": {
       "status": 200,
-      "title": "25X35 TUVAL KANVAS TABLO YEŞİL FORMA | BursaStore Demo"
+      "title": "Suluboya Forma Kanvas Tablo 25x35 | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3278,10 +3494,11 @@
     }
   },
   {
-    "route": "/urun/25x35-tuval-kanvas-tablo-bursaspor",
+    "route": "/urun/firca-izi-kanvas-tablo-25x35",
+    "oldRoute": "/urun/25x35-tuval-kanvas-tablo-bursaspor",
     "new": {
       "status": 200,
-      "title": "25X35 TUVAL KANVAS TABLO BURSASPOR | BursaStore Demo"
+      "title": "Fırça İzi Kanvas Tablo 25x35 | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3289,10 +3506,11 @@
     }
   },
   {
-    "route": "/urun/kisisellestirilebilir-led-isikli-forma-bursaspor",
+    "route": "/urun/kisiye-ozel-isikli-forma-cercevesi",
+    "oldRoute": "/urun/kisisellestirilebilir-led-isikli-forma-bursaspor",
     "new": {
       "status": 200,
-      "title": "KİŞİSELLEŞTİRİLEBİLİR LED IŞIKLI FORMA BURSASPOR | BursaStore Demo"
+      "title": "Kişiye Özel Işıklı Forma Çerçevesi | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3300,10 +3518,11 @@
     }
   },
   {
-    "route": "/urun/kisisellestirilebilir-cerceve-forma-bursaspor",
+    "route": "/urun/kisiye-ozel-forma-cercevesi",
+    "oldRoute": "/urun/kisisellestirilebilir-cerceve-forma-bursaspor",
     "new": {
       "status": 200,
-      "title": "KİŞİSELLEŞTİRİLEBİLİR ÇERÇEVE FORMA BURSASPOR | BursaStore Demo"
+      "title": "Kişiye Özel Forma Çerçevesi | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3311,10 +3530,11 @@
     }
   },
   {
-    "route": "/urun/kucuk-boy-puzzle-bursaspor",
+    "route": "/urun/stadyum-yapbozu-kucuk-boy",
+    "oldRoute": "/urun/kucuk-boy-puzzle-bursaspor",
     "new": {
       "status": 200,
-      "title": "KÜÇÜK BOY PUZZLE BURSASPOR | BursaStore Demo"
+      "title": "Stadyum Yapbozu Küçük Boy | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3322,10 +3542,11 @@
     }
   },
   {
-    "route": "/urun/buyuk-boy-puzzle-bursaspor",
+    "route": "/urun/stadyum-yapbozu-buyuk-boy",
+    "oldRoute": "/urun/buyuk-boy-puzzle-bursaspor",
     "new": {
       "status": 200,
-      "title": "BÜYÜK BOY PUZZLE BURSASPOR | BursaStore Demo"
+      "title": "Stadyum Yapbozu Büyük Boy | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3333,10 +3554,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-logo-semsiye",
+    "route": "/urun/dort-mevsim-baston-semsiye",
+    "oldRoute": "/urun/bursaspor-logo-semsiye",
     "new": {
       "status": 200,
-      "title": "BURSASPOR LOGO ŞEMSİYE | BursaStore Demo"
+      "title": "Dört Mevsim Baston Şemsiye | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3344,10 +3566,11 @@
     }
   },
   {
-    "route": "/urun/mug-seramik-arma",
+    "route": "/urun/sirli-seramik-kupa-yesil",
+    "oldRoute": "/urun/mug-seramik-arma",
     "new": {
       "status": 200,
-      "title": "MUG SERAMİK ARMA | BursaStore Demo"
+      "title": "Sırlı Seramik Kupa Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3355,10 +3578,11 @@
     }
   },
   {
-    "route": "/urun/bez-canta-yesil-2026",
+    "route": "/urun/pazar-yeri-bez-canta-yesil",
+    "oldRoute": "/urun/bez-canta-yesil-2026",
     "new": {
       "status": 200,
-      "title": "BEZ ÇANTA YEŞİL 2026 | BursaStore Demo"
+      "title": "Pazar Yeri Bez Çanta Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3366,10 +3590,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-kisa-termos-yesil-300-ml",
+    "route": "/urun/yol-arkadasi-kisa-termos-yesil-300-ml",
+    "oldRoute": "/urun/bursaspor-kisa-termos-yesil-300-ml",
     "new": {
       "status": 200,
-      "title": "BURSASPOR KISA TERMOS YEŞİL 300 ml | BursaStore Demo"
+      "title": "Yol Arkadaşı Kısa Termos Yeşil 300 ml | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3377,10 +3602,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-uzun-termos-yesil-400-ml",
+    "route": "/urun/yol-arkadasi-uzun-termos-yesil-400-ml",
+    "oldRoute": "/urun/bursaspor-uzun-termos-yesil-400-ml",
     "new": {
       "status": 200,
-      "title": "BURSASPOR UZUN TERMOS YEŞİL 400 ml | BursaStore Demo"
+      "title": "Yol Arkadaşı Uzun Termos Yeşil 400 ml | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3388,10 +3614,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-kisa-termos-siyah-350-ml",
+    "route": "/urun/yol-arkadasi-kisa-termos-siyah-350-ml",
+    "oldRoute": "/urun/bursaspor-kisa-termos-siyah-350-ml",
     "new": {
       "status": 200,
-      "title": "BURSASPOR KISA TERMOS SİYAH 350 ml | BursaStore Demo"
+      "title": "Yol Arkadaşı Kısa Termos Siyah 350 ml | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3399,10 +3626,11 @@
     }
   },
   {
-    "route": "/urun/anahtarlik-siyah",
+    "route": "/urun/dalga-kabartmali-anahtarlik-siyah",
+    "oldRoute": "/urun/anahtarlik-siyah",
     "new": {
       "status": 200,
-      "title": "ANAHTARLIK SİYAH | BursaStore Demo"
+      "title": "Dalga Kabartmalı Anahtarlık Siyah | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3410,10 +3638,11 @@
     }
   },
   {
-    "route": "/urun/anahtarlik-timsah",
+    "route": "/urun/nehir-dostu-figur-anahtarlik",
+    "oldRoute": "/urun/anahtarlik-timsah",
     "new": {
       "status": 200,
-      "title": "ANAHTARLIK TİMSAH | BursaStore Demo"
+      "title": "Nehir Dostu Figür Anahtarlık | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3421,10 +3650,11 @@
     }
   },
   {
-    "route": "/urun/anahtarlik-fetih",
+    "route": "/urun/mini-forma-anahtarlik-klasik",
+    "oldRoute": "/urun/anahtarlik-fetih",
     "new": {
       "status": 200,
-      "title": "ANAHTARLIK FETİH | BursaStore Demo"
+      "title": "Mini Forma Anahtarlık Klasik | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3432,10 +3662,11 @@
     }
   },
   {
-    "route": "/urun/plaj-havlusu-logo",
+    "route": "/urun/kumsal-plaj-havlusu-iki-renkli",
+    "oldRoute": "/urun/plaj-havlusu-logo",
     "new": {
       "status": 200,
-      "title": "PLAJ HAVLUSU LOGO | BursaStore Demo"
+      "title": "Kumsal Plaj Havlusu İki Renkli | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3443,10 +3674,11 @@
     }
   },
   {
-    "route": "/urun/desenli-bursaspor-plaj-havlusu-2026",
+    "route": "/urun/kumsal-plaj-havlusu-genis-cizgili",
+    "oldRoute": "/urun/desenli-bursaspor-plaj-havlusu-2026",
     "new": {
       "status": 200,
-      "title": "DESENLİ BURSASPOR PLAJ HAVLUSU 2026 | BursaStore Demo"
+      "title": "Kumsal Plaj Havlusu Geniş Çizgili | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3454,10 +3686,11 @@
     }
   },
   {
-    "route": "/urun/plaj-havlusu-green-army-1963",
+    "route": "/urun/iskele-plaj-havlusu",
+    "oldRoute": "/urun/plaj-havlusu-green-army-1963",
     "new": {
       "status": 200,
-      "title": "PLAJ HAVLUSU GREEN ARMY 1963 | BursaStore Demo"
+      "title": "İskele Plaj Havlusu | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3465,10 +3698,11 @@
     }
   },
   {
-    "route": "/urun/plaj-havlusu-1963",
+    "route": "/urun/mendirek-plaj-havlusu",
+    "oldRoute": "/urun/plaj-havlusu-1963",
     "new": {
       "status": 200,
-      "title": "PLAJ HAVLUSU 1963 | BursaStore Demo"
+      "title": "Mendirek Plaj Havlusu | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3476,10 +3710,11 @@
     }
   },
   {
-    "route": "/urun/plaj-havlusu-timsah",
+    "route": "/urun/marti-plaj-havlusu",
+    "oldRoute": "/urun/plaj-havlusu-timsah",
     "new": {
       "status": 200,
-      "title": "PLAJ HAVLUSU TİMSAH | BursaStore Demo"
+      "title": "Martı Plaj Havlusu | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3487,10 +3722,11 @@
     }
   },
   {
-    "route": "/urun/plaj-havlusu-bursa-yazi",
+    "route": "/urun/sahil-yolu-plaj-havlusu",
+    "oldRoute": "/urun/plaj-havlusu-bursa-yazi",
     "new": {
       "status": 200,
-      "title": "PLAJ HAVLUSU BURSA YAZI | BursaStore Demo"
+      "title": "Sahil Yolu Plaj Havlusu | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3498,10 +3734,11 @@
     }
   },
   {
-    "route": "/urun/plaj-havlusu-timsah-1963",
+    "route": "/urun/yelken-plaj-havlusu",
+    "oldRoute": "/urun/plaj-havlusu-timsah-1963",
     "new": {
       "status": 200,
-      "title": "PLAJ HAVLUSU TİMSAH 1963 | BursaStore Demo"
+      "title": "Yelken Plaj Havlusu | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3509,10 +3746,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-arma-siyah-sapka",
+    "route": "/urun/sokak-arasi-sapka-siyah",
+    "oldRoute": "/urun/bursaspor-arma-siyah-sapka",
     "new": {
       "status": 200,
-      "title": "BURSASPOR ARMA SİYAH ŞAPKA | BursaStore Demo"
+      "title": "Sokak Arası Şapka Siyah | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3520,10 +3758,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-arma-beyaz-sapka",
+    "route": "/urun/sokak-arasi-sapka-beyaz",
+    "oldRoute": "/urun/bursaspor-arma-beyaz-sapka",
     "new": {
       "status": 200,
-      "title": "BURSASPOR ARMA BEYAZ ŞAPKA | BursaStore Demo"
+      "title": "Sokak Arası Şapka Beyaz | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3531,10 +3770,11 @@
     }
   },
   {
-    "route": "/urun/sapka-bs-yesil",
+    "route": "/urun/kaldirim-sapka-yesil",
+    "oldRoute": "/urun/sapka-bs-yesil",
     "new": {
       "status": 200,
-      "title": "ŞAPKA BS YEŞİL | BursaStore Demo"
+      "title": "Kaldırım Şapka Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3542,10 +3782,11 @@
     }
   },
   {
-    "route": "/urun/sapka-1963-beyaz",
+    "route": "/urun/pazar-sabahi-sapka-beyaz",
+    "oldRoute": "/urun/sapka-1963-beyaz",
     "new": {
       "status": 200,
-      "title": "ŞAPKA 1963 BEYAZ | BursaStore Demo"
+      "title": "Pazar Sabahı Şapka Beyaz | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3553,10 +3794,11 @@
     }
   },
   {
-    "route": "/urun/oval-sapka-16-bursaspor-beyaz",
+    "route": "/urun/oval-siper-sapka-beyaz",
+    "oldRoute": "/urun/oval-sapka-16-bursaspor-beyaz",
     "new": {
       "status": 200,
-      "title": "OVAL ŞAPKA 16 BURSASPOR BEYAZ | BursaStore Demo"
+      "title": "Oval Siper Şapka Beyaz | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3564,10 +3806,11 @@
     }
   },
   {
-    "route": "/urun/oval-sapka-16-bursaspor-siyah",
+    "route": "/urun/oval-siper-sapka-siyah",
+    "oldRoute": "/urun/oval-sapka-16-bursaspor-siyah",
     "new": {
       "status": 200,
-      "title": "OVAL ŞAPKA 16 BURSASPOR SİYAH | BursaStore Demo"
+      "title": "Oval Siper Şapka Siyah | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3575,10 +3818,11 @@
     }
   },
   {
-    "route": "/urun/nb-sapka-bursaspor-bs-siyah-2026",
+    "route": "/urun/keskin-siper-sapka-siyah",
+    "oldRoute": "/urun/nb-sapka-bursaspor-bs-siyah-2026",
     "new": {
       "status": 200,
-      "title": "NB ŞAPKA BURSASPOR BS SİYAH 2026 | BursaStore Demo"
+      "title": "Keskin Siper Şapka Siyah | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3586,10 +3830,11 @@
     }
   },
   {
-    "route": "/urun/nb-sapka-bursaspor-bs-yesil-2026",
+    "route": "/urun/keskin-siper-sapka-yesil",
+    "oldRoute": "/urun/nb-sapka-bursaspor-bs-yesil-2026",
     "new": {
       "status": 200,
-      "title": "NB ŞAPKA BURSASPOR BS YEŞİL 2026 | BursaStore Demo"
+      "title": "Keskin Siper Şapka Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3597,10 +3842,11 @@
     }
   },
   {
-    "route": "/urun/nb-sapka-bursaspor-logo-siyah-2026",
+    "route": "/urun/usta-isi-sapka-siyah",
+    "oldRoute": "/urun/nb-sapka-bursaspor-logo-siyah-2026",
     "new": {
       "status": 200,
-      "title": "NB ŞAPKA BURSASPOR LOGO SİYAH 2026 | BursaStore Demo"
+      "title": "Usta İşi Şapka Siyah | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3608,10 +3854,11 @@
     }
   },
   {
-    "route": "/urun/nb-sapka-bursaspor-logo-yesil-2026",
+    "route": "/urun/usta-isi-sapka-yesil",
+    "oldRoute": "/urun/nb-sapka-bursaspor-logo-yesil-2026",
     "new": {
       "status": 200,
-      "title": "NB ŞAPKA BURSASPOR LOGO YEŞİL 2026 | BursaStore Demo"
+      "title": "Usta İşi Şapka Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3619,10 +3866,11 @@
     }
   },
   {
-    "route": "/urun/nb-sapka-bursaspor-logo-yesil-beyaz-2026",
+    "route": "/urun/usta-isi-sapka-yesil-beyaz",
+    "oldRoute": "/urun/nb-sapka-bursaspor-logo-yesil-beyaz-2026",
     "new": {
       "status": 200,
-      "title": "NB ŞAPKA BURSASPOR LOGO YEŞİL-BEYAZ 2026 | BursaStore Demo"
+      "title": "Usta İşi Şapka Yeşil-Beyaz | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3630,10 +3878,11 @@
     }
   },
   {
-    "route": "/urun/oval-sapka-bursaspor-yesil",
+    "route": "/urun/oval-siper-sapka-yesil",
+    "oldRoute": "/urun/oval-sapka-bursaspor-yesil",
     "new": {
       "status": 200,
-      "title": "OVAL ŞAPKA BURSASPOR YEŞİL | BursaStore Demo"
+      "title": "Oval Siper Şapka Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3641,10 +3890,11 @@
     }
   },
   {
-    "route": "/urun/oval-sapka-bursaspor-k-yesil",
+    "route": "/urun/oval-siper-sapka-koyu-yesil",
+    "oldRoute": "/urun/oval-sapka-bursaspor-k-yesil",
     "new": {
       "status": 200,
-      "title": "OVAL ŞAPKA BURSASPOR K.YEŞİL | BursaStore Demo"
+      "title": "Oval Siper Şapka Koyu Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3652,10 +3902,11 @@
     }
   },
   {
-    "route": "/urun/sapka-bs-siyah",
+    "route": "/urun/kaldirim-sapka-siyah",
+    "oldRoute": "/urun/sapka-bs-siyah",
     "new": {
       "status": 200,
-      "title": "ŞAPKA BS SİYAH | BursaStore Demo"
+      "title": "Kaldırım Şapka Siyah | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3663,10 +3914,11 @@
     }
   },
   {
-    "route": "/urun/sapka-teksas-1967-beyaz",
+    "route": "/urun/tezahurat-sapka-beyaz",
+    "oldRoute": "/urun/sapka-teksas-1967-beyaz",
     "new": {
       "status": 200,
-      "title": "ŞAPKA TEKSAS 1967 BEYAZ | BursaStore Demo"
+      "title": "Tezahürat Şapka Beyaz | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3674,10 +3926,11 @@
     }
   },
   {
-    "route": "/urun/sapka-16-yesil",
+    "route": "/urun/mevsimlik-sapka-yesil",
+    "oldRoute": "/urun/sapka-16-yesil",
     "new": {
       "status": 200,
-      "title": "ŞAPKA 16 YEŞİL | BursaStore Demo"
+      "title": "Mevsimlik Şapka Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3685,10 +3938,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-arma-yesil-sapka",
+    "route": "/urun/sokak-arasi-sapka-yesil",
+    "oldRoute": "/urun/bursaspor-arma-yesil-sapka",
     "new": {
       "status": 200,
-      "title": "BURSASPOR ARMA YEŞİL ŞAPKA | BursaStore Demo"
+      "title": "Sokak Arası Şapka Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3696,10 +3950,11 @@
     }
   },
   {
-    "route": "/urun/bere-yun-siyah-logo",
+    "route": "/urun/fitilli-yun-bere-siyah",
+    "oldRoute": "/urun/bere-yun-siyah-logo",
     "new": {
       "status": 200,
-      "title": "BERE YÜN SİYAH LOGO | BursaStore Demo"
+      "title": "Fitilli Yün Bere Siyah | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3707,10 +3962,11 @@
     }
   },
   {
-    "route": "/urun/bere-yun-yesil-logo",
+    "route": "/urun/fitilli-yun-bere-yesil",
+    "oldRoute": "/urun/bere-yun-yesil-logo",
     "new": {
       "status": 200,
-      "title": "BERE YÜN YEŞİL LOGO | BursaStore Demo"
+      "title": "Fitilli Yün Bere Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3718,10 +3974,11 @@
     }
   },
   {
-    "route": "/urun/bayrak-masa-cubuklu",
+    "route": "/urun/masaustu-bayrak-krom-direkli",
+    "oldRoute": "/urun/bayrak-masa-cubuklu",
     "new": {
       "status": 200,
-      "title": "BAYRAK MASA ÇUBUKLU | BursaStore Demo"
+      "title": "Masaüstü Bayrak Krom Direkli | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3729,10 +3986,11 @@
     }
   },
   {
-    "route": "/urun/flama-ucgen-bayrak-20x30",
+    "route": "/urun/puskullu-ucgen-flama-20x30",
+    "oldRoute": "/urun/flama-ucgen-bayrak-20x30",
     "new": {
       "status": 200,
-      "title": "FLAMA ÜÇGEN BAYRAK (20X30) | BursaStore Demo"
+      "title": "Püsküllü Üçgen Flama 20x30 | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3740,10 +3998,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-plastik-gunes-gozlugu-erkek-9003-c06",
+    "route": "/urun/koseli-gunes-gozlugu-fume",
+    "oldRoute": "/urun/bursaspor-plastik-gunes-gozlugu-erkek-9003-c06",
     "new": {
       "status": 200,
-      "title": "BURSASPOR PLASTİK GÜNEŞ GÖZLÜĞÜ ERKEK 9003 C06 | BursaStore Demo"
+      "title": "Köşeli Güneş Gözlüğü Füme | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3751,10 +4010,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-plastik-gunes-gozlugu-erkek-9070-c01",
+    "route": "/urun/koseli-gunes-gozlugu-fume-yesili",
+    "oldRoute": "/urun/bursaspor-plastik-gunes-gozlugu-erkek-9070-c01",
     "new": {
       "status": 200,
-      "title": "BURSASPOR PLASTİK GÜNEŞ GÖZLÜĞÜ ERKEK 9070 C01 | BursaStore Demo"
+      "title": "Köşeli Güneş Gözlüğü Füme Yeşili | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3762,10 +4022,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-plastik-gunes-gozlugu-erkek-9022-m119",
+    "route": "/urun/ruzgar-gunes-gozlugu-kehribar",
+    "oldRoute": "/urun/bursaspor-plastik-gunes-gozlugu-erkek-9022-m119",
     "new": {
       "status": 200,
-      "title": "BURSASPOR PLASTİK GÜNEŞ GÖZLÜĞÜ ERKEK 9022 M119 | BursaStore Demo"
+      "title": "Rüzgar Güneş Gözlüğü Kehribar | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3773,10 +4034,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-plastik-gunes-gozlugu-erkek-9022-m06",
+    "route": "/urun/ruzgar-gunes-gozlugu-fume-yesili",
+    "oldRoute": "/urun/bursaspor-plastik-gunes-gozlugu-erkek-9022-m06",
     "new": {
       "status": 200,
-      "title": "BURSASPOR PLASTİK GÜNEŞ GÖZLÜĞÜ ERKEK 9022 M06 | BursaStore Demo"
+      "title": "Rüzgar Güneş Gözlüğü Füme Yeşili | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3784,10 +4046,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-polarize-gunes-gozlugu-cocuk-9507-bs05",
+    "route": "/urun/cocuk-kumsal-polarize-gunes-gozlugu-yesil",
+    "oldRoute": "/urun/bursaspor-polarize-gunes-gozlugu-cocuk-9507-bs05",
     "new": {
       "status": 200,
-      "title": "BURSASPOR POLARİZE GÜNEŞ GÖZLÜĞÜ ÇOCUK 9507 BS05 | BursaStore Demo"
+      "title": "Çocuk Kumsal Polarize Güneş Gözlüğü Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3795,10 +4058,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-polarize-gunes-gozlugu-cocuk-9507-bs03",
+    "route": "/urun/cocuk-kumsal-polarize-gunes-gozlugu-seffaf",
+    "oldRoute": "/urun/bursaspor-polarize-gunes-gozlugu-cocuk-9507-bs03",
     "new": {
       "status": 200,
-      "title": "BURSASPOR POLARİZE GÜNEŞ GÖZLÜĞÜ ÇOCUK 9507 BS03 | BursaStore Demo"
+      "title": "Çocuk Kumsal Polarize Güneş Gözlüğü Şeffaf | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3806,10 +4070,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-plastik-gunes-gozlugu-bayan-9076-c06",
+    "route": "/urun/kadin-kedi-gozu-gunes-gozlugu",
+    "oldRoute": "/urun/bursaspor-plastik-gunes-gozlugu-bayan-9076-c06",
     "new": {
       "status": 200,
-      "title": "BURSASPOR PLASTİK GÜNEŞ GÖZLÜĞÜ BAYAN 9076 C06 | BursaStore Demo"
+      "title": "Kadın Kedi Gözü Güneş Gözlüğü | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3817,10 +4082,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-plastik-gunes-gozlugu-unisex-9050-c06",
+    "route": "/urun/yuvarlak-cerceve-gunes-gozlugu",
+    "oldRoute": "/urun/bursaspor-plastik-gunes-gozlugu-unisex-9050-c06",
     "new": {
       "status": 200,
-      "title": "BURSASPOR PLASTİK GÜNEŞ GÖZLÜĞÜ UNİSEX 9050 C06 | BursaStore Demo"
+      "title": "Yuvarlak Çerçeve Güneş Gözlüğü | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3828,10 +4094,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-plastik-gunes-gozlugu-unisex-9251-c06",
+    "route": "/urun/metal-kopru-gunes-gozlugu",
+    "oldRoute": "/urun/bursaspor-plastik-gunes-gozlugu-unisex-9251-c06",
     "new": {
       "status": 200,
-      "title": "BURSASPOR PLASTİK GÜNEŞ GÖZLÜĞÜ UNİSEX 9251 C06 | BursaStore Demo"
+      "title": "Metal Köprü Güneş Gözlüğü | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3839,10 +4106,11 @@
     }
   },
   {
-    "route": "/urun/bez-canta-beyaz-2026",
+    "route": "/urun/buzgulu-bez-canta-beyaz",
+    "oldRoute": "/urun/bez-canta-beyaz-2026",
     "new": {
       "status": 200,
-      "title": "BEZ ÇANTA BEYAZ 2026 | BursaStore Demo"
+      "title": "Büzgülü Bez Çanta Beyaz | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3850,10 +4118,11 @@
     }
   },
   {
-    "route": "/urun/nb-sirt-cantasi-yesil-2026-2027",
+    "route": "/urun/gunubirlik-sirt-cantasi-yesil",
+    "oldRoute": "/urun/nb-sirt-cantasi-yesil-2026-2027",
     "new": {
       "status": 200,
-      "title": "NB SIRT ÇANTASI YEŞİL (2026-2027) | BursaStore Demo"
+      "title": "Günübirlik Sırt Çantası Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3861,10 +4130,11 @@
     }
   },
   {
-    "route": "/urun/nb-sirt-cantasi-siyah-2026-2027",
+    "route": "/urun/gunubirlik-sirt-cantasi-siyah",
+    "oldRoute": "/urun/nb-sirt-cantasi-siyah-2026-2027",
     "new": {
       "status": 200,
-      "title": "NB SIRT ÇANTASI SİYAH (2026-2027) | BursaStore Demo"
+      "title": "Günübirlik Sırt Çantası Siyah | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3872,10 +4142,11 @@
     }
   },
   {
-    "route": "/urun/nb-ayakkabi-kozmetik-cantasi-yesil-2026-2027",
+    "route": "/urun/gunubirlik-ayakkabi-ve-bakim-cantasi-yesil",
+    "oldRoute": "/urun/nb-ayakkabi-kozmetik-cantasi-yesil-2026-2027",
     "new": {
       "status": 200,
-      "title": "NB AYAKKABI&#x2F;KOZMETİK ÇANTASI YEŞİL (2026-2027) | BursaStore Demo"
+      "title": "Günübirlik Ayakkabı ve Bakım Çantası Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3883,10 +4154,11 @@
     }
   },
   {
-    "route": "/urun/nevresim-takimi-serit-desen-tek-kisilik",
+    "route": "/urun/yesil-avlu-nevresim-takimi-tek-kisilik",
+    "oldRoute": "/urun/nevresim-takimi-serit-desen-tek-kisilik",
     "new": {
       "status": 200,
-      "title": "Nevresim Takımı Şerit Desen Tek Kişilik | BursaStore Demo"
+      "title": "Yeşil Avlu Nevresim Takımı Tek Kişilik | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3894,10 +4166,11 @@
     }
   },
   {
-    "route": "/urun/nevresim-takimi-besgen-desen-tek-kisilik",
+    "route": "/urun/cini-kafes-nevresim-takimi-tek-kisilik",
+    "oldRoute": "/urun/nevresim-takimi-besgen-desen-tek-kisilik",
     "new": {
       "status": 200,
-      "title": "Nevresim Takımı Beşgen Desen Tek Kişilik | BursaStore Demo"
+      "title": "Çini Kafes Nevresim Takımı Tek Kişilik | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3905,10 +4178,11 @@
     }
   },
   {
-    "route": "/urun/nevresim-takimi-serit-desen-cift-kisilik",
+    "route": "/urun/yesil-avlu-nevresim-takimi-cift-kisilik",
+    "oldRoute": "/urun/nevresim-takimi-serit-desen-cift-kisilik",
     "new": {
       "status": 200,
-      "title": "Nevresim Takımı Şerit Desen Çift Kişilik | BursaStore Demo"
+      "title": "Yeşil Avlu Nevresim Takımı Çift Kişilik | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3916,10 +4190,11 @@
     }
   },
   {
-    "route": "/urun/nevresim-takimi-besgen-desen-cift-kisilik",
+    "route": "/urun/cini-kafes-nevresim-takimi-cift-kisilik",
+    "oldRoute": "/urun/nevresim-takimi-besgen-desen-cift-kisilik",
     "new": {
       "status": 200,
-      "title": "Nevresim Takımı Beşgen Desen Çift Kişilik | BursaStore Demo"
+      "title": "Çini Kafes Nevresim Takımı Çift Kişilik | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3927,10 +4202,11 @@
     }
   },
   {
-    "route": "/urun/battaniye-tek-kisilik-logo-bursaspor",
+    "route": "/urun/kalin-orgu-battaniye-tek-kisilik",
+    "oldRoute": "/urun/battaniye-tek-kisilik-logo-bursaspor",
     "new": {
       "status": 200,
-      "title": "BATTANİYE TEK KİŞİLİK LOGO BURSASPOR | BursaStore Demo"
+      "title": "Kalın Örgü Battaniye Tek Kişilik | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3938,10 +4214,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-vip-tekli-koltuk",
+    "route": "/urun/bas-kose-tekli-koltuk",
+    "oldRoute": "/urun/bursaspor-vip-tekli-koltuk",
     "new": {
       "status": 200,
-      "title": "BURSASPOR VİP TEKLİ KOLTUK | BursaStore Demo"
+      "title": "Baş Köşe Tekli Koltuk | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3949,10 +4226,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-vip-ikili-koltuk",
+    "route": "/urun/bas-kose-ikili-koltuk",
+    "oldRoute": "/urun/bursaspor-vip-ikili-koltuk",
     "new": {
       "status": 200,
-      "title": "BURSASPOR VİP İKİLİ KOLTUK | BursaStore Demo"
+      "title": "Baş Köşe İkili Koltuk | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3960,10 +4238,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-telefon-kilifi-iphone-11",
+    "route": "/urun/iphone-11-uyumlu-cinar-yapragi-telefon-kilifi",
+    "oldRoute": "/urun/bursaspor-telefon-kilifi-iphone-11",
     "new": {
       "status": 200,
-      "title": "BURSASPOR TELEFON KILIFI IPHONE 11 | BursaStore Demo"
+      "title": "iPhone 11 Uyumlu Çınar Yaprağı Telefon Kılıfı | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3971,10 +4250,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-telefon-kilifi-iphone-13-14",
+    "route": "/urun/iphone-13-14-uyumlu-cinar-yapragi-telefon-kilifi",
+    "oldRoute": "/urun/bursaspor-telefon-kilifi-iphone-13-14",
     "new": {
       "status": 200,
-      "title": "BURSASPOR TELEFON KILIFI IPHONE 13-14 | BursaStore Demo"
+      "title": "iPhone 13-14 Uyumlu Çınar Yaprağı Telefon Kılıfı | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3982,10 +4262,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-telefon-kilifi-iphone-14-pro",
+    "route": "/urun/iphone-14-pro-uyumlu-cinar-yapragi-telefon-kilifi",
+    "oldRoute": "/urun/bursaspor-telefon-kilifi-iphone-14-pro",
     "new": {
       "status": 200,
-      "title": "BURSASPOR TELEFON KILIFI IPHONE 14 PRO | BursaStore Demo"
+      "title": "iPhone 14 Pro Uyumlu Çınar Yaprağı Telefon Kılıfı | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -3993,10 +4274,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-timsah-telefon-kilifi-iphone-14-pro",
+    "route": "/urun/iphone-14-pro-uyumlu-pul-doku-telefon-kilifi",
+    "oldRoute": "/urun/bursaspor-timsah-telefon-kilifi-iphone-14-pro",
     "new": {
       "status": 200,
-      "title": "BURSASPOR TİMSAH TELEFON KILIFI IPHONE 14 PRO | BursaStore Demo"
+      "title": "iPhone 14 Pro Uyumlu Pul Doku Telefon Kılıfı | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4004,10 +4286,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-telefon-kilifi-iphone-14-pro-max",
+    "route": "/urun/iphone-14-pro-max-uyumlu-cinar-yapragi-telefon-kilifi",
+    "oldRoute": "/urun/bursaspor-telefon-kilifi-iphone-14-pro-max",
     "new": {
       "status": 200,
-      "title": "BURSASPOR TELEFON KILIFI IPHONE 14 PRO MAX | BursaStore Demo"
+      "title": "iPhone 14 Pro Max Uyumlu Çınar Yaprağı Telefon Kılıfı | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4015,10 +4298,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-telefon-kilifi-iphone-15-pro-max",
+    "route": "/urun/iphone-15-pro-max-uyumlu-cinar-yapragi-telefon-kilifi",
+    "oldRoute": "/urun/bursaspor-telefon-kilifi-iphone-15-pro-max",
     "new": {
       "status": 200,
-      "title": "BURSASPOR TELEFON KILIFI IPHONE 15 PRO MAX | BursaStore Demo"
+      "title": "iPhone 15 Pro Max Uyumlu Çınar Yaprağı Telefon Kılıfı | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4026,10 +4310,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-timsah-telefon-kilifi-iphone-15-pro-max",
+    "route": "/urun/iphone-15-pro-max-uyumlu-pul-doku-telefon-kilifi",
+    "oldRoute": "/urun/bursaspor-timsah-telefon-kilifi-iphone-15-pro-max",
     "new": {
       "status": 200,
-      "title": "BURSASPOR TİMSAH TELEFON KILIFI IPHONE 15 PRO MAX | BursaStore Demo"
+      "title": "iPhone 15 Pro Max Uyumlu Pul Doku Telefon Kılıfı | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4037,10 +4322,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-telefon-kilifi-iphone-16",
+    "route": "/urun/iphone-16-uyumlu-cinar-yapragi-telefon-kilifi",
+    "oldRoute": "/urun/bursaspor-telefon-kilifi-iphone-16",
     "new": {
       "status": 200,
-      "title": "BURSASPOR TELEFON KILIFI IPHONE 16 | BursaStore Demo"
+      "title": "iPhone 16 Uyumlu Çınar Yaprağı Telefon Kılıfı | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4048,10 +4334,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-timsah-telefon-kilifi-iphone-16",
+    "route": "/urun/iphone-16-uyumlu-pul-doku-telefon-kilifi",
+    "oldRoute": "/urun/bursaspor-timsah-telefon-kilifi-iphone-16",
     "new": {
       "status": 200,
-      "title": "BURSASPOR TİMSAH TELEFON KILIFI IPHONE 16 | BursaStore Demo"
+      "title": "iPhone 16 Uyumlu Pul Doku Telefon Kılıfı | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4059,10 +4346,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-timsah-telefon-kilifi-iphone-17-pro",
+    "route": "/urun/iphone-17-pro-uyumlu-pul-doku-telefon-kilifi",
+    "oldRoute": "/urun/bursaspor-timsah-telefon-kilifi-iphone-17-pro",
     "new": {
       "status": 200,
-      "title": "BURSASPOR TİMSAH TELEFON KILIFI IPHONE 17 PRO | BursaStore Demo"
+      "title": "iPhone 17 Pro Uyumlu Pul Doku Telefon Kılıfı | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4070,10 +4358,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-timsah-telefon-kilifi-iphone-17-pro-max",
+    "route": "/urun/iphone-17-pro-max-uyumlu-pul-doku-telefon-kilifi",
+    "oldRoute": "/urun/bursaspor-timsah-telefon-kilifi-iphone-17-pro-max",
     "new": {
       "status": 200,
-      "title": "BURSASPOR TİMSAH TELEFON KILIFI IPHONE 17 PRO MAX | BursaStore Demo"
+      "title": "iPhone 17 Pro Max Uyumlu Pul Doku Telefon Kılıfı | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4081,10 +4370,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-fetih-telefon-kilifi-iphone-11",
+    "route": "/urun/iphone-11-uyumlu-derin-gol-telefon-kilifi",
+    "oldRoute": "/urun/bursaspor-fetih-telefon-kilifi-iphone-11",
     "new": {
       "status": 200,
-      "title": "BURSASPOR FETİH TELEFON KILIFI IPHONE 11 | BursaStore Demo"
+      "title": "iPhone 11 Uyumlu Derin Göl Telefon Kılıfı | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4092,10 +4382,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-fetih-telefon-kilifi-iphone-14-pro",
+    "route": "/urun/iphone-14-pro-uyumlu-derin-gol-telefon-kilifi",
+    "oldRoute": "/urun/bursaspor-fetih-telefon-kilifi-iphone-14-pro",
     "new": {
       "status": 200,
-      "title": "BURSASPOR FETİH TELEFON KILIFI IPHONE 14 PRO | BursaStore Demo"
+      "title": "iPhone 14 Pro Uyumlu Derin Göl Telefon Kılıfı | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4103,10 +4394,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-fetih-telefon-kilifi-iphone-15-pro",
+    "route": "/urun/iphone-15-pro-uyumlu-derin-gol-telefon-kilifi",
+    "oldRoute": "/urun/bursaspor-fetih-telefon-kilifi-iphone-15-pro",
     "new": {
       "status": 200,
-      "title": "BURSASPOR FETİH TELEFON KILIFI IPHONE 15 PRO | BursaStore Demo"
+      "title": "iPhone 15 Pro Uyumlu Derin Göl Telefon Kılıfı | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4114,10 +4406,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-fetih-telefon-kilifi-iphone-15-pro-max",
+    "route": "/urun/iphone-15-pro-max-uyumlu-derin-gol-telefon-kilifi",
+    "oldRoute": "/urun/bursaspor-fetih-telefon-kilifi-iphone-15-pro-max",
     "new": {
       "status": 200,
-      "title": "BURSASPOR FETİH TELEFON KILIFI IPHONE 15 PRO MAX | BursaStore Demo"
+      "title": "iPhone 15 Pro Max Uyumlu Derin Göl Telefon Kılıfı | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4125,10 +4418,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-fetih-telefon-kilifi-iphone-16",
+    "route": "/urun/iphone-16-uyumlu-derin-gol-telefon-kilifi",
+    "oldRoute": "/urun/bursaspor-fetih-telefon-kilifi-iphone-16",
     "new": {
       "status": 200,
-      "title": "BURSASPOR FETİH TELEFON KILIFI IPHONE 16 | BursaStore Demo"
+      "title": "iPhone 16 Uyumlu Derin Göl Telefon Kılıfı | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4136,10 +4430,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-fetih-telefon-kilifi-iphone-16-pro-max",
+    "route": "/urun/iphone-16-pro-max-uyumlu-derin-gol-telefon-kilifi",
+    "oldRoute": "/urun/bursaspor-fetih-telefon-kilifi-iphone-16-pro-max",
     "new": {
       "status": 200,
-      "title": "BURSASPOR FETİH TELEFON KILIFI IPHONE 16 PRO MAX | BursaStore Demo"
+      "title": "iPhone 16 Pro Max Uyumlu Derin Göl Telefon Kılıfı | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4147,10 +4442,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-fetih-telefon-kilifi-iphone-17-pro",
+    "route": "/urun/iphone-17-pro-uyumlu-derin-gol-telefon-kilifi",
+    "oldRoute": "/urun/bursaspor-fetih-telefon-kilifi-iphone-17-pro",
     "new": {
       "status": 200,
-      "title": "BURSASPOR FETİH TELEFON KILIFI IPHONE 17 PRO | BursaStore Demo"
+      "title": "iPhone 17 Pro Uyumlu Derin Göl Telefon Kılıfı | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4158,10 +4454,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-fetih-telefon-kilifi-iphone-17",
+    "route": "/urun/iphone-17-uyumlu-derin-gol-telefon-kilifi",
+    "oldRoute": "/urun/bursaspor-fetih-telefon-kilifi-iphone-17",
     "new": {
       "status": 200,
-      "title": "BURSASPOR FETİH TELEFON KILIFI IPHONE 17 | BursaStore Demo"
+      "title": "iPhone 17 Uyumlu Derin Göl Telefon Kılıfı | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4169,10 +4466,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-iheanacho-telefon-kilifi-iphone-11",
+    "route": "/urun/iphone-11-uyumlu-gece-maci-telefon-kilifi",
+    "oldRoute": "/urun/bursaspor-iheanacho-telefon-kilifi-iphone-11",
     "new": {
       "status": 200,
-      "title": "BURSASPOR IHEANACHO TELEFON KILIFI İPHONE 11 | BursaStore Demo"
+      "title": "iPhone 11 Uyumlu Gece Maçı Telefon Kılıfı | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4180,10 +4478,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-iheanacho-telefon-kilifi-iphone-12",
+    "route": "/urun/iphone-12-uyumlu-gece-maci-telefon-kilifi",
+    "oldRoute": "/urun/bursaspor-iheanacho-telefon-kilifi-iphone-12",
     "new": {
       "status": 200,
-      "title": "BURSASPOR IHEANACHO TELEFON KILIFI İPHONE 12 | BursaStore Demo"
+      "title": "iPhone 12 Uyumlu Gece Maçı Telefon Kılıfı | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4191,10 +4490,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-iheanacho-telefon-kilifi-iphone-13-14",
+    "route": "/urun/iphone-13-14-uyumlu-gece-maci-telefon-kilifi",
+    "oldRoute": "/urun/bursaspor-iheanacho-telefon-kilifi-iphone-13-14",
     "new": {
       "status": 200,
-      "title": "BURSASPOR IHEANACHO TELEFON KILIFI İPHONE 13-14 | BursaStore Demo"
+      "title": "iPhone 13-14 Uyumlu Gece Maçı Telefon Kılıfı | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4202,10 +4502,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-iheanacho-telefon-kilifi-iphone-14-pro",
+    "route": "/urun/iphone-14-pro-uyumlu-gece-maci-telefon-kilifi",
+    "oldRoute": "/urun/bursaspor-iheanacho-telefon-kilifi-iphone-14-pro",
     "new": {
       "status": 200,
-      "title": "BURSASPOR IHEANACHO TELEFON KILIFI İPHONE 14 PRO | BursaStore Demo"
+      "title": "iPhone 14 Pro Uyumlu Gece Maçı Telefon Kılıfı | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4213,10 +4514,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-iheanacho-telefon-kilifi-iphone-14-promax",
+    "route": "/urun/iphone-14-pro-max-uyumlu-gece-maci-telefon-kilifi",
+    "oldRoute": "/urun/bursaspor-iheanacho-telefon-kilifi-iphone-14-promax",
     "new": {
       "status": 200,
-      "title": "BURSASPOR IHEANACHO TELEFON KILIFI İPHONE 14 PROMAX | BursaStore Demo"
+      "title": "iPhone 14 Pro Max Uyumlu Gece Maçı Telefon Kılıfı | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4224,10 +4526,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-iheanacho-telefon-kilifi-iphone-15-pro",
+    "route": "/urun/iphone-15-pro-uyumlu-gece-maci-telefon-kilifi",
+    "oldRoute": "/urun/bursaspor-iheanacho-telefon-kilifi-iphone-15-pro",
     "new": {
       "status": 200,
-      "title": "BURSASPOR IHEANACHO TELEFON KILIFI İPHONE 15 PRO | BursaStore Demo"
+      "title": "iPhone 15 Pro Uyumlu Gece Maçı Telefon Kılıfı | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4235,10 +4538,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-iheanacho-telefon-kilifi-iphone-15-promax",
+    "route": "/urun/iphone-15-pro-max-uyumlu-gece-maci-telefon-kilifi",
+    "oldRoute": "/urun/bursaspor-iheanacho-telefon-kilifi-iphone-15-promax",
     "new": {
       "status": 200,
-      "title": "BURSASPOR IHEANACHO TELEFON KILIFI İPHONE 15 PROMAX | BursaStore Demo"
+      "title": "iPhone 15 Pro Max Uyumlu Gece Maçı Telefon Kılıfı | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4246,10 +4550,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-iheanacho-telefon-kilifi-iphone-16-pro",
+    "route": "/urun/iphone-16-pro-uyumlu-gece-maci-telefon-kilifi",
+    "oldRoute": "/urun/bursaspor-iheanacho-telefon-kilifi-iphone-16-pro",
     "new": {
       "status": 200,
-      "title": "BURSASPOR IHEANACHO TELEFON KILIFI İPHONE 16 PRO | BursaStore Demo"
+      "title": "iPhone 16 Pro Uyumlu Gece Maçı Telefon Kılıfı | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4257,10 +4562,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-iheanacho-telefon-kilifi-iphone-17-pro",
+    "route": "/urun/iphone-17-pro-uyumlu-gece-maci-telefon-kilifi",
+    "oldRoute": "/urun/bursaspor-iheanacho-telefon-kilifi-iphone-17-pro",
     "new": {
       "status": 200,
-      "title": "BURSASPOR IHEANACHO TELEFON KILIFI İPHONE 17 PRO | BursaStore Demo"
+      "title": "iPhone 17 Pro Uyumlu Gece Maçı Telefon Kılıfı | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4268,10 +4574,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-iheanacho-telefon-kilifi-iphone-16-promax",
+    "route": "/urun/iphone-16-pro-max-uyumlu-gece-maci-telefon-kilifi",
+    "oldRoute": "/urun/bursaspor-iheanacho-telefon-kilifi-iphone-16-promax",
     "new": {
       "status": 200,
-      "title": "BURSASPOR IHEANACHO TELEFON KILIFI İPHONE 16 PROMAX | BursaStore Demo"
+      "title": "iPhone 16 Pro Max Uyumlu Gece Maçı Telefon Kılıfı | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4279,10 +4586,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-atki-2025",
+    "route": "/urun/deplasman-yolu-atki",
+    "oldRoute": "/urun/bursaspor-atki-2025",
     "new": {
       "status": 200,
-      "title": "BURSASPOR ATKI 2025 | BursaStore Demo"
+      "title": "Deplasman Yolu Atkı | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4290,10 +4598,11 @@
     }
   },
   {
-    "route": "/urun/atki-yun-beyaz-ince-cizgili",
+    "route": "/urun/kis-orgusu-yun-atki-ince-cizgili-beyaz",
+    "oldRoute": "/urun/atki-yun-beyaz-ince-cizgili",
     "new": {
       "status": 200,
-      "title": "ATKI YÜN BEYAZ İNCE ÇİZGİLİ | BursaStore Demo"
+      "title": "Kış Örgüsü Yün Atkı İnce Çizgili Beyaz | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4301,10 +4610,11 @@
     }
   },
   {
-    "route": "/urun/bayrak-cubuklu-logo-rachel-150x220",
+    "route": "/urun/tribun-sopali-bayrak-150x220",
+    "oldRoute": "/urun/bayrak-cubuklu-logo-rachel-150x220",
     "new": {
       "status": 200,
-      "title": "Bayrak Çubuklu Logo Rachel (150x220) | BursaStore Demo"
+      "title": "Tribün Sopalı Bayrak 150x220 | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4312,10 +4622,11 @@
     }
   },
   {
-    "route": "/urun/sapka-teksas-1967-cizgili-yesil",
+    "route": "/urun/tezahurat-sapka-cizgili-yesil",
+    "oldRoute": "/urun/sapka-teksas-1967-cizgili-yesil",
     "new": {
       "status": 200,
-      "title": "ŞAPKA TEKSAS 1967 ÇİZGİLİ YEŞİL | BursaStore Demo"
+      "title": "Tezahürat Şapka Çizgili Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4323,10 +4634,11 @@
     }
   },
   {
-    "route": "/urun/bere-yun-arma-damali-yesil-beyaz",
+    "route": "/urun/karli-gun-yun-bere-yesil-beyaz",
+    "oldRoute": "/urun/bere-yun-arma-damali-yesil-beyaz",
     "new": {
       "status": 200,
-      "title": "BERE YÜN ARMA DAMALI YEŞİL- BEYAZ | BursaStore Demo"
+      "title": "Karlı Gün Yün Bere Yeşil-Beyaz | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4334,10 +4646,11 @@
     }
   },
   {
-    "route": "/urun/mug-seramik-yesil-teksas",
+    "route": "/urun/sirli-seramik-kupa-orman",
+    "oldRoute": "/urun/mug-seramik-yesil-teksas",
     "new": {
       "status": 200,
-      "title": "MUG SERAMİK YEŞİL TEKSAS | BursaStore Demo"
+      "title": "Sırlı Seramik Kupa Orman | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4345,10 +4658,11 @@
     }
   },
   {
-    "route": "/urun/mug-seramik-cizgili-yesil",
+    "route": "/urun/sirli-seramik-kupa-cizgili",
+    "oldRoute": "/urun/mug-seramik-cizgili-yesil",
     "new": {
       "status": 200,
-      "title": "MUG SERAMİK ÇİZGİLİ YEŞİL | BursaStore Demo"
+      "title": "Sırlı Seramik Kupa Çizgili | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4356,10 +4670,11 @@
     }
   },
   {
-    "route": "/urun/sweat-puma-yarim-fermuar-fistik-yesil-379",
+    "route": "/urun/koru-yarim-fermuarli-sweatshirt-yesil",
+    "oldRoute": "/urun/sweat-puma-yarim-fermuar-fistik-yesil-379",
     "new": {
       "status": 200,
-      "title": "Sweat Puma Yarım Fermuar Fıstık Yeşil | BursaStore Demo"
+      "title": "Koru Yarım Fermuarlı Sweatshirt Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4367,10 +4682,11 @@
     }
   },
   {
-    "route": "/urun/nb-2025-2026-efsane-forma-435",
+    "route": "/urun/eski-stat-forma",
+    "oldRoute": "/urun/nb-2025-2026-efsane-forma-435",
     "new": {
       "status": 200,
-      "title": "NB 2025-2026 EFSANE FORMA | BursaStore Demo"
+      "title": "Eski Stat Forma | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4378,10 +4694,11 @@
     }
   },
   {
-    "route": "/urun/nb-yesil-timsah-taraftar-formasi",
+    "route": "/urun/yaprak-dokulu-forma",
+    "oldRoute": "/urun/nb-yesil-timsah-taraftar-formasi",
     "new": {
       "status": 200,
-      "title": "NB YEŞİL TİMSAH TARAFTAR FORMASI | BursaStore Demo"
+      "title": "Yaprak Dokulu Forma | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4389,10 +4706,11 @@
     }
   },
   {
-    "route": "/urun/nb-teksas-taraftar-formasi-446",
+    "route": "/urun/sarmasik-desenli-forma",
+    "oldRoute": "/urun/nb-teksas-taraftar-formasi-446",
     "new": {
       "status": 200,
-      "title": "NB TEKSAS TARAFTAR FORMASI | BursaStore Demo"
+      "title": "Sarmaşık Desenli Forma | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4400,10 +4718,11 @@
     }
   },
   {
-    "route": "/urun/bez-toka-yesil-2026",
+    "route": "/urun/dalga-bez-toka-yesil",
+    "oldRoute": "/urun/bez-toka-yesil-2026",
     "new": {
       "status": 200,
-      "title": "BEZ TOKA YEŞİL 2026 | BursaStore Demo"
+      "title": "Dalga Bez Toka Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4411,10 +4730,11 @@
     }
   },
   {
-    "route": "/urun/anahtarlik-yesil",
+    "route": "/urun/altigen-mineli-anahtarlik-yesil",
+    "oldRoute": "/urun/anahtarlik-yesil",
     "new": {
       "status": 200,
-      "title": "ANAHTARLIK YEŞİL | BursaStore Demo"
+      "title": "Altıgen Mineli Anahtarlık Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4422,10 +4742,11 @@
     }
   },
   {
-    "route": "/urun/kapsonlu-uc-ip-sweat-bursaspor-siyah",
+    "route": "/urun/aksamustu-kapusonlu-sweatshirt-siyah",
+    "oldRoute": "/urun/kapsonlu-uc-ip-sweat-bursaspor-siyah",
     "new": {
       "status": 200,
-      "title": "KAPŞONLU ÜÇ İP SWEAT BURSASPOR SİYAH | BursaStore Demo"
+      "title": "Akşamüstü Kapüşonlu Sweatshirt Siyah | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4433,10 +4754,11 @@
     }
   },
   {
-    "route": "/urun/cocuk-kapsonlu-uc-ip-sweat-bursaspor-siyah",
+    "route": "/urun/cocuk-aksamustu-kapusonlu-sweatshirt-siyah",
+    "oldRoute": "/urun/cocuk-kapsonlu-uc-ip-sweat-bursaspor-siyah",
     "new": {
       "status": 200,
-      "title": "ÇOCUK KAPŞONLU ÜÇ İP SWEAT BURSASPOR SİYAH | BursaStore Demo"
+      "title": "Çocuk Akşamüstü Kapüşonlu Sweatshirt Siyah | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4444,10 +4766,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-kelechi-iheanacho-telefon-kilifi-iphone-15",
+    "route": "/urun/iphone-15-uyumlu-tribun-isigi-telefon-kilifi",
+    "oldRoute": "/urun/bursaspor-kelechi-iheanacho-telefon-kilifi-iphone-15",
     "new": {
       "status": 200,
-      "title": "BURSASPOR KELECHİ IHEANACHO TELEFON KILIFI İPHONE 15 | BursaStore Demo"
+      "title": "iPhone 15 Uyumlu Tribün Işığı Telefon Kılıfı | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4455,10 +4778,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-kelechi-iheanacho-telefon-kilifi-iphone-16",
+    "route": "/urun/iphone-16-uyumlu-tribun-isigi-telefon-kilifi",
+    "oldRoute": "/urun/bursaspor-kelechi-iheanacho-telefon-kilifi-iphone-16",
     "new": {
       "status": 200,
-      "title": "BURSASPOR KELECHİ IHEANACHO TELEFON KILIFI İPHONE 16 | BursaStore Demo"
+      "title": "iPhone 16 Uyumlu Tribün Işığı Telefon Kılıfı | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4466,10 +4790,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-kelechi-iheanacho-telefon-kilifi-iphone-17",
+    "route": "/urun/iphone-17-uyumlu-tribun-isigi-telefon-kilifi",
+    "oldRoute": "/urun/bursaspor-kelechi-iheanacho-telefon-kilifi-iphone-17",
     "new": {
       "status": 200,
-      "title": "BURSASPOR KELECHİ IHEANACHO TELEFON KILIFI İPHONE 17 | BursaStore Demo"
+      "title": "iPhone 17 Uyumlu Tribün Işığı Telefon Kılıfı | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4477,10 +4802,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-kelechi-iheanacho-telefon-kilifi-iphone-11",
+    "route": "/urun/iphone-11-uyumlu-tribun-isigi-telefon-kilifi",
+    "oldRoute": "/urun/bursaspor-kelechi-iheanacho-telefon-kilifi-iphone-11",
     "new": {
       "status": 200,
-      "title": "BURSASPOR KELECHİ IHEANACHO TELEFON KILIFI İPHONE 11 | BursaStore Demo"
+      "title": "iPhone 11 Uyumlu Tribün Işığı Telefon Kılıfı | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4488,10 +4814,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-kelechi-iheanacho-telefon-kilifi-iphone-12",
+    "route": "/urun/iphone-12-uyumlu-tribun-isigi-telefon-kilifi",
+    "oldRoute": "/urun/bursaspor-kelechi-iheanacho-telefon-kilifi-iphone-12",
     "new": {
       "status": 200,
-      "title": "BURSASPOR KELECHİ IHEANACHO TELEFON KILIFI İPHONE 12 | BursaStore Demo"
+      "title": "iPhone 12 Uyumlu Tribün Işığı Telefon Kılıfı | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4499,10 +4826,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-kelechi-iheanacho-telefon-kilifi-iphone-13",
+    "route": "/urun/iphone-13-uyumlu-tribun-isigi-telefon-kilifi",
+    "oldRoute": "/urun/bursaspor-kelechi-iheanacho-telefon-kilifi-iphone-13",
     "new": {
       "status": 200,
-      "title": "BURSASPOR KELECHİ IHEANACHO TELEFON KILIFI İPHONE 13 | BursaStore Demo"
+      "title": "iPhone 13 Uyumlu Tribün Işığı Telefon Kılıfı | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4510,10 +4838,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-kelechi-iheanacho-telefon-kilifi-iphone-14",
+    "route": "/urun/iphone-14-uyumlu-tribun-isigi-telefon-kilifi",
+    "oldRoute": "/urun/bursaspor-kelechi-iheanacho-telefon-kilifi-iphone-14",
     "new": {
       "status": 200,
-      "title": "BURSASPOR KELECHİ IHEANACHO TELEFON KILIFI İPHONE 14 | BursaStore Demo"
+      "title": "iPhone 14 Uyumlu Tribün Işığı Telefon Kılıfı | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4521,10 +4850,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-kelechi-iheanacho-telefon-kilifi-iphone-17-pro-max",
+    "route": "/urun/iphone-17-pro-max-uyumlu-tribun-isigi-telefon-kilifi",
+    "oldRoute": "/urun/bursaspor-kelechi-iheanacho-telefon-kilifi-iphone-17-pro-max",
     "new": {
       "status": 200,
-      "title": "BURSASPOR KELECHİ IHEANACHO TELEFON KILIFI İPHONE 17 PRO MAX | BursaStore Demo"
+      "title": "iPhone 17 Pro Max Uyumlu Tribün Işığı Telefon Kılıfı | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4532,10 +4862,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-siyah-yesil-cizgili-telefon-kilifi-iphone-11",
+    "route": "/urun/iphone-11-uyumlu-capraz-serit-telefon-kilifi",
+    "oldRoute": "/urun/bursaspor-siyah-yesil-cizgili-telefon-kilifi-iphone-11",
     "new": {
       "status": 200,
-      "title": "BURSASPOR SİYAH YEŞİL ÇİZGİLİ TELEFON KILIFI İPHONE 11 | BursaStore Demo"
+      "title": "iPhone 11 Uyumlu Çapraz Şerit Telefon Kılıfı | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4543,10 +4874,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-siyah-yesil-cizgili-telefon-kilifi-iphone-12",
+    "route": "/urun/iphone-12-uyumlu-capraz-serit-telefon-kilifi",
+    "oldRoute": "/urun/bursaspor-siyah-yesil-cizgili-telefon-kilifi-iphone-12",
     "new": {
       "status": 200,
-      "title": "BURSASPOR SİYAH YEŞİL ÇİZGİLİ TELEFON KILIFI İPHONE 12 | BursaStore Demo"
+      "title": "iPhone 12 Uyumlu Çapraz Şerit Telefon Kılıfı | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4554,10 +4886,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-siyah-yesil-cizgili-telefon-kilifi-iphone-13",
+    "route": "/urun/iphone-13-uyumlu-capraz-serit-telefon-kilifi",
+    "oldRoute": "/urun/bursaspor-siyah-yesil-cizgili-telefon-kilifi-iphone-13",
     "new": {
       "status": 200,
-      "title": "BURSASPOR SİYAH YEŞİL ÇİZGİLİ TELEFON KILIFI İPHONE 13 | BursaStore Demo"
+      "title": "iPhone 13 Uyumlu Çapraz Şerit Telefon Kılıfı | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4565,10 +4898,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-siyah-yesil-cizgili-telefon-kilifi-iphone-15",
+    "route": "/urun/iphone-15-uyumlu-capraz-serit-telefon-kilifi",
+    "oldRoute": "/urun/bursaspor-siyah-yesil-cizgili-telefon-kilifi-iphone-15",
     "new": {
       "status": 200,
-      "title": "BURSASPOR SİYAH YEŞİL ÇİZGİLİ TELEFON KILIFI İPHONE 15 | BursaStore Demo"
+      "title": "iPhone 15 Uyumlu Çapraz Şerit Telefon Kılıfı | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4576,10 +4910,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-siyah-yesil-cizgili-telefon-kilifi-iphone-16",
+    "route": "/urun/iphone-16-uyumlu-capraz-serit-telefon-kilifi",
+    "oldRoute": "/urun/bursaspor-siyah-yesil-cizgili-telefon-kilifi-iphone-16",
     "new": {
       "status": 200,
-      "title": "BURSASPOR SİYAH YEŞİL ÇİZGİLİ TELEFON KILIFI İPHONE 16 | BursaStore Demo"
+      "title": "iPhone 16 Uyumlu Çapraz Şerit Telefon Kılıfı | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4587,10 +4922,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-siyah-yesil-cizgili-telefon-kilifi-iphone-17",
+    "route": "/urun/iphone-17-uyumlu-capraz-serit-telefon-kilifi",
+    "oldRoute": "/urun/bursaspor-siyah-yesil-cizgili-telefon-kilifi-iphone-17",
     "new": {
       "status": 200,
-      "title": "BURSASPOR SİYAH YEŞİL ÇİZGİLİ TELEFON KILIFI İPHONE 17 | BursaStore Demo"
+      "title": "iPhone 17 Uyumlu Çapraz Şerit Telefon Kılıfı | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4598,10 +4934,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-siyah-yesil-cizgili-telefon-kilifi-iphone-17-pro-max",
+    "route": "/urun/iphone-17-pro-max-uyumlu-capraz-serit-telefon-kilifi",
+    "oldRoute": "/urun/bursaspor-siyah-yesil-cizgili-telefon-kilifi-iphone-17-pro-max",
     "new": {
       "status": 200,
-      "title": "BURSASPOR SİYAH YEŞİL ÇİZGİLİ TELEFON KILIFI İPHONE 17 PRO MAX | BursaStore Demo"
+      "title": "iPhone 17 Pro Max Uyumlu Çapraz Şerit Telefon Kılıfı | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4609,10 +4946,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-siyah-logo-telefon-kilifi-iphone-11",
+    "route": "/urun/iphone-11-uyumlu-siyah-mozaik-telefon-kilifi",
+    "oldRoute": "/urun/bursaspor-siyah-logo-telefon-kilifi-iphone-11",
     "new": {
       "status": 200,
-      "title": "BURSASPOR SİYAH LOGO TELEFON KILIFI İPHONE 11 | BursaStore Demo"
+      "title": "iPhone 11 Uyumlu Siyah Mozaik Telefon Kılıfı | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4620,10 +4958,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-siyah-logo-telefon-kilifi-iphone-12",
+    "route": "/urun/iphone-12-uyumlu-siyah-mozaik-telefon-kilifi",
+    "oldRoute": "/urun/bursaspor-siyah-logo-telefon-kilifi-iphone-12",
     "new": {
       "status": 200,
-      "title": "BURSASPOR SİYAH LOGO TELEFON KILIFI İPHONE 12 | BursaStore Demo"
+      "title": "iPhone 12 Uyumlu Siyah Mozaik Telefon Kılıfı | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4631,10 +4970,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-siyah-logo-telefon-kilifi-iphone-13",
+    "route": "/urun/iphone-13-uyumlu-siyah-mozaik-telefon-kilifi",
+    "oldRoute": "/urun/bursaspor-siyah-logo-telefon-kilifi-iphone-13",
     "new": {
       "status": 200,
-      "title": "BURSASPOR SİYAH LOGO TELEFON KILIFI İPHONE 13 | BursaStore Demo"
+      "title": "iPhone 13 Uyumlu Siyah Mozaik Telefon Kılıfı | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4642,10 +4982,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-siyah-logo-telefon-kilifi-iphone-15",
+    "route": "/urun/iphone-15-uyumlu-siyah-mozaik-telefon-kilifi",
+    "oldRoute": "/urun/bursaspor-siyah-logo-telefon-kilifi-iphone-15",
     "new": {
       "status": 200,
-      "title": "BURSASPOR SİYAH LOGO TELEFON KILIFI İPHONE 15 | BursaStore Demo"
+      "title": "iPhone 15 Uyumlu Siyah Mozaik Telefon Kılıfı | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4653,10 +4994,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-siyah-logo-telefon-kilifi-iphone-16",
+    "route": "/urun/iphone-16-uyumlu-siyah-mozaik-telefon-kilifi",
+    "oldRoute": "/urun/bursaspor-siyah-logo-telefon-kilifi-iphone-16",
     "new": {
       "status": 200,
-      "title": "BURSASPOR SİYAH LOGO TELEFON KILIFI İPHONE 16 | BursaStore Demo"
+      "title": "iPhone 16 Uyumlu Siyah Mozaik Telefon Kılıfı | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4664,10 +5006,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-siyah-logo-telefon-kilifi-iphone-17-pro-max",
+    "route": "/urun/iphone-17-pro-max-uyumlu-siyah-mozaik-telefon-kilifi",
+    "oldRoute": "/urun/bursaspor-siyah-logo-telefon-kilifi-iphone-17-pro-max",
     "new": {
       "status": 200,
-      "title": "BURSASPOR SİYAH LOGO TELEFON KILIFI İPHONE 17 PRO MAX | BursaStore Demo"
+      "title": "iPhone 17 Pro Max Uyumlu Siyah Mozaik Telefon Kılıfı | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4675,10 +5018,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-kisa-termos-acik-yesil-300ml",
+    "route": "/urun/yol-arkadasi-kisa-termos-acik-yesil-300-ml",
+    "oldRoute": "/urun/bursaspor-kisa-termos-acik-yesil-300ml",
     "new": {
       "status": 200,
-      "title": "BURSASPOR KISA TERMOS AÇIK YEŞİL 300ml | BursaStore Demo"
+      "title": "Yol Arkadaşı Kısa Termos Açık Yeşil 300 ml | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4686,10 +5030,11 @@
     }
   },
   {
-    "route": "/urun/cocuk-bere-yun-siyah",
+    "route": "/urun/cocuk-fitilli-yun-bere-siyah",
+    "oldRoute": "/urun/cocuk-bere-yun-siyah",
     "new": {
       "status": 200,
-      "title": "ÇOCUK BERE YÜN SİYAH | BursaStore Demo"
+      "title": "Çocuk Fitilli Yün Bere Siyah | BursaStore Demo"
     },
     "old": {
       "status": 404,
@@ -4697,10 +5042,11 @@
     }
   },
   {
-    "route": "/urun/cocuk-bere-yun-yesil",
+    "route": "/urun/cocuk-fitilli-yun-bere-yesil",
+    "oldRoute": "/urun/cocuk-bere-yun-yesil",
     "new": {
       "status": 200,
-      "title": "ÇOCUK BERE YÜN YEŞİL | BursaStore Demo"
+      "title": "Çocuk Fitilli Yün Bere Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 404,
@@ -4708,10 +5054,11 @@
     }
   },
   {
-    "route": "/urun/anahtarlik-beyaz",
+    "route": "/urun/dalga-kabartmali-anahtarlik-beyaz",
+    "oldRoute": "/urun/anahtarlik-beyaz",
     "new": {
       "status": 200,
-      "title": "ANAHTARLIK BEYAZ | BursaStore Demo"
+      "title": "Dalga Kabartmalı Anahtarlık Beyaz | BursaStore Demo"
     },
     "old": {
       "status": 404,
@@ -4719,10 +5066,11 @@
     }
   },
   {
-    "route": "/urun/masa-bayrak",
+    "route": "/urun/masaustu-bayrak-cift-renk",
+    "oldRoute": "/urun/masa-bayrak",
     "new": {
       "status": 200,
-      "title": "MASA BAYRAK | BursaStore Demo"
+      "title": "Masaüstü Bayrak Çift Renk | BursaStore Demo"
     },
     "old": {
       "status": 404,
@@ -4730,21 +5078,23 @@
     }
   },
   {
-    "route": "/urun/bileklik-silikon-ince-2",
+    "route": "/urun/ikili-silikon-bileklik",
+    "oldRoute": "/urun/bileklik-silikon-ince-2",
     "new": {
+      "status": 200,
+      "title": "İkili Silikon Bileklik | BursaStore Demo"
+    },
+    "old": {
       "status": 200,
       "title": "Bileklik Silikon İnce | BursaStore Demo"
-    },
-    "old": {
-      "status": 200,
-      "title": "Bileklik Silikon İnce | BursaStore Demo"
     }
   },
   {
-    "route": "/urun/yesil-beyaz-devrim-kitabi-3",
+    "route": "/urun/tribunde-bir-mevsim-kitabi",
+    "oldRoute": "/urun/yesil-beyaz-devrim-kitabi-3",
     "new": {
       "status": 200,
-      "title": "Yeşil Beyaz Devrim Kitabı | BursaStore Demo"
+      "title": "Tribünde Bir Mevsim Kitabı | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4752,10 +5102,11 @@
     }
   },
   {
-    "route": "/urun/tasli-cakmak-beyaz-4",
+    "route": "/urun/pariltili-metal-cakmak",
+    "oldRoute": "/urun/tasli-cakmak-beyaz-4",
     "new": {
       "status": 200,
-      "title": "Taşlı Çakmak Beyaz | BursaStore Demo"
+      "title": "Parıltılı Metal Çakmak | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4763,10 +5114,11 @@
     }
   },
   {
-    "route": "/urun/saat-duvar-bursaspor-plastik-kasa-40x40-5",
+    "route": "/urun/yesil-kadranli-duvar-saati-40x40",
+    "oldRoute": "/urun/saat-duvar-bursaspor-plastik-kasa-40x40-5",
     "new": {
       "status": 200,
-      "title": "Saat Duvar Bursaspor Plastik Kasa (40x40) | BursaStore Demo"
+      "title": "Yeşil Kadranlı Duvar Saati 40x40 | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4774,10 +5126,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-cuzdan-siyah-10",
+    "route": "/urun/ince-dikis-cuzdan-siyah",
+    "oldRoute": "/urun/bursaspor-cuzdan-siyah-10",
     "new": {
       "status": 200,
-      "title": "Bursaspor Cüzdan Siyah | BursaStore Demo"
+      "title": "İnce Dikiş Cüzdan Siyah | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4785,10 +5138,11 @@
     }
   },
   {
-    "route": "/urun/anahtarlik-metal-bs16-53",
+    "route": "/urun/altigen-metal-anahtarlik-altin-halkali",
+    "oldRoute": "/urun/anahtarlik-metal-bs16-53",
     "new": {
       "status": 200,
-      "title": "Anahtarlık Metal Bs16 | BursaStore Demo"
+      "title": "Altıgen Metal Anahtarlık Altın Halkalı | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4796,10 +5150,11 @@
     }
   },
   {
-    "route": "/urun/rozet-kutulu-sari-yaka-logo-1.70x1.90-mm-59",
+    "route": "/urun/kutulu-altin-yaka-rozeti",
+    "oldRoute": "/urun/rozet-kutulu-sari-yaka-logo-1.70x1.90-mm-59",
     "new": {
       "status": 200,
-      "title": "Rozet Kutulu Sarı Yaka Logo (1.70x1.90 mm) | BursaStore Demo"
+      "title": "Kutulu Altın Yaka Rozeti | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4807,10 +5162,11 @@
     }
   },
   {
-    "route": "/urun/cocuk-sort-mac-puma-beyaz-2024-299",
+    "route": "/urun/cocuk-ilk-duduk-mac-sortu-beyaz",
+    "oldRoute": "/urun/cocuk-sort-mac-puma-beyaz-2024-299",
     "new": {
       "status": 200,
-      "title": "Çocuk Şort Maç Puma Beyaz 2024 | BursaStore Demo"
+      "title": "Çocuk İlk Düdük Maç Şortu Beyaz | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4818,10 +5174,11 @@
     }
   },
   {
-    "route": "/urun/cocuk-sort-mac-puma-yesil-2024-301",
+    "route": "/urun/cocuk-ilk-duduk-mac-sortu-yesil",
+    "oldRoute": "/urun/cocuk-sort-mac-puma-yesil-2024-301",
     "new": {
       "status": 200,
-      "title": "Çocuk Şort Maç Puma Yeşil 2024 | BursaStore Demo"
+      "title": "Çocuk İlk Düdük Maç Şortu Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4829,10 +5186,11 @@
     }
   },
   {
-    "route": "/urun/cocuk-t-shirt-0-yaka-bursaspor-yildiz-siyah-307",
+    "route": "/urun/cocuk-duz-orgu-bisiklet-yaka-tisort-siyah",
+    "oldRoute": "/urun/cocuk-t-shirt-0-yaka-bursaspor-yildiz-siyah-307",
     "new": {
       "status": 200,
-      "title": "Çocuk T-Shirt 0 Yaka Bursaspor Yıldız Siyah | BursaStore Demo"
+      "title": "Çocuk Düz Örgü Bisiklet Yaka Tişört Siyah | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4840,10 +5198,11 @@
     }
   },
   {
-    "route": "/urun/esofman-tek-alt-lastikli-logo-fume-316",
+    "route": "/urun/dinlenme-gunu-lastikli-esofman-alti-fume",
+    "oldRoute": "/urun/esofman-tek-alt-lastikli-logo-fume-316",
     "new": {
       "status": 200,
-      "title": "Eşofman Tek Alt Lastikli Logo Füme | BursaStore Demo"
+      "title": "Dinlenme Günü Lastikli Eşofman Altı Füme | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4851,10 +5210,11 @@
     }
   },
   {
-    "route": "/urun/forma-puma-sampiyon-2024-2025-322",
+    "route": "/urun/liman-beyaz-forma",
+    "oldRoute": "/urun/forma-puma-sampiyon-2024-2025-322",
     "new": {
       "status": 200,
-      "title": "Forma Puma Şampiyon 2024-2025 | BursaStore Demo"
+      "title": "Liman Beyaz Forma | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4862,10 +5222,11 @@
     }
   },
   {
-    "route": "/urun/forma-puma-yesil-inci-2024-2025-323",
+    "route": "/urun/zeytin-dali-forma",
+    "oldRoute": "/urun/forma-puma-yesil-inci-2024-2025-323",
     "new": {
       "status": 200,
-      "title": "Forma Puma Yeşil İnci 2024-2025 | BursaStore Demo"
+      "title": "Zeytin Dalı Forma | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4873,10 +5234,11 @@
     }
   },
   {
-    "route": "/urun/sweat-yarim-fermuar-logo-yesil-388",
+    "route": "/urun/koru-yarim-fermuarli-sweatshirt-klasik",
+    "oldRoute": "/urun/sweat-yarim-fermuar-logo-yesil-388",
     "new": {
       "status": 200,
-      "title": "Sweat Yarım Fermuar Logo Yeşil | BursaStore Demo"
+      "title": "Koru Yarım Fermuarlı Sweatshirt Klasik | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4884,10 +5246,11 @@
     }
   },
   {
-    "route": "/urun/sort-puma-antrenman-lacivert-logo-392",
+    "route": "/urun/tempo-antrenman-sortu-lacivert",
+    "oldRoute": "/urun/sort-puma-antrenman-lacivert-logo-392",
     "new": {
       "status": 200,
-      "title": "Şort Puma Antrenman Lacivert Logo | BursaStore Demo"
+      "title": "Tempo Antrenman Şortu Lacivert | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4895,10 +5258,11 @@
     }
   },
   {
-    "route": "/urun/t-shirt-brs-logo-beyaz-2025",
+    "route": "/urun/genis-serit-tisort-beyaz",
+    "oldRoute": "/urun/t-shirt-brs-logo-beyaz-2025",
     "new": {
       "status": 200,
-      "title": "T-SHIRT BRS LOGO BEYAZ 2025 | BursaStore Demo"
+      "title": "Geniş Şerit Tişört Beyaz | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4906,10 +5270,11 @@
     }
   },
   {
-    "route": "/urun/t-shirt-brs-logo-lacivert-2025",
+    "route": "/urun/genis-serit-tisort-koyu-yesil",
+    "oldRoute": "/urun/t-shirt-brs-logo-lacivert-2025",
     "new": {
       "status": 200,
-      "title": "T-SHIRT BRS LOGO LACİVERT 2025 | BursaStore Demo"
+      "title": "Geniş Şerit Tişört Koyu Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4917,10 +5282,11 @@
     }
   },
   {
-    "route": "/urun/t-shirt-brs-logo-siyah-2025",
+    "route": "/urun/genis-serit-tisort-siyah",
+    "oldRoute": "/urun/t-shirt-brs-logo-siyah-2025",
     "new": {
       "status": 200,
-      "title": "T-SHIRT BRS LOGO SİYAH 2025 | BursaStore Demo"
+      "title": "Geniş Şerit Tişört Siyah | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4928,10 +5294,11 @@
     }
   },
   {
-    "route": "/urun/t-shirt-brs-yazi-siyah-2025",
+    "route": "/urun/el-yazisi-tisort-siyah",
+    "oldRoute": "/urun/t-shirt-brs-yazi-siyah-2025",
     "new": {
       "status": 200,
-      "title": "T-SHIRT BRS YAZI SİYAH 2025 | BursaStore Demo"
+      "title": "El Yazısı Tişört Siyah | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4939,10 +5306,11 @@
     }
   },
   {
-    "route": "/urun/t-shirt-brs-logo-yesil-2025",
+    "route": "/urun/genis-serit-tisort-yesil",
+    "oldRoute": "/urun/t-shirt-brs-logo-yesil-2025",
     "new": {
       "status": 200,
-      "title": "T-SHIRT BRS LOGO YEŞİL 2025 | BursaStore Demo"
+      "title": "Geniş Şerit Tişört Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4950,10 +5318,11 @@
     }
   },
   {
-    "route": "/urun/t-shirt-brs-yazi-beyaz-2025",
+    "route": "/urun/el-yazisi-tisort-beyaz",
+    "oldRoute": "/urun/t-shirt-brs-yazi-beyaz-2025",
     "new": {
       "status": 200,
-      "title": "T-SHIRT BRS YAZI BEYAZ 2025 | BursaStore Demo"
+      "title": "El Yazısı Tişört Beyaz | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4961,10 +5330,11 @@
     }
   },
   {
-    "route": "/urun/nb-kamp-fermuarli-esofman-ust-gri",
+    "route": "/urun/durak-kamp-esofman-alti-gri",
+    "oldRoute": "/urun/nb-kamp-fermuarli-esofman-ust-gri",
     "new": {
       "status": 200,
-      "title": "NB KAMP FERMUARLI EŞOFMAN ÜST GRİ | BursaStore Demo"
+      "title": "Durak Kamp Eşofman Altı Gri | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4972,10 +5342,11 @@
     }
   },
   {
-    "route": "/urun/nb-kamp-fermuarli-esofman-ust-yesil",
+    "route": "/urun/durak-kamp-esofman-alti-yesil",
+    "oldRoute": "/urun/nb-kamp-fermuarli-esofman-ust-yesil",
     "new": {
       "status": 200,
-      "title": "NB KAMP FERMUARLI EŞOFMAN ÜST YEŞİL | BursaStore Demo"
+      "title": "Durak Kamp Eşofman Altı Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4983,10 +5354,11 @@
     }
   },
   {
-    "route": "/urun/nb-2025-2026-seremoni-yagmurluk-yesil",
+    "route": "/urun/gezgin-yagmurluk-yesil",
+    "oldRoute": "/urun/nb-2025-2026-seremoni-yagmurluk-yesil",
     "new": {
       "status": 200,
-      "title": "NB 2025-2026 SEREMONİ YAĞMURLUK YEŞİL | BursaStore Demo"
+      "title": "Gezgin Yağmurluk Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -4994,10 +5366,11 @@
     }
   },
   {
-    "route": "/urun/nb-2025-2026-sweat-kapsonlu-gri",
+    "route": "/urun/sis-kapusonlu-sweatshirt-gri",
+    "oldRoute": "/urun/nb-2025-2026-sweat-kapsonlu-gri",
     "new": {
       "status": 200,
-      "title": "NB 2025-2026 SWEAT KAPŞONLU GRİ | BursaStore Demo"
+      "title": "Sis Kapüşonlu Sweatshirt Gri | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -5005,10 +5378,11 @@
     }
   },
   {
-    "route": "/urun/nb-2025-2026-sweat-kapsonlu-yesil",
+    "route": "/urun/sis-kapusonlu-sweatshirt-yesil",
+    "oldRoute": "/urun/nb-2025-2026-sweat-kapsonlu-yesil",
     "new": {
       "status": 200,
-      "title": "NB 2025-2026 SWEAT KAPŞONLU YEŞİL | BursaStore Demo"
+      "title": "Sis Kapüşonlu Sweatshirt Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -5016,10 +5390,11 @@
     }
   },
   {
-    "route": "/urun/nb-2025-2026-mac-short-beyaz",
+    "route": "/urun/son-dakika-mac-sortu-beyaz",
+    "oldRoute": "/urun/nb-2025-2026-mac-short-beyaz",
     "new": {
       "status": 200,
-      "title": "NB 2025-2026 MAÇ SHORT BEYAZ | BursaStore Demo"
+      "title": "Son Dakika Maç Şortu Beyaz | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -5027,10 +5402,11 @@
     }
   },
   {
-    "route": "/urun/nb-2025-2026-mac-short-yesil",
+    "route": "/urun/son-dakika-mac-sortu-yesil",
+    "oldRoute": "/urun/nb-2025-2026-mac-short-yesil",
     "new": {
       "status": 200,
-      "title": "NB 2025-2026 MAÇ SHORT YEŞİL | BursaStore Demo"
+      "title": "Son Dakika Maç Şortu Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -5038,10 +5414,11 @@
     }
   },
   {
-    "route": "/urun/nb-kamp-short-sporcu-gri",
+    "route": "/urun/kondisyon-sortu-gri",
+    "oldRoute": "/urun/nb-kamp-short-sporcu-gri",
     "new": {
       "status": 200,
-      "title": "NB KAMP SHORT SPORCU GRİ | BursaStore Demo"
+      "title": "Kondisyon Şortu Gri | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -5049,10 +5426,11 @@
     }
   },
   {
-    "route": "/urun/nb-kamp-short-sporcu-siyah",
+    "route": "/urun/kondisyon-sortu-siyah",
+    "oldRoute": "/urun/nb-kamp-short-sporcu-siyah",
     "new": {
       "status": 200,
-      "title": "NB KAMP SHORT SPORCU SİYAH | BursaStore Demo"
+      "title": "Kondisyon Şortu Siyah | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -5060,10 +5438,11 @@
     }
   },
   {
-    "route": "/urun/nb-kamp-short-sporcu-yesil",
+    "route": "/urun/kondisyon-sortu-yesil",
+    "oldRoute": "/urun/nb-kamp-short-sporcu-yesil",
     "new": {
       "status": 200,
-      "title": "NB KAMP SHORT SPORCU YEŞİL | BursaStore Demo"
+      "title": "Kondisyon Şortu Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -5071,10 +5450,11 @@
     }
   },
   {
-    "route": "/urun/nb-kamp-esofman-alt-gri",
+    "route": "/urun/tempo-antrenman-esofman-alti-gri",
+    "oldRoute": "/urun/nb-kamp-esofman-alt-gri",
     "new": {
       "status": 200,
-      "title": "NB ANTRENMAN EŞOFMAN ALT GRİ | BursaStore Demo"
+      "title": "Tempo Antrenman Eşofman Altı Gri | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -5082,10 +5462,11 @@
     }
   },
   {
-    "route": "/urun/t-shirt-brs-yazi-ekru-2025",
+    "route": "/urun/el-yazisi-tisort-yesil",
+    "oldRoute": "/urun/t-shirt-brs-yazi-ekru-2025",
     "new": {
       "status": 200,
-      "title": "T-SHIRT BRS YAZI EKRU 2025 | BursaStore Demo"
+      "title": "El Yazısı Tişört Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -5093,10 +5474,11 @@
     }
   },
   {
-    "route": "/urun/yesil-beyaz-atki-2025",
+    "route": "/urun/kalin-bant-atki-yesil",
+    "oldRoute": "/urun/yesil-beyaz-atki-2025",
     "new": {
       "status": 200,
-      "title": "YEŞİL BEYAZ ATKI 2025 | BursaStore Demo"
+      "title": "Kalın Bant Atkı Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -5104,10 +5486,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-yesil-atki-2025",
+    "route": "/urun/deplasman-yolu-atki-yesil",
+    "oldRoute": "/urun/bursaspor-yesil-atki-2025",
     "new": {
       "status": 200,
-      "title": "BURSASPOR YEŞİL ATKI 2025 | BursaStore Demo"
+      "title": "Deplasman Yolu Atkı Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -5115,10 +5498,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-senden-vazgecmem-atki-2025",
+    "route": "/urun/son-duduk-atki",
+    "oldRoute": "/urun/bursaspor-senden-vazgecmem-atki-2025",
     "new": {
       "status": 200,
-      "title": "BURSASPOR SENDEN VAZGEÇMEM ATKI 2025 | BursaStore Demo"
+      "title": "Son Düdük Atkı | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -5126,10 +5510,11 @@
     }
   },
   {
-    "route": "/urun/yagmurluk-siyah-yesil",
+    "route": "/urun/lodos-yagmurluk-siyah",
+    "oldRoute": "/urun/yagmurluk-siyah-yesil",
     "new": {
       "status": 200,
-      "title": "YAĞMURLUK SİYAH-YEŞİL | BursaStore Demo"
+      "title": "Lodos Yağmurluk Siyah | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -5137,10 +5522,11 @@
     }
   },
   {
-    "route": "/urun/yagmurluk-yesil-beyaz-kol-lastikli",
+    "route": "/urun/lodos-lastikli-yagmurluk-yesil",
+    "oldRoute": "/urun/yagmurluk-yesil-beyaz-kol-lastikli",
     "new": {
       "status": 200,
-      "title": "YAĞMURLUK YEŞİL BEYAZ KOL LASTİKLİ | BursaStore Demo"
+      "title": "Lodos Lastikli Yağmurluk Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -5148,10 +5534,11 @@
     }
   },
   {
-    "route": "/urun/nb-2025-2026-seremoni-yagmurluk-kadin",
+    "route": "/urun/kadin-gezgin-yagmurluk",
+    "oldRoute": "/urun/nb-2025-2026-seremoni-yagmurluk-kadin",
     "new": {
       "status": 200,
-      "title": "NB 2025-2026 SEREMONİ YAĞMURLUK KADIN | BursaStore Demo"
+      "title": "Kadın Gezgin Yağmurluk | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -5159,10 +5546,11 @@
     }
   },
   {
-    "route": "/urun/nb-2025-2026-sweat-kapsonlu-gri-kadin",
+    "route": "/urun/kadin-sis-kapusonlu-sweatshirt-gri",
+    "oldRoute": "/urun/nb-2025-2026-sweat-kapsonlu-gri-kadin",
     "new": {
       "status": 200,
-      "title": "NB 2025-2026 SWEAT KAPŞONLU GRİ KADIN | BursaStore Demo"
+      "title": "Kadın Sis Kapüşonlu Sweatshirt Gri | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -5170,10 +5558,11 @@
     }
   },
   {
-    "route": "/urun/nb-2025-2026-sweat-kapsonlu-yesil-kadin",
+    "route": "/urun/kadin-sis-kapusonlu-sweatshirt-yesil",
+    "oldRoute": "/urun/nb-2025-2026-sweat-kapsonlu-yesil-kadin",
     "new": {
       "status": 200,
-      "title": "NB 2025-2026 SWEAT KAPŞONLU YEŞİL KADIN | BursaStore Demo"
+      "title": "Kadın Sis Kapüşonlu Sweatshirt Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -5181,10 +5570,11 @@
     }
   },
   {
-    "route": "/urun/kadin-t-shirt-brs-logo-yesil-2025",
+    "route": "/urun/kadin-genis-serit-tisort-yesil",
+    "oldRoute": "/urun/kadin-t-shirt-brs-logo-yesil-2025",
     "new": {
       "status": 200,
-      "title": "KADIN T-SHIRT BRS LOGO YEŞİL 2025 | BursaStore Demo"
+      "title": "Kadın Geniş Şerit Tişört Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -5192,10 +5582,11 @@
     }
   },
   {
-    "route": "/urun/kadin-t-shirt-brs-logo-beyaz-2025",
+    "route": "/urun/kadin-genis-serit-tisort-beyaz",
+    "oldRoute": "/urun/kadin-t-shirt-brs-logo-beyaz-2025",
     "new": {
       "status": 200,
-      "title": "KADIN T-SHIRT BRS LOGO BEYAZ 2025 | BursaStore Demo"
+      "title": "Kadın Geniş Şerit Tişört Beyaz | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -5203,10 +5594,11 @@
     }
   },
   {
-    "route": "/urun/anahtarlik-metal-new-balance-intertoto",
+    "route": "/urun/altigen-mineli-anahtarlik-klasik",
+    "oldRoute": "/urun/anahtarlik-metal-new-balance-intertoto",
     "new": {
       "status": 200,
-      "title": "ANAHTARLIK METAL NEW BALANCE İNTERTOTO | BursaStore Demo"
+      "title": "Altıgen Mineli Anahtarlık Klasik | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -5214,10 +5606,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-timsah-telefon-kilifi-iphone-11",
+    "route": "/urun/iphone-11-uyumlu-pul-doku-telefon-kilifi",
+    "oldRoute": "/urun/bursaspor-timsah-telefon-kilifi-iphone-11",
     "new": {
       "status": 200,
-      "title": "BURSASPOR TİMSAH TELEFON KILIFI IPHONE 11 | BursaStore Demo"
+      "title": "iPhone 11 Uyumlu Pul Doku Telefon Kılıfı | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -5225,10 +5618,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-telefon-kilifi-iphone-15",
+    "route": "/urun/iphone-15-uyumlu-cinar-yapragi-telefon-kilifi",
+    "oldRoute": "/urun/bursaspor-telefon-kilifi-iphone-15",
     "new": {
       "status": 200,
-      "title": "BURSASPOR TELEFON KILIFI IPHONE 15 | BursaStore Demo"
+      "title": "iPhone 15 Uyumlu Çınar Yaprağı Telefon Kılıfı | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -5236,10 +5630,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-timsah-telefon-kilifi-iphone-15",
+    "route": "/urun/iphone-15-uyumlu-pul-doku-telefon-kilifi",
+    "oldRoute": "/urun/bursaspor-timsah-telefon-kilifi-iphone-15",
     "new": {
       "status": 200,
-      "title": "BURSASPOR TİMSAH TELEFON KILIFI IPHONE 15 | BursaStore Demo"
+      "title": "iPhone 15 Uyumlu Pul Doku Telefon Kılıfı | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -5247,10 +5642,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-fetih-atkisi-mavi",
+    "route": "/urun/gol-kiyisi-atki-kalin-bantli",
+    "oldRoute": "/urun/bursaspor-fetih-atkisi-mavi",
     "new": {
       "status": 200,
-      "title": "BURSASPOR FETİH ATKISI MAVİ | BursaStore Demo"
+      "title": "Göl Kıyısı Atkı Kalın Bantlı | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -5258,10 +5654,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-fetih-atkisi-yesil",
+    "route": "/urun/gol-kiyisi-atki-yesil",
+    "oldRoute": "/urun/bursaspor-fetih-atkisi-yesil",
     "new": {
       "status": 200,
-      "title": "BURSASPOR FETİH ATKISI YEŞİL | BursaStore Demo"
+      "title": "Göl Kıyısı Atkı Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -5269,10 +5666,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-fetih-telefon-kilifi-iphone-1314",
+    "route": "/urun/iphone-13-14-uyumlu-derin-gol-telefon-kilifi",
+    "oldRoute": "/urun/bursaspor-fetih-telefon-kilifi-iphone-1314",
     "new": {
       "status": 200,
-      "title": "BURSASPOR FETİH TELEFON KILIFI IPHONE 13&#x2F;14 | BursaStore Demo"
+      "title": "iPhone 13-14 Uyumlu Derin Göl Telefon Kılıfı | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -5280,10 +5678,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-fetih-telefon-kilifi-iphone-14-pro-max",
+    "route": "/urun/iphone-14-pro-max-uyumlu-derin-gol-telefon-kilifi",
+    "oldRoute": "/urun/bursaspor-fetih-telefon-kilifi-iphone-14-pro-max",
     "new": {
       "status": 200,
-      "title": "BURSASPOR FETİH TELEFON KILIFI IPHONE 14 PRO MAX | BursaStore Demo"
+      "title": "iPhone 14 Pro Max Uyumlu Derin Göl Telefon Kılıfı | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -5291,10 +5690,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-fetih-telefon-kilifi-iphone-15",
+    "route": "/urun/iphone-15-uyumlu-derin-gol-telefon-kilifi",
+    "oldRoute": "/urun/bursaspor-fetih-telefon-kilifi-iphone-15",
     "new": {
       "status": 200,
-      "title": "BURSASPOR FETİH TELEFON KILIFI IPHONE 15 | BursaStore Demo"
+      "title": "iPhone 15 Uyumlu Derin Göl Telefon Kılıfı | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -5302,10 +5702,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-fetih-telefon-kilifi-iphone-17-pro-max",
+    "route": "/urun/iphone-17-pro-max-uyumlu-derin-gol-telefon-kilifi",
+    "oldRoute": "/urun/bursaspor-fetih-telefon-kilifi-iphone-17-pro-max",
     "new": {
       "status": 200,
-      "title": "BURSASPOR FETİH TELEFON KILIFI IPHONE 17 PRO MAX | BursaStore Demo"
+      "title": "iPhone 17 Pro Max Uyumlu Derin Göl Telefon Kılıfı | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -5313,10 +5714,11 @@
     }
   },
   {
-    "route": "/urun/t-shirt-reflektor-bursaspor-siyah-2026",
+    "route": "/urun/far-isigi-yansimali-tisort-siyah",
+    "oldRoute": "/urun/t-shirt-reflektor-bursaspor-siyah-2026",
     "new": {
       "status": 200,
-      "title": "T-SHIRT REFLEKTÖR BURSASPOR SİYAH 2026 | BursaStore Demo"
+      "title": "Far Işığı Yansımalı Tişört Siyah | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -5324,10 +5726,11 @@
     }
   },
   {
-    "route": "/urun/t-shirt-reflektor-bursaspor-beyaz-2026",
+    "route": "/urun/far-isigi-yansimali-tisort-beyaz",
+    "oldRoute": "/urun/t-shirt-reflektor-bursaspor-beyaz-2026",
     "new": {
       "status": 200,
-      "title": "T-SHIRT REFLEKTÖR BURSASPOR BEYAZ 2026 | BursaStore Demo"
+      "title": "Far Işığı Yansımalı Tişört Beyaz | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -5335,10 +5738,11 @@
     }
   },
   {
-    "route": "/urun/t-shirt-cizgili-1963-yesil",
+    "route": "/urun/ince-cizgi-tisort-yesil",
+    "oldRoute": "/urun/t-shirt-cizgili-1963-yesil",
     "new": {
       "status": 200,
-      "title": "T-SHIRT ÇİZGİLİ 1963 YEŞİL | BursaStore Demo"
+      "title": "İnce Çizgi Tişört Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -5346,10 +5750,11 @@
     }
   },
   {
-    "route": "/urun/t-shirt-cizgili-1963-beyaz",
+    "route": "/urun/ince-cizgi-tisort-beyaz",
+    "oldRoute": "/urun/t-shirt-cizgili-1963-beyaz",
     "new": {
       "status": 200,
-      "title": "T-SHIRT ÇİZGİLİ 1963 BEYAZ | BursaStore Demo"
+      "title": "İnce Çizgi Tişört Beyaz | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -5357,10 +5762,11 @@
     }
   },
   {
-    "route": "/urun/t-shirt-cizgili-1963",
+    "route": "/urun/ince-cizgi-tisort-koyu-yesil",
+    "oldRoute": "/urun/t-shirt-cizgili-1963",
     "new": {
       "status": 200,
-      "title": "T-SHIRT ÇİZGİLİ 1963 GRİ | BursaStore Demo"
+      "title": "İnce Çizgi Tişört Koyu Yeşil | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -5368,10 +5774,11 @@
     }
   },
   {
-    "route": "/urun/nb-kamp-t-shirt-royal-mavi-2026-2027",
+    "route": "/urun/patika-tisort-orman-yesili",
+    "oldRoute": "/urun/nb-kamp-t-shirt-royal-mavi-2026-2027",
     "new": {
       "status": 200,
-      "title": "NB KAMP T-SHIRT ROYAL MAVİ 2026-2027 | BursaStore Demo"
+      "title": "Patika Tişört Orman Yeşili | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -5379,10 +5786,11 @@
     }
   },
   {
-    "route": "/urun/nb-antreman-t-shirt-neon-yesil-2026-2027",
+    "route": "/urun/tempo-antrenman-tisortu-nane-yesili",
+    "oldRoute": "/urun/nb-antreman-t-shirt-neon-yesil-2026-2027",
     "new": {
       "status": 200,
-      "title": "NB ANTREMAN T-SHIRT NEON YEŞİL 2026-2027 | BursaStore Demo"
+      "title": "Tempo Antrenman Tişörtü Nane Yeşili | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -5390,10 +5798,11 @@
     }
   },
   {
-    "route": "/urun/nb-antreman-t-shirt-royal-mavi-2026-2027",
+    "route": "/urun/tempo-antrenman-tisortu-cimen-yesili",
+    "oldRoute": "/urun/nb-antreman-t-shirt-royal-mavi-2026-2027",
     "new": {
       "status": 200,
-      "title": "NB ANTREMAN T-SHIRT ROYAL MAVİ 2026-2027 | BursaStore Demo"
+      "title": "Tempo Antrenman Tişörtü Çimen Yeşili | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -5401,10 +5810,11 @@
     }
   },
   {
-    "route": "/urun/atki-sal-kilicli-teksas",
+    "route": "/urun/nostalji-sal-atki",
+    "oldRoute": "/urun/atki-sal-kilicli-teksas",
     "new": {
       "status": 200,
-      "title": "ATKI ŞAL KILIÇLI TEKSAS | BursaStore Demo"
+      "title": "Nostalji Şal Atkı | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -5412,10 +5822,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-polarize-gunes-gozlugu-erkek-9007-bs01",
+    "route": "/urun/dikdortgen-polarize-gunes-gozlugu",
+    "oldRoute": "/urun/bursaspor-polarize-gunes-gozlugu-erkek-9007-bs01",
     "new": {
       "status": 200,
-      "title": "BURSASPOR POLARİZE GÜNEŞ GÖZLÜĞÜ ERKEK 9007 BS01 | BursaStore Demo"
+      "title": "Dikdörtgen Polarize Güneş Gözlüğü | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -5423,10 +5834,11 @@
     }
   },
   {
-    "route": "/urun/bileklik-timsah-2026-goldgri",
+    "route": "/urun/yesil-tasli-bileklik-altin-gri",
+    "oldRoute": "/urun/bileklik-timsah-2026-goldgri",
     "new": {
       "status": 200,
-      "title": "BİLEKLİK TİMSAH 2026 GOLD&#x2F;GRİ | BursaStore Demo"
+      "title": "Yeşil Taşlı Bileklik Altın-Gri | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -5434,10 +5846,11 @@
     }
   },
   {
-    "route": "/urun/bileklik-bursaspor-2026-gri",
+    "route": "/urun/burgu-zincir-bileklik-gri",
+    "oldRoute": "/urun/bileklik-bursaspor-2026-gri",
     "new": {
       "status": 200,
-      "title": "BİLEKLİK BURSASPOR 2026 GRİ | BursaStore Demo"
+      "title": "Burgu Zincir Bileklik Gri | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -5445,10 +5858,11 @@
     }
   },
   {
-    "route": "/urun/bileklik-timsah-2026-gri",
+    "route": "/urun/yesil-tasli-bileklik-gri",
+    "oldRoute": "/urun/bileklik-timsah-2026-gri",
     "new": {
       "status": 200,
-      "title": "BİLEKLİK TİMSAH 2026 GRİ | BursaStore Demo"
+      "title": "Yeşil Taşlı Bileklik Gri | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -5456,10 +5870,11 @@
     }
   },
   {
-    "route": "/urun/sapka-bursaspor-1963-beyaz",
+    "route": "/urun/pazar-sabahi-sapka-klasik",
+    "oldRoute": "/urun/sapka-bursaspor-1963-beyaz",
     "new": {
       "status": 200,
-      "title": "ŞAPKA BURSASPOR 1963 BEYAZ | BursaStore Demo"
+      "title": "Pazar Sabahı Şapka Klasik | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -5467,10 +5882,11 @@
     }
   },
   {
-    "route": "/urun/oval-sapka-bursaspor-beyaz",
+    "route": "/urun/oval-siper-sapka-sade-beyaz",
+    "oldRoute": "/urun/oval-sapka-bursaspor-beyaz",
     "new": {
       "status": 200,
-      "title": "OVAL ŞAPKA BURSASPOR BEYAZ | BursaStore Demo"
+      "title": "Oval Siper Şapka Sade Beyaz | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -5478,10 +5894,11 @@
     }
   },
   {
-    "route": "/urun/oval-sapka-bursaspor-siyah",
+    "route": "/urun/oval-siper-sapka-sade-siyah",
+    "oldRoute": "/urun/oval-sapka-bursaspor-siyah",
     "new": {
       "status": 200,
-      "title": "OVAL ŞAPKA BURSASPOR SİYAH | BursaStore Demo"
+      "title": "Oval Siper Şapka Sade Siyah | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -5489,10 +5906,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-fetih-telefon-kilifi-iphone-16-pro",
+    "route": "/urun/iphone-16-pro-uyumlu-derin-gol-telefon-kilifi",
+    "oldRoute": "/urun/bursaspor-fetih-telefon-kilifi-iphone-16-pro",
     "new": {
       "status": 200,
-      "title": "BURSASPOR FETİH TELEFON KILIFI IPHONE 16 PRO | BursaStore Demo"
+      "title": "iPhone 16 Pro Uyumlu Derin Göl Telefon Kılıfı | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -5500,10 +5918,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-iheanacho-telefon-kilifi-iphone-15",
+    "route": "/urun/iphone-15-uyumlu-gece-maci-telefon-kilifi",
+    "oldRoute": "/urun/bursaspor-iheanacho-telefon-kilifi-iphone-15",
     "new": {
       "status": 200,
-      "title": "BURSASPOR IHEANACHO TELEFON KILIFI İPHONE 15 | BursaStore Demo"
+      "title": "iPhone 15 Uyumlu Gece Maçı Telefon Kılıfı | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -5511,10 +5930,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-iheanacho-telefon-kilifi-iphone16",
+    "route": "/urun/iphone-16-uyumlu-gece-maci-telefon-kilifi",
+    "oldRoute": "/urun/bursaspor-iheanacho-telefon-kilifi-iphone16",
     "new": {
       "status": 200,
-      "title": "BURSASPOR IHEANACHO TELEFON KILIFI İPHONE16 | BursaStore Demo"
+      "title": "iPhone 16 Uyumlu Gece Maçı Telefon Kılıfı | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -5522,10 +5942,11 @@
     }
   },
   {
-    "route": "/urun/bursaspor-iheanacho-telefon-kilifi-iphone-17-promax",
+    "route": "/urun/iphone-17-pro-max-uyumlu-gece-maci-telefon-kilifi",
+    "oldRoute": "/urun/bursaspor-iheanacho-telefon-kilifi-iphone-17-promax",
     "new": {
       "status": 200,
-      "title": "BURSASPOR IHEANACHO TELEFON KILIFI İPHONE 17 PROMAX | BursaStore Demo"
+      "title": "iPhone 17 Pro Max Uyumlu Gece Maçı Telefon Kılıfı | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -5533,10 +5954,11 @@
     }
   },
   {
-    "route": "/urun/anahtarlik-metal-nb-piksel",
+    "route": "/urun/mini-forma-anahtarlik-sabah-ciyi",
+    "oldRoute": "/urun/anahtarlik-metal-nb-piksel",
     "new": {
       "status": 200,
-      "title": "ANAHTARLIK METAL NB PİKSEL | BursaStore Demo"
+      "title": "Mini Forma Anahtarlık Sabah Çiyi | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -5544,10 +5966,11 @@
     }
   },
   {
-    "route": "/urun/oval-sapka-teksas-beyaz",
+    "route": "/urun/oval-siper-sapka-tezahurat-beyaz",
+    "oldRoute": "/urun/oval-sapka-teksas-beyaz",
     "new": {
       "status": 200,
-      "title": "OVAL ŞAPKA TEKSAS BEYAZ | BursaStore Demo"
+      "title": "Oval Siper Şapka Tezahürat Beyaz | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -5555,10 +5978,11 @@
     }
   },
   {
-    "route": "/urun/35x50-tuval-kanvas-tablo-sampiyon-forma",
+    "route": "/urun/zirve-forma-kanvas-tablo-35x50",
+    "oldRoute": "/urun/35x50-tuval-kanvas-tablo-sampiyon-forma",
     "new": {
       "status": 200,
-      "title": "35X50 TUVAL KANVAS TABLO ŞAMPİYON FORMA | BursaStore Demo"
+      "title": "Zirve Forma Kanvas Tablo 35x50 | BursaStore Demo"
     },
     "old": {
       "status": 200,
@@ -5653,35 +6077,35 @@
     "route": "/urun/bulunamayan-urun",
     "new": {
       "status": 404,
-      "title": "Sayfa Bulunamadı"
+      "title": ""
     }
   },
   {
     "route": "/kategori/bulunamayan-kategori",
     "new": {
       "status": 404,
-      "title": "Sayfa Bulunamadı"
+      "title": ""
     }
   },
   {
     "route": "/kategori/forma/bulunamayan-alt-kategori",
     "new": {
       "status": 404,
-      "title": "Sayfa Bulunamadı"
+      "title": ""
     }
   },
   {
     "route": "/markalar/bulunamayan-marka",
     "new": {
       "status": 404,
-      "title": "Sayfa Bulunamadı"
+      "title": ""
     }
   },
   {
     "route": "/koleksiyon/bulunamayan-koleksiyon",
     "new": {
       "status": 404,
-      "title": "Sayfa Bulunamadı"
+      "title": ""
     }
   }
 ]

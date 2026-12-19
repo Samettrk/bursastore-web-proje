@@ -39,6 +39,10 @@ const shared = [
 ];
 const newOnly = ['/markalar','/markalar/yesil-hat','/siparis/kargo','/hesabim/yorumlarim','/kullanim-kosullari'];
 const clean = route => (route === '/' ? 'anasayfa' : route.slice(1)).replace(/[^a-z0-9]+/gi,'-').slice(0,120);
+// Ürün adları kurgusal hale getirildi. Önceki yerel sitede aynı ürün eski adresiyle açılır.
+const archive = JSON.parse(await readFile('teslim/karsilastirma/routes.json','utf8'));
+const oldRoutes = new Map(archive.filter(item=>item.oldRoute).map(item=>[item.route,item.oldRoute]));
+const routeOn = (site, route) => site==='old' ? oldRoutes.get(route) ?? route : route;
 const publicRoutes = [...new Set([...shared,...categoryPaths,...products.map(p=>'/urun/'+p.slug)])];
 const contexts = Object.fromEntries(await Promise.all(Object.entries(origins).map(async ([key,baseURL])=>[key,await request.newContext({baseURL,timeout:20000})])));
 const statuses = [];
@@ -48,14 +52,14 @@ async function audit() {
     const route=publicRoutes[cursor];
     const result = await Promise.all(Object.entries(contexts).map(async ([key,client])=>{
       try {
-        const response=await client.get(route,{maxRedirects:0});
+        const response=await client.get(routeOn(key,route),{maxRedirects:0});
         const title=(await response.text()).match(/<title>(.*?)<\/title>/is)?.[1] ?? '';
         const status=response.status();
         await response.dispose();
         return [key,{status,title}];
       } catch(error) { return [key,{status:0,error:String(error)}]; }
     }));
-    statuses[cursor]={route,...Object.fromEntries(result)};
+    statuses[cursor]={route,...(oldRoutes.has(route) ? {oldRoute:oldRoutes.get(route)} : {}),...Object.fromEntries(result)};
     if ((cursor+1)%100===0) console.log('Karşılaştırılan HTTP rotası:',cursor+1);
   }
 }
@@ -82,7 +86,7 @@ if(samples.length){
         await Promise.all(tabs.map(async ([key,origin,page])=>{
           if (key==='old' && newOnly.includes(route)) return;
           try {
-            const response=await page.goto(new URL(route,origin).href,{waitUntil:'domcontentloaded',timeout:20000});
+            const response=await page.goto(new URL(routeOn(key,route),origin).href,{waitUntil:'domcontentloaded',timeout:20000});
             await page.locator('main').first().waitFor({state:'visible',timeout:8000}).catch(()=>{});
             await page.evaluate(async()=>{ await document.fonts.ready; const visible = [...document.images].filter(img=>img.getBoundingClientRect().top<innerHeight && img.getBoundingClientRect().bottom>0); await Promise.all(visible.map(async img=>{img.loading='eager'; try {await img.decode();} catch {}})); }).catch(()=>{});
             const documentWidth=await page.evaluate(()=>document.documentElement.scrollWidth);
