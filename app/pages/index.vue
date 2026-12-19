@@ -16,7 +16,7 @@ const { data, status, error, refresh } = await useAsyncData('shop-home', async (
       <HeroCampaign v-else-if="data?.slides.length" :slides="data.slides" />
       <StatePanel v-else-if="!data?.sections.some(section => section.products.length)" title="Şu anda vitrinde ürün yok" />
     </div>
-    <nav class="container container--narrow home-links" aria-label="Vitrin kısayolları"><BaseLink to="/en-cok-satanlar">En Çok Satanlar</BaseLink><BaseLink to="/kategori/ev-tekstili/koltuk">VIP Koltuklar</BaseLink></nav>
+    <nav class="container container--narrow home-links" aria-label="Vitrin kısayolları"><BaseLink to="/en-cok-satanlar">En Çok Satanlar</BaseLink><BaseLink to="/kategori/ev-tekstili/koltuk">Koltuklar</BaseLink></nav>
     <section v-for="section in data?.sections.filter(section => section.products.length) ?? []" :id="section.id" :key="section.id" class="container collection" :class="{ 'container--narrow':!section.wide }">
       <div class="between"><h2>{{ section.title }}</h2><NuxtLink :to="section.to">Tümünü Gör <BaseIcon name="chevron-right" :size="14" /></NuxtLink></div>
       <CatalogGrid :products="section.products" carousel :per-view="section.perView" />

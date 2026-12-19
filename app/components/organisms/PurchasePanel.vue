@@ -55,7 +55,7 @@ async function share() {
         <BaseImage :src="item.image" alt="" fit="contain" /><span>{{ item.label }}</span>
       </NuxtLink>
     </nav>
-    <p v-if="product.slug.startsWith('kisisellestirilebilir-') && !product.personalizable">Çerçeve baskısı için isteğinizi teslimat adımındaki sipariş notuna ekleyin.</p>
+    <p v-if="product.slug.startsWith('kisiye-ozel-') && !product.personalizable">Çerçeve baskısı için isteğinizi teslimat adımındaki sipariş notuna ekleyin.</p>
     <div v-if="product.sizes.length" class="flow">
       <div class="between"><strong>Beden Seçiniz</strong><button class="plain-button" type="button" @click="chart = true"><BaseIcon name="ruler" :size="15" /> Beden Tablosu</button></div>
       <VariantPills :variants="product.sizes" :selected="size" @select="size = $event; quantity = 1; error = ''" />

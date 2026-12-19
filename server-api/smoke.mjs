@@ -17,6 +17,18 @@ for (const path of imagePaths) {
 assert(products.length >= 100 && categories.length >= 10 && brands.length >= 8);
 assert.equal(new Set(brands.map(brand => brand.image)).size, brands.length);
 assert(brands.every(brand => products.some(product => !product.archive && product.brand === brand.slug)));
+// Ürün adları kurgudur. Gerçek kulüp, üretici veya oyuncu adı içermez ve vitrin bağlantıları katalogda bulunur.
+const slugs = new Set(products.map(product => product.slug));
+assert.equal(slugs.size, products.length, 'Ürün adresleri benzersiz olmalı');
+for (const { slug, name, description } of products) {
+  assert(!/bursaspor|teksas|puma|adidas|nike|new balance|iheanacho|\bnb\b|\b1963\b/i.test([slug, name, description].join(' ')), 'Gerçek ad içeriyor: ' + name);
+}
+for (const file of ['category-order', 'campaigns']) {
+  const data = JSON.parse(await readFile(new URL('data/' + file + '.json', import.meta.url), 'utf8'));
+  const linked = Array.isArray(data) ? data.flatMap(item => item.slugs) : Object.values(data).flat();
+  assert.deepEqual(linked.filter(slug => !slugs.has(slug)), [], file + ' katalogda olmayan ürüne bağlı');
+}
+for (const banner of banners) if (banner.to.startsWith('/urun/')) assert(slugs.has(banner.to.slice(6)), banner.to);
 console.log(imagePaths.size + ' yerel katalog görseli bulundu.');
 
 const server = createApi().listen(0, '127.0.0.1');
@@ -24,14 +36,14 @@ try {
   await new Promise(resolve => server.once('listening', resolve));
   const url = 'http://127.0.0.1:' + server.address().port + '/api';
   const get = path => fetch(url + path, { headers: { Origin: 'http://localhost:3000' } });
-  const sample = 'nb-2026-2027-700-yil-fetih-formasi';
-  for (const path of ['/health','/products?category=forma&page=2&limit=3&sort=price-asc','/products/'+sample,'/products/'+sample+'/related','/products/bursaspor-plastik-gunes-gozlugu-erkek-9022-m06/colors','/categories','/categories/forma','/brands','/brands/yesil-hat','/brands/yesil-hat/products?limit=3','/campaigns','/campaigns/kamp','/banners','/home','/search?q=forma','/suggestions?q=atki']) {
+  const sample = 'uluabat-mavi-forma';
+  for (const path of ['/health','/products?category=forma&page=2&limit=3&sort=price-asc','/products/'+sample,'/products/'+sample+'/related','/products/ruzgar-gunes-gozlugu-fume-yesili/colors','/categories','/categories/forma','/brands','/brands/yesil-hat','/brands/yesil-hat/products?limit=3','/campaigns','/campaigns/kamp','/banners','/home','/search?q=forma','/suggestions?q=atki']) {
     const res = await get(path);
     assert.equal(res.status, 200, path);
     assert.equal(res.headers.get('access-control-allow-origin'), 'http://localhost:3000');
     assert(await res.json(), path);
   }
-  const colors = await (await get('/products/bursaspor-plastik-gunes-gozlugu-erkek-9022-m06/colors')).json();
+  const colors = await (await get('/products/ruzgar-gunes-gozlugu-fume-yesili/colors')).json();
   assert(colors.some(color => color.label === 'Siyah / Kehribar'));
   const page = await (await get('/search?q=forma&page=2&limit=3&sort=price-asc')).json();
   assert.equal(page.page, 2);

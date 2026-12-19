@@ -3,7 +3,7 @@
     "id": "forma",
     "eyebrow": "Forma koleksiyonu",
     "title": "2025–2026 Formaları",
-    "subtitle": "Kısa kollu 1.399 TL · Uzun kollu 1.599 TL",
+    "subtitle": "Kısa kollu 1.550 TL · Uzun kollu 1.750 TL",
     "image": "/images/banners/kampanya-forma.webp",
     "to": "/kategori/forma/2025-2026",
     "cta": "Koleksiyonu İncele"
@@ -23,16 +23,16 @@
     "title": "Yarım Fermuarlı Sweatshirt",
     "subtitle": "Tribünden günlük giyime yeşil-beyaz.",
     "image": "/images/banners/kampanya-sweat.webp",
-    "to": "/urun/sweat-yakali-yarim-fer-bursaspor-yesil",
+    "to": "/urun/kordon-yarim-fermuarli-sweatshirt-yesil",
     "cta": "Ürünü İncele"
   },
   {
     "id": "seremoni",
     "eyebrow": "2026–2027",
-    "title": "Seremoni Ceketleri",
+    "title": "Gezgin Ceketler",
     "subtitle": "Sezon koleksiyonunun haki yeşil ceketi.",
     "image": "/images/banners/kampanya-seremoni.webp",
-    "to": "/urun/nb-seremoni-ceket-haki-yesil-2026-2027",
+    "to": "/urun/gezgin-bomber-ceket-haki",
     "cta": "Ceketi İncele"
   },
   {

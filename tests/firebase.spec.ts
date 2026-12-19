@@ -39,7 +39,7 @@ test('Firebase oturumu, profil ve sipariş tarayıcı yenilemesinden sonra geri 
   await expect(ticket).toBeHidden()
   await page.reload()
   await cloudExpect(page.getByRole('heading',{name:'Örnek destek isteği'})).toBeVisible()
-  await page.goto('/urun/atki-yun-yesil-beyaz')
+  await page.goto('/urun/kis-orgusu-yun-atki-yesil-beyaz')
   await page.getByRole('button',{name:'Sepete Ekle',exact:true}).click()
   await page.getByRole('dialog',{name:'Sepetim'}).getByRole('link',{name:'Sepete Git'}).click()
   await page.getByRole('link',{name:'Siparişi Tamamla'}).click()

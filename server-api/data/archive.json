@@ -1,10 +1,10 @@
 [
   {
     "id": 10002,
-    "slug": "bileklik-silikon-ince-2",
-    "name": "Bileklik Silikon İnce",
+    "slug": "ikili-silikon-bileklik",
+    "name": "İkili Silikon Bileklik",
     "brand": "bursa-spor-lab",
-    "description": "Bileklik Silikon İnce için örnek mağaza kaydı. Ölçü ve stok bilgileri eğitim amaçlıdır.",
+    "description": "İkili Silikon Bileklik için örnek mağaza kaydı. Ölçü ve stok bilgileri eğitim amaçlıdır.",
     "details": [
       "Örnek ürün kodu: BS-10002",
       "Görseller ve stok eğitim amaçlıdır."
@@ -18,7 +18,7 @@
     "color": null,
     "sizes": [],
     "features": [],
-    "price": 60,
+    "price": 45,
     "oldPrice": null,
     "stock": 0,
     "rating": 0,
@@ -29,16 +29,16 @@
     "archive": true,
     "tags": [],
     "images": [
-      "/images/studio/bileklik-silikon-ince-2-1.webp",
-      "/images/studio/bileklik-silikon-ince-2-2.webp"
+      "/images/studio/ikili-silikon-bileklik-1.webp",
+      "/images/studio/ikili-silikon-bileklik-2.webp"
     ]
   },
   {
     "id": 10003,
-    "slug": "yesil-beyaz-devrim-kitabi-3",
-    "name": "Yeşil Beyaz Devrim Kitabı",
+    "slug": "tribunde-bir-mevsim-kitabi",
+    "name": "Tribünde Bir Mevsim Kitabı",
     "brand": "marmara-form",
-    "description": "Yeşil Beyaz Devrim Kitabı için örnek mağaza kaydı. Beyaz renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
+    "description": "Tribünde Bir Mevsim Kitabı için örnek mağaza kaydı. Beyaz renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
     "details": [
       "Örnek ürün kodu: BS-10003",
       "Görseller ve stok eğitim amaçlıdır."
@@ -52,7 +52,7 @@
     "color": "Beyaz",
     "sizes": [],
     "features": [],
-    "price": 1000,
+    "price": 320,
     "oldPrice": null,
     "stock": 0,
     "rating": 0,
@@ -63,16 +63,16 @@
     "archive": true,
     "tags": [],
     "images": [
-      "/images/studio/yesil-beyaz-devrim-kitabi-3-1.webp",
-      "/images/studio/yesil-beyaz-devrim-kitabi-3-2.webp"
+      "/images/studio/tribunde-bir-mevsim-kitabi-1.webp",
+      "/images/studio/tribunde-bir-mevsim-kitabi-2.webp"
     ]
   },
   {
     "id": 10004,
-    "slug": "tasli-cakmak-beyaz-4",
-    "name": "Taşlı Çakmak Beyaz",
+    "slug": "pariltili-metal-cakmak",
+    "name": "Parıltılı Metal Çakmak",
     "brand": "nilufer-studio",
-    "description": "Taşlı Çakmak Beyaz için örnek mağaza kaydı. Beyaz renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
+    "description": "Parıltılı Metal Çakmak için örnek mağaza kaydı. Beyaz renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
     "details": [
       "Örnek ürün kodu: BS-10004",
       "Görseller ve stok eğitim amaçlıdır."
@@ -86,7 +86,7 @@
     "color": "Beyaz",
     "sizes": [],
     "features": [],
-    "price": 50,
+    "price": 85,
     "oldPrice": null,
     "stock": 0,
     "rating": 0,
@@ -97,16 +97,16 @@
     "archive": true,
     "tags": [],
     "images": [
-      "/images/studio/tasli-cakmak-beyaz-4-1.webp",
-      "/images/studio/tasli-cakmak-beyaz-4-2.webp"
+      "/images/studio/pariltili-metal-cakmak-1.webp",
+      "/images/studio/pariltili-metal-cakmak-2.webp"
     ]
   },
   {
     "id": 10005,
-    "slug": "saat-duvar-bursaspor-plastik-kasa-40x40-5",
-    "name": "Saat Duvar Bursaspor Plastik Kasa (40x40)",
+    "slug": "yesil-kadranli-duvar-saati-40x40",
+    "name": "Yeşil Kadranlı Duvar Saati 40x40",
     "brand": "setbasi-outdoor",
-    "description": "Saat Duvar Bursaspor Plastik Kasa (40x40) için örnek mağaza kaydı. Ölçü ve stok bilgileri eğitim amaçlıdır.",
+    "description": "Yeşil Kadranlı Duvar Saati 40x40 için örnek mağaza kaydı. Ölçü ve stok bilgileri eğitim amaçlıdır.",
     "details": [
       "Örnek ürün kodu: BS-10005",
       "Görseller ve stok eğitim amaçlıdır."
@@ -120,7 +120,7 @@
     "color": null,
     "sizes": [],
     "features": [],
-    "price": 580,
+    "price": 460,
     "oldPrice": null,
     "stock": 0,
     "rating": 0,
@@ -131,16 +131,16 @@
     "archive": true,
     "tags": [],
     "images": [
-      "/images/studio/saat-duvar-bursaspor-plastik-kasa-40x40-5-1.webp",
-      "/images/studio/saat-duvar-bursaspor-plastik-kasa-40x40-5-2.webp"
+      "/images/studio/yesil-kadranli-duvar-saati-40x40-1.webp",
+      "/images/studio/yesil-kadranli-duvar-saati-40x40-2.webp"
     ]
   },
   {
     "id": 10010,
-    "slug": "bursaspor-cuzdan-siyah-10",
-    "name": "Bursaspor Cüzdan Siyah",
+    "slug": "ince-dikis-cuzdan-siyah",
+    "name": "İnce Dikiş Cüzdan Siyah",
     "brand": "bursa-spor-lab",
-    "description": "Bursaspor Cüzdan Siyah için örnek mağaza kaydı. Ölçü ve stok bilgileri eğitim amaçlıdır.",
+    "description": "İnce Dikiş Cüzdan Siyah için örnek mağaza kaydı. Ölçü ve stok bilgileri eğitim amaçlıdır.",
     "details": [
       "Örnek ürün kodu: BS-10010",
       "Görseller ve stok eğitim amaçlıdır."
@@ -154,7 +154,7 @@
     "color": null,
     "sizes": [],
     "features": [],
-    "price": 950,
+    "price": 790,
     "oldPrice": null,
     "stock": 0,
     "rating": 0,
@@ -165,19 +165,19 @@
     "archive": true,
     "tags": [],
     "images": [
-      "/images/studio/bursaspor-cuzdan-siyah-10-1.webp",
-      "/images/studio/bursaspor-cuzdan-siyah-10-galeri-1.webp",
-      "/images/studio/bursaspor-cuzdan-siyah-10-galeri-2.webp",
-      "/images/studio/bursaspor-cuzdan-siyah-10-galeri-3.webp",
-      "/images/studio/bursaspor-cuzdan-siyah-10-2.webp"
+      "/images/studio/ince-dikis-cuzdan-siyah-1.webp",
+      "/images/studio/ince-dikis-cuzdan-siyah-galeri-1.webp",
+      "/images/studio/ince-dikis-cuzdan-siyah-galeri-2.webp",
+      "/images/studio/ince-dikis-cuzdan-siyah-galeri-3.webp",
+      "/images/studio/ince-dikis-cuzdan-siyah-2.webp"
     ]
   },
   {
     "id": 10053,
-    "slug": "anahtarlik-metal-bs16-53",
-    "name": "Anahtarlık Metal Bs16",
+    "slug": "altigen-metal-anahtarlik-altin-halkali",
+    "name": "Altıgen Metal Anahtarlık Altın Halkalı",
     "brand": "setbasi-outdoor",
-    "description": "Anahtarlık Metal Bs16 için örnek mağaza kaydı. Ölçü ve stok bilgileri eğitim amaçlıdır.",
+    "description": "Altıgen Metal Anahtarlık Altın Halkalı için örnek mağaza kaydı. Ölçü ve stok bilgileri eğitim amaçlıdır.",
     "details": [
       "Örnek ürün kodu: BS-10053",
       "Görseller ve stok eğitim amaçlıdır."
@@ -191,7 +191,7 @@
     "color": null,
     "sizes": [],
     "features": [],
-    "price": 150,
+    "price": 135,
     "oldPrice": null,
     "stock": 0,
     "rating": 0,
@@ -202,16 +202,16 @@
     "archive": true,
     "tags": [],
     "images": [
-      "/images/studio/anahtarlik-metal-bs16-53-1.webp",
-      "/images/studio/anahtarlik-metal-bs16-53-2.webp"
+      "/images/studio/altigen-metal-anahtarlik-altin-halkali-1.webp",
+      "/images/studio/altigen-metal-anahtarlik-altin-halkali-2.webp"
     ]
   },
   {
     "id": 10059,
-    "slug": "rozet-kutulu-sari-yaka-logo-1.70x1.90-mm-59",
-    "name": "Rozet Kutulu Sarı Yaka Logo (1.70x1.90 mm)",
+    "slug": "kutulu-altin-yaka-rozeti",
+    "name": "Kutulu Altın Yaka Rozeti",
     "brand": "marmara-form",
-    "description": "Rozet Kutulu Sarı Yaka Logo (1.70x1.90 mm) için örnek mağaza kaydı. Ölçü ve stok bilgileri eğitim amaçlıdır.",
+    "description": "Kutulu Altın Yaka Rozeti için örnek mağaza kaydı. Ölçü ve stok bilgileri eğitim amaçlıdır.",
     "details": [
       "Örnek ürün kodu: BS-10059",
       "Görseller ve stok eğitim amaçlıdır."
@@ -225,7 +225,7 @@
     "color": null,
     "sizes": [],
     "features": [],
-    "price": 150,
+    "price": 190,
     "oldPrice": null,
     "stock": 0,
     "rating": 0,
@@ -236,16 +236,16 @@
     "archive": true,
     "tags": [],
     "images": [
-      "/images/studio/rozet-kutulu-sari-yaka-logo-1.70x1.90-mm-59-1.webp",
-      "/images/studio/rozet-kutulu-sari-yaka-logo-1.70x1.90-mm-59-2.webp"
+      "/images/studio/kutulu-altin-yaka-rozeti-1.webp",
+      "/images/studio/kutulu-altin-yaka-rozeti-2.webp"
     ]
   },
   {
     "id": 10299,
-    "slug": "cocuk-sort-mac-puma-beyaz-2024-299",
-    "name": "Çocuk Şort Maç Puma Beyaz 2024",
+    "slug": "cocuk-ilk-duduk-mac-sortu-beyaz",
+    "name": "Çocuk İlk Düdük Maç Şortu Beyaz",
     "brand": "marmara-form",
-    "description": "Çocuk Şort Maç Puma Beyaz 2024 için örnek mağaza kaydı. Beyaz renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
+    "description": "Çocuk İlk Düdük Maç Şortu Beyaz için örnek mağaza kaydı. Beyaz renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
     "details": [
       "Örnek ürün kodu: BS-10299",
       "Görseller ve stok eğitim amaçlıdır."
@@ -292,7 +292,7 @@
       }
     ],
     "features": [],
-    "price": 950,
+    "price": 620,
     "oldPrice": null,
     "stock": 0,
     "rating": 0,
@@ -303,16 +303,16 @@
     "archive": true,
     "tags": [],
     "images": [
-      "/images/studio/cocuk-sort-mac-puma-beyaz-2024-299-1.webp",
-      "/images/studio/cocuk-sort-mac-puma-beyaz-2024-299-2.webp"
+      "/images/studio/cocuk-ilk-duduk-mac-sortu-beyaz-1.webp",
+      "/images/studio/cocuk-ilk-duduk-mac-sortu-beyaz-2.webp"
     ]
   },
   {
     "id": 10301,
-    "slug": "cocuk-sort-mac-puma-yesil-2024-301",
-    "name": "Çocuk Şort Maç Puma Yeşil 2024",
+    "slug": "cocuk-ilk-duduk-mac-sortu-yesil",
+    "name": "Çocuk İlk Düdük Maç Şortu Yeşil",
     "brand": "setbasi-outdoor",
-    "description": "Çocuk Şort Maç Puma Yeşil 2024 için örnek mağaza kaydı. Ölçü ve stok bilgileri eğitim amaçlıdır.",
+    "description": "Çocuk İlk Düdük Maç Şortu Yeşil için örnek mağaza kaydı. Ölçü ve stok bilgileri eğitim amaçlıdır.",
     "details": [
       "Örnek ürün kodu: BS-10301",
       "Görseller ve stok eğitim amaçlıdır."
@@ -359,7 +359,7 @@
       }
     ],
     "features": [],
-    "price": 950,
+    "price": 620,
     "oldPrice": null,
     "stock": 0,
     "rating": 0,
@@ -370,16 +370,16 @@
     "archive": true,
     "tags": [],
     "images": [
-      "/images/studio/cocuk-sort-mac-puma-yesil-2024-301-1.webp",
-      "/images/studio/cocuk-sort-mac-puma-yesil-2024-301-2.webp"
+      "/images/studio/cocuk-ilk-duduk-mac-sortu-yesil-1.webp",
+      "/images/studio/cocuk-ilk-duduk-mac-sortu-yesil-2.webp"
     ]
   },
   {
     "id": 10307,
-    "slug": "cocuk-t-shirt-0-yaka-bursaspor-yildiz-siyah-307",
-    "name": "Çocuk T-Shirt 0 Yaka Bursaspor Yıldız Siyah",
+    "slug": "cocuk-duz-orgu-bisiklet-yaka-tisort-siyah",
+    "name": "Çocuk Düz Örgü Bisiklet Yaka Tişört Siyah",
     "brand": "marmara-form",
-    "description": "Çocuk T-Shirt 0 Yaka Bursaspor Yıldız Siyah için örnek mağaza kaydı. Ölçü ve stok bilgileri eğitim amaçlıdır.",
+    "description": "Çocuk Düz Örgü Bisiklet Yaka Tişört Siyah için örnek mağaza kaydı. Ölçü ve stok bilgileri eğitim amaçlıdır.",
     "details": [
       "Örnek ürün kodu: BS-10307",
       "Görseller ve stok eğitim amaçlıdır."
@@ -418,7 +418,7 @@
       }
     ],
     "features": [],
-    "price": 500,
+    "price": 390,
     "oldPrice": null,
     "stock": 0,
     "rating": 0,
@@ -429,16 +429,16 @@
     "archive": true,
     "tags": [],
     "images": [
-      "/images/studio/cocuk-t-shirt-0-yaka-bursaspor-yildiz-siyah-307-1.webp",
-      "/images/studio/cocuk-t-shirt-0-yaka-bursaspor-yildiz-siyah-307-2.webp"
+      "/images/studio/cocuk-duz-orgu-bisiklet-yaka-tisort-siyah-1.webp",
+      "/images/studio/cocuk-duz-orgu-bisiklet-yaka-tisort-siyah-2.webp"
     ]
   },
   {
     "id": 10316,
-    "slug": "esofman-tek-alt-lastikli-logo-fume-316",
-    "name": "Eşofman Tek Alt Lastikli Logo Füme",
+    "slug": "dinlenme-gunu-lastikli-esofman-alti-fume",
+    "name": "Dinlenme Günü Lastikli Eşofman Altı Füme",
     "brand": "nilufer-studio",
-    "description": "Eşofman Tek Alt Lastikli Logo Füme için örnek mağaza kaydı. Füme renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
+    "description": "Dinlenme Günü Lastikli Eşofman Altı Füme için örnek mağaza kaydı. Füme renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
     "details": [
       "Örnek ürün kodu: BS-10316",
       "Görseller ve stok eğitim amaçlıdır."
@@ -477,7 +477,7 @@
       }
     ],
     "features": [],
-    "price": 990,
+    "price": 870,
     "oldPrice": null,
     "stock": 0,
     "rating": 0,
@@ -488,16 +488,16 @@
     "archive": true,
     "tags": [],
     "images": [
-      "/images/studio/esofman-tek-alt-lastikli-logo-fume-316-1.webp",
-      "/images/studio/esofman-tek-alt-lastikli-logo-fume-316-2.webp"
+      "/images/studio/dinlenme-gunu-lastikli-esofman-alti-fume-1.webp",
+      "/images/studio/dinlenme-gunu-lastikli-esofman-alti-fume-2.webp"
     ]
   },
   {
     "id": 10322,
-    "slug": "forma-puma-sampiyon-2024-2025-322",
-    "name": "Forma Puma Şampiyon 2024-2025",
+    "slug": "liman-beyaz-forma",
+    "name": "Liman Beyaz Forma",
     "brand": "bursa-spor-lab",
-    "description": "Forma Puma Şampiyon 2024-2025 için örnek mağaza kaydı. Ölçü ve stok bilgileri eğitim amaçlıdır.",
+    "description": "Liman Beyaz Forma için örnek mağaza kaydı. Ölçü ve stok bilgileri eğitim amaçlıdır.",
     "details": [
       "Örnek ürün kodu: BS-10322",
       "Koleksiyon: 2024-2025",
@@ -529,7 +529,7 @@
       }
     ],
     "features": [],
-    "price": 1299.9,
+    "price": 1050,
     "oldPrice": null,
     "stock": 0,
     "rating": 0,
@@ -540,16 +540,16 @@
     "archive": true,
     "tags": [],
     "images": [
-      "/images/studio/forma-puma-sampiyon-2024-2025-322-1.webp",
-      "/images/studio/forma-puma-sampiyon-2024-2025-322-2.webp"
+      "/images/studio/liman-beyaz-forma-1.webp",
+      "/images/studio/liman-beyaz-forma-2.webp"
     ]
   },
   {
     "id": 10323,
-    "slug": "forma-puma-yesil-inci-2024-2025-323",
-    "name": "Forma Puma Yeşil İnci 2024-2025",
+    "slug": "zeytin-dali-forma",
+    "name": "Zeytin Dalı Forma",
     "brand": "marmara-form",
-    "description": "Forma Puma Yeşil İnci 2024-2025 için örnek mağaza kaydı. Ölçü ve stok bilgileri eğitim amaçlıdır.",
+    "description": "Zeytin Dalı Forma için örnek mağaza kaydı. Ölçü ve stok bilgileri eğitim amaçlıdır.",
     "details": [
       "Örnek ürün kodu: BS-10323",
       "Koleksiyon: 2024-2025",
@@ -581,7 +581,7 @@
       }
     ],
     "features": [],
-    "price": 1299.9,
+    "price": 1050,
     "oldPrice": null,
     "stock": 0,
     "rating": 0,
@@ -592,16 +592,16 @@
     "archive": true,
     "tags": [],
     "images": [
-      "/images/studio/forma-puma-yesil-inci-2024-2025-323-1.webp",
-      "/images/studio/forma-puma-yesil-inci-2024-2025-323-2.webp"
+      "/images/studio/zeytin-dali-forma-1.webp",
+      "/images/studio/zeytin-dali-forma-2.webp"
     ]
   },
   {
     "id": 10388,
-    "slug": "sweat-yarim-fermuar-logo-yesil-388",
-    "name": "Sweat Yarım Fermuar Logo Yeşil",
+    "slug": "koru-yarim-fermuarli-sweatshirt-klasik",
+    "name": "Koru Yarım Fermuarlı Sweatshirt Klasik",
     "brand": "nilufer-studio",
-    "description": "Sweat Yarım Fermuar Logo Yeşil için örnek mağaza kaydı. Ölçü ve stok bilgileri eğitim amaçlıdır.",
+    "description": "Koru Yarım Fermuarlı Sweatshirt Klasik için örnek mağaza kaydı. Ölçü ve stok bilgileri eğitim amaçlıdır.",
     "details": [
       "Örnek ürün kodu: BS-10388",
       "Görseller ve stok eğitim amaçlıdır."
@@ -640,7 +640,7 @@
       }
     ],
     "features": [],
-    "price": 1450,
+    "price": 1290,
     "oldPrice": null,
     "stock": 0,
     "rating": 0,
@@ -651,16 +651,16 @@
     "archive": true,
     "tags": [],
     "images": [
-      "/images/studio/sweat-yarim-fermuar-logo-yesil-388-1.webp",
-      "/images/studio/sweat-yarim-fermuar-logo-yesil-388-2.webp"
+      "/images/studio/koru-yarim-fermuarli-sweatshirt-klasik-1.webp",
+      "/images/studio/koru-yarim-fermuarli-sweatshirt-klasik-2.webp"
     ]
   },
   {
     "id": 10392,
-    "slug": "sort-puma-antrenman-lacivert-logo-392",
-    "name": "Şort Puma Antrenman Lacivert Logo",
+    "slug": "tempo-antrenman-sortu-lacivert",
+    "name": "Tempo Antrenman Şortu Lacivert",
     "brand": "tribun-atolyesi",
-    "description": "Şort Puma Antrenman Lacivert Logo için örnek mağaza kaydı. Ölçü ve stok bilgileri eğitim amaçlıdır.",
+    "description": "Tempo Antrenman Şortu Lacivert için örnek mağaza kaydı. Ölçü ve stok bilgileri eğitim amaçlıdır.",
     "details": [
       "Örnek ürün kodu: BS-10392",
       "Görseller ve stok eğitim amaçlıdır."
@@ -687,7 +687,7 @@
       }
     ],
     "features": [],
-    "price": 599,
+    "price": 520,
     "oldPrice": null,
     "stock": 0,
     "rating": 0,
@@ -698,16 +698,16 @@
     "archive": true,
     "tags": [],
     "images": [
-      "/images/studio/sort-puma-antrenman-lacivert-logo-392-1.webp",
-      "/images/studio/sort-puma-antrenman-lacivert-logo-392-2.webp"
+      "/images/studio/tempo-antrenman-sortu-lacivert-1.webp",
+      "/images/studio/tempo-antrenman-sortu-lacivert-2.webp"
     ]
   },
   {
     "id": 10453,
-    "slug": "t-shirt-brs-logo-beyaz-2025",
-    "name": "T-SHIRT BRS LOGO BEYAZ 2025",
+    "slug": "genis-serit-tisort-beyaz",
+    "name": "Geniş Şerit Tişört Beyaz",
     "brand": "setbasi-outdoor",
-    "description": "T-SHIRT BRS LOGO BEYAZ 2025 için örnek mağaza kaydı. BEYAZ renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
+    "description": "Geniş Şerit Tişört Beyaz için örnek mağaza kaydı. Beyaz renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
     "details": [
       "Örnek ürün kodu: BS-10453",
       "Görseller ve stok eğitim amaçlıdır."
@@ -718,7 +718,7 @@
     ],
     "primaryCategory": "erkek/tshirt",
     "season": null,
-    "color": "BEYAZ",
+    "color": "Beyaz",
     "sizes": [
       {
         "label": "XS",
@@ -750,7 +750,7 @@
       }
     ],
     "features": [],
-    "price": 799,
+    "price": 560,
     "oldPrice": null,
     "stock": 0,
     "rating": 0,
@@ -761,16 +761,16 @@
     "archive": true,
     "tags": [],
     "images": [
-      "/images/studio/t-shirt-brs-logo-beyaz-2025-1.webp",
-      "/images/studio/t-shirt-brs-logo-beyaz-2025-2.webp"
+      "/images/studio/genis-serit-tisort-beyaz-1.webp",
+      "/images/studio/genis-serit-tisort-beyaz-2.webp"
     ]
   },
   {
     "id": 10454,
-    "slug": "t-shirt-brs-logo-lacivert-2025",
-    "name": "T-SHIRT BRS LOGO LACİVERT 2025",
+    "slug": "genis-serit-tisort-koyu-yesil",
+    "name": "Geniş Şerit Tişört Koyu Yeşil",
     "brand": "kozahan-basic",
-    "description": "T-SHIRT BRS LOGO LACİVERT 2025 için örnek mağaza kaydı. LACİVERT renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
+    "description": "Geniş Şerit Tişört Koyu Yeşil için örnek mağaza kaydı. Koyu Yeşil renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
     "details": [
       "Örnek ürün kodu: BS-10454",
       "Görseller ve stok eğitim amaçlıdır."
@@ -781,7 +781,7 @@
     ],
     "primaryCategory": "erkek/tshirt",
     "season": null,
-    "color": "LACİVERT",
+    "color": "Koyu Yeşil",
     "sizes": [
       {
         "label": "XS",
@@ -809,7 +809,7 @@
       }
     ],
     "features": [],
-    "price": 799,
+    "price": 560,
     "oldPrice": null,
     "stock": 0,
     "rating": 0,
@@ -820,16 +820,16 @@
     "archive": true,
     "tags": [],
     "images": [
-      "/images/studio/t-shirt-brs-logo-lacivert-2025-1.webp",
-      "/images/studio/t-shirt-brs-logo-lacivert-2025-2.webp"
+      "/images/studio/genis-serit-tisort-koyu-yesil-1.webp",
+      "/images/studio/genis-serit-tisort-koyu-yesil-2.webp"
     ]
   },
   {
     "id": 10455,
-    "slug": "t-shirt-brs-logo-siyah-2025",
-    "name": "T-SHIRT BRS LOGO SİYAH 2025",
+    "slug": "genis-serit-tisort-siyah",
+    "name": "Geniş Şerit Tişört Siyah",
     "brand": "ova-kolektif",
-    "description": "T-SHIRT BRS LOGO SİYAH 2025 için örnek mağaza kaydı. SİYAH renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
+    "description": "Geniş Şerit Tişört Siyah için örnek mağaza kaydı. Siyah renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
     "details": [
       "Örnek ürün kodu: BS-10455",
       "Görseller ve stok eğitim amaçlıdır."
@@ -840,7 +840,7 @@
     ],
     "primaryCategory": "erkek/tshirt",
     "season": null,
-    "color": "SİYAH",
+    "color": "Siyah",
     "sizes": [
       {
         "label": "XS",
@@ -868,7 +868,7 @@
       }
     ],
     "features": [],
-    "price": 799,
+    "price": 560,
     "oldPrice": null,
     "stock": 0,
     "rating": 0,
@@ -879,16 +879,16 @@
     "archive": true,
     "tags": [],
     "images": [
-      "/images/studio/t-shirt-brs-logo-siyah-2025-1.webp",
-      "/images/studio/t-shirt-brs-logo-siyah-2025-2.webp"
+      "/images/studio/genis-serit-tisort-siyah-1.webp",
+      "/images/studio/genis-serit-tisort-siyah-2.webp"
     ]
   },
   {
     "id": 10457,
-    "slug": "t-shirt-brs-yazi-siyah-2025",
-    "name": "T-SHIRT BRS YAZI SİYAH 2025",
+    "slug": "el-yazisi-tisort-siyah",
+    "name": "El Yazısı Tişört Siyah",
     "brand": "yesil-hat",
-    "description": "T-SHIRT BRS YAZI SİYAH 2025 için örnek mağaza kaydı. SİYAH renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
+    "description": "El Yazısı Tişört Siyah için örnek mağaza kaydı. Siyah renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
     "details": [
       "Örnek ürün kodu: BS-10457",
       "Görseller ve stok eğitim amaçlıdır."
@@ -899,7 +899,7 @@
     ],
     "primaryCategory": "erkek/tshirt",
     "season": null,
-    "color": "SİYAH",
+    "color": "Siyah",
     "sizes": [
       {
         "label": "XS",
@@ -931,7 +931,7 @@
       }
     ],
     "features": [],
-    "price": 799,
+    "price": 560,
     "oldPrice": null,
     "stock": 0,
     "rating": 0,
@@ -942,16 +942,16 @@
     "archive": true,
     "tags": [],
     "images": [
-      "/images/studio/t-shirt-brs-yazi-siyah-2025-1.webp",
-      "/images/studio/t-shirt-brs-yazi-siyah-2025-2.webp"
+      "/images/studio/el-yazisi-tisort-siyah-1.webp",
+      "/images/studio/el-yazisi-tisort-siyah-2.webp"
     ]
   },
   {
     "id": 10459,
-    "slug": "t-shirt-brs-logo-yesil-2025",
-    "name": "T-SHIRT BRS LOGO YEŞİL 2025",
+    "slug": "genis-serit-tisort-yesil",
+    "name": "Geniş Şerit Tişört Yeşil",
     "brand": "marmara-form",
-    "description": "T-SHIRT BRS LOGO YEŞİL 2025 için örnek mağaza kaydı. YEŞİL renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
+    "description": "Geniş Şerit Tişört Yeşil için örnek mağaza kaydı. Yeşil renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
     "details": [
       "Örnek ürün kodu: BS-10459",
       "Görseller ve stok eğitim amaçlıdır."
@@ -962,7 +962,7 @@
     ],
     "primaryCategory": "erkek/tshirt",
     "season": null,
-    "color": "YEŞİL",
+    "color": "Yeşil",
     "sizes": [
       {
         "label": "XS",
@@ -994,7 +994,7 @@
       }
     ],
     "features": [],
-    "price": 799,
+    "price": 560,
     "oldPrice": null,
     "stock": 0,
     "rating": 0,
@@ -1005,16 +1005,16 @@
     "archive": true,
     "tags": [],
     "images": [
-      "/images/studio/t-shirt-brs-logo-yesil-2025-1.webp",
-      "/images/studio/t-shirt-brs-logo-yesil-2025-2.webp"
+      "/images/studio/genis-serit-tisort-yesil-1.webp",
+      "/images/studio/genis-serit-tisort-yesil-2.webp"
     ]
   },
   {
     "id": 10464,
-    "slug": "t-shirt-brs-yazi-beyaz-2025",
-    "name": "T-SHIRT BRS YAZI BEYAZ 2025",
+    "slug": "el-yazisi-tisort-beyaz",
+    "name": "El Yazısı Tişört Beyaz",
     "brand": "tribun-atolyesi",
-    "description": "T-SHIRT BRS YAZI BEYAZ 2025 için örnek mağaza kaydı. BEYAZ renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
+    "description": "El Yazısı Tişört Beyaz için örnek mağaza kaydı. Beyaz renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
     "details": [
       "Örnek ürün kodu: BS-10464",
       "Görseller ve stok eğitim amaçlıdır."
@@ -1025,7 +1025,7 @@
     ],
     "primaryCategory": "erkek/tshirt",
     "season": null,
-    "color": "BEYAZ",
+    "color": "Beyaz",
     "sizes": [
       {
         "label": "XS",
@@ -1045,7 +1045,7 @@
       }
     ],
     "features": [],
-    "price": 799,
+    "price": 560,
     "oldPrice": null,
     "stock": 0,
     "rating": 0,
@@ -1056,16 +1056,16 @@
     "archive": true,
     "tags": [],
     "images": [
-      "/images/studio/t-shirt-brs-yazi-beyaz-2025-1.webp",
-      "/images/studio/t-shirt-brs-yazi-beyaz-2025-2.webp"
+      "/images/studio/el-yazisi-tisort-beyaz-1.webp",
+      "/images/studio/el-yazisi-tisort-beyaz-2.webp"
     ]
   },
   {
     "id": 10465,
-    "slug": "nb-kamp-fermuarli-esofman-ust-gri",
-    "name": "NB KAMP FERMUARLI EŞOFMAN ÜST GRİ",
+    "slug": "durak-kamp-esofman-alti-gri",
+    "name": "Durak Kamp Eşofman Altı Gri",
     "brand": "yesil-hat",
-    "description": "NB KAMP FERMUARLI EŞOFMAN ÜST GRİ için örnek mağaza kaydı. Ölçü ve stok bilgileri eğitim amaçlıdır.",
+    "description": "Durak Kamp Eşofman Altı Gri için örnek mağaza kaydı. Ölçü ve stok bilgileri eğitim amaçlıdır.",
     "details": [
       "Örnek ürün kodu: BS-10465",
       "Görseller ve stok eğitim amaçlıdır."
@@ -1104,7 +1104,7 @@
       }
     ],
     "features": [],
-    "price": 3600,
+    "price": 1590,
     "oldPrice": null,
     "stock": 0,
     "rating": 0,
@@ -1115,16 +1115,16 @@
     "archive": true,
     "tags": [],
     "images": [
-      "/images/studio/nb-kamp-fermuarli-esofman-ust-gri-1.webp",
-      "/images/studio/nb-kamp-fermuarli-esofman-ust-gri-2.webp"
+      "/images/studio/durak-kamp-esofman-alti-gri-1.webp",
+      "/images/studio/durak-kamp-esofman-alti-gri-2.webp"
     ]
   },
   {
     "id": 10467,
-    "slug": "nb-kamp-fermuarli-esofman-ust-yesil",
-    "name": "NB KAMP FERMUARLI EŞOFMAN ÜST YEŞİL",
+    "slug": "durak-kamp-esofman-alti-yesil",
+    "name": "Durak Kamp Eşofman Altı Yeşil",
     "brand": "marmara-form",
-    "description": "NB KAMP FERMUARLI EŞOFMAN ÜST YEŞİL için örnek mağaza kaydı. YEŞİL renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
+    "description": "Durak Kamp Eşofman Altı Yeşil için örnek mağaza kaydı. Yeşil renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
     "details": [
       "Örnek ürün kodu: BS-10467",
       "Görseller ve stok eğitim amaçlıdır."
@@ -1135,7 +1135,7 @@
     ],
     "primaryCategory": "erkek/esofman",
     "season": null,
-    "color": "YEŞİL",
+    "color": "Yeşil",
     "sizes": [
       {
         "label": "XS",
@@ -1163,7 +1163,7 @@
       }
     ],
     "features": [],
-    "price": 2699,
+    "price": 1590,
     "oldPrice": null,
     "stock": 0,
     "rating": 0,
@@ -1174,16 +1174,16 @@
     "archive": true,
     "tags": [],
     "images": [
-      "/images/studio/nb-kamp-fermuarli-esofman-ust-yesil-1.webp",
-      "/images/studio/nb-kamp-fermuarli-esofman-ust-yesil-2.webp"
+      "/images/studio/durak-kamp-esofman-alti-yesil-1.webp",
+      "/images/studio/durak-kamp-esofman-alti-yesil-2.webp"
     ]
   },
   {
     "id": 10468,
-    "slug": "nb-2025-2026-seremoni-yagmurluk-yesil",
-    "name": "NB 2025-2026 SEREMONİ YAĞMURLUK YEŞİL",
+    "slug": "gezgin-yagmurluk-yesil",
+    "name": "Gezgin Yağmurluk Yeşil",
     "brand": "nilufer-studio",
-    "description": "NB 2025-2026 SEREMONİ YAĞMURLUK YEŞİL için örnek mağaza kaydı. YEŞİL renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
+    "description": "Gezgin Yağmurluk Yeşil için örnek mağaza kaydı. Yeşil renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
     "details": [
       "Örnek ürün kodu: BS-10468",
       "Koleksiyon: 2025-2026",
@@ -1195,7 +1195,7 @@
     ],
     "primaryCategory": "erkek/yagmurluk",
     "season": "2025-2026",
-    "color": "YEŞİL",
+    "color": "Yeşil",
     "sizes": [
       {
         "label": "XS",
@@ -1223,7 +1223,7 @@
       }
     ],
     "features": [],
-    "price": 3900,
+    "price": 2790,
     "oldPrice": null,
     "stock": 0,
     "rating": 0,
@@ -1234,16 +1234,16 @@
     "archive": true,
     "tags": [],
     "images": [
-      "/images/studio/nb-2025-2026-seremoni-yagmurluk-yesil-1.webp",
-      "/images/studio/nb-2025-2026-seremoni-yagmurluk-yesil-2.webp"
+      "/images/studio/gezgin-yagmurluk-yesil-1.webp",
+      "/images/studio/gezgin-yagmurluk-yesil-2.webp"
     ]
   },
   {
     "id": 10471,
-    "slug": "nb-2025-2026-sweat-kapsonlu-gri",
-    "name": "NB 2025-2026 SWEAT KAPŞONLU GRİ",
+    "slug": "sis-kapusonlu-sweatshirt-gri",
+    "name": "Sis Kapüşonlu Sweatshirt Gri",
     "brand": "ova-kolektif",
-    "description": "NB 2025-2026 SWEAT KAPŞONLU GRİ için örnek mağaza kaydı. Ölçü ve stok bilgileri eğitim amaçlıdır.",
+    "description": "Sis Kapüşonlu Sweatshirt Gri için örnek mağaza kaydı. Ölçü ve stok bilgileri eğitim amaçlıdır.",
     "details": [
       "Örnek ürün kodu: BS-10471",
       "Koleksiyon: 2025-2026",
@@ -1283,7 +1283,7 @@
       }
     ],
     "features": [],
-    "price": 3900,
+    "price": 1980,
     "oldPrice": null,
     "stock": 0,
     "rating": 0,
@@ -1294,16 +1294,16 @@
     "archive": true,
     "tags": [],
     "images": [
-      "/images/studio/nb-2025-2026-sweat-kapsonlu-gri-1.webp",
-      "/images/studio/nb-2025-2026-sweat-kapsonlu-gri-2.webp"
+      "/images/studio/sis-kapusonlu-sweatshirt-gri-1.webp",
+      "/images/studio/sis-kapusonlu-sweatshirt-gri-2.webp"
     ]
   },
   {
     "id": 10472,
-    "slug": "nb-2025-2026-sweat-kapsonlu-yesil",
-    "name": "NB 2025-2026 SWEAT KAPŞONLU YEŞİL",
+    "slug": "sis-kapusonlu-sweatshirt-yesil",
+    "name": "Sis Kapüşonlu Sweatshirt Yeşil",
     "brand": "tribun-atolyesi",
-    "description": "NB 2025-2026 SWEAT KAPŞONLU YEŞİL için örnek mağaza kaydı. YEŞİL renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
+    "description": "Sis Kapüşonlu Sweatshirt Yeşil için örnek mağaza kaydı. Yeşil renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
     "details": [
       "Örnek ürün kodu: BS-10472",
       "Koleksiyon: 2025-2026",
@@ -1315,7 +1315,7 @@
     ],
     "primaryCategory": "erkek/sweat",
     "season": "2025-2026",
-    "color": "YEŞİL",
+    "color": "Yeşil",
     "sizes": [
       {
         "label": "XS",
@@ -1343,7 +1343,7 @@
       }
     ],
     "features": [],
-    "price": 3199,
+    "price": 1980,
     "oldPrice": null,
     "stock": 0,
     "rating": 0,
@@ -1354,16 +1354,16 @@
     "archive": true,
     "tags": [],
     "images": [
-      "/images/studio/nb-2025-2026-sweat-kapsonlu-yesil-1.webp",
-      "/images/studio/nb-2025-2026-sweat-kapsonlu-yesil-2.webp"
+      "/images/studio/sis-kapusonlu-sweatshirt-yesil-1.webp",
+      "/images/studio/sis-kapusonlu-sweatshirt-yesil-2.webp"
     ]
   },
   {
     "id": 10473,
-    "slug": "nb-2025-2026-mac-short-beyaz",
-    "name": "NB 2025-2026 MAÇ SHORT BEYAZ",
+    "slug": "son-dakika-mac-sortu-beyaz",
+    "name": "Son Dakika Maç Şortu Beyaz",
     "brand": "yesil-hat",
-    "description": "NB 2025-2026 MAÇ SHORT BEYAZ için örnek mağaza kaydı. BEYAZ renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
+    "description": "Son Dakika Maç Şortu Beyaz için örnek mağaza kaydı. Beyaz renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
     "details": [
       "Örnek ürün kodu: BS-10473",
       "Koleksiyon: 2025-2026",
@@ -1375,7 +1375,7 @@
     ],
     "primaryCategory": "erkek/sort",
     "season": "2025-2026",
-    "color": "BEYAZ",
+    "color": "Beyaz",
     "sizes": [
       {
         "label": "XS",
@@ -1411,7 +1411,7 @@
       }
     ],
     "features": [],
-    "price": 1963,
+    "price": 1150,
     "oldPrice": null,
     "stock": 0,
     "rating": 0,
@@ -1422,16 +1422,16 @@
     "archive": true,
     "tags": [],
     "images": [
-      "/images/studio/nb-2025-2026-mac-short-beyaz-1.webp",
-      "/images/studio/nb-2025-2026-mac-short-beyaz-2.webp"
+      "/images/studio/son-dakika-mac-sortu-beyaz-1.webp",
+      "/images/studio/son-dakika-mac-sortu-beyaz-2.webp"
     ]
   },
   {
     "id": 10474,
-    "slug": "nb-2025-2026-mac-short-yesil",
-    "name": "NB 2025-2026 MAÇ SHORT YEŞİL",
+    "slug": "son-dakika-mac-sortu-yesil",
+    "name": "Son Dakika Maç Şortu Yeşil",
     "brand": "bursa-spor-lab",
-    "description": "NB 2025-2026 MAÇ SHORT YEŞİL için örnek mağaza kaydı. YEŞİL renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
+    "description": "Son Dakika Maç Şortu Yeşil için örnek mağaza kaydı. Yeşil renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
     "details": [
       "Örnek ürün kodu: BS-10474",
       "Koleksiyon: 2025-2026",
@@ -1443,7 +1443,7 @@
     ],
     "primaryCategory": "erkek/sort",
     "season": "2025-2026",
-    "color": "YEŞİL",
+    "color": "Yeşil",
     "sizes": [
       {
         "label": "XS",
@@ -1479,7 +1479,7 @@
       }
     ],
     "features": [],
-    "price": 1299,
+    "price": 1150,
     "oldPrice": null,
     "stock": 0,
     "rating": 0,
@@ -1490,16 +1490,16 @@
     "archive": true,
     "tags": [],
     "images": [
-      "/images/studio/nb-2025-2026-mac-short-yesil-1.webp",
-      "/images/studio/nb-2025-2026-mac-short-yesil-2.webp"
+      "/images/studio/son-dakika-mac-sortu-yesil-1.webp",
+      "/images/studio/son-dakika-mac-sortu-yesil-2.webp"
     ]
   },
   {
     "id": 10475,
-    "slug": "nb-kamp-short-sporcu-gri",
-    "name": "NB KAMP SHORT SPORCU GRİ",
+    "slug": "kondisyon-sortu-gri",
+    "name": "Kondisyon Şortu Gri",
     "brand": "marmara-form",
-    "description": "NB KAMP SHORT SPORCU GRİ için örnek mağaza kaydı. Ölçü ve stok bilgileri eğitim amaçlıdır.",
+    "description": "Kondisyon Şortu Gri için örnek mağaza kaydı. Ölçü ve stok bilgileri eğitim amaçlıdır.",
     "details": [
       "Örnek ürün kodu: BS-10475",
       "Görseller ve stok eğitim amaçlıdır."
@@ -1546,7 +1546,7 @@
       }
     ],
     "features": [],
-    "price": 899,
+    "price": 720,
     "oldPrice": null,
     "stock": 0,
     "rating": 0,
@@ -1557,16 +1557,16 @@
     "archive": true,
     "tags": [],
     "images": [
-      "/images/studio/nb-kamp-short-sporcu-gri-1.webp",
-      "/images/studio/nb-kamp-short-sporcu-gri-2.webp"
+      "/images/studio/kondisyon-sortu-gri-1.webp",
+      "/images/studio/kondisyon-sortu-gri-2.webp"
     ]
   },
   {
     "id": 10476,
-    "slug": "nb-kamp-short-sporcu-siyah",
-    "name": "NB KAMP SHORT SPORCU SİYAH",
+    "slug": "kondisyon-sortu-siyah",
+    "name": "Kondisyon Şortu Siyah",
     "brand": "nilufer-studio",
-    "description": "NB KAMP SHORT SPORCU SİYAH için örnek mağaza kaydı. SİYAH renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
+    "description": "Kondisyon Şortu Siyah için örnek mağaza kaydı. Siyah renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
     "details": [
       "Örnek ürün kodu: BS-10476",
       "Görseller ve stok eğitim amaçlıdır."
@@ -1577,7 +1577,7 @@
     ],
     "primaryCategory": "erkek/sort",
     "season": null,
-    "color": "SİYAH",
+    "color": "Siyah",
     "sizes": [
       {
         "label": "XS",
@@ -1613,7 +1613,7 @@
       }
     ],
     "features": [],
-    "price": 1500,
+    "price": 720,
     "oldPrice": null,
     "stock": 0,
     "rating": 0,
@@ -1624,16 +1624,16 @@
     "archive": true,
     "tags": [],
     "images": [
-      "/images/studio/nb-kamp-short-sporcu-siyah-1.webp",
-      "/images/studio/nb-kamp-short-sporcu-siyah-2.webp"
+      "/images/studio/kondisyon-sortu-siyah-1.webp",
+      "/images/studio/kondisyon-sortu-siyah-2.webp"
     ]
   },
   {
     "id": 10478,
-    "slug": "nb-kamp-short-sporcu-yesil",
-    "name": "NB KAMP SHORT SPORCU YEŞİL",
+    "slug": "kondisyon-sortu-yesil",
+    "name": "Kondisyon Şortu Yeşil",
     "brand": "kozahan-basic",
-    "description": "NB KAMP SHORT SPORCU YEŞİL için örnek mağaza kaydı. YEŞİL renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
+    "description": "Kondisyon Şortu Yeşil için örnek mağaza kaydı. Yeşil renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
     "details": [
       "Örnek ürün kodu: BS-10478",
       "Görseller ve stok eğitim amaçlıdır."
@@ -1644,7 +1644,7 @@
     ],
     "primaryCategory": "erkek/sort",
     "season": null,
-    "color": "YEŞİL",
+    "color": "Yeşil",
     "sizes": [
       {
         "label": "XS",
@@ -1680,7 +1680,7 @@
       }
     ],
     "features": [],
-    "price": 899,
+    "price": 720,
     "oldPrice": null,
     "stock": 0,
     "rating": 0,
@@ -1691,16 +1691,16 @@
     "archive": true,
     "tags": [],
     "images": [
-      "/images/studio/nb-kamp-short-sporcu-yesil-1.webp",
-      "/images/studio/nb-kamp-short-sporcu-yesil-2.webp"
+      "/images/studio/kondisyon-sortu-yesil-1.webp",
+      "/images/studio/kondisyon-sortu-yesil-2.webp"
     ]
   },
   {
     "id": 10480,
-    "slug": "nb-kamp-esofman-alt-gri",
-    "name": "NB ANTRENMAN EŞOFMAN ALT GRİ",
+    "slug": "tempo-antrenman-esofman-alti-gri",
+    "name": "Tempo Antrenman Eşofman Altı Gri",
     "brand": "tribun-atolyesi",
-    "description": "NB ANTRENMAN EŞOFMAN ALT GRİ için örnek mağaza kaydı. Ölçü ve stok bilgileri eğitim amaçlıdır.",
+    "description": "Tempo Antrenman Eşofman Altı Gri için örnek mağaza kaydı. Ölçü ve stok bilgileri eğitim amaçlıdır.",
     "details": [
       "Örnek ürün kodu: BS-10480",
       "Görseller ve stok eğitim amaçlıdır."
@@ -1739,7 +1739,7 @@
       }
     ],
     "features": [],
-    "price": 2199,
+    "price": 1540,
     "oldPrice": null,
     "stock": 0,
     "rating": 0,
@@ -1750,16 +1750,16 @@
     "archive": true,
     "tags": [],
     "images": [
-      "/images/studio/nb-kamp-esofman-alt-gri-1.webp",
-      "/images/studio/nb-kamp-esofman-alt-gri-2.webp"
+      "/images/studio/tempo-antrenman-esofman-alti-gri-1.webp",
+      "/images/studio/tempo-antrenman-esofman-alti-gri-2.webp"
     ]
   },
   {
     "id": 10493,
-    "slug": "t-shirt-brs-yazi-ekru-2025",
-    "name": "T-SHIRT BRS YAZI EKRU 2025",
+    "slug": "el-yazisi-tisort-yesil",
+    "name": "El Yazısı Tişört Yeşil",
     "brand": "setbasi-outdoor",
-    "description": "T-SHIRT BRS YAZI EKRU 2025 için örnek mağaza kaydı. Ölçü ve stok bilgileri eğitim amaçlıdır.",
+    "description": "El Yazısı Tişört Yeşil için örnek mağaza kaydı. Ölçü ve stok bilgileri eğitim amaçlıdır.",
     "details": [
       "Örnek ürün kodu: BS-10493",
       "Görseller ve stok eğitim amaçlıdır."
@@ -1798,7 +1798,7 @@
       }
     ],
     "features": [],
-    "price": 799,
+    "price": 560,
     "oldPrice": null,
     "stock": 0,
     "rating": 0,
@@ -1809,16 +1809,16 @@
     "archive": true,
     "tags": [],
     "images": [
-      "/images/studio/t-shirt-brs-yazi-ekru-2025-1.webp",
-      "/images/studio/t-shirt-brs-yazi-ekru-2025-2.webp"
+      "/images/studio/el-yazisi-tisort-yesil-1.webp",
+      "/images/studio/el-yazisi-tisort-yesil-2.webp"
     ]
   },
   {
     "id": 10499,
-    "slug": "yesil-beyaz-atki-2025",
-    "name": "YEŞİL BEYAZ ATKI 2025",
+    "slug": "kalin-bant-atki-yesil",
+    "name": "Kalın Bant Atkı Yeşil",
     "brand": "marmara-form",
-    "description": "YEŞİL BEYAZ ATKI 2025 için örnek mağaza kaydı. YEŞİL renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
+    "description": "Kalın Bant Atkı Yeşil için örnek mağaza kaydı. Yeşil renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
     "details": [
       "Örnek ürün kodu: BS-10499",
       "Görseller ve stok eğitim amaçlıdır."
@@ -1828,10 +1828,10 @@
     ],
     "primaryCategory": "atki",
     "season": null,
-    "color": "YEŞİL",
+    "color": "Yeşil",
     "sizes": [],
     "features": [],
-    "price": 299,
+    "price": 250,
     "oldPrice": null,
     "stock": 0,
     "rating": 0,
@@ -1842,16 +1842,16 @@
     "archive": true,
     "tags": [],
     "images": [
-      "/images/studio/yesil-beyaz-atki-2025-1.webp",
-      "/images/studio/yesil-beyaz-atki-2025-2.webp"
+      "/images/studio/kalin-bant-atki-yesil-1.webp",
+      "/images/studio/kalin-bant-atki-yesil-2.webp"
     ]
   },
   {
     "id": 10500,
-    "slug": "bursaspor-yesil-atki-2025",
-    "name": "BURSASPOR YEŞİL ATKI 2025",
+    "slug": "deplasman-yolu-atki-yesil",
+    "name": "Deplasman Yolu Atkı Yeşil",
     "brand": "nilufer-studio",
-    "description": "BURSASPOR YEŞİL ATKI 2025 için örnek mağaza kaydı. YEŞİL renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
+    "description": "Deplasman Yolu Atkı Yeşil için örnek mağaza kaydı. Yeşil renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
     "details": [
       "Örnek ürün kodu: BS-10500",
       "Görseller ve stok eğitim amaçlıdır."
@@ -1861,10 +1861,10 @@
     ],
     "primaryCategory": "atki",
     "season": null,
-    "color": "YEŞİL",
+    "color": "Yeşil",
     "sizes": [],
     "features": [],
-    "price": 299,
+    "price": 260,
     "oldPrice": null,
     "stock": 0,
     "rating": 0,
@@ -1875,16 +1875,16 @@
     "archive": true,
     "tags": [],
     "images": [
-      "/images/studio/bursaspor-yesil-atki-2025-1.webp",
-      "/images/studio/bursaspor-yesil-atki-2025-2.webp"
+      "/images/studio/deplasman-yolu-atki-yesil-1.webp",
+      "/images/studio/deplasman-yolu-atki-yesil-2.webp"
     ]
   },
   {
     "id": 10501,
-    "slug": "bursaspor-senden-vazgecmem-atki-2025",
-    "name": "BURSASPOR SENDEN VAZGEÇMEM ATKI 2025",
+    "slug": "son-duduk-atki",
+    "name": "Son Düdük Atkı",
     "brand": "setbasi-outdoor",
-    "description": "BURSASPOR SENDEN VAZGEÇMEM ATKI 2025 için örnek mağaza kaydı. Ölçü ve stok bilgileri eğitim amaçlıdır.",
+    "description": "Son Düdük Atkı için örnek mağaza kaydı. Ölçü ve stok bilgileri eğitim amaçlıdır.",
     "details": [
       "Örnek ürün kodu: BS-10501",
       "Görseller ve stok eğitim amaçlıdır."
@@ -1897,7 +1897,7 @@
     "color": null,
     "sizes": [],
     "features": [],
-    "price": 299,
+    "price": 260,
     "oldPrice": null,
     "stock": 0,
     "rating": 0,
@@ -1908,16 +1908,16 @@
     "archive": true,
     "tags": [],
     "images": [
-      "/images/studio/bursaspor-senden-vazgecmem-atki-2025-1.webp",
-      "/images/studio/bursaspor-senden-vazgecmem-atki-2025-2.webp"
+      "/images/studio/son-duduk-atki-1.webp",
+      "/images/studio/son-duduk-atki-2.webp"
     ]
   },
   {
     "id": 10505,
-    "slug": "yagmurluk-siyah-yesil",
-    "name": "YAĞMURLUK SİYAH-YEŞİL",
+    "slug": "lodos-yagmurluk-siyah",
+    "name": "Lodos Yağmurluk Siyah",
     "brand": "yesil-hat",
-    "description": "YAĞMURLUK SİYAH-YEŞİL için örnek mağaza kaydı. SİYAH renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
+    "description": "Lodos Yağmurluk Siyah için örnek mağaza kaydı. Siyah renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
     "details": [
       "Örnek ürün kodu: BS-10505",
       "Görseller ve stok eğitim amaçlıdır."
@@ -1928,7 +1928,7 @@
     ],
     "primaryCategory": "erkek/yagmurluk",
     "season": null,
-    "color": "SİYAH",
+    "color": "Siyah",
     "sizes": [
       {
         "label": "S",
@@ -1960,7 +1960,7 @@
       }
     ],
     "features": [],
-    "price": 2599,
+    "price": 2390,
     "oldPrice": null,
     "stock": 0,
     "rating": 0,
@@ -1971,16 +1971,16 @@
     "archive": true,
     "tags": [],
     "images": [
-      "/images/studio/yagmurluk-siyah-yesil-1.webp",
-      "/images/studio/yagmurluk-siyah-yesil-2.webp"
+      "/images/studio/lodos-yagmurluk-siyah-1.webp",
+      "/images/studio/lodos-yagmurluk-siyah-2.webp"
     ]
   },
   {
     "id": 10527,
-    "slug": "yagmurluk-yesil-beyaz-kol-lastikli",
-    "name": "YAĞMURLUK YEŞİL BEYAZ KOL LASTİKLİ",
+    "slug": "lodos-lastikli-yagmurluk-yesil",
+    "name": "Lodos Lastikli Yağmurluk Yeşil",
     "brand": "ova-kolektif",
-    "description": "YAĞMURLUK YEŞİL BEYAZ KOL LASTİKLİ için örnek mağaza kaydı. YEŞİL renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
+    "description": "Lodos Lastikli Yağmurluk Yeşil için örnek mağaza kaydı. Yeşil renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
     "details": [
       "Örnek ürün kodu: BS-10527",
       "Görseller ve stok eğitim amaçlıdır."
@@ -1991,7 +1991,7 @@
     ],
     "primaryCategory": "erkek/yagmurluk",
     "season": null,
-    "color": "YEŞİL",
+    "color": "Yeşil",
     "sizes": [
       {
         "label": "XS",
@@ -2027,7 +2027,7 @@
       }
     ],
     "features": [],
-    "price": 2700,
+    "price": 2450,
     "oldPrice": null,
     "stock": 0,
     "rating": 0,
@@ -2038,16 +2038,16 @@
     "archive": true,
     "tags": [],
     "images": [
-      "/images/studio/yagmurluk-yesil-beyaz-kol-lastikli-1.webp",
-      "/images/studio/yagmurluk-yesil-beyaz-kol-lastikli-2.webp"
+      "/images/studio/lodos-lastikli-yagmurluk-yesil-1.webp",
+      "/images/studio/lodos-lastikli-yagmurluk-yesil-2.webp"
     ]
   },
   {
     "id": 10529,
-    "slug": "nb-2025-2026-seremoni-yagmurluk-kadin",
-    "name": "NB 2025-2026 SEREMONİ YAĞMURLUK KADIN",
+    "slug": "kadin-gezgin-yagmurluk",
+    "name": "Kadın Gezgin Yağmurluk",
     "brand": "yesil-hat",
-    "description": "NB 2025-2026 SEREMONİ YAĞMURLUK KADIN için örnek mağaza kaydı. Ölçü ve stok bilgileri eğitim amaçlıdır.",
+    "description": "Kadın Gezgin Yağmurluk için örnek mağaza kaydı. Ölçü ve stok bilgileri eğitim amaçlıdır.",
     "details": [
       "Örnek ürün kodu: BS-10529",
       "Koleksiyon: 2025-2026",
@@ -2086,7 +2086,7 @@
       }
     ],
     "features": [],
-    "price": 3900,
+    "price": 2790,
     "oldPrice": null,
     "stock": 0,
     "rating": 0,
@@ -2097,16 +2097,16 @@
     "archive": true,
     "tags": [],
     "images": [
-      "/images/studio/nb-2025-2026-seremoni-yagmurluk-kadin-1.webp",
-      "/images/studio/nb-2025-2026-seremoni-yagmurluk-kadin-2.webp"
+      "/images/studio/kadin-gezgin-yagmurluk-1.webp",
+      "/images/studio/kadin-gezgin-yagmurluk-2.webp"
     ]
   },
   {
     "id": 10536,
-    "slug": "nb-2025-2026-sweat-kapsonlu-gri-kadin",
-    "name": "NB 2025-2026 SWEAT KAPŞONLU GRİ KADIN",
+    "slug": "kadin-sis-kapusonlu-sweatshirt-gri",
+    "name": "Kadın Sis Kapüşonlu Sweatshirt Gri",
     "brand": "tribun-atolyesi",
-    "description": "NB 2025-2026 SWEAT KAPŞONLU GRİ KADIN için örnek mağaza kaydı. Ölçü ve stok bilgileri eğitim amaçlıdır.",
+    "description": "Kadın Sis Kapüşonlu Sweatshirt Gri için örnek mağaza kaydı. Ölçü ve stok bilgileri eğitim amaçlıdır.",
     "details": [
       "Örnek ürün kodu: BS-10536",
       "Koleksiyon: 2025-2026",
@@ -2145,7 +2145,7 @@
       }
     ],
     "features": [],
-    "price": 3900,
+    "price": 1980,
     "oldPrice": null,
     "stock": 0,
     "rating": 0,
@@ -2156,16 +2156,16 @@
     "archive": true,
     "tags": [],
     "images": [
-      "/images/studio/nb-2025-2026-sweat-kapsonlu-gri-kadin-1.webp",
-      "/images/studio/nb-2025-2026-sweat-kapsonlu-gri-kadin-2.webp"
+      "/images/studio/kadin-sis-kapusonlu-sweatshirt-gri-1.webp",
+      "/images/studio/kadin-sis-kapusonlu-sweatshirt-gri-2.webp"
     ]
   },
   {
     "id": 10537,
-    "slug": "nb-2025-2026-sweat-kapsonlu-yesil-kadin",
-    "name": "NB 2025-2026 SWEAT KAPŞONLU YEŞİL KADIN",
+    "slug": "kadin-sis-kapusonlu-sweatshirt-yesil",
+    "name": "Kadın Sis Kapüşonlu Sweatshirt Yeşil",
     "brand": "yesil-hat",
-    "description": "NB 2025-2026 SWEAT KAPŞONLU YEŞİL KADIN için örnek mağaza kaydı. YEŞİL renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
+    "description": "Kadın Sis Kapüşonlu Sweatshirt Yeşil için örnek mağaza kaydı. Yeşil renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
     "details": [
       "Örnek ürün kodu: BS-10537",
       "Koleksiyon: 2025-2026",
@@ -2176,7 +2176,7 @@
     ],
     "primaryCategory": "kadin",
     "season": "2025-2026",
-    "color": "YEŞİL",
+    "color": "Yeşil",
     "sizes": [
       {
         "label": "XS",
@@ -2204,7 +2204,7 @@
       }
     ],
     "features": [],
-    "price": 3199,
+    "price": 1980,
     "oldPrice": null,
     "stock": 0,
     "rating": 0,
@@ -2215,16 +2215,16 @@
     "archive": true,
     "tags": [],
     "images": [
-      "/images/studio/nb-2025-2026-sweat-kapsonlu-yesil-kadin-1.webp",
-      "/images/studio/nb-2025-2026-sweat-kapsonlu-yesil-kadin-2.webp"
+      "/images/studio/kadin-sis-kapusonlu-sweatshirt-yesil-1.webp",
+      "/images/studio/kadin-sis-kapusonlu-sweatshirt-yesil-2.webp"
     ]
   },
   {
     "id": 10544,
-    "slug": "kadin-t-shirt-brs-logo-yesil-2025",
-    "name": "KADIN T-SHIRT BRS LOGO YEŞİL 2025",
+    "slug": "kadin-genis-serit-tisort-yesil",
+    "name": "Kadın Geniş Şerit Tişört Yeşil",
     "brand": "tribun-atolyesi",
-    "description": "KADIN T-SHIRT BRS LOGO YEŞİL 2025 için örnek mağaza kaydı. YEŞİL renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
+    "description": "Kadın Geniş Şerit Tişört Yeşil için örnek mağaza kaydı. Yeşil renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
     "details": [
       "Örnek ürün kodu: BS-10544",
       "Görseller ve stok eğitim amaçlıdır."
@@ -2234,7 +2234,7 @@
     ],
     "primaryCategory": "kadin",
     "season": null,
-    "color": "YEŞİL",
+    "color": "Yeşil",
     "sizes": [
       {
         "label": "XS",
@@ -2266,7 +2266,7 @@
       }
     ],
     "features": [],
-    "price": 799,
+    "price": 560,
     "oldPrice": null,
     "stock": 0,
     "rating": 0,
@@ -2277,16 +2277,16 @@
     "archive": true,
     "tags": [],
     "images": [
-      "/images/studio/kadin-t-shirt-brs-logo-yesil-2025-1.webp",
-      "/images/studio/kadin-t-shirt-brs-logo-yesil-2025-2.webp"
+      "/images/studio/kadin-genis-serit-tisort-yesil-1.webp",
+      "/images/studio/kadin-genis-serit-tisort-yesil-2.webp"
     ]
   },
   {
     "id": 10545,
-    "slug": "kadin-t-shirt-brs-logo-beyaz-2025",
-    "name": "KADIN T-SHIRT BRS LOGO BEYAZ 2025",
+    "slug": "kadin-genis-serit-tisort-beyaz",
+    "name": "Kadın Geniş Şerit Tişört Beyaz",
     "brand": "yesil-hat",
-    "description": "KADIN T-SHIRT BRS LOGO BEYAZ 2025 için örnek mağaza kaydı. BEYAZ renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
+    "description": "Kadın Geniş Şerit Tişört Beyaz için örnek mağaza kaydı. Beyaz renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
     "details": [
       "Örnek ürün kodu: BS-10545",
       "Görseller ve stok eğitim amaçlıdır."
@@ -2296,7 +2296,7 @@
     ],
     "primaryCategory": "kadin",
     "season": null,
-    "color": "BEYAZ",
+    "color": "Beyaz",
     "sizes": [
       {
         "label": "XS",
@@ -2328,7 +2328,7 @@
       }
     ],
     "features": [],
-    "price": 799,
+    "price": 560,
     "oldPrice": null,
     "stock": 0,
     "rating": 0,
@@ -2339,16 +2339,16 @@
     "archive": true,
     "tags": [],
     "images": [
-      "/images/studio/kadin-t-shirt-brs-logo-beyaz-2025-1.webp",
-      "/images/studio/kadin-t-shirt-brs-logo-beyaz-2025-2.webp"
+      "/images/studio/kadin-genis-serit-tisort-beyaz-1.webp",
+      "/images/studio/kadin-genis-serit-tisort-beyaz-2.webp"
     ]
   },
   {
     "id": 10552,
-    "slug": "anahtarlik-metal-new-balance-intertoto",
-    "name": "ANAHTARLIK METAL NEW BALANCE İNTERTOTO",
+    "slug": "altigen-mineli-anahtarlik-klasik",
+    "name": "Altıgen Mineli Anahtarlık Klasik",
     "brand": "tribun-atolyesi",
-    "description": "ANAHTARLIK METAL NEW BALANCE İNTERTOTO için örnek mağaza kaydı. Ölçü ve stok bilgileri eğitim amaçlıdır.",
+    "description": "Altıgen Mineli Anahtarlık Klasik için örnek mağaza kaydı. Ölçü ve stok bilgileri eğitim amaçlıdır.",
     "details": [
       "Örnek ürün kodu: BS-10552",
       "Görseller ve stok eğitim amaçlıdır."
@@ -2362,7 +2362,7 @@
     "color": null,
     "sizes": [],
     "features": [],
-    "price": 100,
+    "price": 120,
     "oldPrice": null,
     "stock": 0,
     "rating": 0,
@@ -2373,16 +2373,16 @@
     "archive": true,
     "tags": [],
     "images": [
-      "/images/studio/anahtarlik-metal-new-balance-intertoto-1.webp",
-      "/images/studio/anahtarlik-metal-new-balance-intertoto-2.webp"
+      "/images/studio/altigen-mineli-anahtarlik-klasik-1.webp",
+      "/images/studio/altigen-mineli-anahtarlik-klasik-2.webp"
     ]
   },
   {
     "id": 10566,
-    "slug": "bursaspor-timsah-telefon-kilifi-iphone-11",
-    "name": "BURSASPOR TİMSAH TELEFON KILIFI IPHONE 11",
+    "slug": "iphone-11-uyumlu-pul-doku-telefon-kilifi",
+    "name": "iPhone 11 Uyumlu Pul Doku Telefon Kılıfı",
     "brand": "kozahan-basic",
-    "description": "BURSASPOR TİMSAH TELEFON KILIFI IPHONE 11 için örnek mağaza kaydı. Siyah renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
+    "description": "iPhone 11 Uyumlu Pul Doku Telefon Kılıfı için örnek mağaza kaydı. Siyah renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
     "details": [
       "Örnek ürün kodu: BS-10566",
       "Görseller ve stok eğitim amaçlıdır."
@@ -2397,7 +2397,7 @@
     "color": "Siyah",
     "sizes": [],
     "features": [],
-    "price": 499,
+    "price": 340,
     "oldPrice": null,
     "stock": 0,
     "rating": 0,
@@ -2408,19 +2408,19 @@
     "archive": true,
     "tags": [],
     "images": [
-      "/images/studio/bursaspor-timsah-telefon-kilifi-iphone-11-baski-1.webp",
-      "/images/studio/bursaspor-timsah-telefon-kilifi-iphone-11-baski-2.webp",
-      "/images/studio/bursaspor-timsah-telefon-kilifi-iphone-11-baski-3.webp",
-      "/images/products/bursaspor-timsah-telefon-kilifi-iphone-11-1.webp",
-      "/images/products/bursaspor-timsah-telefon-kilifi-iphone-11-2.webp"
+      "/images/studio/iphone-11-uyumlu-pul-doku-telefon-kilifi-baski-1.webp",
+      "/images/studio/iphone-11-uyumlu-pul-doku-telefon-kilifi-baski-2.webp",
+      "/images/studio/iphone-11-uyumlu-pul-doku-telefon-kilifi-baski-3.webp",
+      "/images/products/iphone-11-uyumlu-pul-doku-telefon-kilifi-1.webp",
+      "/images/products/iphone-11-uyumlu-pul-doku-telefon-kilifi-2.webp"
     ]
   },
   {
     "id": 10571,
-    "slug": "bursaspor-telefon-kilifi-iphone-15",
-    "name": "BURSASPOR TELEFON KILIFI IPHONE 15",
+    "slug": "iphone-15-uyumlu-cinar-yapragi-telefon-kilifi",
+    "name": "iPhone 15 Uyumlu Çınar Yaprağı Telefon Kılıfı",
     "brand": "marmara-form",
-    "description": "BURSASPOR TELEFON KILIFI IPHONE 15 için örnek mağaza kaydı. Siyah renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
+    "description": "iPhone 15 Uyumlu Çınar Yaprağı Telefon Kılıfı için örnek mağaza kaydı. Siyah renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
     "details": [
       "Örnek ürün kodu: BS-10571",
       "Görseller ve stok eğitim amaçlıdır."
@@ -2435,7 +2435,7 @@
     "color": "Siyah",
     "sizes": [],
     "features": [],
-    "price": 499,
+    "price": 340,
     "oldPrice": null,
     "stock": 0,
     "rating": 0,
@@ -2446,19 +2446,19 @@
     "archive": true,
     "tags": [],
     "images": [
-      "/images/studio/bursaspor-telefon-kilifi-iphone-15-baski-1.webp",
-      "/images/studio/bursaspor-telefon-kilifi-iphone-15-baski-2.webp",
-      "/images/studio/bursaspor-telefon-kilifi-iphone-15-baski-3.webp",
-      "/images/products/bursaspor-telefon-kilifi-iphone-15-1.webp",
-      "/images/products/bursaspor-telefon-kilifi-iphone-15-2.webp"
+      "/images/studio/iphone-15-uyumlu-cinar-yapragi-telefon-kilifi-baski-1.webp",
+      "/images/studio/iphone-15-uyumlu-cinar-yapragi-telefon-kilifi-baski-2.webp",
+      "/images/studio/iphone-15-uyumlu-cinar-yapragi-telefon-kilifi-baski-3.webp",
+      "/images/products/iphone-15-uyumlu-cinar-yapragi-telefon-kilifi-1.webp",
+      "/images/products/iphone-15-uyumlu-cinar-yapragi-telefon-kilifi-2.webp"
     ]
   },
   {
     "id": 10572,
-    "slug": "bursaspor-timsah-telefon-kilifi-iphone-15",
-    "name": "BURSASPOR TİMSAH TELEFON KILIFI IPHONE 15",
+    "slug": "iphone-15-uyumlu-pul-doku-telefon-kilifi",
+    "name": "iPhone 15 Uyumlu Pul Doku Telefon Kılıfı",
     "brand": "nilufer-studio",
-    "description": "BURSASPOR TİMSAH TELEFON KILIFI IPHONE 15 için örnek mağaza kaydı. Siyah renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
+    "description": "iPhone 15 Uyumlu Pul Doku Telefon Kılıfı için örnek mağaza kaydı. Siyah renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
     "details": [
       "Örnek ürün kodu: BS-10572",
       "Görseller ve stok eğitim amaçlıdır."
@@ -2473,7 +2473,7 @@
     "color": "Siyah",
     "sizes": [],
     "features": [],
-    "price": 499,
+    "price": 340,
     "oldPrice": null,
     "stock": 0,
     "rating": 0,
@@ -2484,19 +2484,19 @@
     "archive": true,
     "tags": [],
     "images": [
-      "/images/studio/bursaspor-timsah-telefon-kilifi-iphone-15-baski-1.webp",
-      "/images/studio/bursaspor-timsah-telefon-kilifi-iphone-15-baski-2.webp",
-      "/images/studio/bursaspor-timsah-telefon-kilifi-iphone-15-baski-3.webp",
-      "/images/products/bursaspor-timsah-telefon-kilifi-iphone-15-1.webp",
-      "/images/products/bursaspor-timsah-telefon-kilifi-iphone-15-2.webp"
+      "/images/studio/iphone-15-uyumlu-pul-doku-telefon-kilifi-baski-1.webp",
+      "/images/studio/iphone-15-uyumlu-pul-doku-telefon-kilifi-baski-2.webp",
+      "/images/studio/iphone-15-uyumlu-pul-doku-telefon-kilifi-baski-3.webp",
+      "/images/products/iphone-15-uyumlu-pul-doku-telefon-kilifi-1.webp",
+      "/images/products/iphone-15-uyumlu-pul-doku-telefon-kilifi-2.webp"
     ]
   },
   {
     "id": 10585,
-    "slug": "bursaspor-fetih-atkisi-mavi",
-    "name": "BURSASPOR FETİH ATKISI MAVİ",
+    "slug": "gol-kiyisi-atki-kalin-bantli",
+    "name": "Göl Kıyısı Atkı Kalın Bantlı",
     "brand": "yesil-hat",
-    "description": "BURSASPOR FETİH ATKISI MAVİ için örnek mağaza kaydı. Ölçü ve stok bilgileri eğitim amaçlıdır.",
+    "description": "Göl Kıyısı Atkı Kalın Bantlı için örnek mağaza kaydı. Ölçü ve stok bilgileri eğitim amaçlıdır.",
     "details": [
       "Örnek ürün kodu: BS-10585",
       "Görseller ve stok eğitim amaçlıdır."
@@ -2509,7 +2509,7 @@
     "color": null,
     "sizes": [],
     "features": [],
-    "price": 399,
+    "price": 330,
     "oldPrice": null,
     "stock": 0,
     "rating": 0,
@@ -2520,16 +2520,16 @@
     "archive": true,
     "tags": [],
     "images": [
-      "/images/studio/bursaspor-fetih-atkisi-mavi-1.webp",
-      "/images/studio/bursaspor-fetih-atkisi-mavi-2.webp"
+      "/images/studio/gol-kiyisi-atki-kalin-bantli-1.webp",
+      "/images/studio/gol-kiyisi-atki-kalin-bantli-2.webp"
     ]
   },
   {
     "id": 10586,
-    "slug": "bursaspor-fetih-atkisi-yesil",
-    "name": "BURSASPOR FETİH ATKISI YEŞİL",
+    "slug": "gol-kiyisi-atki-yesil",
+    "name": "Göl Kıyısı Atkı Yeşil",
     "brand": "bursa-spor-lab",
-    "description": "BURSASPOR FETİH ATKISI YEŞİL için örnek mağaza kaydı. YEŞİL renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
+    "description": "Göl Kıyısı Atkı Yeşil için örnek mağaza kaydı. Yeşil renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
     "details": [
       "Örnek ürün kodu: BS-10586",
       "Görseller ve stok eğitim amaçlıdır."
@@ -2539,10 +2539,10 @@
     ],
     "primaryCategory": "atki",
     "season": null,
-    "color": "YEŞİL",
+    "color": "Yeşil",
     "sizes": [],
     "features": [],
-    "price": 399,
+    "price": 330,
     "oldPrice": null,
     "stock": 0,
     "rating": 0,
@@ -2553,16 +2553,16 @@
     "archive": true,
     "tags": [],
     "images": [
-      "/images/studio/bursaspor-fetih-atkisi-yesil-1.webp",
-      "/images/studio/bursaspor-fetih-atkisi-yesil-2.webp"
+      "/images/studio/gol-kiyisi-atki-yesil-1.webp",
+      "/images/studio/gol-kiyisi-atki-yesil-2.webp"
     ]
   },
   {
     "id": 10601,
-    "slug": "bursaspor-fetih-telefon-kilifi-iphone-1314",
-    "name": "BURSASPOR FETİH TELEFON KILIFI IPHONE 13/14",
+    "slug": "iphone-13-14-uyumlu-derin-gol-telefon-kilifi",
+    "name": "iPhone 13-14 Uyumlu Derin Göl Telefon Kılıfı",
     "brand": "yesil-hat",
-    "description": "BURSASPOR FETİH TELEFON KILIFI IPHONE 13/14 için örnek mağaza kaydı. Siyah renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
+    "description": "iPhone 13-14 Uyumlu Derin Göl Telefon Kılıfı için örnek mağaza kaydı. Siyah renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
     "details": [
       "Örnek ürün kodu: BS-10601",
       "Görseller ve stok eğitim amaçlıdır."
@@ -2577,7 +2577,7 @@
     "color": "Siyah",
     "sizes": [],
     "features": [],
-    "price": 499,
+    "price": 340,
     "oldPrice": null,
     "stock": 0,
     "rating": 0,
@@ -2588,16 +2588,16 @@
     "archive": true,
     "tags": [],
     "images": [
-      "/images/products/bursaspor-fetih-telefon-kilifi-iphone-1314-1.webp",
-      "/images/products/bursaspor-fetih-telefon-kilifi-iphone-1314-2.webp"
+      "/images/products/iphone-13-14-uyumlu-derin-gol-telefon-kilifi-1.webp",
+      "/images/products/iphone-13-14-uyumlu-derin-gol-telefon-kilifi-2.webp"
     ]
   },
   {
     "id": 10603,
-    "slug": "bursaspor-fetih-telefon-kilifi-iphone-14-pro-max",
-    "name": "BURSASPOR FETİH TELEFON KILIFI IPHONE 14 PRO MAX",
+    "slug": "iphone-14-pro-max-uyumlu-derin-gol-telefon-kilifi",
+    "name": "iPhone 14 Pro Max Uyumlu Derin Göl Telefon Kılıfı",
     "brand": "marmara-form",
-    "description": "BURSASPOR FETİH TELEFON KILIFI IPHONE 14 PRO MAX için örnek mağaza kaydı. Siyah renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
+    "description": "iPhone 14 Pro Max Uyumlu Derin Göl Telefon Kılıfı için örnek mağaza kaydı. Siyah renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
     "details": [
       "Örnek ürün kodu: BS-10603",
       "Görseller ve stok eğitim amaçlıdır."
@@ -2612,7 +2612,7 @@
     "color": "Siyah",
     "sizes": [],
     "features": [],
-    "price": 499,
+    "price": 340,
     "oldPrice": null,
     "stock": 0,
     "rating": 0,
@@ -2623,16 +2623,16 @@
     "archive": true,
     "tags": [],
     "images": [
-      "/images/products/bursaspor-fetih-telefon-kilifi-iphone-14-pro-max-1.webp",
-      "/images/products/bursaspor-fetih-telefon-kilifi-iphone-14-pro-max-2.webp"
+      "/images/products/iphone-14-pro-max-uyumlu-derin-gol-telefon-kilifi-1.webp",
+      "/images/products/iphone-14-pro-max-uyumlu-derin-gol-telefon-kilifi-2.webp"
     ]
   },
   {
     "id": 10604,
-    "slug": "bursaspor-fetih-telefon-kilifi-iphone-15",
-    "name": "BURSASPOR FETİH TELEFON KILIFI IPHONE 15",
+    "slug": "iphone-15-uyumlu-derin-gol-telefon-kilifi",
+    "name": "iPhone 15 Uyumlu Derin Göl Telefon Kılıfı",
     "brand": "nilufer-studio",
-    "description": "BURSASPOR FETİH TELEFON KILIFI IPHONE 15 için örnek mağaza kaydı. Siyah renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
+    "description": "iPhone 15 Uyumlu Derin Göl Telefon Kılıfı için örnek mağaza kaydı. Siyah renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
     "details": [
       "Örnek ürün kodu: BS-10604",
       "Görseller ve stok eğitim amaçlıdır."
@@ -2647,7 +2647,7 @@
     "color": "Siyah",
     "sizes": [],
     "features": [],
-    "price": 499,
+    "price": 340,
     "oldPrice": null,
     "stock": 0,
     "rating": 0,
@@ -2658,16 +2658,16 @@
     "archive": true,
     "tags": [],
     "images": [
-      "/images/products/bursaspor-fetih-telefon-kilifi-iphone-15-1.webp",
-      "/images/products/bursaspor-fetih-telefon-kilifi-iphone-15-2.webp"
+      "/images/products/iphone-15-uyumlu-derin-gol-telefon-kilifi-1.webp",
+      "/images/products/iphone-15-uyumlu-derin-gol-telefon-kilifi-2.webp"
     ]
   },
   {
     "id": 10610,
-    "slug": "bursaspor-fetih-telefon-kilifi-iphone-17-pro-max",
-    "name": "BURSASPOR FETİH TELEFON KILIFI IPHONE 17 PRO MAX",
+    "slug": "iphone-17-pro-max-uyumlu-derin-gol-telefon-kilifi",
+    "name": "iPhone 17 Pro Max Uyumlu Derin Göl Telefon Kılıfı",
     "brand": "bursa-spor-lab",
-    "description": "BURSASPOR FETİH TELEFON KILIFI IPHONE 17 PRO MAX için örnek mağaza kaydı. Siyah renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
+    "description": "iPhone 17 Pro Max Uyumlu Derin Göl Telefon Kılıfı için örnek mağaza kaydı. Siyah renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
     "details": [
       "Örnek ürün kodu: BS-10610",
       "Görseller ve stok eğitim amaçlıdır."
@@ -2682,7 +2682,7 @@
     "color": "Siyah",
     "sizes": [],
     "features": [],
-    "price": 499,
+    "price": 340,
     "oldPrice": null,
     "stock": 0,
     "rating": 0,
@@ -2693,16 +2693,16 @@
     "archive": true,
     "tags": [],
     "images": [
-      "/images/products/bursaspor-fetih-telefon-kilifi-iphone-17-pro-max-1.webp",
-      "/images/products/bursaspor-fetih-telefon-kilifi-iphone-17-pro-max-2.webp"
+      "/images/products/iphone-17-pro-max-uyumlu-derin-gol-telefon-kilifi-1.webp",
+      "/images/products/iphone-17-pro-max-uyumlu-derin-gol-telefon-kilifi-2.webp"
     ]
   },
   {
     "id": 10616,
-    "slug": "t-shirt-reflektor-bursaspor-siyah-2026",
-    "name": "T-SHIRT REFLEKTÖR BURSASPOR SİYAH 2026",
+    "slug": "far-isigi-yansimali-tisort-siyah",
+    "name": "Far Işığı Yansımalı Tişört Siyah",
     "brand": "tribun-atolyesi",
-    "description": "T-SHIRT REFLEKTÖR BURSASPOR SİYAH 2026 için örnek mağaza kaydı. SİYAH renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
+    "description": "Far Işığı Yansımalı Tişört Siyah için örnek mağaza kaydı. Siyah renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
     "details": [
       "Örnek ürün kodu: BS-10616",
       "Görseller ve stok eğitim amaçlıdır."
@@ -2713,7 +2713,7 @@
     ],
     "primaryCategory": "erkek/tshirt",
     "season": null,
-    "color": "SİYAH",
+    "color": "Siyah",
     "sizes": [
       {
         "label": "S",
@@ -2741,7 +2741,7 @@
       }
     ],
     "features": [],
-    "price": 799,
+    "price": 590,
     "oldPrice": null,
     "stock": 0,
     "rating": 0,
@@ -2752,16 +2752,16 @@
     "archive": true,
     "tags": [],
     "images": [
-      "/images/studio/t-shirt-reflektor-bursaspor-siyah-2026-1.webp",
-      "/images/studio/t-shirt-reflektor-bursaspor-siyah-2026-2.webp"
+      "/images/studio/far-isigi-yansimali-tisort-siyah-1.webp",
+      "/images/studio/far-isigi-yansimali-tisort-siyah-2.webp"
     ]
   },
   {
     "id": 10617,
-    "slug": "t-shirt-reflektor-bursaspor-beyaz-2026",
-    "name": "T-SHIRT REFLEKTÖR BURSASPOR BEYAZ 2026",
+    "slug": "far-isigi-yansimali-tisort-beyaz",
+    "name": "Far Işığı Yansımalı Tişört Beyaz",
     "brand": "yesil-hat",
-    "description": "T-SHIRT REFLEKTÖR BURSASPOR BEYAZ 2026 için örnek mağaza kaydı. BEYAZ renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
+    "description": "Far Işığı Yansımalı Tişört Beyaz için örnek mağaza kaydı. Beyaz renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
     "details": [
       "Örnek ürün kodu: BS-10617",
       "Görseller ve stok eğitim amaçlıdır."
@@ -2772,7 +2772,7 @@
     ],
     "primaryCategory": "erkek/tshirt",
     "season": null,
-    "color": "BEYAZ",
+    "color": "Beyaz",
     "sizes": [
       {
         "label": "S",
@@ -2800,7 +2800,7 @@
       }
     ],
     "features": [],
-    "price": 799,
+    "price": 590,
     "oldPrice": null,
     "stock": 0,
     "rating": 0,
@@ -2811,16 +2811,16 @@
     "archive": true,
     "tags": [],
     "images": [
-      "/images/studio/t-shirt-reflektor-bursaspor-beyaz-2026-1.webp",
-      "/images/studio/t-shirt-reflektor-bursaspor-beyaz-2026-2.webp"
+      "/images/studio/far-isigi-yansimali-tisort-beyaz-1.webp",
+      "/images/studio/far-isigi-yansimali-tisort-beyaz-2.webp"
     ]
   },
   {
     "id": 10626,
-    "slug": "t-shirt-cizgili-1963-yesil",
-    "name": "T-SHIRT ÇİZGİLİ 1963 YEŞİL",
+    "slug": "ince-cizgi-tisort-yesil",
+    "name": "İnce Çizgi Tişört Yeşil",
     "brand": "bursa-spor-lab",
-    "description": "T-SHIRT ÇİZGİLİ 1963 YEŞİL için örnek mağaza kaydı. YEŞİL renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
+    "description": "İnce Çizgi Tişört Yeşil için örnek mağaza kaydı. Yeşil renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
     "details": [
       "Örnek ürün kodu: BS-10626",
       "Görseller ve stok eğitim amaçlıdır."
@@ -2831,7 +2831,7 @@
     ],
     "primaryCategory": "erkek/tshirt",
     "season": null,
-    "color": "YEŞİL",
+    "color": "Yeşil",
     "sizes": [
       {
         "label": "S",
@@ -2859,7 +2859,7 @@
       }
     ],
     "features": [],
-    "price": 850,
+    "price": 610,
     "oldPrice": null,
     "stock": 0,
     "rating": 0,
@@ -2870,16 +2870,16 @@
     "archive": true,
     "tags": [],
     "images": [
-      "/images/studio/t-shirt-cizgili-1963-yesil-1.webp",
-      "/images/studio/t-shirt-cizgili-1963-yesil-2.webp"
+      "/images/studio/ince-cizgi-tisort-yesil-1.webp",
+      "/images/studio/ince-cizgi-tisort-yesil-2.webp"
     ]
   },
   {
     "id": 10627,
-    "slug": "t-shirt-cizgili-1963-beyaz",
-    "name": "T-SHIRT ÇİZGİLİ 1963 BEYAZ",
+    "slug": "ince-cizgi-tisort-beyaz",
+    "name": "İnce Çizgi Tişört Beyaz",
     "brand": "marmara-form",
-    "description": "T-SHIRT ÇİZGİLİ 1963 BEYAZ için örnek mağaza kaydı. BEYAZ renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
+    "description": "İnce Çizgi Tişört Beyaz için örnek mağaza kaydı. Beyaz renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
     "details": [
       "Örnek ürün kodu: BS-10627",
       "Görseller ve stok eğitim amaçlıdır."
@@ -2890,7 +2890,7 @@
     ],
     "primaryCategory": "erkek/tshirt",
     "season": null,
-    "color": "BEYAZ",
+    "color": "Beyaz",
     "sizes": [
       {
         "label": "S",
@@ -2918,7 +2918,7 @@
       }
     ],
     "features": [],
-    "price": 850,
+    "price": 610,
     "oldPrice": null,
     "stock": 0,
     "rating": 0,
@@ -2929,16 +2929,16 @@
     "archive": true,
     "tags": [],
     "images": [
-      "/images/studio/t-shirt-cizgili-1963-beyaz-1.webp",
-      "/images/studio/t-shirt-cizgili-1963-beyaz-2.webp"
+      "/images/studio/ince-cizgi-tisort-beyaz-1.webp",
+      "/images/studio/ince-cizgi-tisort-beyaz-2.webp"
     ]
   },
   {
     "id": 10628,
-    "slug": "t-shirt-cizgili-1963",
-    "name": "T-SHIRT ÇİZGİLİ 1963 GRİ",
+    "slug": "ince-cizgi-tisort-koyu-yesil",
+    "name": "İnce Çizgi Tişört Koyu Yeşil",
     "brand": "nilufer-studio",
-    "description": "T-SHIRT ÇİZGİLİ 1963 GRİ için örnek mağaza kaydı. Ölçü ve stok bilgileri eğitim amaçlıdır.",
+    "description": "İnce Çizgi Tişört Koyu Yeşil için örnek mağaza kaydı. Ölçü ve stok bilgileri eğitim amaçlıdır.",
     "details": [
       "Örnek ürün kodu: BS-10628",
       "Görseller ve stok eğitim amaçlıdır."
@@ -2977,7 +2977,7 @@
       }
     ],
     "features": [],
-    "price": 850,
+    "price": 610,
     "oldPrice": null,
     "stock": 0,
     "rating": 0,
@@ -2988,16 +2988,16 @@
     "archive": true,
     "tags": [],
     "images": [
-      "/images/studio/t-shirt-cizgili-1963-1.webp",
-      "/images/studio/t-shirt-cizgili-1963-2.webp"
+      "/images/studio/ince-cizgi-tisort-koyu-yesil-1.webp",
+      "/images/studio/ince-cizgi-tisort-koyu-yesil-2.webp"
     ]
   },
   {
     "id": 10633,
-    "slug": "nb-kamp-t-shirt-royal-mavi-2026-2027",
-    "name": "NB KAMP T-SHIRT ROYAL MAVİ 2026-2027",
+    "slug": "patika-tisort-orman-yesili",
+    "name": "Patika Tişört Orman Yeşili",
     "brand": "yesil-hat",
-    "description": "NB KAMP T-SHIRT ROYAL MAVİ 2026-2027 için örnek mağaza kaydı. Ölçü ve stok bilgileri eğitim amaçlıdır.",
+    "description": "Patika Tişört Orman Yeşili için örnek mağaza kaydı. Ölçü ve stok bilgileri eğitim amaçlıdır.",
     "details": [
       "Örnek ürün kodu: BS-10633",
       "Koleksiyon: 2026-2027",
@@ -3045,7 +3045,7 @@
       }
     ],
     "features": [],
-    "price": 1999,
+    "price": 1150,
     "oldPrice": null,
     "stock": 0,
     "rating": 0,
@@ -3056,16 +3056,16 @@
     "archive": true,
     "tags": [],
     "images": [
-      "/images/studio/nb-kamp-t-shirt-royal-mavi-2026-2027-1.webp",
-      "/images/studio/nb-kamp-t-shirt-royal-mavi-2026-2027-2.webp"
+      "/images/studio/patika-tisort-orman-yesili-1.webp",
+      "/images/studio/patika-tisort-orman-yesili-2.webp"
     ]
   },
   {
     "id": 10637,
-    "slug": "nb-antreman-t-shirt-neon-yesil-2026-2027",
-    "name": "NB ANTREMAN T-SHIRT NEON YEŞİL 2026-2027",
+    "slug": "tempo-antrenman-tisortu-nane-yesili",
+    "name": "Tempo Antrenman Tişörtü Nane Yeşili",
     "brand": "setbasi-outdoor",
-    "description": "NB ANTREMAN T-SHIRT NEON YEŞİL 2026-2027 için örnek mağaza kaydı. YEŞİL renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
+    "description": "Tempo Antrenman Tişörtü Nane Yeşili için örnek mağaza kaydı. Yeşil renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
     "details": [
       "Örnek ürün kodu: BS-10637",
       "Koleksiyon: 2026-2027",
@@ -3077,7 +3077,7 @@
     ],
     "primaryCategory": "erkek/tshirt",
     "season": "2026-2027",
-    "color": "YEŞİL",
+    "color": "Yeşil",
     "sizes": [
       {
         "label": "XS",
@@ -3113,7 +3113,7 @@
       }
     ],
     "features": [],
-    "price": 1899,
+    "price": 1090,
     "oldPrice": null,
     "stock": 0,
     "rating": 0,
@@ -3124,16 +3124,16 @@
     "archive": true,
     "tags": [],
     "images": [
-      "/images/studio/nb-antreman-t-shirt-neon-yesil-2026-2027-1.webp",
-      "/images/studio/nb-antreman-t-shirt-neon-yesil-2026-2027-2.webp"
+      "/images/studio/tempo-antrenman-tisortu-nane-yesili-1.webp",
+      "/images/studio/tempo-antrenman-tisortu-nane-yesili-2.webp"
     ]
   },
   {
     "id": 10638,
-    "slug": "nb-antreman-t-shirt-royal-mavi-2026-2027",
-    "name": "NB ANTREMAN T-SHIRT ROYAL MAVİ 2026-2027",
+    "slug": "tempo-antrenman-tisortu-cimen-yesili",
+    "name": "Tempo Antrenman Tişörtü Çimen Yeşili",
     "brand": "kozahan-basic",
-    "description": "NB ANTREMAN T-SHIRT ROYAL MAVİ 2026-2027 için örnek mağaza kaydı. Ölçü ve stok bilgileri eğitim amaçlıdır.",
+    "description": "Tempo Antrenman Tişörtü Çimen Yeşili için örnek mağaza kaydı. Ölçü ve stok bilgileri eğitim amaçlıdır.",
     "details": [
       "Örnek ürün kodu: BS-10638",
       "Koleksiyon: 2026-2027",
@@ -3181,7 +3181,7 @@
       }
     ],
     "features": [],
-    "price": 1899,
+    "price": 1090,
     "oldPrice": null,
     "stock": 0,
     "rating": 0,
@@ -3192,16 +3192,16 @@
     "archive": true,
     "tags": [],
     "images": [
-      "/images/studio/nb-antreman-t-shirt-royal-mavi-2026-2027-1.webp",
-      "/images/studio/nb-antreman-t-shirt-royal-mavi-2026-2027-2.webp"
+      "/images/studio/tempo-antrenman-tisortu-cimen-yesili-1.webp",
+      "/images/studio/tempo-antrenman-tisortu-cimen-yesili-2.webp"
     ]
   },
   {
     "id": 10666,
-    "slug": "atki-sal-kilicli-teksas",
-    "name": "ATKI ŞAL KILIÇLI TEKSAS",
+    "slug": "nostalji-sal-atki",
+    "name": "Nostalji Şal Atkı",
     "brand": "bursa-spor-lab",
-    "description": "ATKI ŞAL KILIÇLI TEKSAS için örnek mağaza kaydı. Ölçü ve stok bilgileri eğitim amaçlıdır.",
+    "description": "Nostalji Şal Atkı için örnek mağaza kaydı. Ölçü ve stok bilgileri eğitim amaçlıdır.",
     "details": [
       "Örnek ürün kodu: BS-10666",
       "Görseller ve stok eğitim amaçlıdır."
@@ -3214,7 +3214,7 @@
     "color": null,
     "sizes": [],
     "features": [],
-    "price": 299,
+    "price": 280,
     "oldPrice": null,
     "stock": 0,
     "rating": 0,
@@ -3225,16 +3225,16 @@
     "archive": true,
     "tags": [],
     "images": [
-      "/images/studio/atki-sal-kilicli-teksas-1.webp",
-      "/images/studio/atki-sal-kilicli-teksas-2.webp"
+      "/images/studio/nostalji-sal-atki-1.webp",
+      "/images/studio/nostalji-sal-atki-2.webp"
     ]
   },
   {
     "id": 10672,
-    "slug": "bursaspor-polarize-gunes-gozlugu-erkek-9007-bs01",
-    "name": "BURSASPOR POLARİZE GÜNEŞ GÖZLÜĞÜ ERKEK 9007 BS01",
+    "slug": "dikdortgen-polarize-gunes-gozlugu",
+    "name": "Dikdörtgen Polarize Güneş Gözlüğü",
     "brand": "tribun-atolyesi",
-    "description": "BURSASPOR POLARİZE GÜNEŞ GÖZLÜĞÜ ERKEK 9007 BS01 için örnek mağaza kaydı. Ölçü ve stok bilgileri eğitim amaçlıdır.",
+    "description": "Dikdörtgen Polarize Güneş Gözlüğü için örnek mağaza kaydı. Ölçü ve stok bilgileri eğitim amaçlıdır.",
     "details": [
       "Örnek ürün kodu: BS-10672",
       "Görseller ve stok eğitim amaçlıdır."
@@ -3249,7 +3249,7 @@
     "color": null,
     "sizes": [],
     "features": [],
-    "price": 1899,
+    "price": 1150,
     "oldPrice": null,
     "stock": 0,
     "rating": 0,
@@ -3260,17 +3260,17 @@
     "archive": true,
     "tags": [],
     "images": [
-      "/images/studio/bursaspor-polarize-gunes-gozlugu-erkek-9007-bs01-1.webp",
-      "/images/studio/bursaspor-polarize-gunes-gozlugu-erkek-9007-bs01-2.webp",
-      "/images/studio/bursaspor-polarize-gunes-gozlugu-erkek-9007-bs01-ornek-3.webp"
+      "/images/studio/dikdortgen-polarize-gunes-gozlugu-1.webp",
+      "/images/studio/dikdortgen-polarize-gunes-gozlugu-2.webp",
+      "/images/studio/dikdortgen-polarize-gunes-gozlugu-ornek-3.webp"
     ]
   },
   {
     "id": 10682,
-    "slug": "bileklik-timsah-2026-goldgri",
-    "name": "BİLEKLİK TİMSAH 2026 GOLD/GRİ",
+    "slug": "yesil-tasli-bileklik-altin-gri",
+    "name": "Yeşil Taşlı Bileklik Altın-Gri",
     "brand": "bursa-spor-lab",
-    "description": "BİLEKLİK TİMSAH 2026 GOLD/GRİ için örnek mağaza kaydı. GOLD renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
+    "description": "Yeşil Taşlı Bileklik Altın-Gri için örnek mağaza kaydı. Altın renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
     "details": [
       "Örnek ürün kodu: BS-10682",
       "Görseller ve stok eğitim amaçlıdır."
@@ -3281,10 +3281,10 @@
     ],
     "primaryCategory": "aksesuar/bileklik",
     "season": null,
-    "color": "GOLD",
+    "color": "Altın",
     "sizes": [],
     "features": [],
-    "price": 450,
+    "price": 540,
     "oldPrice": null,
     "stock": 0,
     "rating": 0,
@@ -3295,16 +3295,16 @@
     "archive": true,
     "tags": [],
     "images": [
-      "/images/studio/bileklik-timsah-2026-goldgri-1.webp",
-      "/images/studio/bileklik-timsah-2026-goldgri-2.webp"
+      "/images/studio/yesil-tasli-bileklik-altin-gri-1.webp",
+      "/images/studio/yesil-tasli-bileklik-altin-gri-2.webp"
     ]
   },
   {
     "id": 10683,
-    "slug": "bileklik-bursaspor-2026-gri",
-    "name": "BİLEKLİK BURSASPOR 2026 GRİ",
+    "slug": "burgu-zincir-bileklik-gri",
+    "name": "Burgu Zincir Bileklik Gri",
     "brand": "marmara-form",
-    "description": "BİLEKLİK BURSASPOR 2026 GRİ için örnek mağaza kaydı. Ölçü ve stok bilgileri eğitim amaçlıdır.",
+    "description": "Burgu Zincir Bileklik Gri için örnek mağaza kaydı. Ölçü ve stok bilgileri eğitim amaçlıdır.",
     "details": [
       "Örnek ürün kodu: BS-10683",
       "Görseller ve stok eğitim amaçlıdır."
@@ -3318,7 +3318,7 @@
     "color": null,
     "sizes": [],
     "features": [],
-    "price": 450,
+    "price": 520,
     "oldPrice": null,
     "stock": 0,
     "rating": 0,
@@ -3329,16 +3329,16 @@
     "archive": true,
     "tags": [],
     "images": [
-      "/images/studio/bileklik-bursaspor-2026-gri-1.webp",
-      "/images/studio/bileklik-bursaspor-2026-gri-2.webp"
+      "/images/studio/burgu-zincir-bileklik-gri-1.webp",
+      "/images/studio/burgu-zincir-bileklik-gri-2.webp"
     ]
   },
   {
     "id": 10694,
-    "slug": "bileklik-timsah-2026-gri",
-    "name": "BİLEKLİK TİMSAH 2026 GRİ",
+    "slug": "yesil-tasli-bileklik-gri",
+    "name": "Yeşil Taşlı Bileklik Gri",
     "brand": "kozahan-basic",
-    "description": "BİLEKLİK TİMSAH 2026 GRİ için örnek mağaza kaydı. Ölçü ve stok bilgileri eğitim amaçlıdır.",
+    "description": "Yeşil Taşlı Bileklik Gri için örnek mağaza kaydı. Ölçü ve stok bilgileri eğitim amaçlıdır.",
     "details": [
       "Örnek ürün kodu: BS-10694",
       "Görseller ve stok eğitim amaçlıdır."
@@ -3352,7 +3352,7 @@
     "color": null,
     "sizes": [],
     "features": [],
-    "price": 450,
+    "price": 540,
     "oldPrice": null,
     "stock": 0,
     "rating": 0,
@@ -3363,16 +3363,16 @@
     "archive": true,
     "tags": [],
     "images": [
-      "/images/studio/bileklik-timsah-2026-gri-1.webp",
-      "/images/studio/bileklik-timsah-2026-gri-2.webp"
+      "/images/studio/yesil-tasli-bileklik-gri-1.webp",
+      "/images/studio/yesil-tasli-bileklik-gri-2.webp"
     ]
   },
   {
     "id": 10703,
-    "slug": "sapka-bursaspor-1963-beyaz",
-    "name": "ŞAPKA BURSASPOR 1963 BEYAZ",
+    "slug": "pazar-sabahi-sapka-klasik",
+    "name": "Pazar Sabahı Şapka Klasik",
     "brand": "ova-kolektif",
-    "description": "ŞAPKA BURSASPOR 1963 BEYAZ için örnek mağaza kaydı. BEYAZ renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
+    "description": "Pazar Sabahı Şapka Klasik için örnek mağaza kaydı. Beyaz renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
     "details": [
       "Örnek ürün kodu: BS-10703",
       "Görseller ve stok eğitim amaçlıdır."
@@ -3382,10 +3382,10 @@
     ],
     "primaryCategory": "sapka",
     "season": null,
-    "color": "BEYAZ",
+    "color": "Beyaz",
     "sizes": [],
     "features": [],
-    "price": 599,
+    "price": 470,
     "oldPrice": null,
     "stock": 0,
     "rating": 0,
@@ -3396,16 +3396,16 @@
     "archive": true,
     "tags": [],
     "images": [
-      "/images/studio/sapka-bursaspor-1963-beyaz-1.webp",
-      "/images/studio/sapka-bursaspor-1963-beyaz-2.webp"
+      "/images/studio/pazar-sabahi-sapka-klasik-1.webp",
+      "/images/studio/pazar-sabahi-sapka-klasik-2.webp"
     ]
   },
   {
     "id": 10713,
-    "slug": "oval-sapka-bursaspor-beyaz",
-    "name": "OVAL ŞAPKA BURSASPOR BEYAZ",
+    "slug": "oval-siper-sapka-sade-beyaz",
+    "name": "Oval Siper Şapka Sade Beyaz",
     "brand": "yesil-hat",
-    "description": "OVAL ŞAPKA BURSASPOR BEYAZ için örnek mağaza kaydı. BEYAZ renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
+    "description": "Oval Siper Şapka Sade Beyaz için örnek mağaza kaydı. Beyaz renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
     "details": [
       "Örnek ürün kodu: BS-10713",
       "Görseller ve stok eğitim amaçlıdır."
@@ -3415,10 +3415,10 @@
     ],
     "primaryCategory": "sapka",
     "season": null,
-    "color": "BEYAZ",
+    "color": "Beyaz",
     "sizes": [],
     "features": [],
-    "price": 599,
+    "price": 470,
     "oldPrice": null,
     "stock": 0,
     "rating": 0,
@@ -3429,16 +3429,16 @@
     "archive": true,
     "tags": [],
     "images": [
-      "/images/studio/oval-sapka-bursaspor-beyaz-1.webp",
-      "/images/studio/oval-sapka-bursaspor-beyaz-2.webp"
+      "/images/studio/oval-siper-sapka-sade-beyaz-1.webp",
+      "/images/studio/oval-siper-sapka-sade-beyaz-2.webp"
     ]
   },
   {
     "id": 10714,
-    "slug": "oval-sapka-bursaspor-siyah",
-    "name": "OVAL ŞAPKA BURSASPOR SİYAH",
+    "slug": "oval-siper-sapka-sade-siyah",
+    "name": "Oval Siper Şapka Sade Siyah",
     "brand": "bursa-spor-lab",
-    "description": "OVAL ŞAPKA BURSASPOR SİYAH için örnek mağaza kaydı. SİYAH renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
+    "description": "Oval Siper Şapka Sade Siyah için örnek mağaza kaydı. Siyah renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
     "details": [
       "Örnek ürün kodu: BS-10714",
       "Görseller ve stok eğitim amaçlıdır."
@@ -3448,10 +3448,10 @@
     ],
     "primaryCategory": "sapka",
     "season": null,
-    "color": "SİYAH",
+    "color": "Siyah",
     "sizes": [],
     "features": [],
-    "price": 599,
+    "price": 470,
     "oldPrice": null,
     "stock": 0,
     "rating": 0,
@@ -3462,16 +3462,16 @@
     "archive": true,
     "tags": [],
     "images": [
-      "/images/studio/oval-sapka-bursaspor-siyah-1.webp",
-      "/images/studio/oval-sapka-bursaspor-siyah-2.webp"
+      "/images/studio/oval-siper-sapka-sade-siyah-1.webp",
+      "/images/studio/oval-siper-sapka-sade-siyah-2.webp"
     ]
   },
   {
     "id": 10726,
-    "slug": "bursaspor-fetih-telefon-kilifi-iphone-16-pro",
-    "name": "BURSASPOR FETİH TELEFON KILIFI IPHONE 16 PRO",
+    "slug": "iphone-16-pro-uyumlu-derin-gol-telefon-kilifi",
+    "name": "iPhone 16 Pro Uyumlu Derin Göl Telefon Kılıfı",
     "brand": "kozahan-basic",
-    "description": "BURSASPOR FETİH TELEFON KILIFI IPHONE 16 PRO için örnek mağaza kaydı. Siyah renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
+    "description": "iPhone 16 Pro Uyumlu Derin Göl Telefon Kılıfı için örnek mağaza kaydı. Siyah renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
     "details": [
       "Örnek ürün kodu: BS-10726",
       "Görseller ve stok eğitim amaçlıdır."
@@ -3486,7 +3486,7 @@
     "color": "Siyah",
     "sizes": [],
     "features": [],
-    "price": 499,
+    "price": 340,
     "oldPrice": null,
     "stock": 0,
     "rating": 0,
@@ -3497,16 +3497,16 @@
     "archive": true,
     "tags": [],
     "images": [
-      "/images/products/bursaspor-fetih-telefon-kilifi-iphone-16-pro-1.webp",
-      "/images/products/bursaspor-fetih-telefon-kilifi-iphone-16-pro-2.webp"
+      "/images/products/iphone-16-pro-uyumlu-derin-gol-telefon-kilifi-1.webp",
+      "/images/products/iphone-16-pro-uyumlu-derin-gol-telefon-kilifi-2.webp"
     ]
   },
   {
     "id": 10732,
-    "slug": "bursaspor-iheanacho-telefon-kilifi-iphone-15",
-    "name": "BURSASPOR IHEANACHO TELEFON KILIFI İPHONE 15",
+    "slug": "iphone-15-uyumlu-gece-maci-telefon-kilifi",
+    "name": "iPhone 15 Uyumlu Gece Maçı Telefon Kılıfı",
     "brand": "nilufer-studio",
-    "description": "BURSASPOR IHEANACHO TELEFON KILIFI İPHONE 15 için örnek mağaza kaydı. Siyah renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
+    "description": "iPhone 15 Uyumlu Gece Maçı Telefon Kılıfı için örnek mağaza kaydı. Siyah renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
     "details": [
       "Örnek ürün kodu: BS-10732",
       "Görseller ve stok eğitim amaçlıdır."
@@ -3521,7 +3521,7 @@
     "color": "Siyah",
     "sizes": [],
     "features": [],
-    "price": 499,
+    "price": 340,
     "oldPrice": null,
     "stock": 0,
     "rating": 0,
@@ -3532,16 +3532,16 @@
     "archive": true,
     "tags": [],
     "images": [
-      "/images/products/bursaspor-iheanacho-telefon-kilifi-iphone-15-1.webp",
-      "/images/products/bursaspor-iheanacho-telefon-kilifi-iphone-15-2.webp"
+      "/images/products/iphone-15-uyumlu-gece-maci-telefon-kilifi-1.webp",
+      "/images/products/iphone-15-uyumlu-gece-maci-telefon-kilifi-2.webp"
     ]
   },
   {
     "id": 10735,
-    "slug": "bursaspor-iheanacho-telefon-kilifi-iphone16",
-    "name": "BURSASPOR IHEANACHO TELEFON KILIFI İPHONE16",
+    "slug": "iphone-16-uyumlu-gece-maci-telefon-kilifi",
+    "name": "iPhone 16 Uyumlu Gece Maçı Telefon Kılıfı",
     "brand": "ova-kolektif",
-    "description": "BURSASPOR IHEANACHO TELEFON KILIFI İPHONE16 için örnek mağaza kaydı. Ölçü ve stok bilgileri eğitim amaçlıdır.",
+    "description": "iPhone 16 Uyumlu Gece Maçı Telefon Kılıfı için örnek mağaza kaydı. Ölçü ve stok bilgileri eğitim amaçlıdır.",
     "details": [
       "Örnek ürün kodu: BS-10735",
       "Görseller ve stok eğitim amaçlıdır."
@@ -3556,7 +3556,7 @@
     "color": null,
     "sizes": [],
     "features": [],
-    "price": 499,
+    "price": 340,
     "oldPrice": null,
     "stock": 0,
     "rating": 0,
@@ -3567,16 +3567,16 @@
     "archive": true,
     "tags": [],
     "images": [
-      "/images/studio/bursaspor-iheanacho-telefon-kilifi-iphone16-1.webp",
-      "/images/studio/bursaspor-iheanacho-telefon-kilifi-iphone16-2.webp"
+      "/images/studio/iphone-16-uyumlu-gece-maci-telefon-kilifi-1.webp",
+      "/images/studio/iphone-16-uyumlu-gece-maci-telefon-kilifi-2.webp"
     ]
   },
   {
     "id": 10739,
-    "slug": "bursaspor-iheanacho-telefon-kilifi-iphone-17-promax",
-    "name": "BURSASPOR IHEANACHO TELEFON KILIFI İPHONE 17 PROMAX",
+    "slug": "iphone-17-pro-max-uyumlu-gece-maci-telefon-kilifi",
+    "name": "iPhone 17 Pro Max Uyumlu Gece Maçı Telefon Kılıfı",
     "brand": "marmara-form",
-    "description": "BURSASPOR IHEANACHO TELEFON KILIFI İPHONE 17 PROMAX için örnek mağaza kaydı. Siyah renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
+    "description": "iPhone 17 Pro Max Uyumlu Gece Maçı Telefon Kılıfı için örnek mağaza kaydı. Siyah renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
     "details": [
       "Örnek ürün kodu: BS-10739",
       "Görseller ve stok eğitim amaçlıdır."
@@ -3591,7 +3591,7 @@
     "color": "Siyah",
     "sizes": [],
     "features": [],
-    "price": 499,
+    "price": 340,
     "oldPrice": null,
     "stock": 0,
     "rating": 0,
@@ -3602,16 +3602,16 @@
     "archive": true,
     "tags": [],
     "images": [
-      "/images/products/bursaspor-iheanacho-telefon-kilifi-iphone-17-promax-1.webp",
-      "/images/products/bursaspor-iheanacho-telefon-kilifi-iphone-17-promax-2.webp"
+      "/images/products/iphone-17-pro-max-uyumlu-gece-maci-telefon-kilifi-1.webp",
+      "/images/products/iphone-17-pro-max-uyumlu-gece-maci-telefon-kilifi-2.webp"
     ]
   },
   {
     "id": 10747,
-    "slug": "anahtarlik-metal-nb-piksel",
-    "name": "ANAHTARLIK METAL NB PİKSEL",
+    "slug": "mini-forma-anahtarlik-sabah-ciyi",
+    "name": "Mini Forma Anahtarlık Sabah Çiyi",
     "brand": "marmara-form",
-    "description": "ANAHTARLIK METAL NB PİKSEL için örnek mağaza kaydı. Ölçü ve stok bilgileri eğitim amaçlıdır.",
+    "description": "Mini Forma Anahtarlık Sabah Çiyi için örnek mağaza kaydı. Ölçü ve stok bilgileri eğitim amaçlıdır.",
     "details": [
       "Örnek ürün kodu: BS-10747",
       "Görseller ve stok eğitim amaçlıdır."
@@ -3625,7 +3625,7 @@
     "color": null,
     "sizes": [],
     "features": [],
-    "price": 100,
+    "price": 130,
     "oldPrice": null,
     "stock": 0,
     "rating": 0,
@@ -3636,16 +3636,16 @@
     "archive": true,
     "tags": [],
     "images": [
-      "/images/studio/anahtarlik-metal-nb-piksel-1.webp",
-      "/images/studio/anahtarlik-metal-nb-piksel-2.webp"
+      "/images/studio/mini-forma-anahtarlik-sabah-ciyi-1.webp",
+      "/images/studio/mini-forma-anahtarlik-sabah-ciyi-2.webp"
     ]
   },
   {
     "id": 10768,
-    "slug": "oval-sapka-teksas-beyaz",
-    "name": "OVAL ŞAPKA TEKSAS BEYAZ",
+    "slug": "oval-siper-sapka-tezahurat-beyaz",
+    "name": "Oval Siper Şapka Tezahürat Beyaz",
     "brand": "tribun-atolyesi",
-    "description": "OVAL ŞAPKA TEKSAS BEYAZ için örnek mağaza kaydı. BEYAZ renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
+    "description": "Oval Siper Şapka Tezahürat Beyaz için örnek mağaza kaydı. Beyaz renk seçeneği. Ölçü ve stok bilgileri eğitim amaçlıdır.",
     "details": [
       "Örnek ürün kodu: BS-10768",
       "Görseller ve stok eğitim amaçlıdır."
@@ -3655,10 +3655,10 @@
     ],
     "primaryCategory": "sapka",
     "season": null,
-    "color": "BEYAZ",
+    "color": "Beyaz",
     "sizes": [],
     "features": [],
-    "price": 599,
+    "price": 470,
     "oldPrice": null,
     "stock": 0,
     "rating": 0,
@@ -3669,16 +3669,16 @@
     "archive": true,
     "tags": [],
     "images": [
-      "/images/studio/oval-sapka-teksas-beyaz-1.webp",
-      "/images/studio/oval-sapka-teksas-beyaz-2.webp"
+      "/images/studio/oval-siper-sapka-tezahurat-beyaz-1.webp",
+      "/images/studio/oval-siper-sapka-tezahurat-beyaz-2.webp"
     ]
   },
   {
     "id": 10779,
-    "slug": "35x50-tuval-kanvas-tablo-sampiyon-forma",
-    "name": "35X50 TUVAL KANVAS TABLO ŞAMPİYON FORMA",
+    "slug": "zirve-forma-kanvas-tablo-35x50",
+    "name": "Zirve Forma Kanvas Tablo 35x50",
     "brand": "marmara-form",
-    "description": "35X50 TUVAL KANVAS TABLO ŞAMPİYON FORMA için örnek mağaza kaydı. Ölçü ve stok bilgileri eğitim amaçlıdır.",
+    "description": "Zirve Forma Kanvas Tablo 35x50 için örnek mağaza kaydı. Ölçü ve stok bilgileri eğitim amaçlıdır.",
     "details": [
       "Örnek ürün kodu: BS-10779",
       "Görseller ve stok eğitim amaçlıdır."
@@ -3692,7 +3692,7 @@
     "color": null,
     "sizes": [],
     "features": [],
-    "price": 599,
+    "price": 540,
     "oldPrice": null,
     "stock": 0,
     "rating": 0,
@@ -3703,8 +3703,8 @@
     "archive": true,
     "tags": [],
     "images": [
-      "/images/studio/35x50-tuval-kanvas-tablo-sampiyon-forma-1.webp",
-      "/images/studio/35x50-tuval-kanvas-tablo-sampiyon-forma-2.webp"
+      "/images/studio/zirve-forma-kanvas-tablo-35x50-1.webp",
+      "/images/studio/zirve-forma-kanvas-tablo-35x50-2.webp"
     ]
   }
 ]

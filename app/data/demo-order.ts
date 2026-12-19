@@ -6,8 +6,8 @@ export function demoOrder(address: Address): Order {
     shipping:{ id:'yurtici', name:'Yurtiçi Kargo', price:115, estimate:'1–3 iş günü' },
     lines:[{
       key:'demo-sample', size:'S', quantity:1, max:1, personalization:null,
-      product:{ id:1,slug:'nb-2026-2027-700-yil-fetih-formasi',name:'700. Yıl Demo Forması',price:2599,images:['/images/jerseys/nb-2026-2027-700-yil-fetih-formasi-1.webp'] }
+      product:{ id:1,slug:'uluabat-mavi-forma',name:'Uluabat Mavi Forma',price:2450,images:['/images/jerseys/uluabat-mavi-forma-1.webp'] }
     }],
-    total:2714, method:'demo-card', status:'Teslim edildi'
+    total:2565, method:'demo-card', status:'Teslim edildi'
   }
 }

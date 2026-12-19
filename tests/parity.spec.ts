@@ -1,7 +1,7 @@
 import { test, expect } from '@playwright/test'
 
 test('konum yolu kategori adlarını gösterir ve pencere kapanınca odak düğmeye döner', async ({page}) => {
-  await page.goto('/urun/battaniye-tek-kisilik-logo-bursaspor')
+  await page.goto('/urun/kalin-orgu-battaniye-tek-kisilik')
   await page.locator('html[data-shop-ready=true]').waitFor()
   const trail = page.getByRole('navigation',{name:'Konum'})
   await expect(trail).not.toContainText('ev-tekstili')
@@ -33,10 +33,10 @@ test('hesap menüsü ve ödeme adımları yerleşimden gelir', async ({page}) =>
 })
 
 test('renk ailesi, hızlı sepet, sepet temizleme ve demo iade', async ({page}) => {
-  await page.goto('/urun/bursaspor-plastik-gunes-gozlugu-erkek-9022-m06')
+  await page.goto('/urun/ruzgar-gunes-gozlugu-fume-yesili')
   await page.locator('html[data-shop-ready=true]').waitFor()
   await page.getByRole('link',{name:'Siyah / Kehribar',exact:true}).click()
-  await expect(page).toHaveURL(/9022-m119$/)
+  await expect(page).toHaveURL(/ruzgar-gunes-gozlugu-kehribar$/)
   await expect(page.getByRole('link',{name:'Siyah / Kehribar',exact:true})).toHaveAttribute('aria-current','page')
   await page.getByRole('button',{name:'Sepete Ekle',exact:true}).click()
   await expect(page.getByRole('dialog').getByText(/Siyah \/ Kehribar/)).toBeVisible()
@@ -44,9 +44,9 @@ test('renk ailesi, hızlı sepet, sepet temizleme ve demo iade', async ({page}) 
   await page.getByRole('button',{name:'Sepeti Temizle',exact:true}).click()
   await page.getByRole('dialog').getByRole('button',{name:'Sepeti Boşalt'}).click()
   await expect(page.getByRole('heading',{name:'Sepetiniz boş'})).toBeVisible()
-  await page.goto('/arama?q=atki+yun+yesil+beyaz')
+  await page.goto('/arama?q=yun+atki+yesil+beyaz')
   await page.locator('html[data-shop-ready=true]').waitFor()
-  await page.locator('.catalog-card').filter({has:page.locator('a[href="/urun/atki-yun-yesil-beyaz"]')}).getByRole('button',{name:'Hızlı ürün önizleme'}).click()
+  await page.locator('.catalog-card').filter({has:page.locator('a[href="/urun/kis-orgusu-yun-atki-yesil-beyaz"]')}).getByRole('button',{name:'Hızlı ürün önizleme'}).click()
   const quick = page.getByRole('dialog',{name:'Hızlı Ürün Önizleme'})
   await quick.getByRole('button',{name:'Hızlı Sepete Ekle'}).click()
   await expect(page.getByRole('dialog',{name:'Sepetim'})).toBeVisible()

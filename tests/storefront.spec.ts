@@ -1,5 +1,5 @@
 import { test, expect, type Page } from '@playwright/test'
-const product = '/urun/nb-2026-2027-700-yil-fetih-formasi'
+const product = '/urun/uluabat-mavi-forma'
 
 async function checkPage(page: Page, path: string, heading: string) {
   const response = await page.goto(path)
@@ -74,7 +74,7 @@ test('masaüstü kategorisi doğrudan açılır ve çocuk bedeniyle filtrelenir'
 
 test('sepet adedi yazılır ve yeni üyelikten sonra ödeme akışı devam eder', async ({page}) => {
   await page.setViewportSize({width:390,height:844})
-  await checkPage(page,'/urun/nb-2026-2027-vizyon-forma','NB 2026-2027 VİZYON FORMA')
+  await checkPage(page,'/urun/ipekyolu-krem-forma','İpekyolu Krem Forma')
   await page.getByRole('button',{name:'M',exact:true}).click()
   await page.getByRole('button',{name:'Sepete Ekle',exact:true}).click()
   const mini = page.getByRole('dialog',{name:'Sepetim'})
@@ -84,7 +84,7 @@ test('sepet adedi yazılır ve yeni üyelikten sonra ödeme akışı devam eder'
   await expect(mini).toBeHidden()
   await page.getByRole('button',{name:'Sepet çekmecesini aç'}).click()
   await mini.getByRole('link',{name:'Sepete Git'}).click()
-  await expect(page.getByText(/Ücretsiz kargoya.*901,00 kaldı/)).toBeVisible()
+  await expect(page.getByText(/Ücretsiz kargoya.*1\.050,00 kaldı/)).toBeVisible()
   const quantity = page.getByRole('spinbutton',{name:'Adet'})
   await quantity.fill('2')
   await quantity.press('Enter')
@@ -111,13 +111,13 @@ test('sepet adedi yazılır ve yeni üyelikten sonra ödeme akışı devam eder'
   await page.getByLabel('Üyelik koşullarını kabul ediyorum.').check()
   await page.getByRole('button',{name:'Üye Ol',exact:true}).click()
   await expect(page).toHaveURL(/\/siparis\/teslimat$/)
-  await expect(page.getByText(/5\.198,00/).first()).toBeVisible()
+  await expect(page.getByText(/4\.900,00/).first()).toBeVisible()
 })
 
 test('ürün galerisi, stok, forma baskısı, üye girişi, adres, kargo ve sipariş', async ({page}) => {
   const hydrationWarnings: string[] = []
   page.on('console', message => { if (/hydration/i.test(message.text())) hydrationWarnings.push(message.text()) })
-  await checkPage(page,product,'NB 2026-2027 700. YIL FETİH FORMASI')
+  await checkPage(page,product,'Uluabat Mavi Forma')
   await page.getByRole('button',{name:'Ürün görselini büyüt'}).click()
   await expect(page.getByRole('dialog')).toBeVisible()
   await page.getByRole('button',{name:'Sonraki büyütülmüş görsel'}).click()
@@ -236,7 +236,7 @@ test('kayıt, profil, yorum, çıkış, hatalı giriş ve şifre sıfırlama', a
   await page.getByRole('button',{name:'Bilgileri Kaydet'}).click()
   await page.reload()
   await expect(page.getByLabel('Telefon',{exact:true})).toHaveValue('5550000026')
-  await checkPage(page,product,'NB 2026-2027 700. YIL FETİH FORMASI')
+  await checkPage(page,product,'Uluabat Mavi Forma')
   await expect(page.getByRole('button',{name:'Yorumu Kaydet'})).toBeVisible()
   await page.getByLabel('Yorumunuz').fill('Tarayıcı testi için örnek değerlendirme.')
   await page.getByRole('button',{name:'Yorumu Kaydet'}).click()
