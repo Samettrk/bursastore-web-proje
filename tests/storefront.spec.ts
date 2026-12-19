@@ -38,7 +38,21 @@ test('katalog, arama, filtre, sıralama, sayfalama ve hızlı bakış', async ({
   await expect(page.getByRole('heading',{name:'Ürün bulunamadı'})).toBeVisible()
 })
 
+test('kategori, geçici API hatasında yeniden denenebilir', async ({page}) => {
+  await checkPage(page,'/','BursaStore Demo')
+  await page.route('**/api/categories/sapka', route => route.fulfill({ status:503, json:{ message:'Katalog geçici olarak kullanılamıyor.' } }))
+  await page.locator('.desktop-nav').getByRole('link',{name:'ŞAPKA',exact:true}).click()
+  await expect(page).toHaveURL(/\/kategori\/sapka$/)
+  await expect(page.getByRole('heading',{name:'Kategori yüklenemedi'})).toBeVisible()
+  await page.unroute('**/api/categories/sapka')
+  await page.getByRole('button',{name:'Tekrar Dene',exact:true}).click()
+  await expect(page.getByRole('heading',{name:'Şapka',exact:true})).toBeVisible()
+  await expect(page.locator('.catalog-card').first()).toBeVisible()
+})
+
 test('ürün galerisi, stok, forma baskısı, üye girişi, adres, kargo ve sipariş', async ({page}) => {
+  const hydrationWarnings: string[] = []
+  page.on('console', message => { if (/hydration/i.test(message.text())) hydrationWarnings.push(message.text()) })
   await checkPage(page,product,'NB 2026-2027 700. YIL FETİH FORMASI')
   await page.getByRole('button',{name:'Ürün görselini büyüt'}).click()
   await expect(page.getByRole('dialog')).toBeVisible()
@@ -46,6 +60,7 @@ test('ürün galerisi, stok, forma baskısı, üye girişi, adres, kargo ve sipa
   await page.keyboard.press('Escape')
   await page.getByRole('button',{name:'Sepete Ekle',exact:true}).click()
   await expect(page.getByText('Lütfen beden seçin.')).toBeVisible()
+  expect(hydrationWarnings).toEqual([])
   await page.getByRole('button',{name:'M',exact:true}).click()
   await page.getByText('Ödeme Seçenekleri',{exact:true}).click()
   await expect(page.getByRole('row',{name:/3 taksit/})).toBeVisible()
@@ -89,9 +104,24 @@ test('ürün galerisi, stok, forma baskısı, üye girişi, adres, kargo ve sipa
   await expect(page.getByText('Sipariş koşullarını kabul edin.')).toBeVisible()
   await page.getByLabel('Kapıda Ödeme').check()
   await page.getByLabel(/Mesafeli Satış Sözleşmesini okudum/).check()
+  await page.evaluate(() => {
+    const setItem = Storage.prototype.setItem
+    Storage.prototype.setItem = function (key, value) {
+      if (key.startsWith('bursa-course:customer:') && JSON.parse(value).orders?.length > 1) {
+        Storage.prototype.setItem = setItem
+        throw new DOMException('Demo kayıt hatası', 'QuotaExceededError')
+      }
+      setItem.call(this, key, value)
+    }
+  })
+  await page.getByRole('button',{name:'Siparişi Onayla'}).click()
+  await expect(page.getByText('Sipariş kaydedilemedi. Sepetiniz hazır, tekrar deneyin.')).toBeVisible()
+  await expect(page).toHaveURL(/\/siparis\/odeme$/)
   await page.getByRole('button',{name:'Siparişi Onayla'}).click()
   await expect(page.getByRole('heading',{name:'Siparişiniz Alındı'})).toBeVisible()
   const number = page.url().split('/').at(-1) ?? ''
+  await page.reload()
+  await expect(page.getByText('Sipariş numarası ' + number)).toBeVisible()
   await checkPage(page,'/kargom-nerede','Kargom Nerede?')
   await page.getByLabel('Sipariş Numarası').fill(number)
   await page.getByLabel('E-posta',{exact:true}).fill('demo@bursastore.example')

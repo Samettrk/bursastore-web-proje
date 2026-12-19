@@ -20,7 +20,8 @@ watch(() => route.fullPath, () => ui.show(null))
 </script>
 <template>
   <ShopDialog v-if="ui.overlay === 'cart'" title="Sepetim" drawer @close="ui.show(null)">
-    <StatePanel v-if="!cart.count" title="Sepetiniz boş" />
+    <StatePanel v-if="!cart.ready" title="Sepet yükleniyor" loading />
+    <StatePanel v-else-if="!cart.count" title="Sepetiniz boş" />
     <template v-else>
       <CartLine v-for="line in cart.lines" :key="line.key" :line="line" @quantity="cart.update(line.key,$event)" @remove="cart.remove(line.key)" />
       <div class="between"><strong>Ara toplam</strong><BasePrice :value="cart.total" /></div>
@@ -31,7 +32,7 @@ watch(() => route.fullPath, () => ui.show(null))
   <ShopDialog v-if="ui.overlay === 'quick' && ui.preview" title="Hızlı Ürün Önizleme" @close="ui.show(null)">
     <div class="split quick-preview">
       <BaseImage :src="ui.preview.image" :alt="ui.preview.name" fit="contain" eager />
-      <div class="flow"><h3>{{ ui.preview.name }}</h3><BasePrice :value="ui.preview.price" /><p>{{ ui.preview.color || 'Örnek katalog' }}</p><BaseRating :model-value="ui.preview.rating" /><BaseButton v-if="previewProduct && !previewProduct.sizes.length && previewProduct.stock" @click="quickAdd">Hızlı Sepete Ekle</BaseButton><BaseButton :to="'/urun/' + ui.preview.slug">Ürünü İncele</BaseButton></div>
+      <div class="flow"><h3>{{ ui.preview.name }}</h3><BasePrice :value="ui.preview.price" /><p>{{ ui.preview.color || 'Örnek katalog' }}</p><BaseRating :model-value="ui.preview.rating" /><BaseButton v-if="previewProduct && !previewProduct.sizes.length && previewProduct.stock" :loading="!cart.ready" @click="quickAdd">Hızlı Sepete Ekle</BaseButton><BaseButton :to="'/urun/' + ui.preview.slug">Ürünü İncele</BaseButton></div>
     </div>
   </ShopDialog>
   <Teleport to="body"><div class="toast-region" role="status" aria-live="polite"><p v-if="ui.notice"><BaseIcon name="check-circle" :size="17" /> {{ ui.notice }}</p></div></Teleport>

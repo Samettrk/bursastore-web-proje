@@ -1,11 +1,19 @@
 import { ref, watch } from 'vue'
 import { defineStore } from 'pinia'
 import { demoOrder } from '~/data/demo-order'
-import type { Address, Credentials, Registration, UserProfile } from '~/types/customer'
+import type { Address, Credentials, Order, Registration, UserProfile } from '~/types/customer'
 import type { AccountDriver, CustomerData, Identity } from '~/types/session'
 import { demoAccountDriver, demoCredentials } from '~/utils/demo-account'
 
 const guestCart: CustomerData['cart'] = { lines: [], coupon: '', giftWrap: false }
+function afterOrder(basket: CustomerData['cart'], order: Order): CustomerData['cart'] {
+  const quantities = new Map(order.lines.map(line => [line.key, line.quantity]))
+  const lines = basket.lines.flatMap(line => {
+    const quantity = line.quantity - (quantities.get(line.key) ?? 0)
+    return quantity > 0 ? [{ ...line, quantity }] : []
+  })
+  return lines.length ? { ...basket, lines } : guestCart
+}
 const accountDefaults = (identity: Identity): UserProfile => ({
   id: identity.id, email: identity.email, firstName: identity.firstName ?? '', lastName: identity.lastName ?? '',
   phone: '', birthDate: '', permissions: { email: false, sms: false }
@@ -25,6 +33,7 @@ export const useAuthStore = defineStore('auth', () => {
   let syncing = false
   let activeIdentity: string | undefined
   let queue = Promise.resolve()
+  let orderPending = false
 
   function setDriver(next: AccountDriver, nextMode: string) { driver = next; mode.value = nextMode }
   function setGuest() {
@@ -81,25 +90,59 @@ export const useAuthStore = defineStore('auth', () => {
 
   function persist() {
     if (syncing) return
-    const basket = { lines: cart.lines, coupon: cart.coupon, giftWrap: cart.giftWrap }
     if (!profile.value) {
       if (ready.value && import.meta.client) {
-        writeLocal('guest-cart', basket)
+        writeLocal('guest-cart', currentBasket())
         writeLocal('guest-favorites', favorites.ids)
       }
       return
     }
     const id = activeIdentity
-    const value = JSON.parse(JSON.stringify({
-      profile: profile.value, addresses: addresses.value, cart: basket, favorites: favorites.ids,
-      orders: orders.orders, reviews: orders.reviews
-    })) as CustomerData
     queue = queue.then(async () => {
-      if (activeIdentity === id) {
-        await driver.write(value)
+      if (profile.value && activeIdentity === id) {
+        await driver.write(snapshot(profile.value))
         failure.value = ''
       }
     }).catch(() => { failure.value = 'Hesap değişiklikleri kaydedilemedi.' })
+  }
+
+  function currentBasket(): CustomerData['cart'] {
+    return { lines: cart.lines, coupon: cart.coupon, giftWrap: cart.giftWrap }
+  }
+
+  function snapshot(user: UserProfile): CustomerData {
+    return JSON.parse(JSON.stringify({
+      profile:user, addresses:addresses.value, cart:currentBasket(), favorites:favorites.ids,
+      orders:orders.orders, reviews:orders.reviews
+    })) as CustomerData
+  }
+
+  async function placeOrder(details: Omit<Order, 'id' | 'createdAt' | 'status'>): Promise<Order | null> {
+    const id = activeIdentity
+    if (!profile.value || !id || orderPending) return null
+    orderPending = true
+    const order = orders.createOrder(details)
+    const saved = queue.then(async () => {
+      if (!profile.value || activeIdentity !== id) return null
+      const data = snapshot(profile.value)
+      await driver.write({ ...data, orders:[order, ...data.orders], cart:afterOrder(data.cart, order) })
+      if (activeIdentity !== id) return null
+      const basket = afterOrder(currentBasket(), order)
+      syncing = true
+      try {
+        orders.orders = [order, ...orders.orders]
+        cart.lines = basket.lines
+        cart.coupon = basket.coupon
+        cart.giftWrap = basket.giftWrap
+        failure.value = ''
+      } finally { syncing = false }
+      return order
+    }).catch(() => {
+      failure.value = 'Sipariş kaydedilemedi.'
+      return null
+    }).finally(() => { orderPending = false })
+    queue = saved.then(() => undefined)
+    return saved
   }
 
   async function login(data: Credentials) {
@@ -151,7 +194,7 @@ export const useAuthStore = defineStore('auth', () => {
   }
   watch([profile, addresses, () => cart.lines, () => cart.coupon, () => cart.giftWrap, () => favorites.ids, () => orders.orders, () => orders.reviews], persist, { deep: true, flush: 'sync' })
   return {
-    profile, addresses, ready, mode, failure, init, setDriver, login, register, loginDemo, logout, updateProfile, saveAddress,
+    profile, addresses, ready, mode, failure, init, setDriver, login, register, loginDemo, logout, updateProfile, placeOrder, saveAddress,
     removeAddress, deleteAccount, reset: (email: string) => driver.reset(email),
     completeReset: (email: string, code: string, next: string) => driver.completeReset?.(email, code, next), password: (current: string, next: string) => driver.password(current, next)
   }

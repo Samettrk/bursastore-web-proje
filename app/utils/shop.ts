@@ -16,9 +16,12 @@ export function readLocal<T>(key: string, fallback: T): T {
     return fallback
   }
 }
-export function writeLocal<T>(key: string, value: T): void {
-  if (!import.meta.client) return
-  try { localStorage.setItem(prefix + key, JSON.stringify(value)) } catch { /* storage unavailable */ }
+export function writeLocal<T>(key: string, value: T): boolean {
+  if (!import.meta.client) return false
+  try {
+    localStorage.setItem(prefix + key, JSON.stringify(value))
+    return true
+  } catch { return false }
 }
 export function safeRedirect(value: unknown, fallback = '/hesabim'): string {
   return typeof value === 'string' && /^\/(?![\/\\])/.test(value) && !value.includes('\\') ? value : fallback

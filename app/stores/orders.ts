@@ -6,10 +6,8 @@ export const useOrdersStore = defineStore('orders', () => {
   const orders = ref<Order[]>([])
   const reviews = ref<CustomerReview[]>([])
   const get = (id: string) => orders.value.find(order => order.id === id)
-  function place(order: Omit<Order, 'id' | 'createdAt' | 'status'>) {
-    const result: Order = { ...order, id: 'BS-' + crypto.randomUUID().slice(0, 8).toUpperCase(), createdAt: new Date().toISOString(), status: 'Hazırlanıyor' }
-    orders.value = [result, ...orders.value]
-    return result
+  function createOrder(order: Omit<Order, 'id' | 'createdAt' | 'status'>): Order {
+    return { ...order, id: 'BS-' + crypto.randomUUID().slice(0, 8).toUpperCase(), createdAt: new Date().toISOString(), status: 'Hazırlanıyor' }
   }
   function cancel(id: string) {
     const order = get(id)
@@ -27,5 +25,5 @@ export const useOrdersStore = defineStore('orders', () => {
   function addReview(review: Omit<CustomerReview, 'id' | 'date'>) {
     reviews.value = [{ ...review, id: crypto.randomUUID(), date: new Date().toISOString() }, ...reviews.value]
   }
-  return { orders, reviews, get, place, cancel, returnOrder, addReview }
+  return { orders, reviews, get, createOrder, cancel, returnOrder, addReview }
 })

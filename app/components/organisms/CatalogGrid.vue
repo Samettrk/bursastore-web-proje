@@ -3,6 +3,7 @@ import { ref } from 'vue'
 import type { ProductCard } from '~/types/catalog'
 const props = withDefaults(defineProps<{ products: ProductCard[]; carousel?: boolean; perView?: number; dense?: boolean }>(), { perView:4 })
 const favorites = useFavoritesStore()
+const auth = useAuthStore()
 const ui = useUiStore()
 const rail = ref<HTMLElement>()
 function toggle(id: number) { ui.notify(favorites.toggle(id) ? 'Favorilere eklendi.' : 'Favorilerden çıkarıldı.') }
@@ -15,7 +16,7 @@ function scroll(direction: number) { rail.value?.scrollBy({ left: direction * ra
       <button class="circle-button" type="button" aria-label="Sonraki ürünler" @click="scroll(1)"><BaseIcon name="chevron-right" :size="18" /></button>
     </div>
     <div ref="rail" class="product-grid" :class="{ rail:carousel, dense }" :style="{ '--per-view': props.perView }">
-      <CatalogCard v-for="product in products" :key="product.id" :product="product" :favorite="favorites.has(product.id)" @favorite="toggle(product.id)" @preview="ui.quick(product)" />
+      <CatalogCard v-for="product in products" :key="product.id" :product="product" :favorite="favorites.has(product.id)" :favorite-disabled="!auth.ready" @favorite="toggle(product.id)" @preview="ui.quick(product)" />
     </div>
   </div>
 </template>

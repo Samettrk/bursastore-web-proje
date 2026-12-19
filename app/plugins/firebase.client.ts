@@ -9,7 +9,7 @@ import type { AccountDriver, CustomerData, Identity } from '~/types/session'
 
 function identity(user: User): Identity { return { id: user.uid, email: user.email ?? '' } }
 
-export default defineNuxtPlugin(nuxt => {
+export default defineNuxtPlugin(() => {
   const authStore = useAuthStore()
   const config = useRuntimeConfig().public.firebase
   if (config.mode !== 'local') {
@@ -80,5 +80,5 @@ export default defineNuxtPlugin(nuxt => {
       authStore.setDriver(driver, config.mode)
     }
   }
-  nuxt.hook('app:mounted', () => authStore.init())
+  onNuxtReady(() => { void authStore.init() })
 })

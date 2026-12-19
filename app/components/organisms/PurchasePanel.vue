@@ -2,8 +2,8 @@
 import { computed, ref, watch } from 'vue'
 import type { ColorChoice, Product } from '~/types/catalog'
 import type { Personalization } from '~/types/customer'
-const props = defineProps<{ product: Product; colors?: ColorChoice[] }>()
-const emit = defineEmits<{ personalize: [value: Personalization | null] }>()
+const props = defineProps<{ product: Product; colors?: ColorChoice[]; colorsPending?: boolean; colorsFailed?: boolean }>()
+const emit = defineEmits<{ personalize: [value: Personalization | null]; retryColors: [] }>()
 const cart = useCartStore(), favorites = useFavoritesStore(), ui = useUiStore()
 const size = ref(''), quantity = ref(1), name = ref(''), number = ref(''), error = ref(''), chart = ref(false)
 const printMode = ref<'plain' | 'preset' | 'custom'>('plain')
@@ -45,7 +45,12 @@ async function share() {
     <div class="row"><BaseRating :model-value="product.rating" /><a href="#yorumlar">{{ product.reviews.length }} değerlendirme</a></div>
     <BasePrice :value="product.price" :old-value="product.oldPrice || undefined" size="lg" />
     <p v-if="product.color">Renk · <strong>{{ product.color }}</strong></p>
-    <nav v-if="colors?.length" class="row color-options" aria-label="Renk seçenekleri">
+    <p v-if="colorsPending" role="status">Renk seçenekleri yükleniyor…</p>
+    <div v-else-if="colorsFailed" class="row">
+      <p role="alert">Renk seçenekleri yüklenemedi.</p>
+      <BaseButton variant="secondary" @click="emit('retryColors')">Tekrar Dene</BaseButton>
+    </div>
+    <nav v-else-if="colors?.length" class="row color-options" aria-label="Renk seçenekleri">
       <NuxtLink v-for="item in colors" :key="item.slug" :to="'/urun/' + item.slug" :aria-current="item.slug === product.slug ? 'page' : undefined">
         <BaseImage :src="item.image" alt="" fit="contain" /><span>{{ item.label }}</span>
       </NuxtLink>
@@ -70,8 +75,8 @@ async function share() {
     </fieldset>
     <div class="row">
       <QuantityStepper v-if="product.stock > 0" :value="quantity" :max="Math.max(stock,1)" @change="quantity = $event" />
-      <BaseButton :disabled="product.stock <= 0" @click="add"><template #leading><BaseIcon name="bag" :size="20" /></template>{{ product.stock > 0 ? 'Sepete Ekle' : 'Stokta Yok' }}</BaseButton>
-      <FavoriteToggle :active="favorites.has(product.id)" @toggle="ui.notify(favorites.toggle(product.id) ? 'Favorilere eklendi.' : 'Favorilerden çıkarıldı.')" />
+      <BaseButton :disabled="product.stock <= 0" :loading="product.stock > 0 && !cart.ready" @click="add"><template #leading><BaseIcon name="bag" :size="20" /></template>{{ product.stock > 0 ? 'Sepete Ekle' : 'Stokta Yok' }}</BaseButton>
+      <FavoriteToggle :active="favorites.has(product.id)" :disabled="!cart.ready" @toggle="ui.notify(favorites.toggle(product.id) ? 'Favorilere eklendi.' : 'Favorilerden çıkarıldı.')" />
       <button class="circle-button" type="button" aria-label="Ürünü paylaş" @click="share"><BaseIcon name="share" :size="18" /></button>
     </div>
     <p v-if="error" class="field-error" role="alert">{{ error }}</p>

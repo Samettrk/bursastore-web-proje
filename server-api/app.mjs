@@ -12,10 +12,15 @@ export function createApi({ staticDir, origin } = {}) {
   const found = (res, value) => value == null
     ? res.status(404).json({ code: 'NOT_FOUND', message: 'Katalog kaydı bulunamadı.' })
     : res.json(value);
-  const numeric = ['page','limit','min','max'];
+  const positiveInteger = value => typeof value === 'string' && /^\d+$/.test(value)
+    && Number.isSafeInteger(Number(value)) && Number(value) > 0;
+  const price = value => typeof value === 'string' && /^\d+(\.\d+)?$/.test(value) && Number.isFinite(Number(value));
   const list = (req, res, overrides = {}) => {
-    if (numeric.some(key => req.query[key] !== undefined && (typeof req.query[key] !== 'string' || !/^\d+(\.\d+)?$/.test(req.query[key])))) {
-      return res.status(400).json({ code: 'INVALID_QUERY', message: 'Sayfa, limit ve fiyat değerleri sayısal olmalıdır.' });
+    const { page, limit, min, max } = req.query;
+    if ([page, limit].some(value => value !== undefined && !positiveInteger(value))
+      || [min, max].some(value => value !== undefined && !price(value))
+      || (min !== undefined && max !== undefined && Number(min) > Number(max))) {
+      return res.status(400).json({ code: 'INVALID_QUERY', message: 'Sayfa, limit ve fiyat aralığını kontrol edin.' });
     }
     return res.json(queryProducts({ ...req.query, ...overrides }));
   };

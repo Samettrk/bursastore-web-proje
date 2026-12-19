@@ -5,7 +5,7 @@ const term = ref(String(route.query.q ?? ''))
 watch(() => route.query.q, value => { term.value = String(value ?? '') })
 const title = computed(() => route.query.q ? 'Arama: ' + route.query.q : 'Ürün Ara')
 usePageMeta(title, 'Forma, tekstil ve taraftar ürünlerinde arama yapın.')
-const { data, pending, error, refresh, query, change } = await useProductList()
+const { data, pending, error, refresh, query, change } = await useProductList({}, '/api/search')
 </script>
 <template>
   <div class="container page-shell flow">

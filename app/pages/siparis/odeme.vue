@@ -1,12 +1,13 @@
 <script setup lang="ts">
 import { computed, onMounted, reactive, ref } from 'vue'
-import type { PaymentMethod } from '~/types/customer'
+import type { CartItem, PaymentMethod } from '~/types/customer'
 definePageMeta({layout:'checkout',middleware:['auth','cart-not-empty']})
 usePageMeta('Ödeme','Demo ödeme yöntemini seçin ve örnek siparişi onaylayın.')
-const draft = useCheckoutDraft(), cart = useCartStore(), orders = useOrdersStore()
+const draft = useCheckoutDraft(), cart = useCartStore(), auth = useAuthStore()
 const form = reactive<{method:PaymentMethod; accepted:boolean; holder:string; installments:string}>({method:'demo-card',accepted:false,holder:'',installments:'1'})
 const { errors, validate } = useFormValidation(form)
 const working = ref(false), disclosure = ref(false)
+const saveError = ref('')
 const shippingPrice = computed(() => cart.subtotal - cart.discount >= 3500 ? 0 : (shippingOptions.find(option => option.id === draft.shipping.value?.id)?.price ?? 0))
 const paymentFee = computed(() => form.method === 'cash' ? 49.9 : form.method === 'demo-card' ? installmentFee(cart.total + shippingPrice.value, installmentPlans.find(plan => String(plan.count) === form.installments)?.rate ?? 0) : 0)
 const total = computed(() => Math.round((cart.total + shippingPrice.value + paymentFee.value) * 100) / 100)
@@ -20,13 +21,19 @@ async function submit() {
   if (working.value || !draft.address.value || !draft.shipping.value || !cart.count) return
   if (!validate({accepted:()=>form.accepted?'':'Sipariş koşullarını kabul edin.',holder:()=>form.method !== 'demo-card' || form.holder.trim().length >= 4?'':'Örnek kart sahibi adını yazın.'})) return
   working.value = true
-  const order = orders.place({
+  saveError.value = ''
+  const order = await auth.placeOrder({
     address:{...draft.address.value},
     shipping:{...draft.shipping.value,price:shippingPrice.value},
-    lines:JSON.parse(JSON.stringify(cart.lines)),
+    lines:JSON.parse(JSON.stringify(cart.lines)) as CartItem[],
     total:total.value, method:form.method, note:draft.note.value, paymentFee:paymentFee.value, installments:form.method === 'demo-card' ? Number(form.installments) : 1
   })
-  cart.clear(); draft.clear()
+  if (!order) {
+    saveError.value = 'Sipariş kaydedilemedi. Sepetiniz hazır, tekrar deneyin.'
+    working.value = false
+    return
+  }
+  draft.clear()
   await navigateTo('/siparis/sonuc/' + order.id)
 }
 </script>
@@ -50,6 +57,7 @@ async function submit() {
         <BaseButton variant="secondary" @click="disclosure = true">Ön Bilgilendirme Formu</BaseButton>
         <BaseLink to="/mesafeli-satis-sozlesmesi">Sözleşmeyi aç</BaseLink>
         <p v-if="errors.accepted" role="alert" class="field-error">{{ errors.accepted }}</p>
+        <p v-if="saveError" role="alert" class="field-error">{{ saveError }}</p>
         <div class="row"><BaseButton to="/siparis/kargo" variant="secondary">Kargoya Dön</BaseButton><BaseButton type="submit" :loading="working">Siparişi Onayla</BaseButton></div>
       </form>
       <BasketSummary :shipping="shippingPrice" :payment-fee="paymentFee" :fee-label="feeLabel" />

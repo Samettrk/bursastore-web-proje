@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import type { ProductCard } from '~/types/catalog'
-defineProps<{ product: ProductCard; favorite: boolean }>()
+defineProps<{ product: ProductCard; favorite: boolean; favoriteDisabled?: boolean }>()
 const emit = defineEmits<{ favorite: []; preview: [] }>()
 </script>
 <template>
@@ -14,7 +14,7 @@ const emit = defineEmits<{ favorite: []; preview: [] }>()
       <BaseBadge v-else-if="product.archive">Arşiv</BaseBadge>
       <BaseBadge v-else-if="!product.stock">Tükendi</BaseBadge>
     </div>
-    <FavoriteToggle class="card-favorite" :active="favorite" @toggle="emit('favorite')" />
+    <FavoriteToggle class="card-favorite" :active="favorite" :disabled="favoriteDisabled" @toggle="emit('favorite')" />
     <div class="card-text">
       <NuxtLink :to="'/urun/' + product.slug" class="card-title" :title="product.name">{{ product.name }}</NuxtLink>
       <BasePrice :value="product.price" :old-value="product.oldPrice || undefined" />

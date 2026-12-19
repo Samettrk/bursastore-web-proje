@@ -37,7 +37,11 @@ try {
   assert.equal(page.page, 2);
   assert.equal(page.items.length, 3);
   assert(page.items.every((p, i) => i === 0 || page.items[i - 1].price <= p.price));
-  assert.equal((await get('/products?max=abc')).status, 400);
+  for (const path of ['/products?max=abc', '/products?page=1.5', '/search?limit=0', '/search?min=20&max=10']) {
+    const invalid = await get(path);
+    assert.equal(invalid.status, 400, path);
+    assert.equal((await invalid.json()).code, 'INVALID_QUERY', path);
+  }
   assert.equal((await get('/products/bilinmeyen')).status, 404);
   console.log('16 katalog ucu, sayfalama, fiyat sırası, CORS ve hata durumları başarılı.');
 } finally {

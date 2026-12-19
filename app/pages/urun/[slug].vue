@@ -9,7 +9,7 @@ const url = computed(() => '/api/products/' + encodeURIComponent(slug.value))
 const { data:product, pending, error, refresh } = await useFetch<Product>(url)
 if (error.value?.statusCode === 404) throw createError({ statusCode:404,message:'Ürün bulunamadı',fatal:true })
 const colorsUrl = computed(() => url.value + '/colors')
-const { data:colors } = useFetch<ColorChoice[]>(colorsUrl,{lazy:true})
+const { data:colors, pending:colorsPending, error:colorsError, refresh:refreshColors } = useFetch<ColorChoice[]>(colorsUrl,{lazy:true})
 const relatedUrl = computed(() => url.value + '/related')
 const { data: related, pending: relatedPending, error: relatedError, refresh: refreshRelated } = useFetch<ProductCard[]>(relatedUrl, { lazy:true })
 const index = ref(0), personalization = ref<Personalization | null>(null)
@@ -25,7 +25,7 @@ function updatePrint(value: Personalization | null) { personalization.value = va
     <template v-else>
       <div class="detail-columns">
         <DetailGallery v-model="index" :images="product.images" :title="product.name" :personalization="personalization" />
-        <PurchasePanel :product="product" :colors="colors ?? []" @personalize="updatePrint" />
+        <PurchasePanel :product="product" :colors="colors ?? []" :colors-pending="colorsPending" :colors-failed="Boolean(colorsError)" @personalize="updatePrint" @retry-colors="refreshColors()" />
       </div>
       <div class="sheet product-details">
         <details open><summary>Ürün Açıklaması</summary><p>{{ product.description }}</p></details>

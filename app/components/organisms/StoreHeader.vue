@@ -51,7 +51,7 @@ function account() {
           <SearchBox v-model="query" :suggestions="focused ? found?.items ?? [] : []" @search="search" />
         </div>
         <div class="header-actions">
-          <button class="circle-button" type="button" :aria-label="auth.profile ? 'Hesabım' : 'Üye girişi'" @click="account"><BaseIcon name="user" /></button>
+          <button class="circle-button" type="button" :disabled="!auth.ready" :aria-label="auth.profile ? 'Hesabım' : 'Üye girişi'" @click="account"><BaseIcon name="user" /></button>
           <NuxtLink class="circle-button header-favorite" aria-label="Favorilerim" to="/favorilerim"><BaseIcon name="star" /></NuxtLink>
           <button class="circle-button bag" type="button" aria-label="Sepet çekmecesini aç" @click="ui.show('cart')"><BaseIcon name="bag" /><span>{{ basket.count }}</span></button>
         </div>
