@@ -91,7 +91,7 @@ npm run test:e2e -- --project desktop
 Chrome yerine yüklü Edge için `$env:PLAYWRIGHT_CHANNEL = 'msedge'`. Rota ve ekran denetimi için `BASE_URL` ile çalışan üretim sunucusunun adresini ayarlayıp `node scripts/compare-local.mjs` çalıştırın. Sonuçlar `.verification/comparison` altında oluşturulur. Firebase web testi için emülatör veya bulut modundaki Nuxt adresini `FIREBASE_WEB_URL` olarak ayarlayıp `npm run test:e2e -- --project firebase` çalıştırın. Bu test geçici bir örnek hesap oluşturup akış sonunda siler. Diğer tarayıcı senaryoları yerel demo modunda çalıştırılır.
 
 - [PDF gereksinim denetimi](REQUIREMENTS.md) ve [nihai doğrulama sonuçları](FINAL-REVIEW.md)
-- [3 dakika 20 saniyelik demo](teslim/BURSASTORE-DEMO.mp4), [tek sayfalık kısa rapor](teslim/KISA-RAPOR.pdf) ve [karşılaştırma galerisi](teslim/karsilastirma/index.html)
+- [Teslim dosyaları](teslim/README.md) · [Kısa raporu oku](teslim/KISA-RAPOR.md) · [PDF’yi indir](teslim/KISA-RAPOR.pdf?raw=true) · [Demo videosunu indir](teslim/BURSASTORE-DEMO.mp4?raw=true) · [Karşılaştırma galerisi](teslim/karsilastirma/README.md)
 - [Aşama günlüğü](PROGRESS.md), [yapay zekâ günlüğü](AI-LOG.md) ve [savunma ile onay isteği taslağı](teslim/SAVUNMA.md)
 - [Özel GitHub deposu](https://github.com/Samettrk/bursastore-web-proje). Öğretim üyesi erişimini depo sahibi verir. Hedef onayı ve sözlü savunma dersin teslim adımlarıdır.
 

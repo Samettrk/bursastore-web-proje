@@ -20,7 +20,7 @@
 | 5 | Zorunlu sayfa ve pencere listesi | Katalog, ürün, kimlik, sepet, üç adımlı ödeme, sipariş onayı, özel hesap, bilgi, hata ve 404 ekranları mevcut. Mini sepet, hızlı önizleme, masaüstü alt kategori menüsü, mobil menü ve filtre, adres penceresi, giriş ve toast bağlı. |
 | 5 | Yapay zekâ günlüğü ve savunma | `AGENTS.md` ve 28 kayıtlı `AI-LOG.md` hazır. Öğrenci sözlü savunmayı teslimden sonra yapar. [Savunma notu](teslim/SAVUNMA.md) |
 | 5–6 | Öğretim üyesine erişilebilir Git bağlantısı | Özel GitHub deposuna öğretim üyesi erişimi bekleniyor. [Teslim deposu](https://github.com/Samettrk/bursastore-web-proje) |
-| 6 | README, örnek veri, 3–5 dakika video ve en çok 2 sayfa rapor | README ve yerel JSON/env örneği hazır. 3:20 video canlı hedefin giriş ve Forma sayfası kesitlerini projeyle yan yana gösteriyor ve aramadan simüle siparişe kadar ana akışı içeriyor. Kısa rapor bir A4 sayfa. [Demo videosu](teslim/BURSASTORE-DEMO.mp4), [Kısa rapor](teslim/KISA-RAPOR.pdf) |
+| 6 | README, örnek veri, 3–5 dakika video ve en çok 2 sayfa rapor | README ve yerel JSON/env örneği hazır. 3:20 video canlı hedefin giriş ve Forma sayfası kesitlerini projeyle yan yana gösteriyor ve aramadan simüle siparişe kadar ana akışı içeriyor. Kısa rapor bir A4 sayfa. [Videoyu indir](teslim/BURSASTORE-DEMO.mp4?raw=true) · [Raporu oku](teslim/KISA-RAPOR.md) · [PDF’yi indir](teslim/KISA-RAPOR.pdf?raw=true) |
 | 7 | Teslim öncesi kontrol listesi | Açık kalan ders adımları ve doğrulama sonuçları kayda alındı. [Son teslim denetimi](FINAL-REVIEW.md) |
 
 ## Hedef site kapsamı
@@ -32,4 +32,4 @@
 | Sepet, teslimat ve hesap | Yerel ve Firebase emülatörü sipariş akışları uçtan uca doğrulandı. Önceki canlı oturum incelemesi adres, fatura, kargo, üyelik, sipariş grupları ve ödeme adımlarını ödeme onayına kadar kapsıyordu. Canlı ödeme sonrası durumlar bu denetimde doğrulanmadı. [Hedef sepet](https://www.bursastore.com/checkout) · [Hedef hesap](https://www.bursastore.com/Hesabim.aspx/) |
 | Yardım ve bilgilendirme | Hedef alt menüsündeki bilgi ve iletişim sayfalarının proje karşılıkları incelendi. Demo bültenine aboneliği iptal etme ve tercihi yenileme sonrası koruma eklendi. [Hedef ana sayfa](https://www.bursastore.com/) · [Hedef yardım](https://www.bursastore.com/sik-sorulan-sorular) |
 
-Videoda hedef giriş formu ve Forma liste kontrolleri yan yana gösterilir. Canlı oturumun tüm sayfa, ürün ve ödeme sonrası durumları için eşdeğerlik doğrulanmadı. [Karşılaştırma galerisi](teslim/karsilastirma/index.html)
+Videoda hedef giriş formu ve Forma liste kontrolleri yan yana gösterilir. Canlı oturumun tüm sayfa, ürün ve ödeme sonrası durumları için eşdeğerlik doğrulanmadı. [Karşılaştırma galerisi](teslim/karsilastirma/README.md)

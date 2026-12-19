@@ -30,7 +30,7 @@ Son denetimde PDF’nin yedi sayfası, BursaStore’un herkese açık vitrin, ka
 | HTTP ve görseller | 518 rota kontrol edildi. 515 rota HTTP 200, üç geçersiz rota HTTP 404 verdi. Herkese açık 501 rotada ilk HTML, başlık, açıklama ve Open Graph etiketleri doğrulandı. 390, 820 ve 1440 piksel genişlikte 126 ekran kontrolünde bozuk görsel veya yatay taşma kaydedilmedi. |
 | Teslim | 3:20 videoda canlı hedefle yan yana karşılaştırma, arama, ürün, sepet, simüle ödeme ve sipariş onayı görüldü. Kısa rapor bir A4 sayfa. |
 
-[Karşılaştırma galerisi](teslim/karsilastirma/index.html) · [Demo videosu](teslim/BURSASTORE-DEMO.mp4) · [Kısa rapor](teslim/KISA-RAPOR.pdf)
+[Karşılaştırma galerisi](teslim/karsilastirma/README.md) · [Demo videosunu indir](teslim/BURSASTORE-DEMO.mp4?raw=true) · [Kısa raporu oku](teslim/KISA-RAPOR.md) · [PDF’yi indir](teslim/KISA-RAPOR.pdf?raw=true)
 
 ## Açık teslim maddeleri
 
