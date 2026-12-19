@@ -2,6 +2,10 @@
 
 Bu rapor, önceki yerel Bursestore uygulamasını, yeni `web proje` deposunu ve öğretmenin yedi sayfalık gereksinim belgesini birlikte değerlendirir. Karşılaştırma önceki projenin mevcut yerel üretim çıktısı ile yapıldı. Yeni uygulama Nuxt 3, Vue 3 Composition API, strict TypeScript, Pinia, Express ve Firebase SDK kullanır.
 
+19 Aralık 2026 yeniden denetiminde masaüstü kategori menüsü doğrudan bağlantılara çevrildi, beden seçenekleri katalogdan beslendi ve adres işlemleri kalıcı yazma onayına bağlandı. Temiz kurulum, build ve generate, sekiz Playwright senaryosu, 523 HTTP rota, 120 yerel ekran ve 1.870 görsel kontrol edildi. Playwright senaryolarından biri Firebase emülatöründe çalıştı. Güncel hedef karşılaştırmasının kapsamı ve açık teslim maddeleri [gereksinim denetiminde](REQUIREMENTS.md#19-aralık-2026-yeniden-denetimi) yer alır.
+
+Canlı oturum açıldıktan sonra adres defteri, ayrı fatura adresi, kargo seçimi, kart formu ve ek hesap bölümleri incelendi. Yerel karşılıklar güncellendi ve 9 Chrome senaryosu geçti. Canlı ödeme onayının öncesinde duruldu. [Oturum içi karşılaştırma](REQUIREMENTS.md#canlı-oturumda-hesap-ve-ödeme-karşılaştırması)
+
 ## Son doğrulama
 
 | Kontrol | Sonuç |
@@ -11,14 +15,14 @@ Bu rapor, önceki yerel Bursestore uygulamasını, yeni `web proje` deposunu ve 
 | Render | Üretim SSR HTML’sinde ürün başlığı, statik HTML’de on bilgi rotası, statik Express sunumunda dinamik kategori ve ürün gezinmesi tarayıcıda doğrulandı. |
 | Express | 16 GET ucu. Türkçe arama, filtre, sayfalama, fiyat sırası, CORS, 400 ve 404 denetimleri başarılı. |
 | Veri | 424 ürün, 15 ana kategori, alt kategorilerle 52 katalog rotası, sekiz kurgu marka, dokuz vitrin ve beş banner. Katalog 348 etkin ve 76 arşiv kaydı içerir. Ürünler, kategori ve marka kapakları ile kampanyalar için 1.870 yerel WebP görsel hazırlandı. |
-| Firebase | Önceki SDK denetimlerinde e-posta/parola, altı koleksiyon, oturumsuz ve başka UID ile erişim reddi doğrulandı. Son üretim derlemesinde canlı Firebase ile kayıt, profil güncelleme, sayfa yenileme, sepet, sipariş saklama ve test hesabını silme tarayıcıda tekrar doğrulandı. |
-| Playwright | Altı yerel ve bir canlı Firebase senaryosu geçti. Geçici kategori hatasından toparlanma, sipariş kaydı başarısız olduğunda sepetin korunması ve oturum geri yüklenirken sepet işlemlerinin beklemesi test edildi. |
+| Firebase | Canlı Auth kaydı ve giriş, Cloud Firestore’da profil ve sepet, yeni Chrome oturumunda sepetin geri yüklenmesi doğrulandı. Sipariş listesi boş kaldı. Geçici hesap ve altı Firestore belgesi silindi. UID yalıtımı ayrıca emülatörde doğrulandı. |
+| Playwright | Son yerel Chrome çalıştırmasında sekiz yerel ve bir Firebase emülatörü senaryosu geçti. Geçici katalog hatası, sipariş yazma hatasında sepetin korunması, adres ve fatura, kargo, simüle ödeme ve sipariş detayına dönüş sınandı. |
 | Rota karşılaştırması | Güncel üretim sunucusunda 523 HTTP rota ve başlık denetlendi. Önceki yerel uygulama için 506 ortak rotanın karşılaştırma kaydı var. Bu arşivde 501 rotada iki proje 200, bilinmeyen rotada iki proje 404 verdi ve eski derlemede 404 olan dört ürün güncel projede 200 döndü. |
 | Görsel karşılaştırma | 390 × 844, 820 × 1180 ve 1440 × 900 boyutlarında 120 güncel ekran ve 105 önceki ekran. Görünür görsel kırılması, yatay taşma ve hydration uyarısı kontrol edildi. 1.870 katalog dosyasının HTTP yanıtı, MIME türü ve WebP içeriği doğrulandı. |
 | Video ve kısa rapor | [3 dakika 39 saniyelik yan yana demo](teslim/BURSASTORE-DEMO.mp4) güncel görselleri ve sekiz kurgu markanın kapaklarını gösterir. H.264 MP4 baştan sona çözüldü. [Kısa rapor](teslim/KISA-RAPOR.pdf) güncel ve bir A4 sayfa. |
 | Derleme ve bağımlılık uyarıları | Vite istemci paketi boyutunu, Nitro bir cache-driver yolunu bildirdi. `tar` güncellemesi yüksek düzeydeki npm bulgusunu giderdi. Nuxt 3 bağımlılık ağacında 14 orta düzey npm bildirimi sürüyor. PDF, Nuxt 3’ü zorunlu tutuyor. [Nuxt bildirimi](https://github.com/nuxt/nuxt/security/advisories/GHSA-vjh5-4x84-xrqp) |
 
-Canlı BursaStore’un ana sayfası, Forma kategorisi, ürün detayı, üyelik ve iletişim ekranları [ayrı tabloda](teslim/karsilastirma/index.html) kaynak bağlantılarıyla karşılaştırıldı. Ödeme ve oturuma özel adımlar demo ortamında yürütüldü. Ürün detayındaki hazır örnek baskı ve taksit tablosu bu incelemeden sonra eklendi. Demo videosu canlı hedefin logosuz giriş formu ile uygulamanın girişini yan yana açar.
+Canlı BursaStore’un ana sayfası, Forma kategorisi, ürün detayı, üyelik ve iletişim ekranları [ayrı tabloda](teslim/karsilastirma/index.html) kaynak bağlantılarıyla karşılaştırıldı. Sepet ve açık oturumdaki hesap, adres, kargo ve ödeme ekranları da sipariş onayından önceye kadar incelendi. Demo videosu canlı hedefin logosuz giriş formu ile uygulamanın girişini yan yana açar.
 
 Rota ve ekran görüntüsü verileri [Karşılaştırma görüntüleyicisinde](teslim/karsilastirma/index.html) yer alır. Ortak rota denetimi, 424 ürün rotasının HTTP yanıtını ve başlığını kapsar. Piksel ve tarayıcı etkileşimi denetimleri temsilî ekran ve akışlar üzerinden yürütüldü. Kayıtlı mağaza ürünlerinin her biri için ayrı bir etkileşim senaryosu yoktur.
 
@@ -37,7 +41,7 @@ Rota ve ekran görüntüsü verileri [Karşılaştırma görüntüleyicisinde](t
 | PDF maddesi | Durum ve kanıt |
 | --- | --- |
 | Öğretim üyesi hedef site onayı | Kullanıcı/öğretim üyesi işlemi. Yazılı onay bu çalışma alanında bulunamadı. |
-| 15+ sayfa ve hedef kapsamı | 28 Vue sayfa dosyası, 523 güncel HTTP rota ve önceki yerel sürümle 506 ortak rota kaydı. Canlı hedefin oturum içi sayfaları eğitim demosundaki karşılıkları üzerinden gösterildi. |
+| 15+ sayfa ve hedef kapsamı | 29 Vue sayfa dosyası ve 523 HTTP rota denetimi. PDF’nin çekirdek ekranları mevcut. Canlı karşılaştırma temsilî akışları kapsar. Hedefteki tüm içerik ve durumların eşdeğerliği doğrulanmadı. |
 | 4+ layout/template | 4 slot yerleşimi. Rota değişiminde pencereyi kapatan kod ortak panel bileşeninde. |
 | 15 atom, 12 molekül, 8 organizma | 16 bağımsız atom, 15 molekül ve 17 organizma. Moleküller props/emit üzerinden çalışır. |
 | 5+ store, 6+ composable | 6 Pinia store, 6 composable. Auth, cart, favorites, catalog, ui ve orders üretim akışlarında bağlı. |
@@ -50,12 +54,15 @@ Rota ve ekran görüntüsü verileri [Karşılaştırma görüntüleyicisinde](t
 | Zorunlu modal ve çekmeceler | Mini sepet, mobil menü/filtre, adres, giriş, hızlı ürün ve toast uygulamada bağlı; temel tarayıcı akışları doğrulandı. |
 | Mobil/tablet/masaüstü | Üç ekran boyutunda ekran görüntüsü ve taşma denetimi başarılı. |
 | Gizli anahtarlar ve env örneği | Örnek Firebase ayarları ve sentetik demo giriş bilgileri var. Canlı kimlik bilgisi depoda tutulmaz. |
-| AGENTS.md ve AI-LOG.md | İkisi hazır. Günlük 19 çalışma kaydı içerir. |
-| README, video ve kısa rapor | Özel depoda hazır. Video 3:39, rapor 1 A4. |
-| 50 anlamlı commit | 50 commit eşiği karşılandı. |
+| AGENTS.md ve AI-LOG.md | İkisi hazır. Günlük 23 çalışma kaydı içerir. |
+| README, video ve kısa rapor | Yerelde mevcut. Video 3:39, güncellenen kısa rapor 1 A4. |
+| 50 anlamlı commit | Mevcut Git geçmişinde 79 commit var. |
 | Sözlü savunma | Öğrenciye ait ders teslimi adımı. |
 
-Git geçmişi ve teslim dosyaları [özel GitHub deposuna](https://github.com/Samettrk/bursastore-web-proje) yüklendi. Son erişim kontrolünde depo sahibi dışında doğrudan erişim ve bekleyen davet yoktu. Öğretim üyesinin GitHub kullanıcı adı belli olduğunda depo sahibi erişim verecek. Canlı Firebase hesap, profil ve sipariş akışları doğrulandı. Geçici test kayıtları silindi. Teslim için ayrılan sentetik hesap ve örnek sipariş canlı ortamda korunuyor. Giriş bilgileri yerel ve Git dışında.
+## Açık teslim maddeleri
+
+- **Hedef onayı ve depo erişimi.** Öğretim üyesinin hedef onayına ilişkin kayıt bulunamadı. Özel GitHub deposunda sahibi dışında doğrudan erişimi olan hesap ve bekleyen davet sayısı sıfır. [Özel teslim deposu](https://github.com/Samettrk/bursastore-web-proje)
+- **Sözlü savunma.** Savunma öğrenciye ait. Hazırlık notu mevcut. [Savunma notu](teslim/SAVUNMA.md)
 
 ## Ön öz değerlendirme
 

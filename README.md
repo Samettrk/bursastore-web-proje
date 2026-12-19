@@ -47,7 +47,7 @@ Bulut modunda kendi `.env` dosyanızı örnekten üretin. `NUXT_PUBLIC_FIREBASE_
 
 Ders için açılan `bursastore-ders-projesi` Spark projesinde e-posta/parola ve Frankfurt bölgesindeki Firestore Standard doğrulandı. Bulut yapılandırması yerel ve Git tarafından yoksayılan `.env` dosyasındadır. Özel GitHub deposunu klonlayan biri örnek ayarlarla yerel demo modunu kullanabilir.
 
-Firestore’da temel `users/{uid}` belgesi ve `addresses`, `cart`, `favorites`, `orders`, `reviews` alt koleksiyonları vardır. Kullanıcı yalnızca kendi UID yoluna erişir. Misafir sepeti ve favorileri tarayıcıda tutulur. Firebase e-posta sıfırlaması sağlayıcı üzerinden kullanılır.
+Firestore’da profil ve demo destek talepleri için temel `users/{uid}` belgesi ve `addresses`, `cart`, `favorites`, `orders`, `reviews` alt koleksiyonları vardır. Kullanıcı yalnızca kendi UID yoluna erişir. Misafir sepeti ve favorileri tarayıcıda tutulur. Firebase e-posta sıfırlaması sağlayıcı üzerinden kullanılır.
 
 ## Sayfa envanteri ve render modu
 
@@ -56,7 +56,7 @@ Firestore’da temel `users/{uid}` belgesi ve `addresses`, `cart`, `favorites`, 
 | SSR | `/`, `/kategori/**`, `/urun/**`, `/arama`, `/markalar`, `/markalar/**`, `/koleksiyon/**`, `/en-cok-satanlar`, `/katalog-arsivi`, `/magazalarimiz` | Katalog ve kampanyalarda güncel Express verisi ile ilk HTML’yi sunar. |
 | SSR | `/kargom-nerede` | İlk HTML yardım ve sorgu formunu sunar. Oturuma özel sonuç tarayıcıda hesaplanır. |
 | SSG | `/hakkimizda`, `/sik-sorulan-sorular`, `/bize-ulasin`, `/gizlilik-ve-guvenlik`, `/iade-ve-degisim`, `/uyelik-sozlesmesi`, `/kullanim-kosullari`, `/mesafeli-satis-sozlesmesi`, `/siparis-ve-teslimat`, `/kvkk` | Örnek bilgi metinleri derleme sırasında HTML olarak üretilir. İletişim formu tarayıcıda doğrulanır. |
-| CSR | `/giris`, `/uye-ol`, `/sifremi-unuttum`, `/sepet`, `/favorilerim`, `/hesabim`, `/hesabim/bilgilerim`, `/hesabim/adreslerim`, `/hesabim/yorumlarim`, `/hesabim/siparislerim`, `/hesabim/siparislerim/[id]`, `/siparis/teslimat`, `/siparis/kargo`, `/siparis/odeme`, `/siparis/sonuc/[id]` | Oturum, tarayıcı sepeti, kullanıcı bilgisi veya kişisel sipariş verisi gerektirir. |
+| CSR | `/giris`, `/uye-ol`, `/sifremi-unuttum`, `/sepet`, `/favorilerim`, `/hesabim`, `/hesabim/bilgilerim`, `/hesabim/adreslerim`, `/hesabim/yorumlarim`, `/hesabim/siparislerim`, `/hesabim/siparislerim/[id]`, `/hesabim/destek-taleplerim`, `/hesabim/hediye-ceklerim`, `/hesabim/para-puanlarim`, `/hesabim/iade-taleplerim`, `/siparis/teslimat`, `/siparis/kargo`, `/siparis/odeme`, `/siparis/sonuc/[id]` | Oturum, tarayıcı sepeti, kullanıcı bilgisi veya kişisel sipariş verisi gerektirir. |
 | Sistem | Bilinmeyen rota, ürün ve kategori için 404. Diğer hatalarda ortak hata görünümü. | HTTP durum kodunu koruyup ana sayfaya dönüş verir. |
 
 ## Klasörler ve API
@@ -96,4 +96,5 @@ Chrome yerine yüklü Edge için `$env:PLAYWRIGHT_CHANNEL = 'msedge'`. Karşıla
 - [Özel GitHub deposu](https://github.com/Samettrk/bursastore-web-proje). Öğretim üyesi erişimini depo sahibi verir. Hedef onayı ve sözlü savunma dersin teslim adımlarıdır.
 
 ## Bilinen kapsam sınırları
-Canlı hedefin açık ekranları kaynak bağlantılarıyla karşılaştırıldı. Hedef sitenin oturum gerektiren ekranları ve işlem adımları, ders ortamındaki örnek hesap ve sipariş akışıyla gösterilir.
+
+Hedefin açık ekranları ve hesap, adres, kargo, ödeme ekranları temsilî akışlarda karşılaştırıldı. Hedefin ödeme sonrası ve tüm hesap durumları için bir karşılaştırma kaydı bulunmuyor. Buradaki sipariş onayı demo verisiyle çalışır. [Kapsam ve doğrulama](REQUIREMENTS.md)
