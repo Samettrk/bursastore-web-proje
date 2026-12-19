@@ -1,5 +1,6 @@
 <script setup lang="ts">
 definePageMeta({layout:'account',middleware:'auth'})
+usePageMeta('Hesabım', 'BursaStore eğitim hesabı.')
 const auth = useAuthStore(), orders = useOrdersStore(), favorites = useFavoritesStore()
 </script>
 <template>

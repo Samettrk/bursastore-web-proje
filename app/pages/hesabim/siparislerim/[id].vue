@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { computed, ref } from 'vue'
 definePageMeta({layout:'account',middleware:'auth'})
+usePageMeta('Sipariş Detayı', 'BursaStore eğitim hesabı.')
 const route = useRoute(), orders = useOrdersStore(), ui = useUiStore()
 const order = computed(() => orders.get(String(route.params.id)))
 const dialog = ref<'cancel'|'return'|null>(null), note = ref(''), error = ref('')
@@ -25,7 +26,13 @@ function submit() {
         <p v-if="order.returnReason">İade açıklaması · {{ order.returnReason }}</p>
         <p v-if="order.paymentFee">{{ order.method === 'cash' ? 'Kapıda Ödeme Hizmet Bedeli' : 'Taksit Vade Farkı' }} · {{ money(order.paymentFee) }}</p>
         <p v-if="order.installments && order.installments > 1">Taksit · {{ order.installments }}</p>
-        <ul><li v-for="line in order.lines" :key="line.key"><BaseLink :to="'/urun/' + line.product.slug">{{ line.product.name }}</BaseLink> × {{ line.quantity }} <span v-if="line.size">· {{ line.size }}</span></li></ul>
+        <ul>
+          <li v-for="line in order.lines" :key="line.key">
+            <BaseLink :to="'/urun/' + line.product.slug">{{ line.product.name }}</BaseLink> × {{ line.quantity }}
+            <span v-if="line.size"> · {{ line.size }}</span>
+            <span v-if="line.personalization"> · Baskı {{ line.personalization.name }} {{ line.personalization.number }}</span>
+          </li>
+        </ul>
         <div class="row"><BaseButton v-if="order.status === 'Hazırlanıyor'" variant="danger" @click="dialog = 'cancel'; error = ''">Siparişi İptal Et</BaseButton><BaseButton v-if="order.status === 'Teslim edildi' && order.lines.some(line => !line.personalization)" variant="secondary" @click="dialog = 'return'; error = ''">İade Talebi Oluştur</BaseButton></div>
       </article>
       <section class="flow"><h2>Teslimat Adresi</h2><AddressCard :address="order.address" /></section>

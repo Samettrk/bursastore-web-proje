@@ -5,6 +5,7 @@ const ui = useUiStore()
 const auth = useAuthStore()
 const catalog = useCatalogStore()
 const basket = useCartStore()
+const router = useRouter()
 const query = ref('')
 const debounced = useDebounce(query)
 const suggestUrl = computed(() => '/api/suggestions?q=' + encodeURIComponent(debounced.value))
@@ -13,9 +14,15 @@ const focused = ref(false)
 const notice = ref(true)
 watch(debounced, value => { if (value.trim().length > 1) void execute() })
 
-function search(value: string) {
+watch(() => router.currentRoute.value.fullPath, () => { focused.value = false }, { flush:'sync' })
+
+function dismissSearch() {
   focused.value = false
   ui.show(null)
+}
+
+function search(value: string) {
+  dismissSearch()
   return navigateTo({ path: '/arama', query: value ? { q: value } : {} })
 }
 function account() {
@@ -42,7 +49,7 @@ function account() {
           <NuxtLink v-for="category in catalog.categories" :key="category.slug" class="nav-item" :class="{ outlet: category.slug === 'outlet' }" :to="'/kategori/' + category.slug">{{ category.name }}</NuxtLink>
         </nav>
         <div class="header-search" @focusin="focused = true" @focusout="focused = ($event.currentTarget as HTMLElement).contains($event.relatedTarget as Node | null)">
-          <SearchBox v-model="query" :suggestions="focused ? found?.items ?? [] : []" @search="search" />
+          <SearchBox v-model="query" :suggestions="focused ? found?.items ?? [] : []" @search="search" @select="dismissSearch" />
         </div>
         <div class="header-actions">
           <button class="circle-button" type="button" :disabled="!auth.ready" :aria-label="auth.profile ? 'Hesabım' : 'Üye girişi'" @click="account"><BaseIcon name="user" /></button>
@@ -61,7 +68,7 @@ function account() {
         <NuxtLink to="/markalar">Markalar</NuxtLink><NuxtLink to="/magazalarimiz">Mağazalarımız</NuxtLink>
       </nav>
     </ShopDialog>
-    <ShopDialog v-if="ui.overlay === 'search'" title="Ürün ara" @close="ui.show(null)"><SearchBox v-model="query" :suggestions="found?.items" @search="search" /></ShopDialog>
+    <ShopDialog v-if="ui.overlay === 'search'" title="Ürün ara" @close="dismissSearch"><SearchBox v-model="query" :suggestions="found?.items" @search="search" @select="dismissSearch" /></ShopDialog>
   </header>
 </template>
 <style scoped>

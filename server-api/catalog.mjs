@@ -1,5 +1,5 @@
 import { readFileSync } from 'node:fs';
-import { photographedColors, phoneCaseColor, relatedColors } from './colors.mjs';
+import { filterColor, photographedColors, phoneCaseColor, relatedColors } from './colors.mjs';
 
 const json = name => JSON.parse(readFileSync(new URL(`data/${name}.json`, import.meta.url), 'utf8'));
 const withColor = product => ({...product,color:photographedColors.get(product.slug) || phoneCaseColor(product.slug) || product.color});
@@ -28,6 +28,9 @@ const normalize = value => String(value ?? '').toLocaleLowerCase('tr').replaceAl
 const text = value => typeof value === 'string' ? value : '';
 const positive = (value, fallback) => /^\d+$/.test(text(value)) ? Math.max(1, Number(value)) : fallback;
 const minOr = (value, fallback) => text(value) && Number.isFinite(Number(value)) ? Number(value) : fallback;
+const distinct = values => [...new Set(values.filter(Boolean))];
+const sortedLabels = values => distinct(values).sort((a, b) => a.localeCompare(b, 'tr'));
+const matchesTag = (product, tag) => tag === 'indirimli' ? product.oldPrice > product.price : product.tags.includes(tag);
 
 const sorters = {
   'price-asc': (a, b) => a.price - b.price,
@@ -45,7 +48,8 @@ export function queryProducts(query = {}) {
   const ids = text(query.ids);
   let matches = query.archive === '1' ? archived : active;
   if (category) {
-    if (query.archive === undefined && Object.hasOwn(order, category)) matches = order[category].map(lookup).filter(Boolean);
+    const ranked = Object.hasOwn(order, category) ? order[category] : undefined;
+    if (query.archive === undefined && ranked?.length) matches = ranked.map(lookup).filter(Boolean);
     else {
       matches = matches.filter(p => p.categories.includes(category));
       if (query.archive === undefined && !matches.length) matches = archived.filter(p => p.categories.includes(category));
@@ -62,13 +66,20 @@ export function queryProducts(query = {}) {
     const index = normalize([p.name, p.color, p.categories.join(' '), p.brand].join(' '));
     return words.every(word => index.includes(word));
   });
-  const sizes = [...new Set(matches.flatMap(p => p.sizes.filter(s => s.stock > 0).map(s => s.label)))];
+  const requestedColors = color.split(',');
+  const facets = {
+    sizes: distinct(matches.flatMap(p => p.sizes.filter(s => s.stock > 0).map(s => s.label))),
+    colors: sortedLabels(matches.map(p => filterColor(p.color))),
+    features: sortedLabels(matches.flatMap(p => p.features)),
+    seasons: distinct(matches.map(p => p.season)).sort().reverse(),
+    tags: sortedLabels(matches.flatMap(p => matchesTag(p, 'indirimli') ? [...p.tags, 'indirimli'] : p.tags))
+  };
   matches = matches.filter(p => {
     if (p.price < min || p.price > max) return false;
     if (size && !size.split(',').some(label => p.sizes.some(s => s.label === label && s.stock > 0))) return false;
-    if (color && !color.split(',').includes(p.color)) return false;
+    if (color && !requestedColors.includes(p.color) && !requestedColors.includes(filterColor(p.color))) return false;
     if (season && p.season !== season) return false;
-    if (tag && !(tag === 'indirimli' ? p.oldPrice > p.price : p.tags.includes(tag))) return false;
+    if (tag && !matchesTag(p, tag)) return false;
     if (feature && !p.features.includes(feature)) return false;
     return query.available !== '1' || p.stock > 0;
   });
@@ -77,7 +88,7 @@ export function queryProducts(query = {}) {
   const limit = Math.min(500, positive(query.limit, 24));
   const page = Math.min(100000, positive(query.page, 1));
   const start = (page - 1) * limit;
-  return { total: matches.length, page, limit, sizes, items: matches.slice(start, start + limit).map(card) };
+  return { total: matches.length, page, limit, sizes: facets.sizes, facets, items: matches.slice(start, start + limit).map(card) };
 }
 
 export const related = slug => {

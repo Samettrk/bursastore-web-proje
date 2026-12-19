@@ -25,7 +25,9 @@ function apply() {
           <span v-if="cart.shippingRemaining">Ücretsiz kargoya {{ money(cart.shippingRemaining) }} kaldı.</span>
           <span v-else>Ücretsiz kargo kazandınız.</span>
         </p>
-        <CartLine v-for="line in cart.lines" :key="line.key" :line="line" :limit="cart.quantityLimit(line)" @quantity="cart.update(line.key,$event)" @remove="cart.remove(line.key)" />
+        <CartLine v-for="line in cart.lines" :key="line.key" :line="line" @remove="cart.remove(line.key)">
+        <template #quantity><QuantityStepper :value="line.quantity" :max="cart.quantityLimit(line)" editable @change="cart.update(line.key,$event)" /></template>
+      </CartLine>
         <BaseCheckbox v-model="cart.giftWrap">Hediye paketi ekle (+49 TL)</BaseCheckbox>
         <div class="row"><BaseButton variant="secondary" @click="openCoupon">Hediye Çeki Kullan</BaseButton><BaseButton v-if="cart.coupon" variant="secondary" @click="cart.coupon = ''">Hediye Çekini Kaldır</BaseButton></div>
         <div class="between"><BaseLink to="/">Alışverişe Devam Et</BaseLink><BaseButton variant="danger" @click="clear = true">Sepeti Temizle</BaseButton></div>

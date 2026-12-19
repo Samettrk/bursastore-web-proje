@@ -28,6 +28,7 @@ export const information: Record<string, Information> = {
     title:'Gizlilik ve Güvenlik',description:'Örnek üyelik, tarayıcı depolaması ve Firebase çalışma biçimleri.',
     sections:[
       {title:'Örnek veriler',body:'Yerel çalışma modunda örnek üyelik, sepet ve sipariş verileri bu tarayıcıda tutulur. Firebase modunda giriş yapan kullanıcının örnek kayıtları yapılandırılan projeye yazılır.'},
+      {title:'Son bakılan ürünler',body:'Son bakılan ürünlerin katalog numaraları bu sekmenin tarayıcı oturumunda saklanır.'},
       {title:'Ödeme ve iletişim',body:'Gerçek kart veya banka bilgisi girilmez. İletişim ve bülten formları yerel simülasyondur.'}
     ]
   },
@@ -63,7 +64,7 @@ export const information: Record<string, Information> = {
   'siparis-ve-teslimat': {
     title:'Sipariş ve Teslimat',description:'Örnek kargo seçenekleri, ücretsiz gönderim eşiği ve takip.',
     sections:[
-      {title:'Kargo seçimi',body:'Adres seçildikten sonra kargo, Bursa içi aynı gün ve mağazadan teslim senaryoları denenebilir.'},
+      {title:'Kargo seçimi',body:'Adres seçildikten sonra Yurtiçi Kargo veya Mağazadan teslim seçilebilir.'},
       {title:'Sipariş takibi',body:'Onay sayfasındaki numarayı hesap ayrıntısında veya Kargom Nerede sayfasında kullanın.'}
     ]
   },

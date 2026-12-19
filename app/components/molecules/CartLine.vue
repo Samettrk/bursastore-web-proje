@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import type { CartItem } from '~/types/customer'
-defineProps<{ line: CartItem; limit?: number }>()
-const emit = defineEmits<{ remove: []; quantity: [value: number] }>()
+defineProps<{ line: CartItem }>()
+const emit = defineEmits<{ remove: [] }>()
 </script>
 <template>
   <article class="basket-line">
@@ -13,7 +13,7 @@ const emit = defineEmits<{ remove: []; quantity: [value: number] }>()
       <p v-if="line.personalization">Baskı {{ line.personalization.name }} {{ line.personalization.number }}</p>
       <BasePrice :value="(line.product.price + (line.personalization ? 249 : 0)) * line.quantity" />
       <div class="actions">
-        <QuantityStepper :value="line.quantity" :max="limit ?? line.max" editable @change="emit('quantity', $event)" />
+        <slot name="quantity" />
         <button class="circle-button" aria-label="Ürünü sepetten çıkar" type="button" @click="emit('remove')"><BaseIcon name="trash" :size="17" /></button>
       </div>
     </div>

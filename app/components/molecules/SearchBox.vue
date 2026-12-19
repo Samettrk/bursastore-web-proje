@@ -1,14 +1,14 @@
 <script setup lang="ts">
 const props = withDefaults(defineProps<{ label?: string; suggestions?: { slug: string; name: string }[] }>(), { label: 'Arama', suggestions: () => [] })
 const value = defineModel<string>({ default: '' })
-const emit = defineEmits<{ search: [value: string] }>()
+const emit = defineEmits<{ search: [value: string]; select: [] }>()
 </script>
 <template>
   <form class="search-box" role="search" @submit.prevent="emit('search', value.trim())">
     <BaseInput v-model="value" :aria-label="props.label" :placeholder="props.label" rounded type="search" maxlength="100" />
     <button type="submit" class="search-submit" aria-label="Ara"><BaseIcon name="search" :size="22" /></button>
     <ul v-if="suggestions.length && value.trim().length > 1" class="suggestions">
-      <li v-for="item in suggestions" :key="item.slug"><NuxtLink :to="'/urun/' + item.slug">{{ item.name }}</NuxtLink></li>
+      <li v-for="item in suggestions" :key="item.slug"><NuxtLink :to="'/urun/' + item.slug" @click="emit('select')">{{ item.name }}</NuxtLink></li>
     </ul>
   </form>
 </template>

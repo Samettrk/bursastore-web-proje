@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { computed, ref } from 'vue'
-import type { ColorChoice, Product, ProductCard } from '~/types/catalog'
+import { computed, ref, shallowRef, watch } from 'vue'
+import type { ColorChoice, PageResult, Product, ProductCard } from '~/types/catalog'
 import type { Personalization } from '~/types/customer'
 const route = useRoute()
 definePageMeta({ key: route => route.path })
@@ -12,6 +12,30 @@ const colorsUrl = computed(() => url.value + '/colors')
 const { data:colors, pending:colorsPending, error:colorsError, refresh:refreshColors } = useFetch<ColorChoice[]>(colorsUrl,{lazy:true})
 const relatedUrl = computed(() => url.value + '/related')
 const { data: related, pending: relatedPending, error: relatedError, refresh: refreshRelated } = useFetch<ProductCard[]>(relatedUrl, { lazy:true })
+const recentIds = useRecentlyViewed(() => product.value?.id)
+const recent = shallowRef<ProductCard[]>([])
+const recentStatus = ref<'idle' | 'pending' | 'success' | 'error'>('idle')
+const recentAttempt = ref(0)
+watch([() => recentIds.value.join(','), recentAttempt], async ([ids], _previous, onCleanup) => {
+  if (!ids) {
+    recent.value = []
+    recentStatus.value = 'idle'
+    return
+  }
+  const request = new AbortController()
+  onCleanup(() => request.abort())
+  recentStatus.value = 'pending'
+  try {
+    const data = await $fetch<PageResult<ProductCard>>('/api/products', {
+      query:{ ids, limit:ids.split(',').length }, signal:request.signal
+    })
+    if (request.signal.aborted) return
+    recent.value = data.items
+    recentStatus.value = 'success'
+  } catch {
+    if (!request.signal.aborted) recentStatus.value = 'error'
+  }
+}, { immediate:true })
 const catalog = useCatalogStore()
 const index = ref(0), personalization = ref<Personalization | null>(null)
 const title = computed(() => product.value?.name ?? 'Ürün Detayı')
@@ -63,6 +87,13 @@ function updatePrint(value: Personalization | null) { personalization.value = va
         <StatePanel v-else-if="relatedError" title="Öneriler yüklenemedi" error><BaseButton @click="refreshRelated()">Tekrar Dene</BaseButton></StatePanel>
         <CatalogGrid v-else-if="related?.length" :products="related" carousel />
         <p v-else>Benzer ürün bulunamadı.</p>
+      </section>
+      <section v-if="recentIds.length" class="flow" aria-labelledby="recent-products-title">
+        <h2 id="recent-products-title">Son Baktıklarınız</h2>
+        <StatePanel v-if="recentStatus === 'pending'" title="Son bakılan ürünler yükleniyor" loading />
+        <StatePanel v-else-if="recentStatus === 'error'" title="Son bakılan ürünler yüklenemedi" error><BaseButton @click="recentAttempt++">Tekrar Dene</BaseButton></StatePanel>
+        <CatalogGrid v-else-if="recent.length" :products="recent" carousel />
+        <p v-else>Son baktığınız ürünler katalogda bulunamadı.</p>
       </section>
     </template>
   </div>

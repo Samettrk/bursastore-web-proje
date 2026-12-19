@@ -1,5 +1,6 @@
 <script setup lang="ts">
 definePageMeta({layout:'account',middleware:'auth'})
+usePageMeta('Yorumlarım', 'BursaStore eğitim hesabı.')
 const store = useOrdersStore(), ui = useUiStore()
 function remove(id: string) { store.reviews = store.reviews.filter(review => review.id !== id); ui.notify('Yorum silindi.') }
 </script>

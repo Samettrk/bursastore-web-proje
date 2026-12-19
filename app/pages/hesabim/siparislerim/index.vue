@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { ref } from 'vue'
 definePageMeta({layout:'account',middleware:'auth'})
+usePageMeta('Siparişlerim', 'BursaStore eğitim hesabı.')
 const orders = useOrdersStore()
 const selected = ref('Tamamlanan Siparişler')
 const groups = ['Tamamlanan Siparişler','Ödeme Talep Edilen Siparişler','Ödemesiz Siparişler']

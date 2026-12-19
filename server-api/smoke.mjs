@@ -45,6 +45,28 @@ try {
   }
   const colors = await (await get('/products/ruzgar-gunes-gozlugu-fume-yesili/colors')).json();
   assert(colors.some(color => color.label === 'Siyah / Kehribar'));
+  const productsFor = async (category, filters = {}) => {
+    const params = new URLSearchParams({category, limit:'500', ...filters});
+    return (await get('/products?' + params)).json();
+  };
+  for (const category of categories) {
+    for (const child of category.children ?? []) {
+      const path = category.slug + '/' + child.slug;
+      const result = await productsFor(path);
+      assert(result.total > 0, path + ' alt kategorisi boş');
+    }
+  }
+  const training = await productsFor('erkek/antrenman', {color:'Yeşil'});
+  assert(training.items.some(product => product.color === 'Nane Yeşili'));
+  const blue = await productsFor('erkek/antrenman', {color:'Mavi'});
+  assert(blue.items.some(product => product.color === 'Kobalt Mavi'));
+  const greenWhite = await productsFor('erkek/antrenman', {color:'Yeşil-Beyaz'});
+  assert(greenWhite.items.some(product => product.color === 'Yeşil / Beyaz'));
+  const shirts = await productsFor('forma');
+  assert(!shirts.facets.colors.includes('Kırmızı'));
+  assert(!shirts.facets.seasons.includes('2023-2024'));
+  assert(shirts.facets.features.includes('REKLAMLI'));
+  assert(shirts.facets.features.includes('UZUN KOLLU'));
   const page = await (await get('/search?q=forma&page=2&limit=3&sort=price-asc')).json();
   assert.equal(page.page, 2);
   assert.equal(page.items.length, 3);

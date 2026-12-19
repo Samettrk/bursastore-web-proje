@@ -2,6 +2,7 @@
 import { ref } from 'vue'
 import type { Address } from '~/types/customer'
 definePageMeta({layout:'account',middleware:'auth'})
+usePageMeta('Adreslerim', 'BursaStore eğitim hesabı.')
 const auth = useAuthStore(), ui = useUiStore()
 const edit = ref<Address>(), show = ref(false), deleting = ref<Address>()
 const saving = ref(false), error = ref('')

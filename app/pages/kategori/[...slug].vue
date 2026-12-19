@@ -4,8 +4,13 @@ import type { Category } from '~/types/catalog'
 const route = useRoute()
 const catalog = useCatalogStore()
 definePageMeta({ key: route => route.path })
-const parts = computed(() => Array.isArray(route.params.slug) ? route.params.slug : [String(route.params.slug)])
-if (parts.value.length > 2) throw createError({ statusCode:404, message:'Kategori bulunamadı', fatal:true })
+const parts = computed(() => {
+  const slug = route.params.slug
+  return Array.isArray(slug) ? slug : slug ? [slug] : []
+})
+if (!parts.value[0] || parts.value.length > 2) {
+  throw createError({ statusCode:404, message:'Kategori bulunamadı', fatal:true })
+}
 const endpoint = computed(() => '/api/categories/' + encodeURIComponent(parts.value[0] ?? ''))
 const { data:root, pending:categoryPending, error:categoryError, refresh:refreshCategory } = await useFetch<Category>(endpoint)
 const child = computed(() => root.value?.children?.find(item => item.slug === parts.value[1]))

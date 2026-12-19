@@ -39,3 +39,14 @@ export function phoneCaseColor (slug) {
   if (/-(gece-maci|tribun-isigi|capraz-serit)-/.test(slug)) return 'Siyah / Yeşil'
   return 'Koyu Yeşil'
 }
+
+const filterLabels = new Map([
+  ['Koyu Yeşil', 'Yeşil'], ['Füme Yeşili', 'Yeşil'], ['Fıstık Yeşili', 'Yeşil'],
+  ['Nane Yeşili', 'Yeşil'], ['Neon Yeşil', 'Yeşil'], ['Çimen Yeşili', 'Yeşil'],
+  ['Orman Yeşili', 'Yeşil'], ['Açık Yeşil', 'Yeşil'],
+  ['Kobalt Mavi', 'Mavi'], ['Buz Mavisi', 'Mavi'],
+  ['Yeşil / Beyaz', 'Yeşil-Beyaz'], ['Beyaz / Yeşil', 'Yeşil-Beyaz'],
+  ['Yeşil / Siyah', 'Siyah / Yeşil']
+])
+
+export const filterColor = label => filterLabels.get(label) ?? label

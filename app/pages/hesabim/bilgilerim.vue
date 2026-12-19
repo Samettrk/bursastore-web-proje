@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { reactive, ref, watch } from 'vue'
 definePageMeta({layout:'account',middleware:'auth'})
+usePageMeta('Üyelik Bilgilerim', 'BursaStore eğitim hesabı.')
 const auth = useAuthStore(), ui = useUiStore()
 const form = reactive({firstName:'',lastName:'',phone:'',birthDate:'',email:false,sms:false})
 const pw = reactive({current:'',next:'',repeat:''})

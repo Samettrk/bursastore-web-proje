@@ -23226,5 +23226,180 @@
     "images": [
       "/images/studio/masaustu-bayrak-cift-renk-katalog.webp"
     ]
+  },
+  {
+    "id": 10882,
+    "slug": "pamuk-bulutu-bebek-kundagi",
+    "name": "Pamuk Bulutu Bebek Kundağı",
+    "brand": "marmara-form",
+    "description": "Hafif müslin kumaştan tek kat kundak.",
+    "details": [
+      "Örnek ürün kodu BS-10882",
+      "Görsel ve stok eğitim amaçlıdır."
+    ],
+    "categories": [
+      "bebek",
+      "bebek/kundak"
+    ],
+    "primaryCategory": "bebek",
+    "season": null,
+    "color": "Krem",
+    "sizes": [],
+    "features": [],
+    "price": 395,
+    "oldPrice": null,
+    "stock": 12,
+    "rating": 0,
+    "reviews": [],
+    "sales": 0,
+    "createdAt": "2026-12-20",
+    "personalizable": false,
+    "archive": false,
+    "tags": [
+      "yeni"
+    ],
+    "images": [
+      "/images/catalog-placeholder.webp"
+    ]
+  },
+  {
+    "id": 10883,
+    "slug": "ilk-sabah-yeni-dogan-seti",
+    "name": "İlk Sabah Yeni Doğan Seti",
+    "brand": "marmara-form",
+    "description": "Örnek tulum, şapka ve eldivenden oluşan başlangıç seti.",
+    "details": [
+      "Örnek ürün kodu BS-10883",
+      "Görsel ve stok eğitim amaçlıdır."
+    ],
+    "categories": [
+      "bebek",
+      "bebek/yeni-dogan"
+    ],
+    "primaryCategory": "bebek",
+    "season": null,
+    "color": "Beyaz",
+    "sizes": [],
+    "features": [],
+    "price": 725,
+    "oldPrice": null,
+    "stock": 12,
+    "rating": 0,
+    "reviews": [],
+    "sales": 0,
+    "createdAt": "2026-12-20",
+    "personalizable": false,
+    "archive": false,
+    "tags": [
+      "yeni"
+    ],
+    "images": [
+      "/images/catalog-placeholder.webp"
+    ]
+  },
+  {
+    "id": 10884,
+    "slug": "minik-yaprak-bebek-onlugu",
+    "name": "Minik Yaprak Bebek Önlüğü",
+    "brand": "marmara-form",
+    "description": "Ayarlanabilir çıtçıtlı, yumuşak pamuklu önlük.",
+    "details": [
+      "Örnek ürün kodu BS-10884",
+      "Görsel ve stok eğitim amaçlıdır."
+    ],
+    "categories": [
+      "bebek",
+      "bebek/onluk"
+    ],
+    "primaryCategory": "bebek",
+    "season": null,
+    "color": "Yeşil",
+    "sizes": [],
+    "features": [],
+    "price": 195,
+    "oldPrice": null,
+    "stock": 12,
+    "rating": 0,
+    "reviews": [],
+    "sales": 0,
+    "createdAt": "2026-12-20",
+    "personalizable": false,
+    "archive": false,
+    "tags": [
+      "yeni"
+    ],
+    "images": [
+      "/images/catalog-placeholder.webp"
+    ]
+  },
+  {
+    "id": 10885,
+    "slug": "kis-rotasi-orgu-eldiven",
+    "name": "Kış Rotası Örgü Eldiven",
+    "brand": "yesil-hat",
+    "description": "Soğuk günler için fitilli bileğe sahip örnek örgü eldiven.",
+    "details": [
+      "Örnek ürün kodu BS-10885",
+      "Görsel ve stok eğitim amaçlıdır."
+    ],
+    "categories": [
+      "aksesuar",
+      "aksesuar/eldiven"
+    ],
+    "primaryCategory": "aksesuar",
+    "season": null,
+    "color": "Koyu Yeşil",
+    "sizes": [],
+    "features": [],
+    "price": 315,
+    "oldPrice": null,
+    "stock": 12,
+    "rating": 0,
+    "reviews": [],
+    "sales": 0,
+    "createdAt": "2026-12-20",
+    "personalizable": false,
+    "archive": false,
+    "tags": [
+      "yeni"
+    ],
+    "images": [
+      "/images/catalog-placeholder.webp"
+    ]
+  },
+  {
+    "id": 10886,
+    "slug": "saha-yolu-futbol-topu",
+    "name": "Saha Yolu Futbol Topu",
+    "brand": "yesil-hat",
+    "description": "Antrenman için 5 numara örnek dikişli futbol topu.",
+    "details": [
+      "Örnek ürün kodu BS-10886",
+      "Görsel ve stok eğitim amaçlıdır."
+    ],
+    "categories": [
+      "aksesuar",
+      "aksesuar/futbol-topu"
+    ],
+    "primaryCategory": "aksesuar",
+    "season": null,
+    "color": "Yeşil / Beyaz",
+    "sizes": [],
+    "features": [],
+    "price": 695,
+    "oldPrice": null,
+    "stock": 12,
+    "rating": 0,
+    "reviews": [],
+    "sales": 0,
+    "createdAt": "2026-12-20",
+    "personalizable": false,
+    "archive": false,
+    "tags": [
+      "yeni"
+    ],
+    "images": [
+      "/images/catalog-placeholder.webp"
+    ]
   }
 ]

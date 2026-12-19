@@ -1,13 +1,29 @@
 <script setup lang="ts">
-import { ref } from 'vue'
+import { onMounted, ref } from 'vue'
 const email = ref('')
-const done = ref(false)
+const subscribed = ref(false), notice = ref(''), error = ref('')
 const sections = [
   { title:'Kategoriler', links:[['Forma','/kategori/forma'],['Erkek','/kategori/erkek'],['Kadın','/kategori/kadin'],['Çocuk','/kategori/cocuk'],['Bebek','/kategori/bebek'],['Markalar','/markalar'],['Katalog Arşivi','/katalog-arsivi']] },
   { title:'Kurumsal', links:[['Hakkımızda','/hakkimizda'],['Bize Ulaşın','/bize-ulasin'],['Mağazalarımız','/magazalarimiz'],['Kargom Nerede?','/kargom-nerede']] },
   { title:'Müşteri Hizmetleri', links:[['Sık Sorulan Sorular','/sik-sorulan-sorular'],['İade ve Değişim','/iade-ve-degisim'],['Sipariş ve Teslimat','/siparis-ve-teslimat'],['Gizlilik ve Güvenlik','/gizlilik-ve-guvenlik'],['KVKK','/kvkk'],['Üyelik Sözleşmesi','/uyelik-sozlesmesi'],['Kullanım Koşulları','/kullanim-kosullari'],['Mesafeli Satış Sözleşmesi','/mesafeli-satis-sozlesmesi']] }
 ]
-function subscribe() { writeLocal('newsletter', email.value.trim()); done.value = true }
+onMounted(() => { subscribed.value = Boolean(readLocal('newsletter','')) })
+function setSubscription(active: boolean) {
+  const address = email.value.trim()
+  notice.value = ''
+  error.value = ''
+  if (active && !validEmail(address)) {
+    error.value = 'Geçerli bir e-posta yazın.'
+    return
+  }
+  if (!writeLocal('newsletter', active ? address : '')) {
+    error.value = 'Bülten tercihi kaydedilemedi. Tekrar deneyin.'
+    return
+  }
+  subscribed.value = active
+  email.value = ''
+  notice.value = active ? 'Demo aboneliği kaydedildi.' : 'Demo aboneliği iptal edildi.'
+}
 </script>
 <template>
   <footer class="footer">
@@ -24,12 +40,17 @@ function subscribe() { writeLocal('newsletter', email.value.trim()); done.value 
         </section>
         <section>
           <h2>Bülten</h2>
-          <form class="form-stack" @submit.prevent="subscribe">
+          <div v-if="subscribed" class="flow">
+            <p>Demo bülten aboneliğiniz açık.</p>
+            <BaseButton variant="secondary" @click="setSubscription(false)">Aboneliği İptal Et</BaseButton>
+          </div>
+          <form v-else class="form-stack" @submit.prevent="setSubscription(true)">
             <BaseLabel for="newsletter">E-posta adresiniz</BaseLabel>
             <input id="newsletter" v-model="email" type="email" required autocomplete="email" />
             <BaseButton type="submit">Abone ol</BaseButton>
-            <p v-if="done" role="status">Demo aboneliği kaydedildi.</p>
           </form>
+          <p v-if="notice" role="status">{{ notice }}</p>
+          <p v-if="error" role="alert" class="field-error">{{ error }}</p>
         </section>
       </div>
       <div class="footer-end"><BaseLogo /><p>Web Programlama dersi eğitim projesi · Bursa</p></div>

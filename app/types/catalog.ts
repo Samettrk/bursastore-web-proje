@@ -51,7 +51,8 @@ export interface Brand extends CategoryChild {
   image: string
 }
 export interface Campaign { id: string; title: string; to: string; wide?: boolean; perView: number; products: ProductCard[] }
-export interface PageResult<T> { items: T[]; total: number; page: number; limit: number; sizes: string[] }
+export interface ProductFacets { sizes: string[]; colors: string[]; features: string[]; seasons: string[]; tags: string[] }
+export interface PageResult<T> { items: T[]; total: number; page: number; limit: number; sizes: string[]; facets: ProductFacets }
 export interface ProductQuery {
   category?: string
   brand?: string

@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import type { ProductCard } from '~/types/catalog'
-defineProps<{ product: ProductCard; favorite: boolean; favoriteDisabled?: boolean }>()
-const emit = defineEmits<{ favorite: []; preview: [] }>()
+defineProps<{ product: ProductCard }>()
+const emit = defineEmits<{ preview: [] }>()
 </script>
 <template>
   <article class="catalog-card">
@@ -14,7 +14,7 @@ const emit = defineEmits<{ favorite: []; preview: [] }>()
       <BaseBadge v-else-if="product.archive">Arşiv</BaseBadge>
       <BaseBadge v-else-if="!product.stock">Tükendi</BaseBadge>
     </div>
-    <FavoriteToggle class="card-favorite" :active="favorite" :disabled="favoriteDisabled" @toggle="emit('favorite')" />
+    <slot name="favorite" />
     <div class="card-text">
       <NuxtLink :to="'/urun/' + product.slug" class="card-title" :title="product.name">{{ product.name }}</NuxtLink>
       <BasePrice :value="product.price" :old-value="product.oldPrice || undefined" />
@@ -28,9 +28,9 @@ const emit = defineEmits<{ favorite: []; preview: [] }>()
 .rollover { position:absolute; inset:0; opacity:0; transition:opacity .22s; }
 @media(hover:hover) { .product-media:hover .rollover { opacity:1 } }
 .product-badges { position:absolute; top:14px; left:13px; pointer-events:none; }
-.card-favorite { position:absolute; top:14px; right:12px; width:37px; height:37px; }
+:slotted(.card-favorite) { position:absolute; top:14px; right:12px; width:37px; height:37px; }
 .card-text { display:grid; gap:5px; align-content:start; padding:14px 7px 8px; flex:1; }
 .card-title { white-space:nowrap; overflow:hidden; text-overflow:ellipsis; font-size:14px; font-weight:800; }
 .preview-button { justify-self:start; display:flex; align-items:center; gap:5px; padding:1px 0; background:none; border:0; color:#0b6637; font-size:12px; }
-@media(max-width:700px) { .catalog-card { border-radius:23px; padding:7px; } .card-title { font-size:12px; } .card-text { padding:8px 4px; } .card-favorite { height:31px; width:31px; right:8px; top:8px; } .product-badges { top:8px; left:8px; } }
+@media(max-width:700px) { .catalog-card { border-radius:23px; padding:7px; } .card-title { font-size:12px; } .card-text { padding:8px 4px; } :slotted(.card-favorite) { height:31px; width:31px; right:8px; top:8px; } .product-badges { top:8px; left:8px; } }
 </style>

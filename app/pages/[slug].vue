@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { computed } from 'vue'
 import { information } from '~/data/information'
+definePageMeta({ key: route => route.path })
 const route = useRoute()
 const slug = computed(() => String(route.params.slug))
 const article = computed(() => Object.hasOwn(information,slug.value) ? information[slug.value] : undefined)

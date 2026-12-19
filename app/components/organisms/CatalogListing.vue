@@ -9,7 +9,7 @@ const sorts = [{value:'default',label:'Önerilen'},{value:'price-asc',label:'Fiy
 </script>
 <template>
   <div class="listing">
-    <aside class="desktop-filters sheet"><FilterForm :filter="query" :sizes="data?.sizes ?? []" @apply="emit('change',$event)" /></aside>
+    <aside class="desktop-filters sheet"><FilterForm :filter="query" :facets="data?.facets" @apply="emit('change',$event)" /></aside>
     <div class="listing-results">
       <div class="between listing-tools">
         <p aria-live="polite">{{ data?.total ?? 0 }} ürün</p>
@@ -28,7 +28,7 @@ const sorts = [{value:'default',label:'Önerilen'},{value:'price-asc',label:'Fiy
       </template>
     </div>
   </div>
-  <ShopDialog v-if="showing" title="Ürün filtreleri" drawer @close="showing = false"><FilterForm :filter="query" :sizes="data?.sizes ?? []" @apply="showing = false; emit('change', $event)" /></ShopDialog>
+  <ShopDialog v-if="showing" title="Ürün filtreleri" drawer @close="showing = false"><FilterForm :filter="query" :facets="data?.facets" @apply="showing = false; emit('change', $event)" /></ShopDialog>
 </template>
 <style scoped>
 .listing { display:grid; grid-template-columns:minmax(185px,230px) minmax(0,1fr); gap:24px; align-items:start; margin-top:14px; }

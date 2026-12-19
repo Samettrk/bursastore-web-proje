@@ -16,7 +16,9 @@ function scroll(direction: number) { rail.value?.scrollBy({ left: direction * ra
       <button class="circle-button" type="button" aria-label="Sonraki ürünler" @click="scroll(1)"><BaseIcon name="chevron-right" :size="18" /></button>
     </div>
     <div ref="rail" class="product-grid" :class="{ rail:carousel, dense }" :style="{ '--per-view': props.perView }">
-      <CatalogCard v-for="product in products" :key="product.id" :product="product" :favorite="favorites.has(product.id)" :favorite-disabled="!auth.ready" @favorite="toggle(product.id)" @preview="ui.quick(product)" />
+      <CatalogCard v-for="product in products" :key="product.id" :product="product" @preview="ui.quick(product)">
+        <template #favorite><FavoriteToggle class="card-favorite" :active="favorites.has(product.id)" :disabled="!auth.ready" @toggle="toggle(product.id)" /></template>
+      </CatalogCard>
     </div>
   </div>
 </template>
