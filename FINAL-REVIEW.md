@@ -14,9 +14,9 @@ Canlı oturum açıldıktan sonra adres defteri, ayrı fatura adresi, kargo seç
 | Temiz kurulum | Ayrı doğrulama klasöründe `npm ci`, `npm run typecheck`, `npm run build` ve `npm run generate` başarılı. |
 | Render | Üretim SSR HTML’sinde ürün başlığı, statik HTML’de on bilgi rotası, statik Express sunumunda dinamik kategori ve ürün gezinmesi tarayıcıda doğrulandı. |
 | Express | 16 GET ucu. Türkçe arama, filtre, sayfalama, fiyat sırası, CORS, 400 ve 404 denetimleri başarılı. |
-| Veri | 424 ürün, 15 ana kategori, alt kategorilerle 52 katalog rotası, sekiz kurgu marka, dokuz vitrin ve beş banner. Katalog 348 etkin ve 76 arşiv kaydı içerir. Ürünler, kategori ve marka kapakları ile kampanyalar için 1.870 yerel WebP görsel hazırlandı. |
+| Veri | 424 ürün, 15 ana kategori, alt kategorilerle 52 katalog rotası, sekiz kurgu marka, dokuz vitrin ve beş banner. Katalog 348 etkin ve 76 arşiv kaydı içerir. Ürün adları, adresleri ve fiyatları kurgudur. Express denetimi gerçek kulüp, üretici ve oyuncu adlarını reddeder. Ürünler, kategori ve marka kapakları ile kampanyalar için 1.870 yerel WebP görsel hazırlandı. |
 | Firebase | Canlı Auth kaydı ve giriş, Cloud Firestore’da profil ve sepet, yeni Chrome oturumunda sepetin geri yüklenmesi doğrulandı. Sipariş listesi boş kaldı. Geçici hesap ve altı Firestore belgesi silindi. UID yalıtımı ayrıca emülatörde doğrulandı. |
-| Playwright | Son yerel Chrome çalıştırmasında sekiz yerel ve bir Firebase emülatörü senaryosu geçti. Geçici katalog hatası, sipariş yazma hatasında sepetin korunması, adres ve fatura, kargo, simüle ödeme ve sipariş detayına dönüş sınandı. |
+| Playwright | Son yerel Chrome çalıştırmasında on bir yerel ve bir Firebase emülatörü senaryosu geçti. Geçici katalog hatası, sipariş yazma hatasında sepetin korunması, adres ve fatura, kargo, simüle ödeme ve sipariş detayına dönüş sınandı. |
 | Rota karşılaştırması | Güncel üretim sunucusunda 523 HTTP rota ve başlık denetlendi. Önceki yerel uygulama için 506 ortak rotanın karşılaştırma kaydı var. Bu arşivde 501 rotada iki proje 200, bilinmeyen rotada iki proje 404 verdi ve eski derlemede 404 olan dört ürün güncel projede 200 döndü. |
 | Görsel karşılaştırma | 390 × 844, 820 × 1180 ve 1440 × 900 boyutlarında 120 güncel ekran ve 105 önceki ekran. Görünür görsel kırılması, yatay taşma ve hydration uyarısı kontrol edildi. 1.870 katalog dosyasının HTTP yanıtı, MIME türü ve WebP içeriği doğrulandı. |
 | Video ve kısa rapor | [3 dakika 39 saniyelik yan yana demo](teslim/BURSASTORE-DEMO.mp4) güncel görselleri ve sekiz kurgu markanın kapaklarını gösterir. H.264 MP4 baştan sona çözüldü. [Kısa rapor](teslim/KISA-RAPOR.pdf) güncel ve bir A4 sayfa. |
@@ -28,7 +28,7 @@ Rota ve ekran görüntüsü verileri [Karşılaştırma görüntüleyicisinde](t
 
 ## Eski ve yeni proje arasındaki farklar
 
-- Başlık ve alt bilgi alanlarında metin tabanlı demo logosu, sekmede yeşil zeminli B simgesi kullanılır. Ürünler ve vitrinlerde yapay zekâ üretimi fotoğraf örnekleri vardır. Ürün sayfası adresleri korunur. Önceden kaydedilmiş sepet ve siparişlerde SVG ürün yolları aynı adlı WebP dosyalarına çözülür.
+- Başlık ve alt bilgi alanlarında metin tabanlı demo logosu, sekmede yeşil zeminli B simgesi kullanılır. Ürünler ve vitrinlerde yapay zekâ üretimi fotoğraf örnekleri vardır. Ürün numaraları korunur, adlar ve adresler kurgusal karşılıklarıyla değişti. Önceden kaydedilmiş sepet ve siparişler ürünü numarasıyla bulur. Önceden kaydedilmiş sepet ve siparişlerde SVG ürün yolları aynı adlı WebP dosyalarına çözülür.
 
 - Kategori ağacı, ürün bağlantıları, ürün renk aileleri, vitrinler, arşiv, marka/mağaza görünümü ve kullanıcı akışları yeniden yapılandırıldı. Marka örnekleri, koleksiyon atamaları ve dinamik marka rotaları eklendi.
 - Yeşil, beyaz ve nötr renk dengesi, Manrope/Bebas Neue tipografisi, hap biçimli gezinme, kampanya yerleşimi, yuvarlak ürün kartları ve mobil alt menü korundu. Kart iç boşlukları, karusel kontrolleri, bazı galeri açıları ve form düzenleri birebir eşleşmez.
@@ -54,15 +54,14 @@ Rota ve ekran görüntüsü verileri [Karşılaştırma görüntüleyicisinde](t
 | Zorunlu modal ve çekmeceler | Mini sepet, mobil menü/filtre, adres, giriş, hızlı ürün ve toast uygulamada bağlı; temel tarayıcı akışları doğrulandı. |
 | Mobil/tablet/masaüstü | Üç ekran boyutunda ekran görüntüsü ve taşma denetimi başarılı. |
 | Gizli anahtarlar ve env örneği | Örnek Firebase ayarları ve sentetik demo giriş bilgileri var. Canlı kimlik bilgisi depoda tutulmaz. |
-| AGENTS.md ve AI-LOG.md | İkisi hazır. Günlük 24 çalışma kaydı içerir. |
+| AGENTS.md ve AI-LOG.md | İkisi hazır. Günlük 25 çalışma kaydı içerir. |
 | README, video ve kısa rapor | Yerelde mevcut. Video 3:39, kısa rapor 1 A4. Video, PDF’nin istediği canlı hedefle yan yana karşılaştırmayı içermiyor. |
 | 50 anlamlı commit | Eşik aşıldı. Güncel sayı `git rev-list --count HEAD` ile görülür. |
 | Sözlü savunma | Öğrenciye ait ders teslimi adımı. |
 
 ## Açık teslim maddeleri
 
-- **Demo videosu.** Canlı hedef site ile projenin yan yana göründüğü 3–5 dakikalık yeni bir kayıt gerekiyor. Kısa rapordaki video cümlesi de yeni kayda göre kontrol edilmeli.
-- **Ürün adları ve fiyatları.** Katalogdaki bazı ad, adres ve fiyatlar hedef siteyle aynı. Örneğin Vizyon Forma iki tarafta da 2.599 TL. PDF, hedef metinlerinin doğrudan kopyalanmamasını istiyor.
+- **Demo videosu.** Canlı hedef site ile projenin yan yana göründüğü 3–5 dakikalık yeni bir kayıt gerekiyor. Mevcut kayıt değişiklikten önceki ürün adlarını gösteriyor. Kısa rapordaki video cümlesi de yeni kayda göre kontrol edilmeli.
 - **Hedef onayı ve depo erişimi.** Öğretim üyesinin hedef onayına ilişkin kayıt bulunamadı. Özel GitHub deposunda sahibi dışında doğrudan erişimi olan hesap ve bekleyen davet sayısı sıfır. [Özel teslim deposu](https://github.com/Samettrk/bursastore-web-proje)
 - **Sözlü savunma.** Savunma öğrenciye ait. Hazırlık notu mevcut. [Savunma notu](teslim/SAVUNMA.md)
 

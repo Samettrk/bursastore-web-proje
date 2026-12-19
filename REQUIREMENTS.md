@@ -7,7 +7,7 @@ Bu tablo, Web Programlama dönem projesi gereksinimleriyle BursaStore Demo’yu 
 | 1–2 | Vue 3 Composition API, Nuxt 3, Vue Router, strict TypeScript, Pinia, Express, Firebase ve Atomic Design | Vue dosyalarında TypeScript script setup kullanılır ve strict typecheck başarılıdır. |
 | 2 | Hedef site ve öğretim üyesi onayı | BursaStore seçildi. Öğretim üyesinin onayı doğrulanmadı. [Onay isteği taslağı](teslim/SAVUNMA.md). |
 | 2 | Eğitim amaçlı benzer arayüz, ödeme/kargo/stok simülasyonu | Hesap, adres, kargo ve ödeme ekranları açık canlı oturumda incelendi. Canlı inceleme ödeme onayından önce bitti. Yerel ödeme, kargo ve stok işlemleri simüle edilir. |
-| 2 | Logo, ürün fotoğrafı, metin ve API kullanımı | Başlıkta metin tabanlı demo logosu ve özgün favicon var. 1.870 yerel WebP görsel, yapay zekâyla üretilen özgün fotoğraf örneklerinden hazırlandı. Ürün fotoğrafları ve kapaklar resmî arma, üretici logosu ve harici görsel bağlantısı içermez. Ürün açıklamaları eğitim amaçlı örnek metinlerdir. |
+| 2 | Logo, ürün fotoğrafı, metin ve API kullanımı | Başlıkta metin tabanlı demo logosu ve özgün favicon var. 1.870 yerel WebP görsel, yapay zekâyla üretilen özgün fotoğraf örneklerinden hazırlandı. Ürün fotoğrafları ve kapaklar resmî arma, üretici logosu ve harici görsel bağlantısı içermez. Ürün adları, açıklamaları ve fiyatları eğitim için yazılmış kurgusal bilgilerdir. |
 | 2–3 | 15 sayfa, 4 layout, 15 atom, 12 molekül, 8 organizma | 29 sayfa dosyası, 4 layout, 16 bağımsız atom, 15 molekül ve 18 organizma. |
 | 3 | 5 store, 6 composable, 3 middleware, 4 dinamik/iç içe rota | 6 store, 6 composable, 3 middleware ve en az 7 ilgili rota. |
 | 3 | 12 Express ucu, en az 2 uçta sorgu seçenekleri, 4 Firestore koleksiyonu | 16 Express ucu. Ürün listesi ve aramada arama, filtre, sıralama ve sayfalama. Canlı Firestore’da 6 koleksiyon. |
@@ -84,7 +84,16 @@ Depo temiz bir klasöre klonlandı. `npm install`, strict typecheck, `nuxt build
 | Ürün konum yolunda `ev-tekstili` gibi ham adresler görünüyordu. | Kategori adları gösterilir. |
 | Pencere kapanınca klavye odağı kayboluyordu. Liste araçları dar ekranda üç satıra bölünüyordu. | Odak açan düğmeye döner. Araçlar tek satırda kalır. |
 
-Son çalıştırmada 11 Playwright senaryosu geçti. Biri Firebase emülatöründedir.
+Bu denetimin sonunda 11 Playwright senaryosu geçti. Biri Firebase emülatöründedir.
+
+### Kurgusal ürün bilgileri
+
+Denetim, bazı ürün ad, adres ve fiyatlarının hedef siteyle aynı olduğunu gösterdi. 424 ürünün adı, adresi ve fiyatı kurgusal karşılıklarıyla değiştirildi. 1.842 ürün görselinin dosya adı yeni adreslere uyarlandı. Ürün numaraları, kategoriler, beden ve stok bilgileri korundu.
+
+- Kayıtlı sepetler ürünü numarasıyla bulur ve güncel ad ile fiyatı gösterir. Geçmiş siparişlerde satın alınan ad ve fiyat kalır, bağlantı ve görsel yenilenir.
+- `server-api/smoke.mjs` gerçek kulüp, üretici ve oyuncu adlarını reddeder. Vitrin ve kategori listelerinin katalogda bulunan ürünlere bağlandığını da denetler.
+- 491 katalog rotası ve bu sayfalardaki 1.871 görsel 200 yanıtı verdi. 12 Playwright senaryosu geçti.
+- Karşılaştırma galerisindeki 120 proje görüntüsü yenilendi. Önceki yerel sitenin arşiv görüntüleri eski adları gösterir.
 
 ## Son teslim durumu
 

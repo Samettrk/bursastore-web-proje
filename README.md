@@ -1,6 +1,6 @@
 # BursaStore Demo · Web Programlama
 
-[BursaStore](https://www.bursastore.com/), çok kategorili bir taraftar mağazası, sezon koleksiyonları, ürün varyantları, kişiselleştirme ve sipariş akışı sunduğu için seçildi. Bu depo önceki yerel Bursestore projesini görsel ve işlevsel referans alan, eğitim amaçlı yeniden geliştirmedir. Ürün metinleri örnektir. 424 ürünün katalog ve galeri görselleri, 15 kategori kapağı, sekiz kurgu marka kapağı ve beş kampanya için yapay zekâ üretimi fotoğraf örnekleri kullanılır. Aynı ürün ailelerinde örnek çekimler, renkler ve detay kadrajları paylaşılabilir. Fotoğraflar resmî arma ve üretici logosu içermez. Ödeme, takip ve kargo işlemleri simülasyondur.
+[BursaStore](https://www.bursastore.com/), çok kategorili bir taraftar mağazası, sezon koleksiyonları, ürün varyantları, kişiselleştirme ve sipariş akışı sunduğu için seçildi. Bu depo önceki yerel Bursestore projesini görsel ve işlevsel referans alan, eğitim amaçlı yeniden geliştirmedir. Ürün adları, açıklamaları ve fiyatları kurgudur. 424 ürünün katalog ve galeri görselleri, 15 kategori kapağı, sekiz kurgu marka kapağı ve beş kampanya için yapay zekâ üretimi fotoğraf örnekleri kullanılır. Aynı ürün ailelerinde örnek çekimler, renkler ve detay kadrajları paylaşılabilir. Fotoğraflar resmî arma ve üretici logosu içermez. Ödeme, takip ve kargo işlemleri simülasyondur.
 
 ## Kurulum
 
