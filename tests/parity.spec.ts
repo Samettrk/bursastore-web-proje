@@ -1,5 +1,37 @@
 import { test, expect } from '@playwright/test'
 
+test('konum yolu kategori adlarını gösterir ve pencere kapanınca odak düğmeye döner', async ({page}) => {
+  await page.goto('/urun/battaniye-tek-kisilik-logo-bursaspor')
+  await page.locator('html[data-shop-ready=true]').waitFor()
+  const trail = page.getByRole('navigation',{name:'Konum'})
+  await expect(trail).not.toContainText('ev-tekstili')
+  await trail.getByRole('link',{name:'Ev Tekstili',exact:true}).click()
+  await expect(page).toHaveURL(/\/kategori\/ev-tekstili$/)
+  const opener = page.getByRole('button',{name:'Üye girişi',exact:true})
+  await opener.click()
+  await expect(page.getByRole('dialog',{name:'Üye Girişi'})).toBeVisible()
+  await page.keyboard.press('Escape')
+  await expect(opener).toBeFocused()
+})
+
+test('hesap menüsü ve ödeme adımları yerleşimden gelir', async ({page}) => {
+  await page.goto('/sepet')
+  const steps = page.getByRole('list',{name:'Sipariş adımları'})
+  await expect(steps).toHaveCount(1)
+  await expect(steps.locator('[aria-current=step]')).toContainText('Sepet')
+  await page.goto('/giris')
+  await page.getByRole('button',{name:'Demo Kullanıcı ile Giriş'}).click()
+  await expect(page).toHaveURL(/\/hesabim$/)
+  const menu = page.getByRole('navigation',{name:'Hesap menüsü'})
+  for (const [link, heading] of [['Üyelik Bilgilerim','Üyelik Bilgilerim'],['Siparişlerim','Siparişlerim'],['Yorumlarım','Yorumlarım'],['Hesap Özeti','Hesabım']] as const) {
+    await menu.getByRole('link',{name:link,exact:true}).click()
+    await expect(page.getByRole('heading',{level:1,name:heading,exact:true})).toBeVisible()
+    await expect(menu).toHaveCount(1)
+  }
+  await page.goto('/siparis/sonuc/BS-DEMO-001')
+  await expect(steps.locator('[aria-current=step]')).toContainText('Onay')
+})
+
 test('renk ailesi, hızlı sepet, sepet temizleme ve demo iade', async ({page}) => {
   await page.goto('/urun/bursaspor-plastik-gunes-gozlugu-erkek-9022-m06')
   await page.locator('html[data-shop-ready=true]').waitFor()
