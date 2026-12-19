@@ -1,7 +1,11 @@
 <script setup lang="ts">
 import { onMounted } from 'vue'
-onMounted(() => { document.documentElement.dataset.shopReady = 'true' })
 const catalog = useCatalogStore()
+onMounted(() => {
+  document.documentElement.dataset.shopReady = 'true'
+  // API kapalıyken üretilen statik sayfalarda menü boş kalır, tarayıcıda tamamlanır.
+  void catalog.load().catch(() => undefined)
+})
 await callOnce('shop-navigation', async () => { try { await catalog.load() } catch { /* Pages display their own data errors. */ } })
 useHead({ titleTemplate: title => title ? `${title} | BursaStore Demo` : 'BursaStore Demo' })
 </script>
