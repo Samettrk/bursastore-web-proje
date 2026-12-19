@@ -2,7 +2,7 @@
 import { ref } from 'vue'
 const cart = useCartStore()
 const ui = useUiStore()
-definePageMeta({layout:'checkout'})
+definePageMeta({layout:'checkout',checkoutStep:0})
 usePageMeta('Sepetim','Sepetinizdeki ürünleri düzenleyin ve örnek siparişe geçin.')
 const code = ref(''), invalid = ref(false), clear = ref(false)
 const couponOpen = ref(false)
@@ -16,7 +16,7 @@ function apply() {
 </script>
 <template>
   <div class="flow">
-    <CheckoutSteps :step="0" /><h1>Sepetim<span v-if="cart.count"> ({{ cart.count }})</span></h1>
+    <h1>Sepetim<span v-if="cart.count"> ({{ cart.count }})</span></h1>
     <StatePanel v-if="!cart.ready" title="Sepet yükleniyor" loading />
     <StatePanel v-else-if="!cart.count" title="Sepetiniz boş"><BaseButton to="/">Alışverişe Dön</BaseButton></StatePanel>
     <div v-else class="split">
@@ -36,16 +36,16 @@ function apply() {
         <BaseButton to="/siparis/teslimat">Siparişi Tamamla</BaseButton>
       </div>
     </div>
+    <ShopDialog v-if="clear" title="Sepeti Temizle" @close="clear = false"><p>Sepetteki tüm ürünler çıkarılsın mı?</p><BaseButton variant="danger" @click="cart.clear(); clear = false">Sepeti Boşalt</BaseButton></ShopDialog>
+    <ShopDialog v-if="couponOpen" title="Hediye Çeki Kullan" @close="couponOpen = false">
+      <form class="form-stack" @submit.prevent="apply">
+        <FormField id="gift-code" label="Hediye çeki kodu" :error="invalid ? 'Kod geçerli değil.' : ''">
+          <template #default="{ errorId }"><BaseInput id="gift-code" v-model="code" placeholder="Örnek kod BURSA10" :invalid="invalid" :describedby="errorId" /></template>
+        </FormField>
+        <BaseButton type="submit">Uygula</BaseButton>
+      </form>
+    </ShopDialog>
   </div>
-  <ShopDialog v-if="clear" title="Sepeti Temizle" @close="clear = false"><p>Sepetteki tüm ürünler çıkarılsın mı?</p><BaseButton variant="danger" @click="cart.clear(); clear = false">Sepeti Boşalt</BaseButton></ShopDialog>
-  <ShopDialog v-if="couponOpen" title="Hediye Çeki Kullan" @close="couponOpen = false">
-    <form class="form-stack" @submit.prevent="apply">
-      <FormField id="gift-code" label="Hediye çeki kodu" :error="invalid ? 'Kod geçerli değil.' : ''">
-        <template #default="{ errorId }"><BaseInput id="gift-code" v-model="code" placeholder="Örnek kod BURSA10" :invalid="invalid" :describedby="errorId" /></template>
-      </FormField>
-      <BaseButton type="submit">Uygula</BaseButton>
-    </form>
-  </ShopDialog>
 </template>
 <style scoped>
 .shipping-note { display:flex; align-items:center; gap:10px; padding:12px 16px; border-radius:var(--radius-sm); background:#edf5ee; color:var(--color-primary); }

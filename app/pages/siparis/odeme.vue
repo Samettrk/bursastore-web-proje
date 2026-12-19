@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed, onMounted, reactive, ref } from 'vue'
 import type { CartItem, PaymentMethod } from '~/types/customer'
-definePageMeta({layout:'checkout',middleware:['auth','cart-not-empty']})
+definePageMeta({layout:'checkout',checkoutStep:3,middleware:['auth','cart-not-empty']})
 usePageMeta('Ödeme','Demo ödeme yöntemini seçin ve örnek siparişi onaylayın.')
 const draft = useCheckoutDraft(), cart = useCartStore(), auth = useAuthStore()
 const form = reactive<{method:PaymentMethod; accepted:boolean; holder:string; installments:string}>({method:'demo-card',accepted:false,holder:'',installments:'1'})
@@ -40,7 +40,7 @@ async function submit() {
 </script>
 <template>
   <div class="flow">
-    <CheckoutSteps :step="3" /><h1>Ödeme</h1>
+    <h1>Ödeme</h1>
     <div class="split">
       <form class="sheet form-stack" novalidate @submit.prevent="submit">
         <div v-if="draft.address.value && draft.shipping.value" class="flow">
@@ -68,11 +68,11 @@ async function submit() {
       </form>
       <BasketSummary :shipping="shippingPrice" :payment-fee="paymentFee" :fee-label="feeLabel" />
     </div>
+    <ShopDialog v-if="disclosure" title="Ön Bilgilendirme Formu" @close="disclosure = false">
+      <p>Örnek teslimat · {{ draft.shipping.value?.name }} · {{ draft.address.value?.district }} / {{ draft.address.value?.city }}</p>
+      <p v-if="draft.billingAddress.value">Örnek fatura · {{ draft.billingAddress.value.title }} · {{ draft.billingAddress.value.district }} / {{ draft.billingAddress.value.city }}</p>
+      <BasketSummary :shipping="shippingPrice" :payment-fee="paymentFee" :fee-label="feeLabel" />
+      <p>Bu işlem örnek sipariş kaydı oluşturur.</p>
+    </ShopDialog>
   </div>
-  <ShopDialog v-if="disclosure" title="Ön Bilgilendirme Formu" @close="disclosure = false">
-    <p>Örnek teslimat · {{ draft.shipping.value?.name }} · {{ draft.address.value?.district }} / {{ draft.address.value?.city }}</p>
-    <p v-if="draft.billingAddress.value">Örnek fatura · {{ draft.billingAddress.value.title }} · {{ draft.billingAddress.value.district }} / {{ draft.billingAddress.value.city }}</p>
-    <BasketSummary :shipping="shippingPrice" :payment-fee="paymentFee" :fee-label="feeLabel" />
-    <p>Bu işlem örnek sipariş kaydı oluşturur.</p>
-  </ShopDialog>
 </template>

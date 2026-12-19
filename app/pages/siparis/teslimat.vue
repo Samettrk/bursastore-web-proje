@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed, onMounted, ref } from 'vue'
 import type { Address } from '~/types/customer'
-definePageMeta({layout:'checkout',middleware:['auth','cart-not-empty']})
+definePageMeta({layout:'checkout',checkoutStep:1,middleware:['auth','cart-not-empty']})
 usePageMeta('Teslimat Adresi','Örnek sipariş için teslimat adresini seçin.')
 const auth = useAuthStore(), draft = useCheckoutDraft(), ui = useUiStore()
 const selected = ref(''), billing = ref(''), separateBilling = ref(false), message = ref(''), error = ref('')
@@ -43,7 +43,7 @@ function next() {
 </script>
 <template>
   <div class="flow">
-    <CheckoutSteps :step="1" /><h1>Teslimat Adresi</h1>
+    <h1>Teslimat Adresi</h1>
     <div class="split">
       <section class="flow">
         <AddressCard v-for="address in auth.addresses" :key="address.id" :address="address"><BaseRadio :model-value="selected" name="shipping-address" :value="address.id" @update:model-value="chooseDelivery(address.id)">Bu adresi seç</BaseRadio></AddressCard>
@@ -59,9 +59,9 @@ function next() {
       </section>
       <BasketSummary />
     </div>
+    <ShopDialog v-if="editor" :title="editor === 'delivery' ? 'Teslimat Adresi Ekle' : 'Fatura Adresi Ekle'" @close="!saving && (editor = null)">
+      <AddressEditor :prefix="editor" :saving="saving" @save="save" />
+      <p v-if="addressError" role="alert" class="field-error">{{ addressError }}</p>
+    </ShopDialog>
   </div>
-  <ShopDialog v-if="editor" :title="editor === 'delivery' ? 'Teslimat Adresi Ekle' : 'Fatura Adresi Ekle'" @close="!saving && (editor = null)">
-    <AddressEditor :prefix="editor" :saving="saving" @save="save" />
-    <p v-if="addressError" role="alert" class="field-error">{{ addressError }}</p>
-  </ShopDialog>
 </template>

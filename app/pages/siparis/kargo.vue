@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed, onMounted, ref } from 'vue'
 const draft = useCheckoutDraft(), cart = useCartStore()
-definePageMeta({layout:'checkout',middleware:['auth','cart-not-empty']})
+definePageMeta({layout:'checkout',checkoutStep:2,middleware:['auth','cart-not-empty']})
 usePageMeta('Kargo Seçimi','Örnek siparişiniz için kargo yöntemini seçin.')
 const choice = ref('yurtici')
 const selected = computed(() => shippingOptions.find(option => option.id === choice.value) ?? shippingOptions[0])
@@ -18,7 +18,7 @@ function next() {
 }
 </script>
 <template>
-  <div class="flow"><CheckoutSteps :step="2" /><h1>Kargo Seçimi</h1>
+  <div class="flow"><h1>Kargo Seçimi</h1>
     <div class="split">
       <div class="sheet form-stack">
         <p v-if="draft.address.value">Teslimat · {{ draft.address.value.district }} / {{ draft.address.value.city }}</p>
