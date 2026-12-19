@@ -34,7 +34,7 @@ watch(() => props.images, () => { index.value = 0 })
   </div>
 </template>
 <style scoped>
-.gallery,.gallery-main { min-width:0; }.gallery-main { position:relative; }
+.gallery,.gallery-main { min-width:0; }.gallery { align-content:start; }.gallery-main { position:relative; }
 .gallery-zoom { position:relative; display:block; width:100%; background:#f5f7f5; border:1px solid var(--color-border); border-radius:22px; padding:0; overflow:hidden; }.gallery-zoom .circle-button { position:absolute; bottom:14px; right:14px; }
 .left,.right { position:absolute; top:50%; transform:translateY(-50%); }.left { left:9px; }.right { right:9px; }
 .gallery-thumbs button { width:clamp(43px,7vw,74px); border:1px solid var(--color-border); border-radius:10px; background:white; padding:0; overflow:hidden; }.gallery-thumbs button[aria-pressed="true"] { border-color:var(--color-primary); }

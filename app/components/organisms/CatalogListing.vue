@@ -32,6 +32,6 @@ const sorts = [{value:'default',label:'Önerilen'},{value:'price-asc',label:'Fiy
 </template>
 <style scoped>
 .listing { display:grid; grid-template-columns:minmax(185px,230px) minmax(0,1fr); gap:24px; align-items:start; margin-top:14px; }
-.listing-results { min-width:0; }.listing-tools { margin-bottom:13px; }.mobile-filter { display:none; }
+.listing-results { min-width:0; }.listing-tools { margin-bottom:13px; }.listing-tools > .row { flex-wrap:nowrap; min-width:0; }.listing-tools :deep(.select) { width:auto; min-width:0; flex:1 1 170px; }.mobile-filter { display:none; }
 @media(max-width:850px) { .listing { grid-template-columns:1fr; } .desktop-filters { display:none; } .mobile-filter { display:inline-flex; } }
 </style>
