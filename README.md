@@ -1,6 +1,6 @@
 # BursaStore Demo · Web Programlama
 
-[BursaStore](https://www.bursastore.com/), çok kategorili bir taraftar mağazası, sezon koleksiyonları, ürün varyantları, kişiselleştirme ve sipariş akışı sunduğu için seçildi. Bu depo önceki yerel Bursestore projesini görsel ve işlevsel referans alan, eğitim amaçlı yeniden geliştirmedir. Ürün adları, açıklamaları ve fiyatları kurgudur. 424 ürünün katalog ve galeri görselleri, 15 kategori kapağı, sekiz kurgu marka kapağı ve beş kampanya için yapay zekâ üretimi fotoğraf örnekleri kullanılır. Aynı ürün ailelerinde örnek çekimler, renkler ve detay kadrajları paylaşılabilir. Fotoğraflar resmî arma ve üretici logosu içermez. Ödeme, takip ve kargo işlemleri simülasyondur.
+[BursaStore](https://www.bursastore.com/), çok kategorili bir taraftar mağazası, sezon koleksiyonları, ürün varyantları, kişiselleştirme ve sipariş akışı sunduğu için seçildi. Eğitim projesinde 429 kurgusal ürün, 15 ana kategori, 37 alt kategori ve sekiz kurgu marka bulunur. Katalog ve kapaklarda yapay zekâ üretimi fotoğraf örnekleri, beş yeni katalog kaydında ise ortak temsilî görsel kullanılır. Ödeme, takip ve kargo işlemleri simülasyondur.
 
 ## Kurulum
 
@@ -29,7 +29,7 @@ npm run build
 npm run start
 ```
 
-Üretim sunucusunu başlatan `npm run start` komutu, varsa kökteki `.env` dosyasını yükler.
+Üretim sunucusunu başlatan `npm run start` komutu, varsa kökteki `.env` dosyasını yükler. Bilgisayardaki `.env` bulut moduna ayarlıysa demo hesabını açmak için PowerShell’de `$env:NUXT_PUBLIC_FIREBASE_MODE = 'local'` atayıp sunucuyu başlatın.
 
 Statik sürüm için `npm run generate` çalıştırın. Ardından Express’in aynı portta çalıştığı diğer terminali durdurun ve `npm run api -- --static` ile çıktıyı API ile birlikte sunun. `http://127.0.0.1:3001` adresinde bilgi sayfaları üretilmiş HTML’den, dinamik katalog ve hesap rotaları istemci geçişinden açılır. SSR gereken değerlendirme için `npm run build` çıktısını kullanın. Statik ve SSR çıktıları aynı `.output` dizinine yazılır.
 
@@ -75,7 +75,7 @@ Firestore’da profil ve demo destek talepleri için temel `users/{uid}` belgesi
 | `/campaigns`, `/campaigns/:slug`, `/banners`, `/home` | Vitrinler ve bannerlar |
 | `/search`, `/suggestions` | Türkçe katalog araması ve öneriler |
 
-Liste sorguları `q`, `category`, `brand`, `tag`, `size`, `color`, `season`, `feature`, `available`, `min`, `max`, `sort`, `page` ve `limit` kullanabilir. Örnek: `/api/products?category=forma&min=500&sort=price-asc&page=2&limit=12`.
+Liste sorguları `q`, `category`, `brand`, `tag`, `size`, `color`, `season`, `feature`, `available`, `min`, `max`, `sort`, `page` ve `limit` kullanabilir. Yanıttaki `facets` alanı kategori, marka veya aramaya uygun filtre seçeneklerini verir. Örnek sorgu `/api/products?category=forma&min=500&sort=price-asc&page=2&limit=12`.
 
 ## Test ve teslim
 
@@ -88,13 +88,13 @@ $env:BASE_URL = 'http://127.0.0.1:3000'
 npm run test:e2e -- --project desktop
 ```
 
-Chrome yerine yüklü Edge için `$env:PLAYWRIGHT_CHANNEL = 'msedge'`. Karşılaştırma için eski yerel siteyi 3110, yeni siteyi 3111 portunda açıp `node scripts/compare-local.mjs` çalıştırın. `OLD_URL` ve `BASE_URL` ile portlar değiştirilebilir. Referans ekranlarında aynı örnek görseller veya yer tutucular kullanılır. Üretilen ekran görüntüleri ve rota sonuçları `.verification/comparison` altındadır. Firebase web testi için emülatör veya bulut modundaki Nuxt adresini `FIREBASE_WEB_URL` olarak ayarlayıp `npm run test:e2e -- --project firebase` çalıştırın. Bu test geçici bir örnek hesap oluşturup akış sonunda siler. Diğer tarayıcı senaryoları yerel demo modunda çalıştırılır.
+Chrome yerine yüklü Edge için `$env:PLAYWRIGHT_CHANNEL = 'msedge'`. Rota ve ekran denetimi için `BASE_URL` ile çalışan üretim sunucusunun adresini ayarlayıp `node scripts/compare-local.mjs` çalıştırın. Sonuçlar `.verification/comparison` altında oluşturulur. Firebase web testi için emülatör veya bulut modundaki Nuxt adresini `FIREBASE_WEB_URL` olarak ayarlayıp `npm run test:e2e -- --project firebase` çalıştırın. Bu test geçici bir örnek hesap oluşturup akış sonunda siler. Diğer tarayıcı senaryoları yerel demo modunda çalıştırılır.
 
 - [PDF gereksinim denetimi](REQUIREMENTS.md) ve [nihai doğrulama sonuçları](FINAL-REVIEW.md)
-- [3 dakika 39 saniyelik demo](teslim/BURSASTORE-DEMO.mp4), [tek sayfalık kısa rapor](teslim/KISA-RAPOR.pdf) ve [karşılaştırma galerisi](teslim/karsilastirma/index.html)
+- [3 dakika 20 saniyelik demo](teslim/BURSASTORE-DEMO.mp4), [tek sayfalık kısa rapor](teslim/KISA-RAPOR.pdf) ve [karşılaştırma galerisi](teslim/karsilastirma/index.html)
 - [Aşama günlüğü](PROGRESS.md), [yapay zekâ günlüğü](AI-LOG.md) ve [savunma ile onay isteği taslağı](teslim/SAVUNMA.md)
 - [Özel GitHub deposu](https://github.com/Samettrk/bursastore-web-proje). Öğretim üyesi erişimini depo sahibi verir. Hedef onayı ve sözlü savunma dersin teslim adımlarıdır.
 
 ## Bilinen kapsam sınırları
 
-Hedefin açık ekranları ve hesap, adres, kargo, ödeme ekranları temsilî akışlarda karşılaştırıldı. Hedefin ödeme sonrası ve tüm hesap durumları için bir karşılaştırma kaydı bulunmuyor. Buradaki sipariş onayı demo verisiyle çalışır. [Kapsam ve doğrulama](REQUIREMENTS.md)
+Videoda canlı hedefin giriş ve Forma ekranından alınan kesitler projeyle yan yana gösterilir. Yerel demo ürün geçmişinden ve hızlı önizlemeden başlayıp simüle siparişe ilerler. Son bakılanlar sekmenin oturumunda, demo bülten tercihi tarayıcıda tutulur. Canlı hedefin ödeme sonrası ve tüm hesap durumları için karşılaştırma kaydı bulunmuyor. [Kapsam ve doğrulama](REQUIREMENTS.md)

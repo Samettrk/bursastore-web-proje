@@ -19,6 +19,12 @@
 
 Canlı kod değişikliği istenirse ürün sayfasındaki örnek ödeme açıklamasını düzenleyip tarayıcıda kontrol et. Ürün fiyatı ve ödeme hesapları değiştirilmeden metin güncellenebilir.
 
+## Ders teslimi
+
+- Hedef site için öğretim üyesinin yazılı onayını al.
+- Öğretim üyesinin GitHub kullanıcı adıyla özel depoya erişim daveti gönder ve davetin kabul edildiğini kontrol et.
+- Teslimden sonra sözlü savunmada demo akışını, render seçimlerini ve Firestore UID kurallarını açıkla.
+
 ## Hedef site onayı için mesaj taslağı
 
 Hocam merhaba, Web Programlama dönem projem için BursaStore’u hedef site olarak seçtim. Çok kategorili katalog, ürün varyantları, forma baskısı ve sipariş akışlarını eğitim amaçlı örnek verilerle uyguladım. BursaStore’u hedef site olarak kullanmamı onaylar mısınız? Özel GitHub deposuna erişim verebilmem için GitHub kullanıcı adınızı da paylaşabilir misiniz?

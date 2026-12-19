@@ -1,6 +1,7 @@
 [
   {
     "route": "/",
+    "finalRoute": "/",
     "site": "new",
     "width": 390,
     "height": 844,
@@ -10,17 +11,8 @@
     "screenshot": "390-new-anasayfa.jpg"
   },
   {
-    "route": "/",
-    "site": "old",
-    "width": 390,
-    "height": 844,
-    "documentWidth": 390,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "390-old-anasayfa.jpg"
-  },
-  {
     "route": "/arama?q=forma",
+    "finalRoute": "/arama?q=forma",
     "site": "new",
     "width": 390,
     "height": 844,
@@ -30,17 +22,8 @@
     "screenshot": "390-new-arama-q-forma.jpg"
   },
   {
-    "route": "/arama?q=forma",
-    "site": "old",
-    "width": 390,
-    "height": 844,
-    "documentWidth": 390,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "390-old-arama-q-forma.jpg"
-  },
-  {
     "route": "/katalog-arsivi",
+    "finalRoute": "/katalog-arsivi",
     "site": "new",
     "width": 390,
     "height": 844,
@@ -50,17 +33,8 @@
     "screenshot": "390-new-katalog-arsivi.jpg"
   },
   {
-    "route": "/katalog-arsivi",
-    "site": "old",
-    "width": 390,
-    "height": 844,
-    "documentWidth": 390,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "390-old-katalog-arsivi.jpg"
-  },
-  {
     "route": "/en-cok-satanlar",
+    "finalRoute": "/en-cok-satanlar",
     "site": "new",
     "width": 390,
     "height": 844,
@@ -70,17 +44,8 @@
     "screenshot": "390-new-en-cok-satanlar.jpg"
   },
   {
-    "route": "/en-cok-satanlar",
-    "site": "old",
-    "width": 390,
-    "height": 844,
-    "documentWidth": 390,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "390-old-en-cok-satanlar.jpg"
-  },
-  {
     "route": "/koleksiyon/kamp",
+    "finalRoute": "/koleksiyon/kamp",
     "site": "new",
     "width": 390,
     "height": 844,
@@ -90,17 +55,8 @@
     "screenshot": "390-new-koleksiyon-kamp.jpg"
   },
   {
-    "route": "/koleksiyon/kamp",
-    "site": "old",
-    "width": 390,
-    "height": 844,
-    "documentWidth": 390,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "390-old-koleksiyon-kamp.jpg"
-  },
-  {
     "route": "/koleksiyon/antrenman",
+    "finalRoute": "/koleksiyon/antrenman",
     "site": "new",
     "width": 390,
     "height": 844,
@@ -110,17 +66,8 @@
     "screenshot": "390-new-koleksiyon-antrenman.jpg"
   },
   {
-    "route": "/koleksiyon/antrenman",
-    "site": "old",
-    "width": 390,
-    "height": 844,
-    "documentWidth": 390,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "390-old-koleksiyon-antrenman.jpg"
-  },
-  {
     "route": "/sepet",
+    "finalRoute": "/sepet",
     "site": "new",
     "width": 390,
     "height": 844,
@@ -130,17 +77,8 @@
     "screenshot": "390-new-sepet.jpg"
   },
   {
-    "route": "/sepet",
-    "site": "old",
-    "width": 390,
-    "height": 844,
-    "documentWidth": 390,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "390-old-sepet.jpg"
-  },
-  {
     "route": "/favorilerim",
+    "finalRoute": "/giris?next=/favorilerim",
     "site": "new",
     "width": 390,
     "height": 844,
@@ -150,17 +88,8 @@
     "screenshot": "390-new-favorilerim.jpg"
   },
   {
-    "route": "/favorilerim",
-    "site": "old",
-    "width": 390,
-    "height": 844,
-    "documentWidth": 390,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "390-old-favorilerim.jpg"
-  },
-  {
     "route": "/giris",
+    "finalRoute": "/giris",
     "site": "new",
     "width": 390,
     "height": 844,
@@ -170,17 +99,8 @@
     "screenshot": "390-new-giris.jpg"
   },
   {
-    "route": "/giris",
-    "site": "old",
-    "width": 390,
-    "height": 844,
-    "documentWidth": 390,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "390-old-giris.jpg"
-  },
-  {
     "route": "/uye-ol",
+    "finalRoute": "/uye-ol",
     "site": "new",
     "width": 390,
     "height": 844,
@@ -190,17 +110,8 @@
     "screenshot": "390-new-uye-ol.jpg"
   },
   {
-    "route": "/uye-ol",
-    "site": "old",
-    "width": 390,
-    "height": 844,
-    "documentWidth": 390,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "390-old-uye-ol.jpg"
-  },
-  {
     "route": "/sifremi-unuttum",
+    "finalRoute": "/sifremi-unuttum",
     "site": "new",
     "width": 390,
     "height": 844,
@@ -210,17 +121,8 @@
     "screenshot": "390-new-sifremi-unuttum.jpg"
   },
   {
-    "route": "/sifremi-unuttum",
-    "site": "old",
-    "width": 390,
-    "height": 844,
-    "documentWidth": 390,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "390-old-sifremi-unuttum.jpg"
-  },
-  {
     "route": "/hakkimizda",
+    "finalRoute": "/hakkimizda",
     "site": "new",
     "width": 390,
     "height": 844,
@@ -230,17 +132,8 @@
     "screenshot": "390-new-hakkimizda.jpg"
   },
   {
-    "route": "/hakkimizda",
-    "site": "old",
-    "width": 390,
-    "height": 844,
-    "documentWidth": 390,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "390-old-hakkimizda.jpg"
-  },
-  {
     "route": "/sik-sorulan-sorular",
+    "finalRoute": "/sik-sorulan-sorular",
     "site": "new",
     "width": 390,
     "height": 844,
@@ -250,17 +143,8 @@
     "screenshot": "390-new-sik-sorulan-sorular.jpg"
   },
   {
-    "route": "/sik-sorulan-sorular",
-    "site": "old",
-    "width": 390,
-    "height": 844,
-    "documentWidth": 390,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "390-old-sik-sorulan-sorular.jpg"
-  },
-  {
     "route": "/bize-ulasin",
+    "finalRoute": "/bize-ulasin",
     "site": "new",
     "width": 390,
     "height": 844,
@@ -270,17 +154,8 @@
     "screenshot": "390-new-bize-ulasin.jpg"
   },
   {
-    "route": "/bize-ulasin",
-    "site": "old",
-    "width": 390,
-    "height": 844,
-    "documentWidth": 390,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "390-old-bize-ulasin.jpg"
-  },
-  {
     "route": "/iade-ve-degisim",
+    "finalRoute": "/iade-ve-degisim",
     "site": "new",
     "width": 390,
     "height": 844,
@@ -290,17 +165,8 @@
     "screenshot": "390-new-iade-ve-degisim.jpg"
   },
   {
-    "route": "/iade-ve-degisim",
-    "site": "old",
-    "width": 390,
-    "height": 844,
-    "documentWidth": 390,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "390-old-iade-ve-degisim.jpg"
-  },
-  {
     "route": "/gizlilik-ve-guvenlik",
+    "finalRoute": "/gizlilik-ve-guvenlik",
     "site": "new",
     "width": 390,
     "height": 844,
@@ -310,17 +176,8 @@
     "screenshot": "390-new-gizlilik-ve-guvenlik.jpg"
   },
   {
-    "route": "/gizlilik-ve-guvenlik",
-    "site": "old",
-    "width": 390,
-    "height": 844,
-    "documentWidth": 390,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "390-old-gizlilik-ve-guvenlik.jpg"
-  },
-  {
     "route": "/uyelik-sozlesmesi",
+    "finalRoute": "/uyelik-sozlesmesi",
     "site": "new",
     "width": 390,
     "height": 844,
@@ -330,17 +187,8 @@
     "screenshot": "390-new-uyelik-sozlesmesi.jpg"
   },
   {
-    "route": "/uyelik-sozlesmesi",
-    "site": "old",
-    "width": 390,
-    "height": 844,
-    "documentWidth": 390,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "390-old-uyelik-sozlesmesi.jpg"
-  },
-  {
     "route": "/mesafeli-satis-sozlesmesi",
+    "finalRoute": "/mesafeli-satis-sozlesmesi",
     "site": "new",
     "width": 390,
     "height": 844,
@@ -350,17 +198,8 @@
     "screenshot": "390-new-mesafeli-satis-sozlesmesi.jpg"
   },
   {
-    "route": "/mesafeli-satis-sozlesmesi",
-    "site": "old",
-    "width": 390,
-    "height": 844,
-    "documentWidth": 390,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "390-old-mesafeli-satis-sozlesmesi.jpg"
-  },
-  {
     "route": "/siparis-ve-teslimat",
+    "finalRoute": "/siparis-ve-teslimat",
     "site": "new",
     "width": 390,
     "height": 844,
@@ -370,17 +209,8 @@
     "screenshot": "390-new-siparis-ve-teslimat.jpg"
   },
   {
-    "route": "/siparis-ve-teslimat",
-    "site": "old",
-    "width": 390,
-    "height": 844,
-    "documentWidth": 390,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "390-old-siparis-ve-teslimat.jpg"
-  },
-  {
     "route": "/kvkk",
+    "finalRoute": "/kvkk",
     "site": "new",
     "width": 390,
     "height": 844,
@@ -390,17 +220,8 @@
     "screenshot": "390-new-kvkk.jpg"
   },
   {
-    "route": "/kvkk",
-    "site": "old",
-    "width": 390,
-    "height": 844,
-    "documentWidth": 390,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "390-old-kvkk.jpg"
-  },
-  {
     "route": "/magazalarimiz",
+    "finalRoute": "/magazalarimiz",
     "site": "new",
     "width": 390,
     "height": 844,
@@ -410,17 +231,8 @@
     "screenshot": "390-new-magazalarimiz.jpg"
   },
   {
-    "route": "/magazalarimiz",
-    "site": "old",
-    "width": 390,
-    "height": 844,
-    "documentWidth": 390,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "390-old-magazalarimiz.jpg"
-  },
-  {
     "route": "/kargom-nerede",
+    "finalRoute": "/kargom-nerede",
     "site": "new",
     "width": 390,
     "height": 844,
@@ -430,17 +242,8 @@
     "screenshot": "390-new-kargom-nerede.jpg"
   },
   {
-    "route": "/kargom-nerede",
-    "site": "old",
-    "width": 390,
-    "height": 844,
-    "documentWidth": 390,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "390-old-kargom-nerede.jpg"
-  },
-  {
     "route": "/olmayan-sayfa",
+    "finalRoute": "/olmayan-sayfa",
     "site": "new",
     "width": 390,
     "height": 844,
@@ -450,17 +253,8 @@
     "screenshot": "390-new-olmayan-sayfa.jpg"
   },
   {
-    "route": "/olmayan-sayfa",
-    "site": "old",
-    "width": 390,
-    "height": 844,
-    "documentWidth": 390,
-    "imageErrors": [],
-    "status": 404,
-    "screenshot": "390-old-olmayan-sayfa.jpg"
-  },
-  {
     "route": "/kategori/forma",
+    "finalRoute": "/kategori/forma",
     "site": "new",
     "width": 390,
     "height": 844,
@@ -470,17 +264,8 @@
     "screenshot": "390-new-kategori-forma.jpg"
   },
   {
-    "route": "/kategori/forma",
-    "site": "old",
-    "width": 390,
-    "height": 844,
-    "documentWidth": 390,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "390-old-kategori-forma.jpg"
-  },
-  {
     "route": "/kategori/erkek/antrenman",
+    "finalRoute": "/kategori/erkek/antrenman",
     "site": "new",
     "width": 390,
     "height": 844,
@@ -490,17 +275,8 @@
     "screenshot": "390-new-kategori-erkek-antrenman.jpg"
   },
   {
-    "route": "/kategori/erkek/antrenman",
-    "site": "old",
-    "width": 390,
-    "height": 844,
-    "documentWidth": 390,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "390-old-kategori-erkek-antrenman.jpg"
-  },
-  {
     "route": "/kategori/kadin",
+    "finalRoute": "/kategori/kadin",
     "site": "new",
     "width": 390,
     "height": 844,
@@ -510,17 +286,8 @@
     "screenshot": "390-new-kategori-kadin.jpg"
   },
   {
-    "route": "/kategori/kadin",
-    "site": "old",
-    "width": 390,
-    "height": 844,
-    "documentWidth": 390,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "390-old-kategori-kadin.jpg"
-  },
-  {
     "route": "/kategori/cocuk/forma",
+    "finalRoute": "/kategori/cocuk/forma",
     "site": "new",
     "width": 390,
     "height": 844,
@@ -530,17 +297,8 @@
     "screenshot": "390-new-kategori-cocuk-forma.jpg"
   },
   {
-    "route": "/kategori/cocuk/forma",
-    "site": "old",
-    "width": 390,
-    "height": 844,
-    "documentWidth": 390,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "390-old-kategori-cocuk-forma.jpg"
-  },
-  {
     "route": "/kategori/bebek",
+    "finalRoute": "/kategori/bebek",
     "site": "new",
     "width": 390,
     "height": 844,
@@ -550,17 +308,8 @@
     "screenshot": "390-new-kategori-bebek.jpg"
   },
   {
-    "route": "/kategori/bebek",
-    "site": "old",
-    "width": 390,
-    "height": 844,
-    "documentWidth": 390,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "390-old-kategori-bebek.jpg"
-  },
-  {
     "route": "/kategori/telefon-kiliflari",
+    "finalRoute": "/kategori/telefon-kiliflari",
     "site": "new",
     "width": 390,
     "height": 844,
@@ -570,17 +319,8 @@
     "screenshot": "390-new-kategori-telefon-kiliflari.jpg"
   },
   {
-    "route": "/kategori/telefon-kiliflari",
-    "site": "old",
-    "width": 390,
-    "height": 844,
-    "documentWidth": 390,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "390-old-kategori-telefon-kiliflari.jpg"
-  },
-  {
     "route": "/kategori/sapka",
+    "finalRoute": "/kategori/sapka",
     "site": "new",
     "width": 390,
     "height": 844,
@@ -590,17 +330,8 @@
     "screenshot": "390-new-kategori-sapka.jpg"
   },
   {
-    "route": "/kategori/sapka",
-    "site": "old",
-    "width": 390,
-    "height": 844,
-    "documentWidth": 390,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "390-old-kategori-sapka.jpg"
-  },
-  {
     "route": "/kategori/ev-tekstili/koltuk",
+    "finalRoute": "/kategori/ev-tekstili/koltuk",
     "site": "new",
     "width": 390,
     "height": 844,
@@ -610,17 +341,8 @@
     "screenshot": "390-new-kategori-ev-tekstili-koltuk.jpg"
   },
   {
-    "route": "/kategori/ev-tekstili/koltuk",
-    "site": "old",
-    "width": 390,
-    "height": 844,
-    "documentWidth": 390,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "390-old-kategori-ev-tekstili-koltuk.jpg"
-  },
-  {
     "route": "/kategori/outlet",
+    "finalRoute": "/kategori/outlet",
     "site": "new",
     "width": 390,
     "height": 844,
@@ -630,17 +352,8 @@
     "screenshot": "390-new-kategori-outlet.jpg"
   },
   {
-    "route": "/kategori/outlet",
-    "site": "old",
-    "width": 390,
-    "height": 844,
-    "documentWidth": 390,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "390-old-kategori-outlet.jpg"
-  },
-  {
     "route": "/urun/uluabat-mavi-forma",
+    "finalRoute": "/urun/uluabat-mavi-forma",
     "site": "new",
     "width": 390,
     "height": 844,
@@ -650,18 +363,8 @@
     "screenshot": "390-new-urun-uluabat-mavi-forma.jpg"
   },
   {
-    "route": "/urun/uluabat-mavi-forma",
-    "oldRoute": "/urun/nb-2026-2027-700-yil-fetih-formasi",
-    "site": "old",
-    "width": 390,
-    "height": 844,
-    "documentWidth": 390,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "390-old-urun-nb-2026-2027-700-yil-fetih-formasi.jpg"
-  },
-  {
     "route": "/urun/iphone-11-uyumlu-cinar-yapragi-telefon-kilifi",
+    "finalRoute": "/urun/iphone-11-uyumlu-cinar-yapragi-telefon-kilifi",
     "site": "new",
     "width": 390,
     "height": 844,
@@ -671,18 +374,8 @@
     "screenshot": "390-new-urun-iphone-11-uyumlu-cinar-yapragi-telefon-kilifi.jpg"
   },
   {
-    "route": "/urun/iphone-11-uyumlu-cinar-yapragi-telefon-kilifi",
-    "oldRoute": "/urun/bursaspor-telefon-kilifi-iphone-11",
-    "site": "old",
-    "width": 390,
-    "height": 844,
-    "documentWidth": 390,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "390-old-urun-bursaspor-telefon-kilifi-iphone-11.jpg"
-  },
-  {
     "route": "/urun/bas-kose-tekli-koltuk",
+    "finalRoute": "/urun/bas-kose-tekli-koltuk",
     "site": "new",
     "width": 390,
     "height": 844,
@@ -692,18 +385,8 @@
     "screenshot": "390-new-urun-bas-kose-tekli-koltuk.jpg"
   },
   {
-    "route": "/urun/bas-kose-tekli-koltuk",
-    "oldRoute": "/urun/bursaspor-vip-tekli-koltuk",
-    "site": "old",
-    "width": 390,
-    "height": 844,
-    "documentWidth": 390,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "390-old-urun-bursaspor-vip-tekli-koltuk.jpg"
-  },
-  {
     "route": "/markalar",
+    "finalRoute": "/markalar",
     "site": "new",
     "width": 390,
     "height": 844,
@@ -714,6 +397,7 @@
   },
   {
     "route": "/markalar/yesil-hat",
+    "finalRoute": "/markalar/yesil-hat",
     "site": "new",
     "width": 390,
     "height": 844,
@@ -724,6 +408,7 @@
   },
   {
     "route": "/siparis/kargo",
+    "finalRoute": "/giris?next=/siparis/kargo",
     "site": "new",
     "width": 390,
     "height": 844,
@@ -734,6 +419,7 @@
   },
   {
     "route": "/hesabim/yorumlarim",
+    "finalRoute": "/giris?next=/hesabim/yorumlarim",
     "site": "new",
     "width": 390,
     "height": 844,
@@ -744,6 +430,7 @@
   },
   {
     "route": "/kullanim-kosullari",
+    "finalRoute": "/kullanim-kosullari",
     "site": "new",
     "width": 390,
     "height": 844,
@@ -753,17 +440,30 @@
     "screenshot": "390-new-kullanim-kosullari.jpg"
   },
   {
-    "route": "/",
-    "site": "old",
-    "width": 820,
-    "height": 1180,
-    "documentWidth": 820,
+    "route": "/kategori/bebek/kundak",
+    "finalRoute": "/kategori/bebek/kundak",
+    "site": "new",
+    "width": 390,
+    "height": 844,
+    "documentWidth": 390,
     "imageErrors": [],
     "status": 200,
-    "screenshot": "820-old-anasayfa.jpg"
+    "screenshot": "390-new-kategori-bebek-kundak.jpg"
+  },
+  {
+    "route": "/kategori/aksesuar/futbol-topu",
+    "finalRoute": "/kategori/aksesuar/futbol-topu",
+    "site": "new",
+    "width": 390,
+    "height": 844,
+    "documentWidth": 390,
+    "imageErrors": [],
+    "status": 200,
+    "screenshot": "390-new-kategori-aksesuar-futbol-topu.jpg"
   },
   {
     "route": "/",
+    "finalRoute": "/",
     "site": "new",
     "width": 820,
     "height": 1180,
@@ -774,6 +474,7 @@
   },
   {
     "route": "/arama?q=forma",
+    "finalRoute": "/arama?q=forma",
     "site": "new",
     "width": 820,
     "height": 1180,
@@ -783,17 +484,8 @@
     "screenshot": "820-new-arama-q-forma.jpg"
   },
   {
-    "route": "/arama?q=forma",
-    "site": "old",
-    "width": 820,
-    "height": 1180,
-    "documentWidth": 820,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "820-old-arama-q-forma.jpg"
-  },
-  {
     "route": "/katalog-arsivi",
+    "finalRoute": "/katalog-arsivi",
     "site": "new",
     "width": 820,
     "height": 1180,
@@ -803,17 +495,8 @@
     "screenshot": "820-new-katalog-arsivi.jpg"
   },
   {
-    "route": "/katalog-arsivi",
-    "site": "old",
-    "width": 820,
-    "height": 1180,
-    "documentWidth": 820,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "820-old-katalog-arsivi.jpg"
-  },
-  {
     "route": "/en-cok-satanlar",
+    "finalRoute": "/en-cok-satanlar",
     "site": "new",
     "width": 820,
     "height": 1180,
@@ -823,17 +506,8 @@
     "screenshot": "820-new-en-cok-satanlar.jpg"
   },
   {
-    "route": "/en-cok-satanlar",
-    "site": "old",
-    "width": 820,
-    "height": 1180,
-    "documentWidth": 820,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "820-old-en-cok-satanlar.jpg"
-  },
-  {
     "route": "/koleksiyon/kamp",
+    "finalRoute": "/koleksiyon/kamp",
     "site": "new",
     "width": 820,
     "height": 1180,
@@ -843,17 +517,8 @@
     "screenshot": "820-new-koleksiyon-kamp.jpg"
   },
   {
-    "route": "/koleksiyon/kamp",
-    "site": "old",
-    "width": 820,
-    "height": 1180,
-    "documentWidth": 820,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "820-old-koleksiyon-kamp.jpg"
-  },
-  {
     "route": "/koleksiyon/antrenman",
+    "finalRoute": "/koleksiyon/antrenman",
     "site": "new",
     "width": 820,
     "height": 1180,
@@ -863,17 +528,8 @@
     "screenshot": "820-new-koleksiyon-antrenman.jpg"
   },
   {
-    "route": "/koleksiyon/antrenman",
-    "site": "old",
-    "width": 820,
-    "height": 1180,
-    "documentWidth": 820,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "820-old-koleksiyon-antrenman.jpg"
-  },
-  {
     "route": "/sepet",
+    "finalRoute": "/sepet",
     "site": "new",
     "width": 820,
     "height": 1180,
@@ -883,17 +539,8 @@
     "screenshot": "820-new-sepet.jpg"
   },
   {
-    "route": "/sepet",
-    "site": "old",
-    "width": 820,
-    "height": 1180,
-    "documentWidth": 820,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "820-old-sepet.jpg"
-  },
-  {
     "route": "/favorilerim",
+    "finalRoute": "/giris?next=/favorilerim",
     "site": "new",
     "width": 820,
     "height": 1180,
@@ -903,17 +550,8 @@
     "screenshot": "820-new-favorilerim.jpg"
   },
   {
-    "route": "/favorilerim",
-    "site": "old",
-    "width": 820,
-    "height": 1180,
-    "documentWidth": 820,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "820-old-favorilerim.jpg"
-  },
-  {
     "route": "/giris",
+    "finalRoute": "/giris",
     "site": "new",
     "width": 820,
     "height": 1180,
@@ -923,17 +561,8 @@
     "screenshot": "820-new-giris.jpg"
   },
   {
-    "route": "/giris",
-    "site": "old",
-    "width": 820,
-    "height": 1180,
-    "documentWidth": 820,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "820-old-giris.jpg"
-  },
-  {
     "route": "/uye-ol",
+    "finalRoute": "/uye-ol",
     "site": "new",
     "width": 820,
     "height": 1180,
@@ -943,17 +572,8 @@
     "screenshot": "820-new-uye-ol.jpg"
   },
   {
-    "route": "/uye-ol",
-    "site": "old",
-    "width": 820,
-    "height": 1180,
-    "documentWidth": 820,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "820-old-uye-ol.jpg"
-  },
-  {
     "route": "/sifremi-unuttum",
+    "finalRoute": "/sifremi-unuttum",
     "site": "new",
     "width": 820,
     "height": 1180,
@@ -963,17 +583,8 @@
     "screenshot": "820-new-sifremi-unuttum.jpg"
   },
   {
-    "route": "/sifremi-unuttum",
-    "site": "old",
-    "width": 820,
-    "height": 1180,
-    "documentWidth": 820,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "820-old-sifremi-unuttum.jpg"
-  },
-  {
     "route": "/hakkimizda",
+    "finalRoute": "/hakkimizda",
     "site": "new",
     "width": 820,
     "height": 1180,
@@ -983,17 +594,8 @@
     "screenshot": "820-new-hakkimizda.jpg"
   },
   {
-    "route": "/hakkimizda",
-    "site": "old",
-    "width": 820,
-    "height": 1180,
-    "documentWidth": 820,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "820-old-hakkimizda.jpg"
-  },
-  {
     "route": "/sik-sorulan-sorular",
+    "finalRoute": "/sik-sorulan-sorular",
     "site": "new",
     "width": 820,
     "height": 1180,
@@ -1003,17 +605,8 @@
     "screenshot": "820-new-sik-sorulan-sorular.jpg"
   },
   {
-    "route": "/sik-sorulan-sorular",
-    "site": "old",
-    "width": 820,
-    "height": 1180,
-    "documentWidth": 820,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "820-old-sik-sorulan-sorular.jpg"
-  },
-  {
     "route": "/bize-ulasin",
+    "finalRoute": "/bize-ulasin",
     "site": "new",
     "width": 820,
     "height": 1180,
@@ -1023,17 +616,8 @@
     "screenshot": "820-new-bize-ulasin.jpg"
   },
   {
-    "route": "/bize-ulasin",
-    "site": "old",
-    "width": 820,
-    "height": 1180,
-    "documentWidth": 820,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "820-old-bize-ulasin.jpg"
-  },
-  {
     "route": "/iade-ve-degisim",
+    "finalRoute": "/iade-ve-degisim",
     "site": "new",
     "width": 820,
     "height": 1180,
@@ -1043,17 +627,8 @@
     "screenshot": "820-new-iade-ve-degisim.jpg"
   },
   {
-    "route": "/iade-ve-degisim",
-    "site": "old",
-    "width": 820,
-    "height": 1180,
-    "documentWidth": 820,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "820-old-iade-ve-degisim.jpg"
-  },
-  {
     "route": "/gizlilik-ve-guvenlik",
+    "finalRoute": "/gizlilik-ve-guvenlik",
     "site": "new",
     "width": 820,
     "height": 1180,
@@ -1063,17 +638,8 @@
     "screenshot": "820-new-gizlilik-ve-guvenlik.jpg"
   },
   {
-    "route": "/gizlilik-ve-guvenlik",
-    "site": "old",
-    "width": 820,
-    "height": 1180,
-    "documentWidth": 820,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "820-old-gizlilik-ve-guvenlik.jpg"
-  },
-  {
     "route": "/uyelik-sozlesmesi",
+    "finalRoute": "/uyelik-sozlesmesi",
     "site": "new",
     "width": 820,
     "height": 1180,
@@ -1083,17 +649,8 @@
     "screenshot": "820-new-uyelik-sozlesmesi.jpg"
   },
   {
-    "route": "/uyelik-sozlesmesi",
-    "site": "old",
-    "width": 820,
-    "height": 1180,
-    "documentWidth": 820,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "820-old-uyelik-sozlesmesi.jpg"
-  },
-  {
     "route": "/mesafeli-satis-sozlesmesi",
+    "finalRoute": "/mesafeli-satis-sozlesmesi",
     "site": "new",
     "width": 820,
     "height": 1180,
@@ -1103,17 +660,8 @@
     "screenshot": "820-new-mesafeli-satis-sozlesmesi.jpg"
   },
   {
-    "route": "/mesafeli-satis-sozlesmesi",
-    "site": "old",
-    "width": 820,
-    "height": 1180,
-    "documentWidth": 820,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "820-old-mesafeli-satis-sozlesmesi.jpg"
-  },
-  {
     "route": "/siparis-ve-teslimat",
+    "finalRoute": "/siparis-ve-teslimat",
     "site": "new",
     "width": 820,
     "height": 1180,
@@ -1123,17 +671,8 @@
     "screenshot": "820-new-siparis-ve-teslimat.jpg"
   },
   {
-    "route": "/siparis-ve-teslimat",
-    "site": "old",
-    "width": 820,
-    "height": 1180,
-    "documentWidth": 820,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "820-old-siparis-ve-teslimat.jpg"
-  },
-  {
     "route": "/kvkk",
+    "finalRoute": "/kvkk",
     "site": "new",
     "width": 820,
     "height": 1180,
@@ -1143,17 +682,8 @@
     "screenshot": "820-new-kvkk.jpg"
   },
   {
-    "route": "/kvkk",
-    "site": "old",
-    "width": 820,
-    "height": 1180,
-    "documentWidth": 820,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "820-old-kvkk.jpg"
-  },
-  {
     "route": "/magazalarimiz",
+    "finalRoute": "/magazalarimiz",
     "site": "new",
     "width": 820,
     "height": 1180,
@@ -1163,17 +693,8 @@
     "screenshot": "820-new-magazalarimiz.jpg"
   },
   {
-    "route": "/magazalarimiz",
-    "site": "old",
-    "width": 820,
-    "height": 1180,
-    "documentWidth": 820,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "820-old-magazalarimiz.jpg"
-  },
-  {
     "route": "/kargom-nerede",
+    "finalRoute": "/kargom-nerede",
     "site": "new",
     "width": 820,
     "height": 1180,
@@ -1183,17 +704,8 @@
     "screenshot": "820-new-kargom-nerede.jpg"
   },
   {
-    "route": "/kargom-nerede",
-    "site": "old",
-    "width": 820,
-    "height": 1180,
-    "documentWidth": 820,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "820-old-kargom-nerede.jpg"
-  },
-  {
     "route": "/olmayan-sayfa",
+    "finalRoute": "/olmayan-sayfa",
     "site": "new",
     "width": 820,
     "height": 1180,
@@ -1203,17 +715,8 @@
     "screenshot": "820-new-olmayan-sayfa.jpg"
   },
   {
-    "route": "/olmayan-sayfa",
-    "site": "old",
-    "width": 820,
-    "height": 1180,
-    "documentWidth": 820,
-    "imageErrors": [],
-    "status": 404,
-    "screenshot": "820-old-olmayan-sayfa.jpg"
-  },
-  {
     "route": "/kategori/forma",
+    "finalRoute": "/kategori/forma",
     "site": "new",
     "width": 820,
     "height": 1180,
@@ -1223,17 +726,8 @@
     "screenshot": "820-new-kategori-forma.jpg"
   },
   {
-    "route": "/kategori/forma",
-    "site": "old",
-    "width": 820,
-    "height": 1180,
-    "documentWidth": 820,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "820-old-kategori-forma.jpg"
-  },
-  {
     "route": "/kategori/erkek/antrenman",
+    "finalRoute": "/kategori/erkek/antrenman",
     "site": "new",
     "width": 820,
     "height": 1180,
@@ -1243,17 +737,8 @@
     "screenshot": "820-new-kategori-erkek-antrenman.jpg"
   },
   {
-    "route": "/kategori/erkek/antrenman",
-    "site": "old",
-    "width": 820,
-    "height": 1180,
-    "documentWidth": 820,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "820-old-kategori-erkek-antrenman.jpg"
-  },
-  {
     "route": "/kategori/kadin",
+    "finalRoute": "/kategori/kadin",
     "site": "new",
     "width": 820,
     "height": 1180,
@@ -1263,17 +748,8 @@
     "screenshot": "820-new-kategori-kadin.jpg"
   },
   {
-    "route": "/kategori/kadin",
-    "site": "old",
-    "width": 820,
-    "height": 1180,
-    "documentWidth": 820,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "820-old-kategori-kadin.jpg"
-  },
-  {
     "route": "/kategori/cocuk/forma",
+    "finalRoute": "/kategori/cocuk/forma",
     "site": "new",
     "width": 820,
     "height": 1180,
@@ -1283,17 +759,8 @@
     "screenshot": "820-new-kategori-cocuk-forma.jpg"
   },
   {
-    "route": "/kategori/cocuk/forma",
-    "site": "old",
-    "width": 820,
-    "height": 1180,
-    "documentWidth": 820,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "820-old-kategori-cocuk-forma.jpg"
-  },
-  {
     "route": "/kategori/bebek",
+    "finalRoute": "/kategori/bebek",
     "site": "new",
     "width": 820,
     "height": 1180,
@@ -1303,17 +770,8 @@
     "screenshot": "820-new-kategori-bebek.jpg"
   },
   {
-    "route": "/kategori/bebek",
-    "site": "old",
-    "width": 820,
-    "height": 1180,
-    "documentWidth": 820,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "820-old-kategori-bebek.jpg"
-  },
-  {
     "route": "/kategori/telefon-kiliflari",
+    "finalRoute": "/kategori/telefon-kiliflari",
     "site": "new",
     "width": 820,
     "height": 1180,
@@ -1323,17 +781,8 @@
     "screenshot": "820-new-kategori-telefon-kiliflari.jpg"
   },
   {
-    "route": "/kategori/telefon-kiliflari",
-    "site": "old",
-    "width": 820,
-    "height": 1180,
-    "documentWidth": 820,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "820-old-kategori-telefon-kiliflari.jpg"
-  },
-  {
     "route": "/kategori/sapka",
+    "finalRoute": "/kategori/sapka",
     "site": "new",
     "width": 820,
     "height": 1180,
@@ -1343,17 +792,8 @@
     "screenshot": "820-new-kategori-sapka.jpg"
   },
   {
-    "route": "/kategori/sapka",
-    "site": "old",
-    "width": 820,
-    "height": 1180,
-    "documentWidth": 820,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "820-old-kategori-sapka.jpg"
-  },
-  {
     "route": "/kategori/ev-tekstili/koltuk",
+    "finalRoute": "/kategori/ev-tekstili/koltuk",
     "site": "new",
     "width": 820,
     "height": 1180,
@@ -1363,17 +803,8 @@
     "screenshot": "820-new-kategori-ev-tekstili-koltuk.jpg"
   },
   {
-    "route": "/kategori/ev-tekstili/koltuk",
-    "site": "old",
-    "width": 820,
-    "height": 1180,
-    "documentWidth": 820,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "820-old-kategori-ev-tekstili-koltuk.jpg"
-  },
-  {
     "route": "/kategori/outlet",
+    "finalRoute": "/kategori/outlet",
     "site": "new",
     "width": 820,
     "height": 1180,
@@ -1383,17 +814,8 @@
     "screenshot": "820-new-kategori-outlet.jpg"
   },
   {
-    "route": "/kategori/outlet",
-    "site": "old",
-    "width": 820,
-    "height": 1180,
-    "documentWidth": 820,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "820-old-kategori-outlet.jpg"
-  },
-  {
     "route": "/urun/uluabat-mavi-forma",
+    "finalRoute": "/urun/uluabat-mavi-forma",
     "site": "new",
     "width": 820,
     "height": 1180,
@@ -1403,18 +825,8 @@
     "screenshot": "820-new-urun-uluabat-mavi-forma.jpg"
   },
   {
-    "route": "/urun/uluabat-mavi-forma",
-    "oldRoute": "/urun/nb-2026-2027-700-yil-fetih-formasi",
-    "site": "old",
-    "width": 820,
-    "height": 1180,
-    "documentWidth": 820,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "820-old-urun-nb-2026-2027-700-yil-fetih-formasi.jpg"
-  },
-  {
     "route": "/urun/iphone-11-uyumlu-cinar-yapragi-telefon-kilifi",
+    "finalRoute": "/urun/iphone-11-uyumlu-cinar-yapragi-telefon-kilifi",
     "site": "new",
     "width": 820,
     "height": 1180,
@@ -1424,18 +836,8 @@
     "screenshot": "820-new-urun-iphone-11-uyumlu-cinar-yapragi-telefon-kilifi.jpg"
   },
   {
-    "route": "/urun/iphone-11-uyumlu-cinar-yapragi-telefon-kilifi",
-    "oldRoute": "/urun/bursaspor-telefon-kilifi-iphone-11",
-    "site": "old",
-    "width": 820,
-    "height": 1180,
-    "documentWidth": 820,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "820-old-urun-bursaspor-telefon-kilifi-iphone-11.jpg"
-  },
-  {
     "route": "/urun/bas-kose-tekli-koltuk",
+    "finalRoute": "/urun/bas-kose-tekli-koltuk",
     "site": "new",
     "width": 820,
     "height": 1180,
@@ -1445,18 +847,8 @@
     "screenshot": "820-new-urun-bas-kose-tekli-koltuk.jpg"
   },
   {
-    "route": "/urun/bas-kose-tekli-koltuk",
-    "oldRoute": "/urun/bursaspor-vip-tekli-koltuk",
-    "site": "old",
-    "width": 820,
-    "height": 1180,
-    "documentWidth": 820,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "820-old-urun-bursaspor-vip-tekli-koltuk.jpg"
-  },
-  {
     "route": "/markalar",
+    "finalRoute": "/markalar",
     "site": "new",
     "width": 820,
     "height": 1180,
@@ -1467,6 +859,7 @@
   },
   {
     "route": "/markalar/yesil-hat",
+    "finalRoute": "/markalar/yesil-hat",
     "site": "new",
     "width": 820,
     "height": 1180,
@@ -1477,6 +870,7 @@
   },
   {
     "route": "/siparis/kargo",
+    "finalRoute": "/giris?next=/siparis/kargo",
     "site": "new",
     "width": 820,
     "height": 1180,
@@ -1487,6 +881,7 @@
   },
   {
     "route": "/hesabim/yorumlarim",
+    "finalRoute": "/giris?next=/hesabim/yorumlarim",
     "site": "new",
     "width": 820,
     "height": 1180,
@@ -1497,6 +892,7 @@
   },
   {
     "route": "/kullanim-kosullari",
+    "finalRoute": "/kullanim-kosullari",
     "site": "new",
     "width": 820,
     "height": 1180,
@@ -1506,17 +902,30 @@
     "screenshot": "820-new-kullanim-kosullari.jpg"
   },
   {
-    "route": "/",
-    "site": "old",
-    "width": 1440,
-    "height": 900,
-    "documentWidth": 1440,
+    "route": "/kategori/bebek/kundak",
+    "finalRoute": "/kategori/bebek/kundak",
+    "site": "new",
+    "width": 820,
+    "height": 1180,
+    "documentWidth": 820,
     "imageErrors": [],
     "status": 200,
-    "screenshot": "1440-old-anasayfa.jpg"
+    "screenshot": "820-new-kategori-bebek-kundak.jpg"
+  },
+  {
+    "route": "/kategori/aksesuar/futbol-topu",
+    "finalRoute": "/kategori/aksesuar/futbol-topu",
+    "site": "new",
+    "width": 820,
+    "height": 1180,
+    "documentWidth": 820,
+    "imageErrors": [],
+    "status": 200,
+    "screenshot": "820-new-kategori-aksesuar-futbol-topu.jpg"
   },
   {
     "route": "/",
+    "finalRoute": "/",
     "site": "new",
     "width": 1440,
     "height": 900,
@@ -1527,6 +936,7 @@
   },
   {
     "route": "/arama?q=forma",
+    "finalRoute": "/arama?q=forma",
     "site": "new",
     "width": 1440,
     "height": 900,
@@ -1536,17 +946,8 @@
     "screenshot": "1440-new-arama-q-forma.jpg"
   },
   {
-    "route": "/arama?q=forma",
-    "site": "old",
-    "width": 1440,
-    "height": 900,
-    "documentWidth": 1440,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "1440-old-arama-q-forma.jpg"
-  },
-  {
     "route": "/katalog-arsivi",
+    "finalRoute": "/katalog-arsivi",
     "site": "new",
     "width": 1440,
     "height": 900,
@@ -1556,17 +957,8 @@
     "screenshot": "1440-new-katalog-arsivi.jpg"
   },
   {
-    "route": "/katalog-arsivi",
-    "site": "old",
-    "width": 1440,
-    "height": 900,
-    "documentWidth": 1440,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "1440-old-katalog-arsivi.jpg"
-  },
-  {
     "route": "/en-cok-satanlar",
+    "finalRoute": "/en-cok-satanlar",
     "site": "new",
     "width": 1440,
     "height": 900,
@@ -1576,17 +968,8 @@
     "screenshot": "1440-new-en-cok-satanlar.jpg"
   },
   {
-    "route": "/en-cok-satanlar",
-    "site": "old",
-    "width": 1440,
-    "height": 900,
-    "documentWidth": 1440,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "1440-old-en-cok-satanlar.jpg"
-  },
-  {
     "route": "/koleksiyon/kamp",
+    "finalRoute": "/koleksiyon/kamp",
     "site": "new",
     "width": 1440,
     "height": 900,
@@ -1596,17 +979,8 @@
     "screenshot": "1440-new-koleksiyon-kamp.jpg"
   },
   {
-    "route": "/koleksiyon/kamp",
-    "site": "old",
-    "width": 1440,
-    "height": 900,
-    "documentWidth": 1440,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "1440-old-koleksiyon-kamp.jpg"
-  },
-  {
     "route": "/koleksiyon/antrenman",
+    "finalRoute": "/koleksiyon/antrenman",
     "site": "new",
     "width": 1440,
     "height": 900,
@@ -1616,17 +990,8 @@
     "screenshot": "1440-new-koleksiyon-antrenman.jpg"
   },
   {
-    "route": "/koleksiyon/antrenman",
-    "site": "old",
-    "width": 1440,
-    "height": 900,
-    "documentWidth": 1440,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "1440-old-koleksiyon-antrenman.jpg"
-  },
-  {
     "route": "/sepet",
+    "finalRoute": "/sepet",
     "site": "new",
     "width": 1440,
     "height": 900,
@@ -1636,17 +1001,8 @@
     "screenshot": "1440-new-sepet.jpg"
   },
   {
-    "route": "/sepet",
-    "site": "old",
-    "width": 1440,
-    "height": 900,
-    "documentWidth": 1440,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "1440-old-sepet.jpg"
-  },
-  {
     "route": "/favorilerim",
+    "finalRoute": "/giris?next=/favorilerim",
     "site": "new",
     "width": 1440,
     "height": 900,
@@ -1656,17 +1012,8 @@
     "screenshot": "1440-new-favorilerim.jpg"
   },
   {
-    "route": "/favorilerim",
-    "site": "old",
-    "width": 1440,
-    "height": 900,
-    "documentWidth": 1440,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "1440-old-favorilerim.jpg"
-  },
-  {
     "route": "/giris",
+    "finalRoute": "/giris",
     "site": "new",
     "width": 1440,
     "height": 900,
@@ -1676,17 +1023,8 @@
     "screenshot": "1440-new-giris.jpg"
   },
   {
-    "route": "/giris",
-    "site": "old",
-    "width": 1440,
-    "height": 900,
-    "documentWidth": 1440,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "1440-old-giris.jpg"
-  },
-  {
     "route": "/uye-ol",
+    "finalRoute": "/uye-ol",
     "site": "new",
     "width": 1440,
     "height": 900,
@@ -1696,17 +1034,8 @@
     "screenshot": "1440-new-uye-ol.jpg"
   },
   {
-    "route": "/uye-ol",
-    "site": "old",
-    "width": 1440,
-    "height": 900,
-    "documentWidth": 1440,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "1440-old-uye-ol.jpg"
-  },
-  {
     "route": "/sifremi-unuttum",
+    "finalRoute": "/sifremi-unuttum",
     "site": "new",
     "width": 1440,
     "height": 900,
@@ -1716,17 +1045,8 @@
     "screenshot": "1440-new-sifremi-unuttum.jpg"
   },
   {
-    "route": "/sifremi-unuttum",
-    "site": "old",
-    "width": 1440,
-    "height": 900,
-    "documentWidth": 1440,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "1440-old-sifremi-unuttum.jpg"
-  },
-  {
     "route": "/hakkimizda",
+    "finalRoute": "/hakkimizda",
     "site": "new",
     "width": 1440,
     "height": 900,
@@ -1736,17 +1056,8 @@
     "screenshot": "1440-new-hakkimizda.jpg"
   },
   {
-    "route": "/hakkimizda",
-    "site": "old",
-    "width": 1440,
-    "height": 900,
-    "documentWidth": 1440,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "1440-old-hakkimizda.jpg"
-  },
-  {
     "route": "/sik-sorulan-sorular",
+    "finalRoute": "/sik-sorulan-sorular",
     "site": "new",
     "width": 1440,
     "height": 900,
@@ -1756,17 +1067,8 @@
     "screenshot": "1440-new-sik-sorulan-sorular.jpg"
   },
   {
-    "route": "/sik-sorulan-sorular",
-    "site": "old",
-    "width": 1440,
-    "height": 900,
-    "documentWidth": 1440,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "1440-old-sik-sorulan-sorular.jpg"
-  },
-  {
     "route": "/bize-ulasin",
+    "finalRoute": "/bize-ulasin",
     "site": "new",
     "width": 1440,
     "height": 900,
@@ -1776,17 +1078,8 @@
     "screenshot": "1440-new-bize-ulasin.jpg"
   },
   {
-    "route": "/bize-ulasin",
-    "site": "old",
-    "width": 1440,
-    "height": 900,
-    "documentWidth": 1440,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "1440-old-bize-ulasin.jpg"
-  },
-  {
     "route": "/iade-ve-degisim",
+    "finalRoute": "/iade-ve-degisim",
     "site": "new",
     "width": 1440,
     "height": 900,
@@ -1796,17 +1089,8 @@
     "screenshot": "1440-new-iade-ve-degisim.jpg"
   },
   {
-    "route": "/iade-ve-degisim",
-    "site": "old",
-    "width": 1440,
-    "height": 900,
-    "documentWidth": 1440,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "1440-old-iade-ve-degisim.jpg"
-  },
-  {
     "route": "/gizlilik-ve-guvenlik",
+    "finalRoute": "/gizlilik-ve-guvenlik",
     "site": "new",
     "width": 1440,
     "height": 900,
@@ -1816,17 +1100,8 @@
     "screenshot": "1440-new-gizlilik-ve-guvenlik.jpg"
   },
   {
-    "route": "/gizlilik-ve-guvenlik",
-    "site": "old",
-    "width": 1440,
-    "height": 900,
-    "documentWidth": 1440,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "1440-old-gizlilik-ve-guvenlik.jpg"
-  },
-  {
     "route": "/uyelik-sozlesmesi",
+    "finalRoute": "/uyelik-sozlesmesi",
     "site": "new",
     "width": 1440,
     "height": 900,
@@ -1836,17 +1111,8 @@
     "screenshot": "1440-new-uyelik-sozlesmesi.jpg"
   },
   {
-    "route": "/uyelik-sozlesmesi",
-    "site": "old",
-    "width": 1440,
-    "height": 900,
-    "documentWidth": 1440,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "1440-old-uyelik-sozlesmesi.jpg"
-  },
-  {
     "route": "/mesafeli-satis-sozlesmesi",
+    "finalRoute": "/mesafeli-satis-sozlesmesi",
     "site": "new",
     "width": 1440,
     "height": 900,
@@ -1856,17 +1122,8 @@
     "screenshot": "1440-new-mesafeli-satis-sozlesmesi.jpg"
   },
   {
-    "route": "/mesafeli-satis-sozlesmesi",
-    "site": "old",
-    "width": 1440,
-    "height": 900,
-    "documentWidth": 1440,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "1440-old-mesafeli-satis-sozlesmesi.jpg"
-  },
-  {
     "route": "/siparis-ve-teslimat",
+    "finalRoute": "/siparis-ve-teslimat",
     "site": "new",
     "width": 1440,
     "height": 900,
@@ -1876,17 +1133,8 @@
     "screenshot": "1440-new-siparis-ve-teslimat.jpg"
   },
   {
-    "route": "/siparis-ve-teslimat",
-    "site": "old",
-    "width": 1440,
-    "height": 900,
-    "documentWidth": 1440,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "1440-old-siparis-ve-teslimat.jpg"
-  },
-  {
     "route": "/kvkk",
+    "finalRoute": "/kvkk",
     "site": "new",
     "width": 1440,
     "height": 900,
@@ -1896,17 +1144,8 @@
     "screenshot": "1440-new-kvkk.jpg"
   },
   {
-    "route": "/kvkk",
-    "site": "old",
-    "width": 1440,
-    "height": 900,
-    "documentWidth": 1440,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "1440-old-kvkk.jpg"
-  },
-  {
     "route": "/magazalarimiz",
+    "finalRoute": "/magazalarimiz",
     "site": "new",
     "width": 1440,
     "height": 900,
@@ -1916,17 +1155,8 @@
     "screenshot": "1440-new-magazalarimiz.jpg"
   },
   {
-    "route": "/magazalarimiz",
-    "site": "old",
-    "width": 1440,
-    "height": 900,
-    "documentWidth": 1440,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "1440-old-magazalarimiz.jpg"
-  },
-  {
     "route": "/kargom-nerede",
+    "finalRoute": "/kargom-nerede",
     "site": "new",
     "width": 1440,
     "height": 900,
@@ -1936,17 +1166,8 @@
     "screenshot": "1440-new-kargom-nerede.jpg"
   },
   {
-    "route": "/kargom-nerede",
-    "site": "old",
-    "width": 1440,
-    "height": 900,
-    "documentWidth": 1440,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "1440-old-kargom-nerede.jpg"
-  },
-  {
     "route": "/olmayan-sayfa",
+    "finalRoute": "/olmayan-sayfa",
     "site": "new",
     "width": 1440,
     "height": 900,
@@ -1956,17 +1177,8 @@
     "screenshot": "1440-new-olmayan-sayfa.jpg"
   },
   {
-    "route": "/olmayan-sayfa",
-    "site": "old",
-    "width": 1440,
-    "height": 900,
-    "documentWidth": 1440,
-    "imageErrors": [],
-    "status": 404,
-    "screenshot": "1440-old-olmayan-sayfa.jpg"
-  },
-  {
     "route": "/kategori/forma",
+    "finalRoute": "/kategori/forma",
     "site": "new",
     "width": 1440,
     "height": 900,
@@ -1976,17 +1188,8 @@
     "screenshot": "1440-new-kategori-forma.jpg"
   },
   {
-    "route": "/kategori/forma",
-    "site": "old",
-    "width": 1440,
-    "height": 900,
-    "documentWidth": 1440,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "1440-old-kategori-forma.jpg"
-  },
-  {
     "route": "/kategori/erkek/antrenman",
+    "finalRoute": "/kategori/erkek/antrenman",
     "site": "new",
     "width": 1440,
     "height": 900,
@@ -1996,17 +1199,8 @@
     "screenshot": "1440-new-kategori-erkek-antrenman.jpg"
   },
   {
-    "route": "/kategori/erkek/antrenman",
-    "site": "old",
-    "width": 1440,
-    "height": 900,
-    "documentWidth": 1440,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "1440-old-kategori-erkek-antrenman.jpg"
-  },
-  {
     "route": "/kategori/kadin",
+    "finalRoute": "/kategori/kadin",
     "site": "new",
     "width": 1440,
     "height": 900,
@@ -2016,17 +1210,8 @@
     "screenshot": "1440-new-kategori-kadin.jpg"
   },
   {
-    "route": "/kategori/kadin",
-    "site": "old",
-    "width": 1440,
-    "height": 900,
-    "documentWidth": 1440,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "1440-old-kategori-kadin.jpg"
-  },
-  {
     "route": "/kategori/cocuk/forma",
+    "finalRoute": "/kategori/cocuk/forma",
     "site": "new",
     "width": 1440,
     "height": 900,
@@ -2036,17 +1221,8 @@
     "screenshot": "1440-new-kategori-cocuk-forma.jpg"
   },
   {
-    "route": "/kategori/cocuk/forma",
-    "site": "old",
-    "width": 1440,
-    "height": 900,
-    "documentWidth": 1440,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "1440-old-kategori-cocuk-forma.jpg"
-  },
-  {
     "route": "/kategori/bebek",
+    "finalRoute": "/kategori/bebek",
     "site": "new",
     "width": 1440,
     "height": 900,
@@ -2056,17 +1232,8 @@
     "screenshot": "1440-new-kategori-bebek.jpg"
   },
   {
-    "route": "/kategori/bebek",
-    "site": "old",
-    "width": 1440,
-    "height": 900,
-    "documentWidth": 1440,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "1440-old-kategori-bebek.jpg"
-  },
-  {
     "route": "/kategori/telefon-kiliflari",
+    "finalRoute": "/kategori/telefon-kiliflari",
     "site": "new",
     "width": 1440,
     "height": 900,
@@ -2076,17 +1243,8 @@
     "screenshot": "1440-new-kategori-telefon-kiliflari.jpg"
   },
   {
-    "route": "/kategori/telefon-kiliflari",
-    "site": "old",
-    "width": 1440,
-    "height": 900,
-    "documentWidth": 1440,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "1440-old-kategori-telefon-kiliflari.jpg"
-  },
-  {
     "route": "/kategori/sapka",
+    "finalRoute": "/kategori/sapka",
     "site": "new",
     "width": 1440,
     "height": 900,
@@ -2096,17 +1254,8 @@
     "screenshot": "1440-new-kategori-sapka.jpg"
   },
   {
-    "route": "/kategori/sapka",
-    "site": "old",
-    "width": 1440,
-    "height": 900,
-    "documentWidth": 1440,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "1440-old-kategori-sapka.jpg"
-  },
-  {
     "route": "/kategori/ev-tekstili/koltuk",
+    "finalRoute": "/kategori/ev-tekstili/koltuk",
     "site": "new",
     "width": 1440,
     "height": 900,
@@ -2116,17 +1265,8 @@
     "screenshot": "1440-new-kategori-ev-tekstili-koltuk.jpg"
   },
   {
-    "route": "/kategori/ev-tekstili/koltuk",
-    "site": "old",
-    "width": 1440,
-    "height": 900,
-    "documentWidth": 1440,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "1440-old-kategori-ev-tekstili-koltuk.jpg"
-  },
-  {
     "route": "/kategori/outlet",
+    "finalRoute": "/kategori/outlet",
     "site": "new",
     "width": 1440,
     "height": 900,
@@ -2136,17 +1276,8 @@
     "screenshot": "1440-new-kategori-outlet.jpg"
   },
   {
-    "route": "/kategori/outlet",
-    "site": "old",
-    "width": 1440,
-    "height": 900,
-    "documentWidth": 1440,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "1440-old-kategori-outlet.jpg"
-  },
-  {
     "route": "/urun/uluabat-mavi-forma",
+    "finalRoute": "/urun/uluabat-mavi-forma",
     "site": "new",
     "width": 1440,
     "height": 900,
@@ -2156,18 +1287,8 @@
     "screenshot": "1440-new-urun-uluabat-mavi-forma.jpg"
   },
   {
-    "route": "/urun/uluabat-mavi-forma",
-    "oldRoute": "/urun/nb-2026-2027-700-yil-fetih-formasi",
-    "site": "old",
-    "width": 1440,
-    "height": 900,
-    "documentWidth": 1440,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "1440-old-urun-nb-2026-2027-700-yil-fetih-formasi.jpg"
-  },
-  {
     "route": "/urun/iphone-11-uyumlu-cinar-yapragi-telefon-kilifi",
+    "finalRoute": "/urun/iphone-11-uyumlu-cinar-yapragi-telefon-kilifi",
     "site": "new",
     "width": 1440,
     "height": 900,
@@ -2177,18 +1298,8 @@
     "screenshot": "1440-new-urun-iphone-11-uyumlu-cinar-yapragi-telefon-kilifi.jpg"
   },
   {
-    "route": "/urun/iphone-11-uyumlu-cinar-yapragi-telefon-kilifi",
-    "oldRoute": "/urun/bursaspor-telefon-kilifi-iphone-11",
-    "site": "old",
-    "width": 1440,
-    "height": 900,
-    "documentWidth": 1440,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "1440-old-urun-bursaspor-telefon-kilifi-iphone-11.jpg"
-  },
-  {
     "route": "/urun/bas-kose-tekli-koltuk",
+    "finalRoute": "/urun/bas-kose-tekli-koltuk",
     "site": "new",
     "width": 1440,
     "height": 900,
@@ -2198,18 +1309,8 @@
     "screenshot": "1440-new-urun-bas-kose-tekli-koltuk.jpg"
   },
   {
-    "route": "/urun/bas-kose-tekli-koltuk",
-    "oldRoute": "/urun/bursaspor-vip-tekli-koltuk",
-    "site": "old",
-    "width": 1440,
-    "height": 900,
-    "documentWidth": 1440,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "1440-old-urun-bursaspor-vip-tekli-koltuk.jpg"
-  },
-  {
     "route": "/markalar",
+    "finalRoute": "/markalar",
     "site": "new",
     "width": 1440,
     "height": 900,
@@ -2220,6 +1321,7 @@
   },
   {
     "route": "/markalar/yesil-hat",
+    "finalRoute": "/markalar/yesil-hat",
     "site": "new",
     "width": 1440,
     "height": 900,
@@ -2230,6 +1332,7 @@
   },
   {
     "route": "/siparis/kargo",
+    "finalRoute": "/giris?next=/siparis/kargo",
     "site": "new",
     "width": 1440,
     "height": 900,
@@ -2240,6 +1343,7 @@
   },
   {
     "route": "/hesabim/yorumlarim",
+    "finalRoute": "/giris?next=/hesabim/yorumlarim",
     "site": "new",
     "width": 1440,
     "height": 900,
@@ -2250,6 +1354,7 @@
   },
   {
     "route": "/kullanim-kosullari",
+    "finalRoute": "/kullanim-kosullari",
     "site": "new",
     "width": 1440,
     "height": 900,
@@ -2257,5 +1362,27 @@
     "imageErrors": [],
     "status": 200,
     "screenshot": "1440-new-kullanim-kosullari.jpg"
+  },
+  {
+    "route": "/kategori/bebek/kundak",
+    "finalRoute": "/kategori/bebek/kundak",
+    "site": "new",
+    "width": 1440,
+    "height": 900,
+    "documentWidth": 1440,
+    "imageErrors": [],
+    "status": 200,
+    "screenshot": "1440-new-kategori-bebek-kundak.jpg"
+  },
+  {
+    "route": "/kategori/aksesuar/futbol-topu",
+    "finalRoute": "/kategori/aksesuar/futbol-topu",
+    "site": "new",
+    "width": 1440,
+    "height": 900,
+    "documentWidth": 1440,
+    "imageErrors": [],
+    "status": 200,
+    "screenshot": "1440-new-kategori-aksesuar-futbol-topu.jpg"
   }
 ]
