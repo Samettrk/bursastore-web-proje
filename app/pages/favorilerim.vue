@@ -2,6 +2,7 @@
 import { computed, watch } from 'vue'
 import type { ProductCard, PageResult } from '~/types/catalog'
 const favorites = useFavoritesStore(), auth = useAuthStore()
+definePageMeta({middleware:'auth'})
 usePageMeta('Favorilerim','Favori taraftar ürünlerinizi inceleyin.')
 const ids = computed(() => favorites.ids.join(','))
 const { data, pending, error, execute } = useFetch<PageResult<ProductCard>>('/api/products', {

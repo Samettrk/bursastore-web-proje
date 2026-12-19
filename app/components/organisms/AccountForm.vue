@@ -3,7 +3,9 @@ import { computed, reactive, ref } from 'vue'
 const props = withDefaults(defineProps<{ mode: 'login' | 'register' | 'reset'; prefix?: string }>(),{prefix:'auth'})
 const emit = defineEmits<{ success: [] }>()
 const auth = useAuthStore(), ui = useUiStore()
-const fields = reactive({ email:'', password:'', confirm:'', terms:false, code:'', firstName:'', lastName:'' })
+const route = useRoute()
+const nextQuery = computed(() => typeof route.query.next === 'string' ? { next: safeRedirect(route.query.next) } : {})
+const fields = reactive({ email:'', password:'', confirm:'', terms:false, code:'', firstName:'', lastName:'', phone:'', birthDate:'', emailOffers:false, smsOffers:false })
 const { errors, validate } = useFormValidation(fields)
 const demoCode = ref('')
 const busy = ref(false), result = ref(''), failure = ref('')
@@ -22,6 +24,8 @@ async function submit(demo = false) {
       confirm: () => fields.password === fields.confirm ? '' : 'Şifreler eşleşmiyor.',
       firstName: () => fields.firstName.trim().length >= 2 ? '' : 'Adınızı yazın.',
       lastName: () => fields.lastName.trim().length >= 2 ? '' : 'Soyadınızı yazın.',
+      phone: () => validPhone(fields.phone) ? '' : 'Geçerli bir cep telefonu yazın.',
+      birthDate: () => fields.birthDate && new Date(fields.birthDate + 'T00:00:00').getTime() < new Date().setHours(0,0,0,0) ? '' : 'Bugünden önceki bir doğum tarihi seçin.',
       terms: () => fields.terms ? '' : 'Üyelik koşullarını onaylayın.'
     } : {})
   })) return
@@ -41,7 +45,12 @@ async function submit(demo = false) {
       }
       return
     } else if (props.mode === 'register') {
-      await auth.register({ ...fields, firstName:fields.firstName.trim(), lastName:fields.lastName.trim() })
+      await auth.register({
+        email: fields.email, password: fields.password, terms: fields.terms,
+        firstName: fields.firstName.trim(), lastName: fields.lastName.trim(),
+        phone: fields.phone.trim(), birthDate: fields.birthDate,
+        permissions: { email: fields.emailOffers, sms: fields.smsOffers }
+      })
     } else await auth.login(fields)
     ui.notify(demo ? 'Demo kullanıcı ile giriş yapıldı.' : 'Oturum açıldı.')
     emit('success')
@@ -51,6 +60,10 @@ async function submit(demo = false) {
 }
 </script>
 <template>
+  <nav v-if="mode !== 'reset'" class="account-options" aria-label="Üyelik işlemleri">
+    <NuxtLink :to="{ path:'/giris', query:nextQuery }" :aria-current="mode === 'login' ? 'page' : undefined">Giriş Yap</NuxtLink>
+    <NuxtLink :to="{ path:'/uye-ol', query:nextQuery }" :aria-current="mode === 'register' ? 'page' : undefined">Üye Ol</NuxtLink>
+  </nav>
   <form class="form-stack" novalidate @submit.prevent="submit()">
     <template v-if="mode === 'register'">
       <FormField :id="fieldId('first-name')" label="Ad" :error="errors.firstName"><BaseInput :id="fieldId('first-name')" v-model="fields.firstName" autocomplete="given-name" /></FormField>
@@ -65,8 +78,17 @@ async function submit(demo = false) {
     <FormField v-if="demoCode" :id="fieldId('reset-confirm')" label="Yeni Şifre Tekrar" :error="errors.confirm"><BaseInput :id="fieldId('reset-confirm')" v-model="fields.confirm" type="password" /></FormField>
     <template v-if="mode === 'register'">
       <FormField :id="fieldId('confirm')" label="Şifre Tekrar" :error="errors.confirm"><BaseInput :id="fieldId('confirm')" v-model="fields.confirm" type="password" autocomplete="new-password" /></FormField>
+      <p class="registration-note">Eğitim demosu için örnek telefon ve doğum tarihi girin.</p>
+      <FormField :id="fieldId('birth-date')" label="Doğum Tarihi" :error="errors.birthDate">
+        <template #default="{ errorId }"><BaseInput :id="fieldId('birth-date')" v-model="fields.birthDate" type="date" autocomplete="bday" :invalid="!!errors.birthDate" :describedby="errorId" /></template>
+      </FormField>
+      <FormField :id="fieldId('phone')" label="Cep Telefonu" :error="errors.phone">
+        <template #default="{ errorId }"><BaseInput :id="fieldId('phone')" v-model="fields.phone" type="tel" autocomplete="tel" :maxlength="22" :invalid="!!errors.phone" :describedby="errorId" /></template>
+      </FormField>
+      <BaseCheckbox v-model="fields.emailOffers">Kampanyalar için e-posta tercihi</BaseCheckbox>
+      <BaseCheckbox v-model="fields.smsOffers">Kampanyalar için SMS tercihi</BaseCheckbox>
       <BaseCheckbox v-model="fields.terms">Üyelik koşullarını kabul ediyorum.</BaseCheckbox>
-      <BaseLink to="/uyelik-sozlesmesi">Üyelik koşulları</BaseLink>
+      <div class="row"><BaseLink to="/uyelik-sozlesmesi">Üyelik koşulları</BaseLink><BaseLink to="/kvkk">Kişisel veriler</BaseLink></div>
       <p v-if="errors.terms" class="field-error" role="alert">{{ errors.terms }}</p>
     </template>
     <p v-if="failure" class="field-error" role="alert">{{ failure }}</p>
@@ -74,8 +96,14 @@ async function submit(demo = false) {
     <BaseButton type="submit" :loading="busy">{{ label }}</BaseButton>
     <template v-if="mode === 'login'">
       <BaseButton variant="secondary" :disabled="busy || auth.mode === 'cloud'" @click="submit(true)">Demo Kullanıcı ile Giriş</BaseButton>
-      <div class="between"><BaseLink to="/sifremi-unuttum">Şifremi Unuttum</BaseLink><BaseLink to="/uye-ol">Üye Ol</BaseLink></div>
+      <NuxtLink :to="{ path:'/sifremi-unuttum', query:nextQuery }">Şifremi Unuttum</NuxtLink>
     </template>
-    <BaseLink v-else to="/giris">Girişe Dön</BaseLink>
+    <NuxtLink v-else-if="mode === 'reset'" :to="{ path:'/giris', query:nextQuery }">Girişe Dön</NuxtLink>
   </form>
 </template>
+<style scoped>
+.account-options { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:12px; }
+.account-options a { padding:8px 16px; border-radius:var(--radius-sm); }
+.account-options a[aria-current] { background:#edf5ee; color:var(--color-primary); font-weight:700; }
+.registration-note { color:var(--color-muted); font-size:13px; margin:0; }
+</style>

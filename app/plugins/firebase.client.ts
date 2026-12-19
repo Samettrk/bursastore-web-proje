@@ -5,7 +5,7 @@ import {
 } from 'firebase/auth'
 import type { User } from 'firebase/auth'
 import { connectFirestoreEmulator, doc, getDoc, getFirestore, writeBatch } from 'firebase/firestore'
-import type { AccountDriver, CustomerData, Identity } from '~/types/session'
+import type { AccountDriver, CustomerProfileDocument, Identity } from '~/types/session'
 
 function identity(user: User): Identity { return { id: user.uid, email: user.email ?? '' } }
 
@@ -63,8 +63,11 @@ export default defineNuxtPlugin(() => {
         },
         async load(user) {
           const [profile, ...documents] = await Promise.all([getDoc(root(user.id)), ...fields.map(field => getDoc(detail(user.id, field)))])
+          const account = profile.data() as CustomerProfileDocument | undefined
+          const { supportTickets, ...profileData } = account ?? {}
           return {
-            profile: profile.data() as CustomerData['profile'] | undefined,
+            profile: account ? profileData as CustomerProfileDocument : undefined,
+            supportTickets,
             ...Object.fromEntries(documents.flatMap((snapshot, index) => snapshot.exists() ? [[fields[index], snapshot.data().value]] : []))
           }
         },
@@ -72,7 +75,7 @@ export default defineNuxtPlugin(() => {
           const id = data.profile.id
           if (auth.currentUser?.uid !== id) throw Error('Oturum değişti.')
           const batch = writeBatch(db)
-          batch.set(root(id), data.profile)
+          batch.set(root(id), { ...data.profile, supportTickets:data.supportTickets })
           for (const field of fields) batch.set(detail(id, field), { value: data[field] })
           await batch.commit()
         }

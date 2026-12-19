@@ -1,4 +1,4 @@
-import type { Address, CartItem, Credentials, CustomerReview, Order, Registration, UserProfile } from './customer'
+import type { Address, CartItem, Credentials, CustomerReview, Order, Registration, SupportTicket, UserProfile } from './customer'
 
 export interface CustomerData {
   profile: UserProfile
@@ -7,7 +7,9 @@ export interface CustomerData {
   favorites: number[]
   orders: Order[]
   reviews: CustomerReview[]
+  supportTickets: SupportTicket[]
 }
+export type CustomerProfileDocument = UserProfile & { supportTickets?: SupportTicket[] }
 export interface Identity {
   id: string
   email: string

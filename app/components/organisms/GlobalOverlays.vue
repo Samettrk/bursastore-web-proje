@@ -23,9 +23,11 @@ watch(() => route.fullPath, () => ui.show(null))
     <StatePanel v-if="!cart.ready" title="Sepet yükleniyor" loading />
     <StatePanel v-else-if="!cart.count" title="Sepetiniz boş" />
     <template v-else>
-      <CartLine v-for="line in cart.lines" :key="line.key" :line="line" @quantity="cart.update(line.key,$event)" @remove="cart.remove(line.key)" />
-      <div class="between"><strong>Ara toplam</strong><BasePrice :value="cart.total" /></div>
-      <BaseButton to="/sepet" @click="ui.show(null)">Sepete Git</BaseButton>
+      <p aria-live="polite">Toplam {{ cart.count }} ürün</p>
+      <CartLine v-for="line in cart.lines" :key="line.key" :line="line" :limit="cart.quantityLimit(line)" @quantity="cart.update(line.key,$event)" @remove="cart.remove(line.key)" />
+      <div class="between"><strong>Ara toplam</strong><BasePrice :value="cart.subtotal" /></div>
+      <div class="row"><BaseButton to="/sepet" variant="secondary" @click="ui.show(null)">Sepete Git</BaseButton><BaseButton to="/siparis/teslimat" @click="ui.show(null)">Siparişi Tamamla</BaseButton></div>
+      <BaseButton variant="secondary" @click="ui.show(null)">Alışverişe Devam Et</BaseButton>
     </template>
   </ShopDialog>
   <ShopDialog v-if="ui.overlay === 'login'" title="Üye Girişi" @close="ui.show(null)"><AccountForm prefix="modal-auth" mode="login" @success="ui.show(null)" /></ShopDialog>

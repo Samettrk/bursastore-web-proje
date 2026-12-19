@@ -1,5 +1,7 @@
 import type { Product } from './catalog'
 
+export type Invoice = { kind: 'individual' } | { kind: 'company'; company: string; taxOffice: string; taxNumber: string }
+
 export interface Address {
   id: string
   title: string
@@ -9,6 +11,8 @@ export interface Address {
   district: string
   street: string
   isDefault: boolean
+  postalCode?: string
+  invoice?: Invoice
 }
 export interface UserProfile {
   id: string
@@ -20,7 +24,11 @@ export interface UserProfile {
   permissions: { email: boolean; sms: boolean }
 }
 export interface Credentials { email: string; password: string }
-export interface Registration extends Credentials { firstName: string; lastName: string; terms: boolean }
+export interface Registration extends Credentials, Partial<Pick<UserProfile, 'phone' | 'birthDate' | 'permissions'>> {
+  firstName: string
+  lastName: string
+  terms: boolean
+}
 export interface Personalization { name: string; number: string }
 export interface CartItem {
   key: string
@@ -31,12 +39,14 @@ export interface CartItem {
   personalization: Personalization | null
 }
 export interface ShippingOption { id: string; name: string; price: number; estimate: string }
+export interface CheckoutDraft { address: Address | null; shipping: ShippingOption | null; billingAddressId?: string; note?: string }
 export type PaymentMethod = 'demo-card' | 'transfer' | 'cash'
 export type OrderStatus = 'Hazırlanıyor' | 'Kargoda' | 'Teslim edildi' | 'İptal edildi' | 'İade talebi'
 export interface Order {
   id: string
   createdAt: string
   address: Address
+  billingAddress?: Address
   shipping: ShippingOption
   lines: CartItem[]
   total: number
@@ -48,3 +58,4 @@ export interface Order {
   installments?: number
 }
 export interface CustomerReview { id: string; slug: string; name: string; rating: number; comment: string; date: string }
+export interface SupportTicket { id: string; category: string; subject: string; message: string; createdAt: string }

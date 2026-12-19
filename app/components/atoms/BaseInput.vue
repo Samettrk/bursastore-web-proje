@@ -9,6 +9,7 @@ const props = defineProps({
   type: { type: String, default: 'text' },
   id: { type: String, default: undefined },
   name: { type: String, default: undefined },
+  list: { type: String, default: undefined },
   placeholder: { type: String, default: '' },
   invalid: { type: Boolean, default: false },
   disabled: { type: Boolean, default: false },
@@ -42,6 +43,7 @@ function onInput (event: Event) {
       class="input__field"
       :type="currentType"
       :name="name"
+      :list="list"
       :value="modelValue"
       :placeholder="placeholder"
       :disabled="disabled"

@@ -5,6 +5,10 @@ export const installmentPlans = [
   { count:1, rate:0 }, { count:2, rate:0 }, { count:3, rate:.039 }, { count:6, rate:.079 }, { count:9, rate:.119 }
 ]
 export const installmentFee = (amount: number, rate: number) => Math.round(amount * rate * 100) / 100
+export const demoGiftCodes = [
+  { code:'BURSA10', title:'%10 indirim', minimum:0, rate:.10, amount:0 },
+  { code:'TIMSAH100', title:'100 TL indirim', minimum:1000, rate:0, amount:100 }
+]
 
 const prefix = 'bursa-course:'
 export function readLocal<T>(key: string, fallback: T): T {

@@ -39,13 +39,7 @@ function account() {
         </div>
         <BaseLogo class="brand" />
         <nav aria-label="Kategoriler" class="desktop-nav">
-          <div v-for="category in catalog.categories" :key="category.slug" class="nav-item">
-            <NuxtLink :to="'/kategori/' + category.slug" :class="{ outlet: category.slug === 'outlet' }">{{ category.name }}</NuxtLink>
-            <div v-if="category.children?.length" class="mega">
-              <NuxtLink :to="'/kategori/' + category.slug"><strong>Tüm {{ category.title }} Ürünleri</strong></NuxtLink>
-              <NuxtLink v-for="child in category.children" :key="child.slug" :to="'/kategori/' + category.slug + '/' + child.slug">{{ child.name }}</NuxtLink>
-            </div>
-          </div>
+          <NuxtLink v-for="category in catalog.categories" :key="category.slug" class="nav-item" :class="{ outlet: category.slug === 'outlet' }" :to="'/kategori/' + category.slug">{{ category.name }}</NuxtLink>
         </nav>
         <div class="header-search" @focusin="focused = true" @focusout="focused = ($event.currentTarget as HTMLElement).contains($event.relatedTarget as Node | null)">
           <SearchBox v-model="query" :suggestions="focused ? found?.items ?? [] : []" @search="search" />
@@ -79,12 +73,9 @@ function account() {
 .bar { min-height:var(--header-height); background:white; border-radius:70px; box-shadow:var(--shadow-sm); display:flex; align-items:center; gap:14px; padding:0 clamp(12px,3vw,44px); }
 .brand { flex:none; white-space:nowrap; }
 .desktop-nav { display:flex; justify-content:space-between; align-items:stretch; flex:1; align-self:stretch; gap:7px; font-size:clamp(9px,.77vw,12px); font-weight:800; }
-.nav-item { position:relative; display:flex; align-items:center; text-align:center; line-height:1.22; }
-.nav-item a:hover,.nav-item a.router-link-active { color:var(--color-primary); }
+.nav-item { display:flex; align-items:center; text-align:center; line-height:1.22; }
+.nav-item:hover,.nav-item.router-link-active { color:var(--color-primary); }
 .outlet { color:var(--color-danger); }
-.mega { display:none; position:absolute; min-width:185px; top:100%; left:-9px; z-index:51; background:white; box-shadow:var(--shadow-md); text-align:left; border-radius:12px; border:1px solid var(--color-border); padding:8px; }
-.nav-item:hover .mega,.nav-item:focus-within .mega { display:grid; }
-.mega a { padding:9px; }
 .header-search { width:clamp(115px,10.5vw,155px); flex:none; }
 .header-actions,.compact { display:flex; align-items:center; gap:8px; }
 .compact { display:none; }

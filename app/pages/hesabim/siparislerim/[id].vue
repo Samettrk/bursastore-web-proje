@@ -28,7 +28,8 @@ function submit() {
         <ul><li v-for="line in order.lines" :key="line.key"><BaseLink :to="'/urun/' + line.product.slug">{{ line.product.name }}</BaseLink> × {{ line.quantity }} <span v-if="line.size">· {{ line.size }}</span></li></ul>
         <div class="row"><BaseButton v-if="order.status === 'Hazırlanıyor'" variant="danger" @click="dialog = 'cancel'; error = ''">Siparişi İptal Et</BaseButton><BaseButton v-if="order.status === 'Teslim edildi' && order.lines.some(line => !line.personalization)" variant="secondary" @click="dialog = 'return'; error = ''">İade Talebi Oluştur</BaseButton></div>
       </article>
-      <AddressCard :address="order.address" />
+      <section class="flow"><h2>Teslimat Adresi</h2><AddressCard :address="order.address" /></section>
+      <section v-if="order.billingAddress" class="flow"><h2>Fatura Adresi</h2><AddressCard :address="order.billingAddress" /></section>
     </template>
     <ShopDialog v-if="dialog" :title="dialog === 'cancel' ? 'İptali Onayla' : 'İade Talebi'" @close="dialog = null">
       <form class="form-stack" @submit.prevent="submit">

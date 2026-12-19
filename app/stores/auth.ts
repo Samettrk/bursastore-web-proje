@@ -1,7 +1,7 @@
 import { ref, watch } from 'vue'
 import { defineStore } from 'pinia'
 import { demoOrder } from '~/data/demo-order'
-import type { Address, Credentials, Order, Registration, UserProfile } from '~/types/customer'
+import type { Address, Credentials, Order, Registration, SupportTicket, UserProfile } from '~/types/customer'
 import type { AccountDriver, CustomerData, Identity } from '~/types/session'
 import { demoAccountDriver, demoCredentials } from '~/utils/demo-account'
 
@@ -22,6 +22,7 @@ const accountDefaults = (identity: Identity): UserProfile => ({
 export const useAuthStore = defineStore('auth', () => {
   const profile = ref<UserProfile | null>(null)
   const addresses = ref<Address[]>([])
+  const supportTickets = ref<SupportTicket[]>([])
   const ready = ref(false)
   const mode = ref('local')
   const failure = ref('')
@@ -40,6 +41,7 @@ export const useAuthStore = defineStore('auth', () => {
     activeIdentity = undefined
     profile.value = null
     addresses.value = []
+    supportTickets.value = []
     orders.orders = []
     orders.reviews = []
     const saved = readLocal('guest-cart', guestCart)
@@ -49,7 +51,7 @@ export const useAuthStore = defineStore('auth', () => {
     favorites.ids = readLocal<number[]>('guest-favorites', [])
   }
 
-  async function attach(identity: Identity, mergeGuest: boolean) {
+  async function attach(identity: Identity, mergeGuest: boolean, registration?: Registration) {
     const stored = await driver.load(identity)
     const incoming = stored.cart ?? guestCart
     const visitor = mergeGuest ? [...cart.lines] : []
@@ -59,8 +61,15 @@ export const useAuthStore = defineStore('auth', () => {
     syncing = true
     try {
       activeIdentity = identity.id
-      profile.value = { ...accountDefaults(identity), ...stored.profile, id: identity.id, email: identity.email }
+      const defaults = accountDefaults(identity)
+      profile.value = { ...defaults, ...stored.profile, id: identity.id, email: identity.email }
+      if (registration && !stored.profile) {
+        profile.value.phone = registration.phone ?? defaults.phone
+        profile.value.birthDate = registration.birthDate ?? defaults.birthDate
+        profile.value.permissions = registration.permissions ?? defaults.permissions
+      }
       addresses.value = stored.addresses ?? []
+      supportTickets.value = stored.supportTickets ?? []
       orders.orders = stored.orders ?? []
       orders.reviews = stored.reviews ?? []
       cart.lines = [...incoming.lines, ...visitor.filter(line => !incoming.lines.some(other => other.key === line.key))]
@@ -113,7 +122,7 @@ export const useAuthStore = defineStore('auth', () => {
   function snapshot(user: UserProfile): CustomerData {
     return JSON.parse(JSON.stringify({
       profile:user, addresses:addresses.value, cart:currentBasket(), favorites:favorites.ids,
-      orders:orders.orders, reviews:orders.reviews
+      orders:orders.orders, reviews:orders.reviews, supportTickets:supportTickets.value
     })) as CustomerData
   }
 
@@ -151,7 +160,8 @@ export const useAuthStore = defineStore('auth', () => {
   }
   async function register(data: Registration) {
     await init()
-    await attach(await driver.register({ ...data, email: data.email.trim().toLowerCase() }), !profile.value)
+    await attach(await driver.register({ ...data, email: data.email.trim().toLowerCase() }), !profile.value, data)
+    await queue
   }
   async function loginDemo() {
     try { await login(demoCredentials) }
@@ -159,7 +169,7 @@ export const useAuthStore = defineStore('auth', () => {
       try { await register({ ...demoCredentials, firstName: 'Deniz', lastName: 'Örnek', terms: true }) }
       catch { await login(demoCredentials) }
     }
-    if (!addresses.value.length) saveAddress({ id: '', title: 'Ev', name: 'Deniz Örnek', phone: '5550000000', city: 'Bursa', district: 'Osmangazi', street: 'Örnek Mahallesi 1. Sokak No 1', isDefault: true })
+    if (!addresses.value.length) await saveAddress({ id: '', title: 'Ev', name: 'Deniz Örnek', phone: '5550000000', city: 'Bursa', district: 'Osmangazi', street: 'Örnek Mahallesi 1. Sokak No 1', isDefault: true })
     const address = addresses.value[0]
     if (address && !orders.get('BS-DEMO-001')) orders.orders = [demoOrder(address), ...orders.orders]
   }
@@ -176,15 +186,48 @@ export const useAuthStore = defineStore('auth', () => {
     await queue
     return profile.value?.id === id && !failure.value
   }
-  function saveAddress(address: Address) {
+  function commitAccountChange(update: (data: CustomerData) => CustomerData, apply: (data: CustomerData) => void, errorMessage: string) {
+    const uid = activeIdentity
+    const saved = queue.then(async () => {
+      if (!uid || !profile.value || activeIdentity !== uid) return false
+      const next = update(snapshot(profile.value))
+      await driver.write(next)
+      if (activeIdentity !== uid) return false
+      syncing = true
+      try {
+        apply(next)
+        failure.value = ''
+      } finally { syncing = false }
+      return true
+    }).catch(() => {
+      failure.value = errorMessage
+      return false
+    })
+    queue = saved.then(() => undefined)
+    return saved
+  }
+  function commitAddresses(update: (current: Address[]) => Address[]) {
+    return commitAccountChange(data => ({ ...data, addresses:update(data.addresses) }), data => { addresses.value = data.addresses }, 'Adres değişiklikleri kaydedilemedi.')
+  }
+  function createSupportTicket(details: Omit<SupportTicket, 'id' | 'createdAt'>) {
+    const ticket = { ...details, id:crypto.randomUUID(), createdAt:new Date().toISOString() }
+    return commitAccountChange(data => ({ ...data, supportTickets:[ticket, ...data.supportTickets] }), data => { supportTickets.value = data.supportTickets }, 'Destek talebi kaydedilemedi.')
+  }
+  async function saveAddress(address: Address) {
     const id = address.id || crypto.randomUUID()
-    const rest = addresses.value.filter(item => item.id !== id).map(item => address.isDefault ? { ...item, isDefault: false } : item)
-    addresses.value = [...rest, { ...address, id, isDefault: address.isDefault || !rest.some(item => item.isDefault) }]
+    const saved = await commitAddresses(current => {
+      const rest = current.filter(item => item.id !== id).map(item => address.isDefault ? { ...item, isDefault: false } : item)
+      return [...rest, { ...address, id, isDefault: address.isDefault || !rest.some(item => item.isDefault) }]
+    })
+    return saved ? id : null
   }
   function removeAddress(id: string) {
-    addresses.value = addresses.value.filter(item => item.id !== id)
-    const first = addresses.value[0]
-    if (first && !addresses.value.some(address => address.isDefault)) first.isDefault = true
+    return commitAddresses(current => {
+      const remaining = current.filter(item => item.id !== id)
+      return remaining.some(address => address.isDefault)
+        ? remaining
+        : remaining.map((address, index) => index === 0 ? { ...address, isDefault: true } : address)
+    })
   }
   async function deleteAccount(password: string) {
     await queue
@@ -194,7 +237,7 @@ export const useAuthStore = defineStore('auth', () => {
   }
   watch([profile, addresses, () => cart.lines, () => cart.coupon, () => cart.giftWrap, () => favorites.ids, () => orders.orders, () => orders.reviews], persist, { deep: true, flush: 'sync' })
   return {
-    profile, addresses, ready, mode, failure, init, setDriver, login, register, loginDemo, logout, updateProfile, placeOrder, saveAddress,
+    profile, addresses, supportTickets, createSupportTicket, ready, mode, failure, init, setDriver, login, register, loginDemo, logout, updateProfile, placeOrder, saveAddress,
     removeAddress, deleteAccount, reset: (email: string) => driver.reset(email),
     completeReset: (email: string, code: string, next: string) => driver.completeReset?.(email, code, next), password: (current: string, next: string) => driver.password(current, next)
   }

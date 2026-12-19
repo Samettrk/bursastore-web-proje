@@ -57,22 +57,27 @@ export function queryProducts(query = {}) {
   const tag = text(query.tag), season = text(query.season);
   const min = minOr(query.min, 0), max = minOr(query.max, Infinity);
   matches = matches.filter(p => {
-    if (p.price < min || p.price > max || (brand && p.brand !== brand)) return false;
+    if (brand && p.brand !== brand) return false;
+    if (!words.length) return true;
+    const index = normalize([p.name, p.color, p.categories.join(' '), p.brand].join(' '));
+    return words.every(word => index.includes(word));
+  });
+  const sizes = [...new Set(matches.flatMap(p => p.sizes.filter(s => s.stock > 0).map(s => s.label)))];
+  matches = matches.filter(p => {
+    if (p.price < min || p.price > max) return false;
     if (size && !size.split(',').some(label => p.sizes.some(s => s.label === label && s.stock > 0))) return false;
     if (color && !color.split(',').includes(p.color)) return false;
     if (season && p.season !== season) return false;
     if (tag && !(tag === 'indirimli' ? p.oldPrice > p.price : p.tags.includes(tag))) return false;
     if (feature && !p.features.includes(feature)) return false;
-    if (query.available === '1' && p.stock <= 0) return false;
-    const index = normalize([p.name, p.color, p.categories.join(' '), p.brand].join(' '));
-    return words.every(word => index.includes(word));
+    return query.available !== '1' || p.stock > 0;
   });
   const sort = text(query.sort);
   if (Object.hasOwn(sorters, sort)) matches.sort(sorters[sort]);
   const limit = Math.min(500, positive(query.limit, 24));
   const page = Math.min(100000, positive(query.page, 1));
   const start = (page - 1) * limit;
-  return { total: matches.length, page, limit, items: matches.slice(start, start + limit).map(card) };
+  return { total: matches.length, page, limit, sizes, items: matches.slice(start, start + limit).map(card) };
 }
 
 export const related = slug => {

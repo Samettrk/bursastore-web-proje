@@ -4,6 +4,8 @@ const auth = useAuthStore()
 const links = [
   {path:'/hesabim',label:'Hesap Özeti',icon:'home'},{path:'/hesabim/bilgilerim',label:'Üyelik Bilgilerim',icon:'user'},
   {path:'/hesabim/adreslerim',label:'Adreslerim',icon:'map-pin'},{path:'/hesabim/siparislerim',label:'Siparişlerim',icon:'box'},
+  {path:'/hesabim/iade-taleplerim',label:'İade Taleplerim',icon:'refresh'},{path:'/hesabim/destek-taleplerim',label:'Destek Taleplerim',icon:'headset'},
+  {path:'/hesabim/hediye-ceklerim',label:'Hediye Çeklerim',icon:'gift'},{path:'/hesabim/para-puanlarim',label:'Para Puanlarım',icon:'tag'},
   {path:'/favorilerim',label:'Favorilerim',icon:'star'},{path:'/hesabim/yorumlarim',label:'Yorumlarım',icon:'list'}
 ]
 async function logout() { await auth.logout(); await navigateTo('/') }
