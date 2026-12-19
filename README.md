@@ -90,7 +90,10 @@ npm run test:e2e -- --project desktop
 
 Chrome yerine yüklü Edge için `$env:PLAYWRIGHT_CHANNEL = 'msedge'`. Karşılaştırma için eski yerel siteyi 3110, yeni siteyi 3111 portunda açıp `node scripts/compare-local.mjs` çalıştırın. `OLD_URL` ve `BASE_URL` ile portlar değiştirilebilir. Referans ekranlarında aynı örnek görseller veya yer tutucular kullanılır. Üretilen ekran görüntüleri ve rota sonuçları `.verification/comparison` altındadır. Firebase web testi için emülatör veya bulut modundaki Nuxt adresini `FIREBASE_WEB_URL` olarak ayarlayıp `npm run test:e2e -- --project firebase` çalıştırın. Bu test geçici bir örnek hesap oluşturup akış sonunda siler. Diğer tarayıcı senaryoları yerel demo modunda çalıştırılır.
 
-[PDF kontrol listesi](REQUIREMENTS.md), [Aşama günlüğü](PROGRESS.md), [Yapay zekâ günlüğü](AI-LOG.md), [Nihai değerlendirme](FINAL-REVIEW.md). Güncel teslim [özel GitHub deposunda](https://github.com/Samettrk/bursastore-web-proje) yer alır. Öğretim üyesi erişimi, hedef site onayı ve sözlü savunma ders teslimi aşamasına aittir. [Savunma ve onay isteği taslağı](teslim/SAVUNMA.md), [canlı hedef karşılaştırması ve ekran galerisi](teslim/karsilastirma/index.html).
+- [PDF gereksinim denetimi](REQUIREMENTS.md) ve [nihai doğrulama sonuçları](FINAL-REVIEW.md)
+- [3 dakika 39 saniyelik demo](teslim/BURSASTORE-DEMO.mp4), [tek sayfalık kısa rapor](teslim/KISA-RAPOR.pdf) ve [karşılaştırma galerisi](teslim/karsilastirma/index.html)
+- [Aşama günlüğü](PROGRESS.md), [yapay zekâ günlüğü](AI-LOG.md) ve [savunma ile onay isteği taslağı](teslim/SAVUNMA.md)
+- [Özel GitHub deposu](https://github.com/Samettrk/bursastore-web-proje). Öğretim üyesi erişimini depo sahibi verir. Hedef onayı ve sözlü savunma dersin teslim adımlarıdır.
 
 ## Bilinen kapsam sınırları
 Canlı hedefin açık ekranları kaynak bağlantılarıyla karşılaştırıldı. Hedef sitenin oturum gerektiren ekranları ve işlem adımları, ders ortamındaki örnek hesap ve sipariş akışıyla gösterilir.
