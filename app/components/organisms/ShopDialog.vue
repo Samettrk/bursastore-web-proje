@@ -1,9 +1,11 @@
 <script setup lang="ts">
-import { nextTick, onMounted, ref } from 'vue'
+import { nextTick, onBeforeUnmount, onMounted, ref } from 'vue'
 const props = defineProps<{ title: string; drawer?: boolean }>()
 const dialog = ref<HTMLDialogElement>()
 const emit = defineEmits<{ close: [] }>()
 onMounted(async () => { await nextTick(); dialog.value?.showModal() })
+// close() odağı pencereyi açan düğmeye geri verir.
+onBeforeUnmount(() => dialog.value?.close())
 </script>
 <template>
   <Teleport to="body">
