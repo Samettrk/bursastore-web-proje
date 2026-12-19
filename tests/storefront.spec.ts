@@ -168,6 +168,9 @@ test('bilgi sayfaları, 404, iletişim ve üç ekran boyutu', async ({page}) => 
   await page.getByLabel('Mesajınız').fill('Örnek sipariş yardım isteği.')
   await page.getByRole('button',{name:'Gönder'}).click()
   await expect(page.getByText('Demo mesajınız alındı.')).toBeVisible()
+  await page.getByRole('link',{name:'Kullanım Koşulları',exact:true}).click()
+  await expect(page.getByRole('heading',{name:'Kullanım Koşulları',exact:true})).toBeVisible()
+  await expect(page.locator('meta[property="og:title"]')).toHaveAttribute('content','Kullanım Koşulları')
   for (const [width,height] of [[390,844],[820,1180],[1440,900]]) {
     await page.setViewportSize({width:width!,height:height!})
     await checkPage(page,'/','BursaStore Demo')

@@ -126,6 +126,13 @@ export const useAuthStore = defineStore('auth', () => {
     syncing = true
     try { setGuest() } finally { syncing = false }
   }
+  async function updateProfile(details: Pick<UserProfile, 'firstName' | 'lastName' | 'phone' | 'birthDate' | 'permissions'>) {
+    if (!profile.value) return false
+    const id = profile.value.id
+    profile.value = { ...profile.value, ...details }
+    await queue
+    return profile.value?.id === id && !failure.value
+  }
   function saveAddress(address: Address) {
     const id = address.id || crypto.randomUUID()
     const rest = addresses.value.filter(item => item.id !== id).map(item => address.isDefault ? { ...item, isDefault: false } : item)
@@ -144,7 +151,7 @@ export const useAuthStore = defineStore('auth', () => {
   }
   watch([profile, addresses, () => cart.lines, () => cart.coupon, () => cart.giftWrap, () => favorites.ids, () => orders.orders, () => orders.reviews], persist, { deep: true, flush: 'sync' })
   return {
-    profile, addresses, ready, mode, failure, init, setDriver, login, register, loginDemo, logout, saveAddress,
+    profile, addresses, ready, mode, failure, init, setDriver, login, register, loginDemo, logout, updateProfile, saveAddress,
     removeAddress, deleteAccount, reset: (email: string) => driver.reset(email),
     completeReset: (email: string, code: string, next: string) => driver.completeReset?.(email, code, next), password: (current: string, next: string) => driver.password(current, next)
   }

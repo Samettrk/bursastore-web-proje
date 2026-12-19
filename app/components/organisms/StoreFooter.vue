@@ -5,7 +5,7 @@ const done = ref(false)
 const sections = [
   { title:'Kategoriler', links:[['Forma','/kategori/forma'],['Erkek','/kategori/erkek'],['Kadın','/kategori/kadin'],['Çocuk','/kategori/cocuk'],['Bebek','/kategori/bebek'],['Markalar','/markalar'],['Katalog Arşivi','/katalog-arsivi']] },
   { title:'Kurumsal', links:[['Hakkımızda','/hakkimizda'],['Bize Ulaşın','/bize-ulasin'],['Mağazalarımız','/magazalarimiz'],['Kargom Nerede?','/kargom-nerede']] },
-  { title:'Müşteri Hizmetleri', links:[['Sık Sorulan Sorular','/sik-sorulan-sorular'],['İade ve Değişim','/iade-ve-degisim'],['Sipariş ve Teslimat','/siparis-ve-teslimat'],['Gizlilik ve Güvenlik','/gizlilik-ve-guvenlik'],['KVKK','/kvkk'],['Üyelik Sözleşmesi','/uyelik-sozlesmesi'],['Mesafeli Satış Sözleşmesi','/mesafeli-satis-sozlesmesi']] }
+  { title:'Müşteri Hizmetleri', links:[['Sık Sorulan Sorular','/sik-sorulan-sorular'],['İade ve Değişim','/iade-ve-degisim'],['Sipariş ve Teslimat','/siparis-ve-teslimat'],['Gizlilik ve Güvenlik','/gizlilik-ve-guvenlik'],['KVKK','/kvkk'],['Üyelik Sözleşmesi','/uyelik-sozlesmesi'],['Kullanım Koşulları','/kullanim-kosullari'],['Mesafeli Satış Sözleşmesi','/mesafeli-satis-sozlesmesi']] }
 ]
 function subscribe() { writeLocal('newsletter', email.value.trim()); done.value = true }
 </script>

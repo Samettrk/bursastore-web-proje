@@ -38,6 +38,14 @@ export const information: Record<string, Information> = {
       {title:'Takip',body:'Hesapta görünen durum, örnek iade talebinizin kaydını gösterir.'}
     ]
   },
+  'kullanim-kosullari': {
+    title:'Kullanım Koşulları',description:'BursaStore eğitim demosunda örnek hesap, sipariş ve görsellerin kullanımı.',
+    sections:[
+      {title:'Eğitim amaçlı kullanım',body:'Bu mağaza ders kapsamında hazırlanmış bir uygulamadır. Katalogdaki ürünler ve fiyatlar örnektir. Sepeti onaylamak yalnızca örnek bir sipariş kaydı oluşturur.'},
+      {title:'Örnek bilgiler',body:'Üyelik, adres ve iletişim alanlarında sentetik bilgiler kullanın. Kart numarası, banka bilgisi veya gerçek teslimat adresi girmeyin.'},
+      {title:'Görseller',body:'Katalog ve vitrinlerdeki örnek çizimler eğitim demosundaki ürünleri temsil eder.'}
+    ]
+  },
   'uyelik-sozlesmesi': {
     title:'Üyelik Sözleşmesi',description:'Eğitim projesinin örnek üyelik koşulları.',
     sections:[
