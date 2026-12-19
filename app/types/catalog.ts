@@ -46,7 +46,10 @@ export interface Banner {
   to: string
   cta: string
 }
-export interface Brand extends CategoryChild { description: string }
+export interface Brand extends CategoryChild {
+  description: string
+  image: string
+}
 export interface Campaign { id: string; title: string; to: string; wide?: boolean; perView: number; products: ProductCard[] }
 export interface PageResult<T> { items: T[]; total: number; page: number; limit: number }
 export interface ProductQuery {

@@ -1,17 +1,22 @@
 import assert from 'node:assert/strict';
-import { access } from 'node:fs/promises';
+import { readFile } from 'node:fs/promises';
 import { createApi } from './app.mjs';
-import { banners, categories, products } from './catalog.mjs';
+import { banners, brands, categories, products } from './catalog.mjs';
 
 const imagePaths = new Set([
   ...products.flatMap(product => product.images),
   ...categories.flatMap(category => category.image ? [category.image] : []),
+  ...brands.map(brand => brand.image),
   ...banners.map(banner => banner.image)
 ]);
 for (const path of imagePaths) {
-  assert(path.startsWith('/images/'), 'Katalog görseli yerel olmalı: ' + path);
-  await access(new URL('../public' + path, import.meta.url));
+  assert(path?.startsWith('/images/') && path.endsWith('.webp'), 'Katalog görseli yerel WebP olmalı: ' + path);
+  const contents = await readFile(new URL('../public' + path, import.meta.url));
+  assert.equal(contents.toString('ascii', 8, 12), 'WEBP', path);
 }
+assert(products.length >= 100 && categories.length >= 10 && brands.length >= 8);
+assert.equal(new Set(brands.map(brand => brand.image)).size, brands.length);
+assert(brands.every(brand => products.some(product => !product.archive && product.brand === brand.slug)));
 console.log(imagePaths.size + ' yerel katalog görseli bulundu.');
 
 const server = createApi().listen(0, '127.0.0.1');

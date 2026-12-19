@@ -19,7 +19,7 @@ const swipe = (event: PointerEvent) => { if (Math.abs(event.clientX - start) > 5
         <p>{{ slide.eyebrow }}</p><h2>{{ slide.title }}</h2><p class="hero-subtitle">{{ slide.subtitle }}</p>
         <BaseButton :to="slide.to" variant="secondary"><template #trailing><BaseIcon name="arrow-right" :size="20" /></template>{{ slide.cta }}</BaseButton>
       </div>
-      <img :src="slide.image" alt="" :loading="index ? 'lazy' : 'eager'" :fetchpriority="index === 0 ? 'high' : undefined" width="1200" height="560" />
+      <img :src="slide.image" alt="" :loading="index ? 'lazy' : 'eager'" :fetchpriority="index === 0 ? 'high' : undefined" width="1200" height="800" />
     </article>
     <button class="circle-button hero-previous" type="button" aria-label="Önceki kampanya" @click="move(current - 1)"><BaseIcon name="chevron-left" /></button>
     <button class="circle-button hero-next" type="button" aria-label="Sonraki kampanya" @click="move(current + 1)"><BaseIcon name="chevron-right" /></button>
@@ -31,13 +31,13 @@ const swipe = (event: PointerEvent) => { if (Math.abs(event.clientX - start) > 5
 </template>
 <style scoped>
 .hero-campaign { position:relative; isolation:isolate; overflow:hidden; border-radius:7px; color:white; background:#103c27; }
-.slide { min-height:clamp(230px,37vw,510px); display:grid; grid-template-columns:42% 58%; background:repeating-linear-gradient(119deg,#195437,#195437 27px,#1e6041 28px,#1e6041 50px); }
-.hero-copy { display:flex; flex-direction:column; justify-content:center; align-items:flex-start; padding:clamp(20px,6.8vw,98px); padding-right:3px; gap:10px; }
+.slide { min-height:clamp(230px,37vw,510px); display:grid; grid-template-columns:42% 58%; background:linear-gradient(135deg,#113e29,#1e6041); }
+.hero-copy { display:flex; flex-direction:column; justify-content:center; align-items:flex-start; padding:clamp(20px,6.8vw,98px) 3px; padding-left:clamp(76px,6.8vw,98px); gap:10px; }
 .hero-copy h2 { font: 400 clamp(35px,6.3vw,94px)/.95 var(--font-logo); text-transform:uppercase; text-wrap:balance; }
 .hero-copy p:first-child { font:400 clamp(14px,2.9vw,42px)/1 var(--font-logo); opacity:.91; }
 .hero-subtitle { font-size:clamp(11px,1.25vw,17px); }
 .hero-copy :deep(.btn) { margin-top:8px; color:#15241a; background:white; }
-.slide img { width:100%; height:100%; object-fit:cover; min-height:0; }
+.slide img { width:100%; height:100%; object-fit:cover; min-height:0; object-position:center; }
 .hero-previous,.hero-next { position:absolute; top:50%; transform:translateY(-50%); color:#0b5530; }
 .hero-previous { left:clamp(9px,2.7vw,38px); } .hero-next { right:clamp(9px,2.7vw,38px); }
 .hero-pages { position:absolute; bottom:12px; left:50%; transform:translateX(-50%); display:flex; align-items:center; gap:7px; }

@@ -1,6 +1,6 @@
 # BursaStore Demo · Web Programlama
 
-[BursaStore](https://www.bursastore.com/), çok kategorili bir taraftar mağazası, sezon koleksiyonları, ürün varyantları, kişiselleştirme ve sipariş akışı sunduğu için seçildi. Bu depo aynı yerel Bursestore projesini görsel ve işlevsel referans alan, eğitim amaçlı yeniden geliştirmedir. Ürün metinleri örnektir. Katalog, galeri, kategori ve vitrin görselleri yerel çizim şablonlarından yeniden üretilmiş örneklerdir. Forma ve aksesuar görsellerinde resmî arma ve üretici logosu kullanılmaz. Ödeme, takip ve kargo işlemleri simülasyondur.
+[BursaStore](https://www.bursastore.com/), çok kategorili bir taraftar mağazası, sezon koleksiyonları, ürün varyantları, kişiselleştirme ve sipariş akışı sunduğu için seçildi. Bu depo önceki yerel Bursestore projesini görsel ve işlevsel referans alan, eğitim amaçlı yeniden geliştirmedir. Ürün metinleri örnektir. 424 ürünün katalog ve galeri görselleri, 15 kategori kapağı, sekiz kurgu marka kapağı ve beş kampanya için yapay zekâ üretimi fotoğraf örnekleri kullanılır. Aynı ürün ailelerinde örnek çekimler, renkler ve detay kadrajları paylaşılabilir. Fotoğraflar resmî arma ve üretici logosu içermez. Ödeme, takip ve kargo işlemleri simülasyondur.
 
 ## Kurulum
 
@@ -64,7 +64,7 @@ Firestore’da temel `users/{uid}` belgesi ve `addresses`, `cart`, `favorites`, 
 - `app/components/atoms`, `molecules` ve `organisms` arayüz katmanlarını içerir. Dört `app/layouts` düzeni slot tabanlıdır. `app/pages` sayfa rotalarını ve veri yüklemeyi içerir.
 - `app/types` katalog, kimlik, sepet ve sipariş sözleşmelerini içerir. `app/stores`, `app/composables` ve `app/middleware` uygulamanın durumunu, paylaşılan davranışını ve rota korumalarını içerir.
 - `server-api/data` katalog JSON dosyalarını ve vitrin sıralarını içerir. `server-api/app.mjs` Express API’yi sunar. `server/api/[...path].ts` Nuxt içinden aynı kök altında bir vekil sunar.
-- `public/images` yerel örnek çizimleri içerir. Katalog metinleri ve görselleri kayıtlı yerel veri ile çalışır.
+- `public/images` yerel WebP katalog, kampanya ve kapak görsellerini içerir. Metin ve görsel adreslerini Express yerel JSON dosyalarından okur.
 
 | GET yolu (`/api` altında) | İşlev |
 | --- | --- |

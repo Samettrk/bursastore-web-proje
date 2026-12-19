@@ -16,12 +16,16 @@ const props = defineProps({
 })
 
 const FALLBACK = '/images/placeholder.svg'
-const currentSrc = ref(props.src)
+// Daha önce kaydedilmiş sepet ve siparişlerin ürün görseli adreslerini koru.
+function productImage(src: string) {
+  return src.replace(/^(\/images\/products\/[^/]+)\.svg$/, '$1.webp')
+}
+const currentSrc = ref(productImage(props.src))
 const hasError = ref(false)
 
 // src değişirse (galeride başka görsele geçince) hata durumunu sıfırla
 watch(() => props.src, (value) => {
-  currentSrc.value = value
+  currentSrc.value = productImage(value)
   hasError.value = false
 })
 

@@ -2,41 +2,49 @@
   {
     "slug": "tribun-atolyesi",
     "name": "Tribün Atölyesi",
-    "description": "Tribün Atölyesi örnek taraftar koleksiyonu."
+    "description": "Tribün renklerini taşıyan atkılar, şapkalar ve küçük taraftar aksesuarları.",
+    "image": "/images/brands/tribun-atolyesi.webp"
   },
   {
     "slug": "yesil-hat",
     "name": "Yeşil Hat",
-    "description": "Yeşil Hat örnek taraftar koleksiyonu."
+    "description": "Yeşil tonları ve geometrik desenlerle hazırlanan forma ve spor giyim seçkisi.",
+    "image": "/images/brands/yesil-hat.webp"
   },
   {
     "slug": "bursa-spor-lab",
     "name": "Bursa Spor Lab",
-    "description": "Bursa Spor Lab örnek taraftar koleksiyonu."
+    "description": "Antrenman üstleri, şortlar ve hareket odaklı spor giyim.",
+    "image": "/images/brands/bursa-spor-lab.webp"
   },
   {
     "slug": "marmara-form",
     "name": "Marmara Form",
-    "description": "Marmara Form örnek taraftar koleksiyonu."
+    "description": "Klasik taraftar renkleriyle sezon formaları ve günlük giyim.",
+    "image": "/images/brands/marmara-form.webp"
   },
   {
     "slug": "nilufer-studio",
     "name": "Nilüfer Studio",
-    "description": "Nilüfer Studio örnek taraftar koleksiyonu."
+    "description": "Sade çizgilere sahip günlük spor giyim, atkılar ve çantalar.",
+    "image": "/images/brands/nilufer-studio.webp"
   },
   {
     "slug": "setbasi-outdoor",
     "name": "Setbaşı Outdoor",
-    "description": "Setbaşı Outdoor örnek taraftar koleksiyonu."
+    "description": "Açık havaya uygun katmanlar, çantalar ve taraftar aksesuarları.",
+    "image": "/images/brands/setbasi-outdoor.webp"
   },
   {
     "slug": "kozahan-basic",
     "name": "Kozahan Basic",
-    "description": "Kozahan Basic örnek taraftar koleksiyonu."
+    "description": "Günlük tişörtler, rahat spor giyim ve tamamlayıcı aksesuarlar.",
+    "image": "/images/brands/kozahan-basic.webp"
   },
   {
     "slug": "ova-kolektif",
     "name": "Ova Kolektif",
-    "description": "Ova Kolektif örnek taraftar koleksiyonu."
+    "description": "Yeşil-beyaz gündelik stil, şapkalar ve taraftar aksesuarları.",
+    "image": "/images/brands/ova-kolektif.webp"
   }
 ]
