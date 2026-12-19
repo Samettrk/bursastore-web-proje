@@ -3,6 +3,7 @@ import { defineStore } from 'pinia'
 import { demoOrder } from '~/data/demo-order'
 import type { Address, Credentials, Order, Registration, SupportTicket, UserProfile } from '~/types/customer'
 import type { AccountDriver, CustomerData, Identity } from '~/types/session'
+import type { PageResult, ProductCard } from '~/types/catalog'
 import { demoAccountDriver, demoCredentials } from '~/utils/demo-account'
 
 const guestCart: CustomerData['cart'] = { lines: [], coupon: '', giftWrap: false }
@@ -49,6 +50,35 @@ export const useAuthStore = defineStore('auth', () => {
     cart.coupon = saved.coupon
     cart.giftWrap = saved.giftWrap
     favorites.ids = readLocal<number[]>('guest-favorites', [])
+    void refreshProducts()
+  }
+
+  // Kayıtlı satırlar ürünün kopyasını taşır. Katalogda ad, adres veya fiyat değişince ürün numarasına göre yenilenir.
+  async function refreshProducts() {
+    const ids = [...new Set([...cart.lines, ...orders.orders.flatMap(order => order.lines)].map(line => line.product.id))]
+    if (!ids.length) return
+    // Katalog yanıt vermezse kayıtlı bilgiler kullanılır.
+    const result = await $fetch<PageResult<ProductCard>>('/api/products', { query:{ ids:ids.join(','), limit:ids.length } }).catch(() => null)
+    if (!result) return
+    const current = new Map(result.items.map(item => [item.id, item]))
+    let changed = false
+    syncing = true
+    try {
+      for (const { product } of cart.lines) {
+        const item = current.get(product.id)
+        if (!item || (item.slug === product.slug && item.name === product.name && item.price === product.price)) continue
+        Object.assign(product, { slug:item.slug, name:item.name, price:item.price, color:item.color, images:[item.image] })
+        changed = true
+      }
+      // Geçmiş siparişte satın alınan ad ve fiyat korunur, yalnızca bağlantı ve görsel güncellenir.
+      for (const { product } of orders.orders.flatMap(order => order.lines)) {
+        const item = current.get(product.id)
+        if (!item || item.slug === product.slug) continue
+        Object.assign(product, { slug:item.slug, images:[item.image] })
+        changed = true
+      }
+    } finally { syncing = false }
+    if (changed) persist()
   }
 
   async function attach(identity: Identity, mergeGuest: boolean, registration?: Registration) {
@@ -82,6 +112,7 @@ export const useAuthStore = defineStore('auth', () => {
       }
     } finally { syncing = false }
     persist()
+    void refreshProducts()
   }
 
   async function init() {

@@ -32,6 +32,35 @@ test('hesap menüsü ve ödeme adımları yerleşimden gelir', async ({page}) =>
   await expect(steps.locator('[aria-current=step]')).toContainText('Onay')
 })
 
+test('kayıtlı sepet ve sipariş, katalogda değişen ürünü numarasıyla bulur', async ({page}) => {
+  await page.goto('/urun/ipekyolu-krem-forma')
+  await page.locator('html[data-shop-ready=true]').waitFor()
+  await page.getByRole('button',{name:'M',exact:true}).click()
+  await page.getByRole('button',{name:'Sepete Ekle',exact:true}).click()
+  await expect(page.getByRole('dialog',{name:'Sepetim'})).toBeVisible()
+  await page.evaluate(() => {
+    const key = 'bursa-course:guest-cart', cart = JSON.parse(localStorage.getItem(key) ?? '{}')
+    Object.assign(cart.lines[0].product, { slug:'eski-adres', name:'Eski Ad', price:1, images:['/images/products/eski-adres-1.webp'] })
+    localStorage.setItem(key, JSON.stringify(cart))
+  })
+  await page.goto('/sepet')
+  const main = page.getByRole('main')
+  await expect(main.getByRole('link',{name:'İpekyolu Krem Forma'}).last()).toHaveAttribute('href','/urun/ipekyolu-krem-forma')
+  await expect(main.getByText('Eski Ad')).toHaveCount(0)
+  await expect(main.getByText(/2\.450,00/).first()).toBeVisible()
+  await page.goto('/giris')
+  await page.getByRole('button',{name:'Demo Kullanıcı ile Giriş'}).click()
+  await expect(page).toHaveURL(/\/hesabim$/)
+  await page.evaluate(() => {
+    const key = Object.keys(localStorage).find(item => item.startsWith('bursa-course:customer:')) ?? ''
+    const account = JSON.parse(localStorage.getItem(key) ?? '{}')
+    Object.assign(account.orders[0].lines[0].product, { slug:'eski-adres', name:'Satın Alınan Ad' })
+    localStorage.setItem(key, JSON.stringify(account))
+  })
+  await page.goto('/hesabim/siparislerim/BS-DEMO-001')
+  await expect(page.getByRole('link',{name:'Satın Alınan Ad'})).toHaveAttribute('href','/urun/uluabat-mavi-forma')
+})
+
 test('renk ailesi, hızlı sepet, sepet temizleme ve demo iade', async ({page}) => {
   await page.goto('/urun/ruzgar-gunes-gozlugu-fume-yesili')
   await page.locator('html[data-shop-ready=true]').waitFor()
