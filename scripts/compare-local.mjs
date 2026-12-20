@@ -32,6 +32,11 @@ await mkdir(dir,{recursive:true});
 const category = JSON.parse(await readFile('server-api/data/categories.json','utf8'));
 const products = (await Promise.all(['products','archive'].map(name=>readFile(`server-api/data/${name}.json`,'utf8')))).flatMap(source=>JSON.parse(source));
 const categoryPaths = category.flatMap(item=>[`/kategori/${item.slug}`,...(item.children ?? []).map(child=>`/kategori/${item.slug}/${child.slug}`)]);
+const brands = JSON.parse(await readFile('server-api/data/brands.json','utf8'));
+const brandPaths = brands.map(brand => `/markalar/${brand.slug}`);
+const accountPaths = ['/hesabim/siparislerim/BS-ORNEK','/hesabim/destek-taleplerim','/hesabim/hediye-ceklerim','/hesabim/para-puanlarim','/hesabim/iade-taleplerim'];
+const missingPaths = ['/kategori','/kategori/','/urun/bulunamayan-urun','/kategori/bulunamayan-kategori',
+  '/kategori/forma/bulunamayan-alt-kategori','/markalar/bulunamayan-marka','/koleksiyon/bulunamayan-koleksiyon'];
 const shared = [
   '/','/arama?q=forma','/katalog-arsivi','/en-cok-satanlar','/koleksiyon/kamp','/koleksiyon/antrenman','/sepet','/favorilerim',
   '/giris','/uye-ol','/sifremi-unuttum','/hesabim','/hesabim/bilgilerim','/hesabim/adreslerim','/hesabim/siparislerim',
@@ -41,13 +46,13 @@ const shared = [
 const newOnly = ['/markalar','/markalar/yesil-hat','/siparis/kargo','/hesabim/yorumlarim','/kullanim-kosullari',
   '/kategori/bebek/kundak','/kategori/aksesuar/futbol-topu'];
 const clean = route => (route === '/' ? 'anasayfa' : route.slice(1)).replace(/[^a-z0-9]+/gi,'-').slice(0,120);
-const publicRoutes = [...new Set([...shared,...newOnly,...categoryPaths,...products.map(p=>'/urun/'+p.slug),'/kategori','/kategori/'])];
+const routes = [...new Set([...shared,...newOnly,...categoryPaths,...products.map(p=>'/urun/'+p.slug),...brandPaths,...accountPaths,...missingPaths])];
 const contexts = Object.fromEntries(await Promise.all(Object.entries(origins).map(async ([key,baseURL])=>[key,await request.newContext({baseURL,timeout:20000})])));
 const statuses = [];
 let index = 0;
 async function audit() {
-  for (let cursor; (cursor=index++)<publicRoutes.length;) {
-    const route=publicRoutes[cursor];
+  for (let cursor; (cursor=index++)<routes.length;) {
+    const route=routes[cursor];
     const result = await Promise.all(Object.entries(contexts).map(async ([key,client])=>{
       try {
         const response=await client.get(route,{maxRedirects:0});
@@ -113,6 +118,6 @@ if(samples.length){
       console.log(`Ekran boyutu tamamlandı: ${width}×${height}`);
     }
   } finally {await browser.close();}
+  await writeFile(resolve(dir,'visual.json'),JSON.stringify(visual,null,2)+'\n');
 }
-await writeFile(resolve(dir,'visual.json'),JSON.stringify(visual,null,2)+'\n');
 console.log(JSON.stringify({ routes:statuses.length, statuses:statuses.reduce((counts,item)=>{ const key=item.old ? item.old.status+'/'+item.new.status : item.new.status; counts[key]=(counts[key]||0)+1; return counts; },{}), screenshots:visual.filter(item=>item.screenshot).length, failures:visual.filter(item=>item.error).length },null,2));

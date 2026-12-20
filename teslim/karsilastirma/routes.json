@@ -3612,6 +3612,90 @@
     }
   },
   {
+    "route": "/markalar/tribun-atolyesi",
+    "new": {
+      "status": 200,
+      "title": "Tribün Atölyesi | BursaStore Demo"
+    }
+  },
+  {
+    "route": "/markalar/bursa-spor-lab",
+    "new": {
+      "status": 200,
+      "title": "Bursa Spor Lab | BursaStore Demo"
+    }
+  },
+  {
+    "route": "/markalar/marmara-form",
+    "new": {
+      "status": 200,
+      "title": "Marmara Form | BursaStore Demo"
+    }
+  },
+  {
+    "route": "/markalar/nilufer-studio",
+    "new": {
+      "status": 200,
+      "title": "Nilüfer Studio | BursaStore Demo"
+    }
+  },
+  {
+    "route": "/markalar/setbasi-outdoor",
+    "new": {
+      "status": 200,
+      "title": "Setbaşı Outdoor | BursaStore Demo"
+    }
+  },
+  {
+    "route": "/markalar/kozahan-basic",
+    "new": {
+      "status": 200,
+      "title": "Kozahan Basic | BursaStore Demo"
+    }
+  },
+  {
+    "route": "/markalar/ova-kolektif",
+    "new": {
+      "status": 200,
+      "title": "Ova Kolektif | BursaStore Demo"
+    }
+  },
+  {
+    "route": "/hesabim/siparislerim/BS-ORNEK",
+    "new": {
+      "status": 200,
+      "title": "BursaStore Demo"
+    }
+  },
+  {
+    "route": "/hesabim/destek-taleplerim",
+    "new": {
+      "status": 200,
+      "title": "BursaStore Demo"
+    }
+  },
+  {
+    "route": "/hesabim/hediye-ceklerim",
+    "new": {
+      "status": 200,
+      "title": "BursaStore Demo"
+    }
+  },
+  {
+    "route": "/hesabim/para-puanlarim",
+    "new": {
+      "status": 200,
+      "title": "BursaStore Demo"
+    }
+  },
+  {
+    "route": "/hesabim/iade-taleplerim",
+    "new": {
+      "status": 200,
+      "title": "BursaStore Demo"
+    }
+  },
+  {
     "route": "/kategori",
     "new": {
       "status": 404,
@@ -3620,6 +3704,41 @@
   },
   {
     "route": "/kategori/",
+    "new": {
+      "status": 404,
+      "title": "Sayfa Bulunamadı"
+    }
+  },
+  {
+    "route": "/urun/bulunamayan-urun",
+    "new": {
+      "status": 404,
+      "title": "Sayfa Bulunamadı"
+    }
+  },
+  {
+    "route": "/kategori/bulunamayan-kategori",
+    "new": {
+      "status": 404,
+      "title": "Sayfa Bulunamadı"
+    }
+  },
+  {
+    "route": "/kategori/forma/bulunamayan-alt-kategori",
+    "new": {
+      "status": 404,
+      "title": "Sayfa Bulunamadı"
+    }
+  },
+  {
+    "route": "/markalar/bulunamayan-marka",
+    "new": {
+      "status": 404,
+      "title": "Sayfa Bulunamadı"
+    }
+  },
+  {
+    "route": "/koleksiyon/bulunamayan-koleksiyon",
     "new": {
       "status": 404,
       "title": "Sayfa Bulunamadı"

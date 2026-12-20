@@ -78,7 +78,7 @@
   },
   {
     "route": "/favorilerim",
-    "finalRoute": "/giris?next=/favorilerim",
+    "finalRoute": "/favorilerim",
     "site": "new",
     "width": 390,
     "height": 844,
@@ -408,7 +408,7 @@
   },
   {
     "route": "/siparis/kargo",
-    "finalRoute": "/giris?next=/siparis/kargo",
+    "finalRoute": "/siparis/kargo",
     "site": "new",
     "width": 390,
     "height": 844,
@@ -419,7 +419,7 @@
   },
   {
     "route": "/hesabim/yorumlarim",
-    "finalRoute": "/giris?next=/hesabim/yorumlarim",
+    "finalRoute": "/hesabim/yorumlarim",
     "site": "new",
     "width": 390,
     "height": 844,
@@ -540,7 +540,7 @@
   },
   {
     "route": "/favorilerim",
-    "finalRoute": "/giris?next=/favorilerim",
+    "finalRoute": "/favorilerim",
     "site": "new",
     "width": 820,
     "height": 1180,
@@ -870,7 +870,7 @@
   },
   {
     "route": "/siparis/kargo",
-    "finalRoute": "/giris?next=/siparis/kargo",
+    "finalRoute": "/siparis/kargo",
     "site": "new",
     "width": 820,
     "height": 1180,
@@ -881,7 +881,7 @@
   },
   {
     "route": "/hesabim/yorumlarim",
-    "finalRoute": "/giris?next=/hesabim/yorumlarim",
+    "finalRoute": "/hesabim/yorumlarim",
     "site": "new",
     "width": 820,
     "height": 1180,
@@ -1002,7 +1002,7 @@
   },
   {
     "route": "/favorilerim",
-    "finalRoute": "/giris?next=/favorilerim",
+    "finalRoute": "/favorilerim",
     "site": "new",
     "width": 1440,
     "height": 900,
@@ -1332,7 +1332,7 @@
   },
   {
     "route": "/siparis/kargo",
-    "finalRoute": "/giris?next=/siparis/kargo",
+    "finalRoute": "/siparis/kargo",
     "site": "new",
     "width": 1440,
     "height": 900,
@@ -1343,7 +1343,7 @@
   },
   {
     "route": "/hesabim/yorumlarim",
-    "finalRoute": "/giris?next=/hesabim/yorumlarim",
+    "finalRoute": "/hesabim/yorumlarim",
     "site": "new",
     "width": 1440,
     "height": 900,
@@ -1384,5 +1384,236 @@
     "imageErrors": [],
     "status": 200,
     "screenshot": "1440-new-kategori-aksesuar-futbol-topu.jpg"
+  },
+  {
+    "route": "/hesabim/bilgilerim",
+    "finalRoute": "/hesabim/bilgilerim",
+    "site": "new",
+    "width": 390,
+    "height": 844,
+    "documentWidth": 390,
+    "imageErrors": [],
+    "status": 200,
+    "screenshot": "390-new-hesabim-bilgilerim.jpg"
+  },
+  {
+    "route": "/hesabim/adreslerim",
+    "finalRoute": "/hesabim/adreslerim",
+    "site": "new",
+    "width": 390,
+    "height": 844,
+    "documentWidth": 390,
+    "imageErrors": [],
+    "status": 200,
+    "screenshot": "390-new-hesabim-adreslerim.jpg"
+  },
+  {
+    "route": "/siparis/teslimat",
+    "finalRoute": "/siparis/teslimat",
+    "site": "new",
+    "width": 390,
+    "height": 844,
+    "documentWidth": 390,
+    "imageErrors": [],
+    "status": 200,
+    "screenshot": "390-new-siparis-teslimat.jpg"
+  },
+  {
+    "route": "/siparis/odeme",
+    "finalRoute": "/siparis/odeme",
+    "site": "new",
+    "width": 390,
+    "height": 844,
+    "documentWidth": 390,
+    "imageErrors": [],
+    "status": 200,
+    "screenshot": "390-new-siparis-odeme.jpg"
+  },
+  {
+    "route": "/siparis/sonuc/[id]",
+    "finalRoute": "/siparis/sonuc/BS-87041E20",
+    "site": "new",
+    "width": 390,
+    "height": 844,
+    "documentWidth": 390,
+    "imageErrors": [],
+    "status": 200,
+    "screenshot": "390-new-siparis-sonuc-id.jpg"
+  },
+  {
+    "route": "/hesabim/siparislerim/[id]",
+    "finalRoute": "/hesabim/siparislerim/BS-87041E20",
+    "site": "new",
+    "width": 390,
+    "height": 844,
+    "documentWidth": 390,
+    "imageErrors": [],
+    "status": 200,
+    "screenshot": "390-new-hesabim-siparislerim-id.jpg"
+  },
+  {
+    "route": "/hesabim/siparislerim",
+    "finalRoute": "/hesabim/siparislerim",
+    "site": "new",
+    "width": 390,
+    "height": 844,
+    "documentWidth": 390,
+    "imageErrors": [],
+    "status": 200,
+    "screenshot": "390-new-hesabim-siparislerim.jpg"
+  },
+  {
+    "route": "/hesabim/bilgilerim",
+    "finalRoute": "/hesabim/bilgilerim",
+    "site": "new",
+    "width": 820,
+    "height": 1180,
+    "documentWidth": 820,
+    "imageErrors": [],
+    "status": 200,
+    "screenshot": "820-new-hesabim-bilgilerim.jpg"
+  },
+  {
+    "route": "/hesabim/adreslerim",
+    "finalRoute": "/hesabim/adreslerim",
+    "site": "new",
+    "width": 820,
+    "height": 1180,
+    "documentWidth": 820,
+    "imageErrors": [],
+    "status": 200,
+    "screenshot": "820-new-hesabim-adreslerim.jpg"
+  },
+  {
+    "route": "/siparis/teslimat",
+    "finalRoute": "/siparis/teslimat",
+    "site": "new",
+    "width": 820,
+    "height": 1180,
+    "documentWidth": 820,
+    "imageErrors": [],
+    "status": 200,
+    "screenshot": "820-new-siparis-teslimat.jpg"
+  },
+  {
+    "route": "/siparis/odeme",
+    "finalRoute": "/siparis/odeme",
+    "site": "new",
+    "width": 820,
+    "height": 1180,
+    "documentWidth": 820,
+    "imageErrors": [],
+    "status": 200,
+    "screenshot": "820-new-siparis-odeme.jpg"
+  },
+  {
+    "route": "/siparis/sonuc/[id]",
+    "finalRoute": "/siparis/sonuc/BS-99F2D550",
+    "site": "new",
+    "width": 820,
+    "height": 1180,
+    "documentWidth": 820,
+    "imageErrors": [],
+    "status": 200,
+    "screenshot": "820-new-siparis-sonuc-id.jpg"
+  },
+  {
+    "route": "/hesabim/siparislerim/[id]",
+    "finalRoute": "/hesabim/siparislerim/BS-99F2D550",
+    "site": "new",
+    "width": 820,
+    "height": 1180,
+    "documentWidth": 820,
+    "imageErrors": [],
+    "status": 200,
+    "screenshot": "820-new-hesabim-siparislerim-id.jpg"
+  },
+  {
+    "route": "/hesabim/siparislerim",
+    "finalRoute": "/hesabim/siparislerim",
+    "site": "new",
+    "width": 820,
+    "height": 1180,
+    "documentWidth": 820,
+    "imageErrors": [],
+    "status": 200,
+    "screenshot": "820-new-hesabim-siparislerim.jpg"
+  },
+  {
+    "route": "/hesabim/bilgilerim",
+    "finalRoute": "/hesabim/bilgilerim",
+    "site": "new",
+    "width": 1440,
+    "height": 900,
+    "documentWidth": 1440,
+    "imageErrors": [],
+    "status": 200,
+    "screenshot": "1440-new-hesabim-bilgilerim.jpg"
+  },
+  {
+    "route": "/hesabim/adreslerim",
+    "finalRoute": "/hesabim/adreslerim",
+    "site": "new",
+    "width": 1440,
+    "height": 900,
+    "documentWidth": 1440,
+    "imageErrors": [],
+    "status": 200,
+    "screenshot": "1440-new-hesabim-adreslerim.jpg"
+  },
+  {
+    "route": "/siparis/teslimat",
+    "finalRoute": "/siparis/teslimat",
+    "site": "new",
+    "width": 1440,
+    "height": 900,
+    "documentWidth": 1440,
+    "imageErrors": [],
+    "status": 200,
+    "screenshot": "1440-new-siparis-teslimat.jpg"
+  },
+  {
+    "route": "/siparis/odeme",
+    "finalRoute": "/siparis/odeme",
+    "site": "new",
+    "width": 1440,
+    "height": 900,
+    "documentWidth": 1440,
+    "imageErrors": [],
+    "status": 200,
+    "screenshot": "1440-new-siparis-odeme.jpg"
+  },
+  {
+    "route": "/siparis/sonuc/[id]",
+    "finalRoute": "/siparis/sonuc/BS-D3483FEA",
+    "site": "new",
+    "width": 1440,
+    "height": 900,
+    "documentWidth": 1440,
+    "imageErrors": [],
+    "status": 200,
+    "screenshot": "1440-new-siparis-sonuc-id.jpg"
+  },
+  {
+    "route": "/hesabim/siparislerim/[id]",
+    "finalRoute": "/hesabim/siparislerim/BS-D3483FEA",
+    "site": "new",
+    "width": 1440,
+    "height": 900,
+    "documentWidth": 1440,
+    "imageErrors": [],
+    "status": 200,
+    "screenshot": "1440-new-hesabim-siparislerim-id.jpg"
+  },
+  {
+    "route": "/hesabim/siparislerim",
+    "finalRoute": "/hesabim/siparislerim",
+    "site": "new",
+    "width": 1440,
+    "height": 900,
+    "documentWidth": 1440,
+    "imageErrors": [],
+    "status": 200,
+    "screenshot": "1440-new-hesabim-siparislerim.jpg"
   }
 ]

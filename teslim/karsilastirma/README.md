@@ -16,8 +16,6 @@
 
 ## Proje ekranları
 
-Hesap ve ödeme adımlarının bazı görüntüleri, misafir oturumunda giriş sayfasına yönlendirmeyi gösterir.
-
 | Ekran | Mobil | Tablet | Masaüstü |
 | --- | --- | --- | --- |
 | Ana sayfa | [390 px](goruntuler/390-new-anasayfa.jpg) | [820 px](goruntuler/820-new-anasayfa.jpg) | [1440 px](goruntuler/1440-new-anasayfa.jpg) |
@@ -27,7 +25,6 @@ Hesap ve ödeme adımlarının bazı görüntüleri, misafir oturumunda giriş s
 | `/koleksiyon/kamp` | [390 px](goruntuler/390-new-koleksiyon-kamp.jpg) | [820 px](goruntuler/820-new-koleksiyon-kamp.jpg) | [1440 px](goruntuler/1440-new-koleksiyon-kamp.jpg) |
 | `/koleksiyon/antrenman` | [390 px](goruntuler/390-new-koleksiyon-antrenman.jpg) | [820 px](goruntuler/820-new-koleksiyon-antrenman.jpg) | [1440 px](goruntuler/1440-new-koleksiyon-antrenman.jpg) |
 | `/sepet` | [390 px](goruntuler/390-new-sepet.jpg) | [820 px](goruntuler/820-new-sepet.jpg) | [1440 px](goruntuler/1440-new-sepet.jpg) |
-| `/favorilerim` | [390 px](goruntuler/390-new-favorilerim.jpg) | [820 px](goruntuler/820-new-favorilerim.jpg) | [1440 px](goruntuler/1440-new-favorilerim.jpg) |
 | `/giris` | [390 px](goruntuler/390-new-giris.jpg) | [820 px](goruntuler/820-new-giris.jpg) | [1440 px](goruntuler/1440-new-giris.jpg) |
 | `/uye-ol` | [390 px](goruntuler/390-new-uye-ol.jpg) | [820 px](goruntuler/820-new-uye-ol.jpg) | [1440 px](goruntuler/1440-new-uye-ol.jpg) |
 | `/sifremi-unuttum` | [390 px](goruntuler/390-new-sifremi-unuttum.jpg) | [820 px](goruntuler/820-new-sifremi-unuttum.jpg) | [1440 px](goruntuler/1440-new-sifremi-unuttum.jpg) |
@@ -57,10 +54,25 @@ Hesap ve ödeme adımlarının bazı görüntüleri, misafir oturumunda giriş s
 | `/urun/bas-kose-tekli-koltuk` | [390 px](goruntuler/390-new-urun-bas-kose-tekli-koltuk.jpg) | [820 px](goruntuler/820-new-urun-bas-kose-tekli-koltuk.jpg) | [1440 px](goruntuler/1440-new-urun-bas-kose-tekli-koltuk.jpg) |
 | `/markalar` | [390 px](goruntuler/390-new-markalar.jpg) | [820 px](goruntuler/820-new-markalar.jpg) | [1440 px](goruntuler/1440-new-markalar.jpg) |
 | `/markalar/yesil-hat` | [390 px](goruntuler/390-new-markalar-yesil-hat.jpg) | [820 px](goruntuler/820-new-markalar-yesil-hat.jpg) | [1440 px](goruntuler/1440-new-markalar-yesil-hat.jpg) |
-| `/siparis/kargo` | [390 px](goruntuler/390-new-siparis-kargo.jpg) | [820 px](goruntuler/820-new-siparis-kargo.jpg) | [1440 px](goruntuler/1440-new-siparis-kargo.jpg) |
-| `/hesabim/yorumlarim` | [390 px](goruntuler/390-new-hesabim-yorumlarim.jpg) | [820 px](goruntuler/820-new-hesabim-yorumlarim.jpg) | [1440 px](goruntuler/1440-new-hesabim-yorumlarim.jpg) |
 | `/kullanim-kosullari` | [390 px](goruntuler/390-new-kullanim-kosullari.jpg) | [820 px](goruntuler/820-new-kullanim-kosullari.jpg) | [1440 px](goruntuler/1440-new-kullanim-kosullari.jpg) |
 | `/kategori/bebek/kundak` | [390 px](goruntuler/390-new-kategori-bebek-kundak.jpg) | [820 px](goruntuler/820-new-kategori-bebek-kundak.jpg) | [1440 px](goruntuler/1440-new-kategori-bebek-kundak.jpg) |
 | `/kategori/aksesuar/futbol-topu` | [390 px](goruntuler/390-new-kategori-aksesuar-futbol-topu.jpg) | [820 px](goruntuler/820-new-kategori-aksesuar-futbol-topu.jpg) | [1440 px](goruntuler/1440-new-kategori-aksesuar-futbol-topu.jpg) |
 
-[518 HTTP rota kaydı](routes.json) · [126 ekranın denetim verileri](visual.json) · [HTML galerisinin kaynak dosyası](index.html) · [Teslim dosyaları](../README.md)
+## Örnek hesap ve alışveriş
+
+Aşağıdaki görüntüler proje içindeki demo hesabında alındı. Sipariş, adres, ödeme ve yorum kayıtları örnek veridir.
+
+| Ekran | Mobil | Tablet | Masaüstü |
+| --- | --- | --- | --- |
+| Üyelik bilgileri | [390 px](goruntuler/390-new-hesabim-bilgilerim.jpg) | [820 px](goruntuler/820-new-hesabim-bilgilerim.jpg) | [1440 px](goruntuler/1440-new-hesabim-bilgilerim.jpg) |
+| Adreslerim | [390 px](goruntuler/390-new-hesabim-adreslerim.jpg) | [820 px](goruntuler/820-new-hesabim-adreslerim.jpg) | [1440 px](goruntuler/1440-new-hesabim-adreslerim.jpg) |
+| Favorilerim | [390 px](goruntuler/390-new-favorilerim.jpg) | [820 px](goruntuler/820-new-favorilerim.jpg) | [1440 px](goruntuler/1440-new-favorilerim.jpg) |
+| Yorumlarım | [390 px](goruntuler/390-new-hesabim-yorumlarim.jpg) | [820 px](goruntuler/820-new-hesabim-yorumlarim.jpg) | [1440 px](goruntuler/1440-new-hesabim-yorumlarim.jpg) |
+| Sipariş listesi | [390 px](goruntuler/390-new-hesabim-siparislerim.jpg) | [820 px](goruntuler/820-new-hesabim-siparislerim.jpg) | [1440 px](goruntuler/1440-new-hesabim-siparislerim.jpg) |
+| Sipariş detayı | [390 px](goruntuler/390-new-hesabim-siparislerim-id.jpg) | [820 px](goruntuler/820-new-hesabim-siparislerim-id.jpg) | [1440 px](goruntuler/1440-new-hesabim-siparislerim-id.jpg) |
+| Teslimat adresi | [390 px](goruntuler/390-new-siparis-teslimat.jpg) | [820 px](goruntuler/820-new-siparis-teslimat.jpg) | [1440 px](goruntuler/1440-new-siparis-teslimat.jpg) |
+| Kargo seçimi | [390 px](goruntuler/390-new-siparis-kargo.jpg) | [820 px](goruntuler/820-new-siparis-kargo.jpg) | [1440 px](goruntuler/1440-new-siparis-kargo.jpg) |
+| Ödeme | [390 px](goruntuler/390-new-siparis-odeme.jpg) | [820 px](goruntuler/820-new-siparis-odeme.jpg) | [1440 px](goruntuler/1440-new-siparis-odeme.jpg) |
+| Sipariş onayı | [390 px](goruntuler/390-new-siparis-sonuc-id.jpg) | [820 px](goruntuler/820-new-siparis-sonuc-id.jpg) | [1440 px](goruntuler/1440-new-siparis-sonuc-id.jpg) |
+
+[535 HTTP rota kaydı](routes.json) · [147 ekranın denetim verileri](visual.json) · [HTML galerisinin kaynak dosyası](index.html) · [Teslim dosyaları](../README.md)
