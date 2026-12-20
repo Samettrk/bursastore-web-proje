@@ -35,7 +35,7 @@ npm run start
 
 Üretim sunucusunu başlatan `npm run start` komutu, varsa kökteki `.env` dosyasını yükler. Bilgisayardaki `.env` bulut moduna ayarlıysa demo hesabını açmak için PowerShell’de `$env:NUXT_PUBLIC_FIREBASE_MODE = 'local'` atayıp sunucuyu başlatın.
 
-Statik sürüm için `npm run generate` çalıştırın. Ardından Express’in aynı portta çalıştığı diğer terminali durdurun ve `npm run api -- --static` ile çıktıyı API ile birlikte sunun. `http://127.0.0.1:3001` adresinde bilgi ve kimlik sayfaları üretilmiş HTML’den, dinamik katalog ve hesap rotaları istemci geçişinden açılır. SSR gereken değerlendirme için `npm run build` çıktısını kullanın. Statik ve SSR çıktıları aynı `.output` dizinine yazılır.
+Statik sürüm için `npm run generate` çalıştırın. Ardından Express’in aynı portta çalıştığı diğer terminali durdurun ve `npm run api -- --static` ile çıktıyı API ile birlikte sunun. `http://127.0.0.1:3001` adresinde bilgi ve kimlik sayfaları üretilmiş HTML’den, dinamik katalog ve hesap rotaları tarayıcıda açılır. Bilinmeyen adresler HTTP 404 döndürür. SSR gereken değerlendirme için `npm run build` çıktısını kullanın. Statik ve SSR çıktıları aynı `.output` dizinine yazılır.
 
 ## Firebase modları
 
@@ -92,6 +92,8 @@ npm run test:e2e -- --project desktop
 ```
 
 Chrome yerine yüklü Edge için `$env:PLAYWRIGHT_CHANNEL = 'msedge'`. Rota ve ekran denetimi için `BASE_URL` ile üretim sunucusunun adresini ayarlayıp `node scripts/compare-local.mjs` çalıştırın. Sonuçlar `.verification/comparison` altında oluşturulur.
+
+`npm run generate` sonrasında `node server-api/smoke.mjs --static` ile geçerli dinamik adresleri, üretilen bilgi sayfalarını ve HTTP 404 yanıtlarını sınayın.
 
 Firebase denetimi için Auth ve Firestore emülatörlerini başlatın. Emülatör modundaki Nuxt uygulaması `http://127.0.0.1:3000` adresinde çalışıyorsa aşağıdaki komutları kullanın.
 

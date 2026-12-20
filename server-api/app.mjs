@@ -4,6 +4,35 @@ import { existsSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { banners, brands, campaigns, categories, colors, lookup, queryProducts, related } from './catalog.mjs';
 
+function serveStaticSite(app, directory) {
+  const files = { root: directory };
+  const servePage = (_req, res) => res.sendFile('200.html', files);
+  const notFound = (_req, res) => res.status(404).sendFile('404.html', files);
+  const catalogPage = exists => (req, res) => {
+    const serve = exists(req.params) ? servePage : notFound;
+    return serve(req, res);
+  };
+
+  app.use(express.static(directory));
+  app.get([
+    '/', '/arama', '/en-cok-satanlar', '/katalog-arsivi', '/markalar', '/magazalarimiz', '/kargom-nerede',
+    '/bize-ulasin', '/giris', '/uye-ol', '/sifremi-unuttum', '/sepet', '/favorilerim',
+    '/hesabim', '/hesabim/bilgilerim', '/hesabim/adreslerim', '/hesabim/siparislerim', '/hesabim/yorumlarim',
+    '/hesabim/destek-taleplerim', '/hesabim/hediye-ceklerim', '/hesabim/para-puanlarim',
+    '/hesabim/iade-taleplerim', '/hesabim/stok-bildirimlerim',
+    // Sipariş kayıtları oturum açıldıktan sonra tarayıcıda doğrulanır.
+    '/hesabim/siparislerim/:id', '/siparis/sonuc/:id', '/siparis/teslimat', '/siparis/kargo', '/siparis/odeme'
+  ], servePage);
+  app.get('/urun/:slug', catalogPage(({ slug }) => lookup(slug)));
+  app.get('/markalar/:slug', catalogPage(({ slug }) => brands.some(brand => brand.slug === slug)));
+  app.get('/koleksiyon/:slug', catalogPage(({ slug }) => campaigns.some(campaign => campaign.id === slug)));
+  app.get('/kategori/:slug{/:child}', catalogPage(({ slug, child }) => {
+    const category = categories.find(item => item.slug === slug);
+    return category && (!child || category.children?.some(item => item.slug === child));
+  }));
+  app.get('/{*path}', notFound);
+}
+
 export function createApi({ staticDir, origin } = {}) {
   const app = express();
   app.disable('x-powered-by');
@@ -45,9 +74,7 @@ export function createApi({ staticDir, origin } = {}) {
   router.use((_req, res) => found(res, null));
   app.use('/api', router);
   if (staticDir && existsSync(staticDir)) {
-    const directory = resolve(staticDir);
-    app.use(express.static(directory));
-    app.get('/{*path}', (_req, res) => res.sendFile('200.html', { root: directory }));
+    serveStaticSite(app, resolve(staticDir));
   }
   return app;
 }

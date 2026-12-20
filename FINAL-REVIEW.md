@@ -1,12 +1,13 @@
 # BursaStore Demo · Nihai denetim
 
-Ders belgesinin yedi sayfası ve teslim dosyaları, temiz bir kurulumda incelendi. Son kimlik sayfası düzeltmeleri Nuxt’un sunucu ve statik çıktıları ile Firebase emülatöründe doğrulandı. [PDF gereksinim tablosu](REQUIREMENTS.md)
+Ders belgesinin yedi sayfası ve teslim dosyaları incelendi. Statik sunumdaki 404 düzeltmesi, Nuxt’un üretim ve statik çıktılarıyla yeniden sınandı. [PDF gereksinim tablosu](REQUIREMENTS.md)
 
 ## Düzeltilen hatalar
 
 | Alan | Düzeltme |
 | --- | --- |
 | Kategori adresleri | `/kategori` ve `/kategori/` HTTP 404 döndürüyor. Geçersiz alt kategori ve fazla adres parçaları da 404 olarak sınandı. Geçici Express hatasında yeniden deneme kullanılabiliyor. |
+| Statik sunumda 404 | `npm run api -- --static`, bilinmeyen sayfalara ve bulunamayan katalog kayıtlarına HTTP 404 ile hata sayfasını döndürüyor. Geçerli katalog, sepet ve özel hesap rotaları tarayıcıda açılıyor. |
 | Filtreler | Beden, renk, özellik, sezon ve etiket seçenekleri ilgili katalog listesinden geliyor. Sabit ve karşılıksız seçenekler kaldırıldı. Yeşil ve mavi tonları ile eşdeğer yeşil-beyaz yazımları aynı filtre altında eşleşiyor. |
 | Alt kategoriler | Boş sıralama kayıtlarında ürün kategorileri kullanılır. Bebek kundağı, yeni doğan seti, önlük, örgü eldiven ve futbol topu için kurgusal ürün eklendi. Tüm 37 alt kategoride en az bir katalog kaydı dönüyor. Bazı alt kategoriler mevcut arşiv ürünlerini gösteriyor. |
 | Arama ve oturum penceresi | Masaüstünde ve mobilde öneri seçimi paneli kapatıyor. Rota değişiminde erken açılan pencerenin kapanmasına yol açan zamanlama giderildi. |
@@ -25,11 +26,11 @@ Ders belgesinin yedi sayfası ve teslim dosyaları, temiz bir kurulumda incelend
 
 | Denetim | Sonuç |
 | --- | --- |
-| Kurulum ve derleme | Temiz kopyada `npm ci` doğrulandı. Son sürümde 84 Vue dosyasının bileşen denetimi, strict TypeScript, `nuxt generate` ve `nuxt build` başarılı. Statik çıktıda on bilgi ve üç kimlik sayfası HTML olarak üretildi. |
+| Kurulum ve derleme | Temiz kopyada `npm ci` doğrulandı. Son sürümde 85 Vue dosyasının bileşen denetimi, strict TypeScript, `nuxt generate` ve `nuxt build` başarılı. Statik çıktıda on bilgi ve üç kimlik sayfası HTML olarak üretildi. |
 | Express ve katalog | 16 GET ucu, CORS, 400/404, fiyat sırası, filtre ve sayfalama geçti. 353 etkin ve 76 arşiv ürünü ile 1.871 yerel WebP dosyası doğrulandı. |
-| Tarayıcı | Üretim çıktısında Chrome ile **17 Playwright testi geçti**. 16’sı yerel tarayıcı testi, biri Firebase emülatörü testiydi. Yeni senaryolar kimlik sayfalarının ilk HTML’indeki SEO etiketlerini, giriş yönlendirmesini ve Firebase oturum yükleme hatasını doğruladı. |
+| Tarayıcı | Üretim çıktısında Chrome ile **19 Playwright testi geçti**. 18’i yerel demo, biri Firebase emülatörü senaryosuydu. Statik sunumda 404 ekranı ve geçerli adreslere doğrudan giriş ayrıca sınandı. |
 | Firebase | Emülatörde profil, yorum, adres, sepet ve sipariş kalıcılığı sınandı. Ayrı kurallar testi altı koleksiyonda UID yalıtımını doğruladı. |
-| HTTP ve görseller | 536 rota kontrol edildi. 528 rota HTTP 200, sekiz geçersiz rota HTTP 404 verdi. Önceki SEO kontrolünde 511 başarılı herkese açık rota ve sekiz hata ekranının ilk HTML’i incelendi. Güncel galerideki 174 görüntü 390, 820 ve 1440 piksel genişlikte doğrulandı. |
+| HTTP ve görseller | Üretim ve statik sunumda 536 rota kontrol edildi. Yönlendirmeler takip edildiğinde her iki sunumda 528 rota HTTP 200, sekiz geçersiz rota HTTP 404 verdi. Önceki SEO kontrolünde 511 başarılı herkese açık rota ve sekiz hata ekranının ilk HTML’i incelendi. Güncel galerideki 174 görüntü 390, 820 ve 1440 piksel genişlikte doğrulandı. |
 | Teslim | 4:04 videoda hedefin önceki referans görüntüleri güncel demo ekranlarıyla karşılaştırılıyor. Filtre, stok bildirimi ve yurt dışı sipariş akışı gösteriliyor. Galeride son sürümden üç ekran boyutunda 174 görüntü var. Kısa rapor bir A4 sayfa. |
 
 [Karşılaştırma galerisi](teslim/karsilastirma/README.md) · [Demo videosunu indir](teslim/BURSASTORE-DEMO.mp4?raw=true) · [Kısa raporu oku](teslim/KISA-RAPOR.md) · [PDF’yi indir](teslim/KISA-RAPOR.pdf?raw=true)

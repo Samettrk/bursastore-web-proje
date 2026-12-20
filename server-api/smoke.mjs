@@ -31,11 +31,12 @@ for (const file of ['category-order', 'campaigns']) {
 for (const banner of banners) if (banner.to.startsWith('/urun/')) assert(slugs.has(banner.to.slice(6)), banner.to);
 console.log(imagePaths.size + ' yerel katalog görseli bulundu.');
 
-const server = createApi().listen(0, '127.0.0.1');
+const staticDir = process.argv.includes('--static') ? '.output/public' : undefined;
+const server = createApi({ staticDir }).listen(0, '127.0.0.1');
 try {
   await new Promise(resolve => server.once('listening', resolve));
-  const url = 'http://127.0.0.1:' + server.address().port + '/api';
-  const get = path => fetch(url + path, { headers: { Origin: 'http://localhost:3000' } });
+  const origin = 'http://127.0.0.1:' + server.address().port;
+  const get = path => fetch(origin + '/api' + path, { headers: { Origin: 'http://localhost:3000' } });
   const sample = 'uluabat-mavi-forma';
   for (const path of ['/health','/products?category=forma&page=2&limit=3&sort=price-asc','/products/'+sample,'/products/'+sample+'/related','/products/ruzgar-gunes-gozlugu-fume-yesili/colors','/categories','/categories/forma','/brands','/brands/yesil-hat','/brands/yesil-hat/products?limit=3','/campaigns','/campaigns/kamp','/banners','/home','/search?q=forma','/suggestions?q=atki']) {
     const res = await get(path);
@@ -85,6 +86,29 @@ try {
   }
   assert.equal((await get('/products/bilinmeyen')).status, 404);
   console.log('16 katalog ucu, sayfalama, fiyat sırası, CORS ve hata durumları başarılı.');
+
+  if (staticDir) {
+    const [clientPage, errorPage] = await Promise.all(['200.html', '404.html'].map(file => readFile(`${staticDir}/${file}`, 'utf8')));
+    const clientPaths = ['/', '/arama?q=forma', '/kategori/forma/', '/kategori/erkek/antrenman',
+      `/urun/${sample}`, '/urun/%75luabat-mavi-forma', `/urun/${products.find(product => product.archive).slug}`,
+      '/markalar', '/markalar/yesil-hat', '/koleksiyon/kamp', '/sepet', '/favorilerim', '/hesabim',
+      '/hesabim/destek-taleplerim', '/hesabim/siparislerim/BS-ORNEK', '/siparis/teslimat', '/siparis/sonuc/BS-ORNEK'];
+    const missingPaths = ['/olmayan-sayfa', '/kategori', '/kategori/', '/kategori/bilinmeyen',
+      '/kategori/forma/bilinmeyen', '/kategori/erkek/antrenman/fazla', '/urun/bilinmeyen',
+      '/markalar/bilinmeyen', '/koleksiyon/bilinmeyen', '/hesabim/bilinmeyen', '/siparis/bilinmeyen', '/images/bilinmeyen.webp'];
+    for (const [paths, status, page] of [[clientPaths, 200, clientPage], [missingPaths, 404, errorPage]]) {
+      for (const path of paths) {
+        const response = await fetch(origin + path, { redirect: 'manual' });
+        assert.equal(response.status, status, path);
+        assert.equal(await response.text(), page, path);
+      }
+    }
+    const info = await fetch(origin + '/hakkimizda/');
+    assert.equal(info.status, 200);
+    assert.match(await info.text(), /<h1\b[^>]*>Hakkımızda<\/h1>/);
+    assert.equal((await fetch(origin + '/olmayan-sayfa', { method: 'HEAD' })).status, 404);
+    console.log('Statik sunum: geçerli istemci rotaları, önceden üretilen bilgi sayfası ve GET/HEAD 404 başarılı.');
+  }
 } finally {
   server.close();
 }
