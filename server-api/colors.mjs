@@ -1,5 +1,9 @@
+// @ts-check
+/** @import { ColorChoice, Product } from '../app/types/catalog.js' */
+
 // Renk seçenekleri aynı ürün ailesindeki ayrı katalog kayıtlarına gider.
-const groups = [
+/** @type {[string, [string, string][]][]} */
+const families = [
   ['kordon-yarim-fermuarli-sweatshirt-', [['beyaz', 'Beyaz'], ['yesil', 'Yeşil']]],
   ['tezahurat-kapusonlu-sweatshirt-', [['yesil', 'Yeşil'], ['siyah', 'Siyah'], ['beyaz', 'Beyaz']]],
   ['rozet-baskili-tisort-', [['siyah', 'Siyah'], ['yesil', 'Yeşil']]],
@@ -12,17 +16,19 @@ const groups = [
   ['dalga-bez-toka-', [['beyaz', 'Beyaz'], ['siyah', 'Siyah']]],
   ['ruzgar-gunes-gozlugu-', [['fume-yesili', 'Siyah / Füme Yeşili'], ['kehribar', 'Siyah / Kehribar']]],
   ['cocuk-kumsal-polarize-gunes-gozlugu-', [['yesil', 'Yeşil / Füme'], ['seffaf', 'Şeffaf / Füme']]]
-].map(([prefix, options]) => options.map(([suffix, color]) => [prefix + suffix, color]))
+]
+const groups = families.map(([prefix, options]) => options.map(([suffix, color]) => /** @type {[string, string]} */ ([prefix + suffix, color])))
 
-export const photographedColors = new Map([
+export const photographedColors = new Map(/** @type {[string, string][]} */ ([
   ...groups.flat(),
   ['koseli-gunes-gozlugu-fume', 'Siyah / Füme'],
   ['koseli-gunes-gozlugu-fume-yesili', 'Siyah / Füme Yeşili'],
   ['kadin-kedi-gozu-gunes-gozlugu', 'Siyah / Füme'],
   ['yuvarlak-cerceve-gunes-gozlugu', 'Siyah / Füme'],
   ['metal-kopru-gunes-gozlugu', 'Siyah / Mor Füme']
-])
+]))
 
+/** @param {Product} product @param {Product[]} catalog @returns {ColorChoice[]} */
 export function relatedColors (product, catalog) {
   const group = groups.find(options => options.some(([slug]) => slug === product.slug))
   if (!group) return []
@@ -32,6 +38,7 @@ export function relatedColors (product, catalog) {
   })
 }
 
+/** @param {string} slug */
 export function phoneCaseColor (slug) {
   if (!slug.endsWith('-telefon-kilifi')) return null
   if (slug.includes('-derin-gol-')) return 'Mavi'
@@ -49,4 +56,5 @@ const filterLabels = new Map([
   ['Yeşil / Siyah', 'Siyah / Yeşil']
 ])
 
-export const filterColor = label => filterLabels.get(label) ?? label
+/** @template {string | null} Label @param {Label} label @returns {string | Label} */
+export const filterColor = label => label === null ? label : filterLabels.get(label) ?? label

@@ -76,3 +76,22 @@ export const catalogQueryKeys = ['q', 'sort', 'size', 'color', 'feature', 'tag',
 export type CatalogChange = Partial<Record<typeof catalogQueryKeys[number], string | undefined>>
 
 export interface ApiError { code: string; message: string }
+
+export interface CatalogResponses {
+  '/health': { status: 'ok' }
+  '/products': PageResult<ProductCard>
+  '/products/:slug': Product
+  '/products/:slug/colors': ColorChoice[]
+  '/products/:slug/related': ProductCard[]
+  '/categories': Category[]
+  '/categories/:slug': Category
+  '/brands': Brand[]
+  '/brands/:slug': Brand
+  '/brands/:slug/products': PageResult<ProductCard>
+  '/campaigns': Campaign[]
+  '/campaigns/:slug': Campaign
+  '/banners': Banner[]
+  '/home': Campaign[]
+  '/search': PageResult<ProductCard>
+  '/suggestions': PageResult<ProductCard>
+}
