@@ -1,8 +1,4 @@
-interface Information {
-  title: string
-  description: string
-  sections: { title: string; body: string }[]
-}
+import type { Information } from '~/types/information'
 
 export const information: Record<string, Information> = {
   hakkimizda: {

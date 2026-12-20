@@ -1,8 +1,7 @@
 import { defineStore } from 'pinia'
 import { ref, shallowRef } from 'vue'
 import type { ProductCard } from '../types/catalog'
-
-export type Overlay = 'menu' | 'search' | 'cart' | 'login' | 'quick' | null
+import type { Overlay } from '../types/ui'
 
 export const useUiStore = defineStore('ui', () => {
   const overlay = ref<Overlay>(null)

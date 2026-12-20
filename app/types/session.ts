@@ -17,6 +17,10 @@ export interface Identity {
   firstName?: string
   lastName?: string
 }
+export interface DemoAccount extends Identity {
+  salt: string
+  hash: string
+}
 export interface AccountDriver {
   restore(): Promise<Identity | null>
   login(data: Credentials): Promise<Identity>

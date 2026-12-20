@@ -1,9 +1,8 @@
 import type { Credentials } from '~/types/customer'
-import type { AccountDriver, CustomerData, Identity } from '~/types/session'
+import type { AccountDriver, CustomerData, DemoAccount, Identity } from '~/types/session'
 import { readLocal, writeLocal } from './shop'
 
 export const demoCredentials = { email: 'demo@bursastore.example', password: 'BursaDemo2026!' }
-interface DemoAccount extends Identity { salt: string; hash: string }
 
 async function digest(password: string, salt: string) {
   const encoder = new TextEncoder()

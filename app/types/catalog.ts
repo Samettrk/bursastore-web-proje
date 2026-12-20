@@ -72,4 +72,7 @@ export interface ProductQuery {
   page?: number
   limit?: number
 }
+export const catalogQueryKeys = ['q', 'sort', 'size', 'color', 'feature', 'tag', 'season', 'available', 'min', 'max', 'page'] as const satisfies readonly (keyof ProductQuery)[]
+export type CatalogChange = Partial<Record<typeof catalogQueryKeys[number], string | undefined>>
+
 export interface ApiError { code: string; message: string }

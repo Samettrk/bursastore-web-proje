@@ -1,7 +1,6 @@
 <script setup lang="ts">
 import { ref } from 'vue'
-import type { PageResult, ProductCard, ProductQuery } from '~/types/catalog'
-import type { CatalogChange } from '~/composables/useProductList'
+import type { CatalogChange, PageResult, ProductCard, ProductQuery } from '~/types/catalog'
 const props = defineProps<{ data?: PageResult<ProductCard> | null; pending?: boolean; error?: boolean; query: ProductQuery }>()
 const emit = defineEmits<{ change: [filter: CatalogChange]; retry: [] }>()
 const showing = ref(false), dense = ref(false)
