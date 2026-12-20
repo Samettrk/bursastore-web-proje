@@ -27,6 +27,21 @@ async function removeAccount(page: Page) {
   await firebaseExpect(page).toHaveURL(/\/$/)
 }
 
+async function signIn(session: Page, email: string) {
+  await session.goto('/giris')
+  await session.locator('html[data-shop-ready=true]').waitFor()
+  await session.getByLabel('E-posta',{exact:true}).fill(email)
+  await session.getByLabel('Şifre',{exact:true}).fill(password)
+  await session.getByRole('button',{name:'Giriş Yap',exact:true}).click()
+  await firebaseExpect(session).toHaveURL(/\/hesabim$/)
+}
+
+async function signOut(session: Page) {
+  await session.getByRole('button',{name:'Hesabım',exact:true}).click()
+  await session.getByRole('button',{name:'Çıkış Yap',exact:true}).click()
+  await firebaseExpect(session).toHaveURL(/\/$/)
+}
+
 test('Firebase oturumu, profil ve sipariş tarayıcı yenilemesinden sonra geri yüklenir', async ({page}) => {
   test.skip(!process.env.FIREBASE_WEB_URL,'Firebase etkin web sunucusunun adresi verilmelidir.')
   test.setTimeout(120000)
@@ -132,42 +147,76 @@ test('Firebase’de ikinci oturumun sepet kaydı ilk oturumun favorisini korur',
   const second = await browser.newPage({baseURL, locale:'tr-TR'})
   second.setDefaultTimeout(15000)
 
-  async function signIn(session: Page) {
-    await session.goto('/giris')
-    await session.locator('html[data-shop-ready=true]').waitFor()
-    await session.getByLabel('E-posta',{exact:true}).fill(email)
-    await session.getByLabel('Şifre',{exact:true}).fill(password)
-    await session.getByRole('button',{name:'Giriş Yap',exact:true}).click()
-    await firebaseExpect(session).toHaveURL(/\/hesabim$/)
-  }
-
-  async function signOut(session: Page) {
-    await session.getByRole('button',{name:'Hesabım',exact:true}).click()
-    await session.getByRole('button',{name:'Çıkış Yap',exact:true}).click()
-    await firebaseExpect(session).toHaveURL(/\/$/)
-  }
-
   await register(page, email)
   try {
-    await signIn(second)
+    await signIn(second, email)
     await second.goto(product)
     await firebaseExpect(second.locator('.detail-columns').getByRole('button',{name:'Favorilere ekle'})).toBeEnabled()
 
     await page.goto(product)
     await page.locator('.detail-columns').getByRole('button',{name:'Favorilere ekle'}).click()
     await signOut(page)
-    await signIn(page)
+    await signIn(page, email)
     await page.goto('/favorilerim')
     await firebaseExpect(page.locator(`main a[href="${product}"]`).first()).toBeVisible()
 
     await second.locator('.detail-columns').getByRole('button',{name:'Sepete Ekle',exact:true}).click()
     await second.getByRole('dialog',{name:'Sepetim'}).getByRole('link',{name:'Sepete Git'}).click()
+    await firebaseExpect(second.getByRole('heading',{name:/^Sepetim/})).toBeVisible()
     await signOut(second)
 
     await page.goto('/sepet')
     await firebaseExpect(page.locator(`main a[href="${product}"]`).first()).toBeVisible()
     await page.goto('/favorilerim')
     await firebaseExpect(page.locator(`main a[href="${product}"]`).first()).toBeVisible()
+  } finally {
+    await second.close()
+    await removeAccount(page)
+  }
+})
+
+test('Firebase’de iki oturumun favori ekleme ve çıkarma işlemleri korunur', async ({page, browser, baseURL}) => {
+  test.skip(!process.env.FIREBASE_WEB_URL, 'Firebase etkin web sunucusunun adresi verilmelidir.')
+  test.setTimeout(120000)
+  const email = 'firebase-favoriler-' + crypto.randomUUID() + '@example.test'
+  const scarf = '/urun/kis-orgusu-yun-atki-yesil-beyaz'
+  const shirt = '/urun/uluabat-mavi-forma'
+  const second = await browser.newPage({baseURL, locale:'tr-TR'})
+  const favorite = (session: Page, name: string) => session.locator('.detail-columns').getByRole('button',{name,exact:true})
+  const link = (product: string) => page.locator(`main a[href="${product}"]`).first()
+
+  await register(page, email)
+  try {
+    await signIn(second, email)
+    await second.goto(shirt)
+    await firebaseExpect(favorite(second, 'Favorilere ekle')).toBeEnabled()
+
+    await page.goto(scarf)
+    await favorite(page, 'Favorilere ekle').click()
+    await signOut(page)
+    await signIn(page, email)
+    await page.goto('/favorilerim')
+    await firebaseExpect(link(scarf)).toBeVisible()
+
+    await favorite(second, 'Favorilere ekle').click()
+    await signOut(second)
+    await page.reload()
+    await firebaseExpect(link(shirt)).toBeVisible()
+    await firebaseExpect(link(scarf)).toBeVisible()
+
+    await signIn(second, email)
+    await second.goto(shirt)
+    await page.goto(scarf)
+    await favorite(page, 'Favoriden çıkar').click()
+    await signOut(page)
+    await signIn(page, email)
+
+    await favorite(second, 'Favoriden çıkar').click()
+    await favorite(second, 'Favorilere ekle').click()
+    await signOut(second)
+    await page.goto('/favorilerim')
+    await firebaseExpect(link(shirt)).toBeVisible()
+    await firebaseExpect(link(scarf)).toHaveCount(0)
   } finally {
     await second.close()
     await removeAccount(page)

@@ -1,5 +1,6 @@
 import type { User } from 'firebase/auth'
 import type { AccountDriver, CustomerProfileDocument, Identity } from '~/types/session'
+import { applyFavoriteChanges } from '~/utils/favorite-ids'
 
 function identity(user: User): Identity { return { id: user.uid, email: user.email ?? '' } }
 
@@ -23,7 +24,7 @@ export default defineNuxtPlugin(async () => {
       EmailAuthProvider, connectAuthEmulator, createUserWithEmailAndPassword, deleteUser, getAuth, reauthenticateWithCredential,
       sendPasswordResetEmail, signInWithEmailAndPassword, signOut, updatePassword
     } = authSdk
-    const { connectFirestoreEmulator, doc, getDoc, getFirestore, writeBatch } = firestoreSdk
+    const { connectFirestoreEmulator, doc, getDoc, getFirestore, runTransaction, writeBatch } = firestoreSdk
     const app = initializeApp({ projectId, apiKey, authDomain: config.authDomain || projectId + '.firebaseapp.com', appId: config.appId || undefined })
     const auth = getAuth(app)
     const db = getFirestore(app)
@@ -86,10 +87,21 @@ export default defineNuxtPlugin(async () => {
           batch.set(root(id), account, { merge:true })
         }
         for (const field of fields) {
+          if (field === 'favorites') continue
           const value = changes[field]
           if (value !== undefined) batch.set(detail(id, field), { value })
         }
         await batch.commit()
+      },
+      async updateFavorites(id, changes) {
+        if (auth.currentUser?.uid !== id) throw Error('Oturum değişti.')
+        const reference = detail(id, 'favorites')
+        await runTransaction(db, async transaction => {
+          const snapshot = await transaction.get(reference)
+          const stored: unknown = snapshot.data()?.value
+          const ids = Array.isArray(stored) ? stored.filter((value): value is number => typeof value === 'number') : []
+          transaction.set(reference, { value: applyFavoriteChanges(ids, changes) }, { merge: true })
+        })
       }
     }
     authStore.setDriver(driver, config.mode)
@@ -97,7 +109,7 @@ export default defineNuxtPlugin(async () => {
     const unavailable = async (): Promise<never> => { throw error }
     authStore.setDriver({
       restore: unavailable, login: unavailable, register: unavailable, logout: unavailable, reset: unavailable,
-      password: unavailable, remove: unavailable, load: unavailable, write: unavailable
+      password: unavailable, remove: unavailable, load: unavailable, write: unavailable, updateFavorites: unavailable
     }, config.mode)
   }
 })

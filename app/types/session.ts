@@ -21,6 +21,10 @@ export interface DemoAccount extends Identity {
   salt: string
   hash: string
 }
+export interface FavoriteChanges {
+  added: number[]
+  removed: number[]
+}
 export interface AccountDriver {
   restore(): Promise<Identity | null>
   login(data: Credentials): Promise<Identity>
@@ -31,5 +35,6 @@ export interface AccountDriver {
   password(current: string, next: string): Promise<void>
   remove(password: string): Promise<void>
   load(identity: Identity): Promise<Partial<CustomerData>>
-  write(uid: string, changes: Partial<CustomerData>): Promise<void>
+  write(uid: string, changes: Partial<Omit<CustomerData, 'favorites'>>): Promise<void>
+  updateFavorites(uid: string, changes: FavoriteChanges): Promise<void>
 }

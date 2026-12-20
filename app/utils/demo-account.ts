@@ -1,6 +1,7 @@
 import type { Credentials } from '~/types/customer'
 import type { AccountDriver, CustomerData, DemoAccount, Identity } from '~/types/session'
 import { readLocal, writeLocal } from './shop'
+import { applyFavoriteChanges } from './favorite-ids'
 
 export const demoCredentials = { email: 'demo@bursastore.example', password: 'BursaDemo2026!' }
 
@@ -69,6 +70,12 @@ export function demoAccountDriver(): AccountDriver {
       const key = 'customer:' + uid
       const saved = readLocal<Partial<CustomerData>>(key, {})
       if (!writeLocal(key, { ...saved, ...changes })) throw Error('Tarayıcı depolaması kullanılamıyor.')
+    },
+    async updateFavorites(uid, changes) {
+      const key = 'customer:' + uid
+      const saved = readLocal<Partial<CustomerData>>(key, {})
+      const favorites = applyFavoriteChanges(saved.favorites ?? [], changes)
+      if (!writeLocal(key, { ...saved, favorites })) throw Error('Tarayıcı depolaması kullanılamıyor.')
     }
   }
 }

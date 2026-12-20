@@ -2,7 +2,7 @@ import { ref, watch } from 'vue'
 import { defineStore } from 'pinia'
 import { demoOrder } from '~/data/demo-order'
 import type { Address, Credentials, CustomerReview, Order, Registration, StockAlert, SupportTicket, UserProfile } from '~/types/customer'
-import type { AccountDriver, CustomerData, Identity } from '~/types/session'
+import type { AccountDriver, CustomerData, FavoriteChanges, Identity } from '~/types/session'
 import type { PageResult, ProductCard } from '~/types/catalog'
 import { demoAccountDriver, demoCredentials } from '~/utils/demo-account'
 
@@ -114,15 +114,18 @@ export const useAuthStore = defineStore('auth', () => {
       favorites.ids = [...new Set([...savedFavorites, ...visitorFavorites])]
       if (mergeGuest) {
         writeLocal('guest-cart', guestCart)
-        writeLocal('guest-favorites', [])
       }
     } finally { syncing = false }
     restoreError.value = ''
-    const changed: (keyof CustomerData)[] = []
+    const changed: (keyof Omit<CustomerData, 'favorites'>)[] = []
     if (!stored.profile || stored.profile.email !== identity.email || stored.profile.id !== identity.id) changed.push('profile')
     if (cart.lines.length !== incoming.lines.length || cart.coupon !== incoming.coupon || cart.giftWrap !== incoming.giftWrap) changed.push('cart')
-    if (favorites.ids.length !== savedFavorites.length) changed.push('favorites')
     if (changed.length) persist(...changed)
+    if (visitorFavorites.length) {
+      const added = visitorFavorites.filter(id => !savedFavorites.includes(id))
+      if (added.length) persistFavorites(identity.id, { added, removed: [] }, () => writeLocal('guest-favorites', []))
+      else writeLocal('guest-favorites', [])
+    }
     void refreshProducts()
   }
 
@@ -139,12 +142,11 @@ export const useAuthStore = defineStore('auth', () => {
     await initialization
   }
 
-  function persist(...fields: (keyof CustomerData)[]) {
+  function persist(...fields: (keyof Omit<CustomerData, 'favorites'>)[]) {
     if (syncing) return
     if (!profile.value) {
       if (ready.value && import.meta.client) {
         writeLocal('guest-cart', currentBasket())
-        writeLocal('guest-favorites', favorites.ids)
       }
       return
     }
@@ -157,6 +159,16 @@ export const useAuthStore = defineStore('auth', () => {
         failure.value = ''
       }
     }).catch(() => { failure.value = 'Hesap değişiklikleri kaydedilemedi.' })
+  }
+
+  function persistFavorites(uid: string, changes: FavoriteChanges, afterSave?: () => void) {
+    queue = queue.then(async () => {
+      if (activeIdentity !== uid) return
+      await driver.updateFavorites(uid, changes)
+      if (activeIdentity !== uid) return
+      afterSave?.()
+      failure.value = ''
+    }).catch(() => { failure.value = 'Favoriler kaydedilemedi.' })
   }
 
   function currentBasket(): CustomerData['cart'] {
@@ -227,7 +239,7 @@ export const useAuthStore = defineStore('auth', () => {
     return commitAccountChange('profile', current => ({ ...current, ...details }),
       value => { profile.value = value }, 'Profil değişiklikleri kaydedilemedi.')
   }
-  function commitAccountChange<Field extends keyof CustomerData>(field: Field, update: (current: CustomerData[Field]) => CustomerData[Field], apply: (value: CustomerData[Field]) => void, errorMessage: string) {
+  function commitAccountChange<Field extends keyof Omit<CustomerData, 'favorites'>>(field: Field, update: (current: CustomerData[Field]) => CustomerData[Field], apply: (value: CustomerData[Field]) => void, errorMessage: string) {
     const uid = activeIdentity
     const saved = queue.then(async () => {
       if (!uid || !profile.value || activeIdentity !== uid) return false
@@ -297,7 +309,17 @@ export const useAuthStore = defineStore('auth', () => {
   watch(profile, () => persist('profile'), watchOptions)
   watch(addresses, () => persist('addresses'), watchOptions)
   watch([() => cart.lines, () => cart.coupon, () => cart.giftWrap], () => persist('cart'), watchOptions)
-  watch(() => favorites.ids, () => persist('favorites'), watchOptions)
+  watch(() => favorites.ids, (current, previous) => {
+    if (syncing) return
+    const uid = activeIdentity
+    if (!uid) {
+      if (ready.value && import.meta.client) writeLocal('guest-favorites', current)
+      return
+    }
+    const added = current.filter(id => !previous.includes(id))
+    const removed = previous.filter(id => !current.includes(id))
+    if (added.length || removed.length) persistFavorites(uid, { added, removed })
+  }, { flush: 'sync' })
   watch(() => orders.orders, () => persist('orders'), watchOptions)
   watch(() => orders.reviews, () => persist('reviews'), watchOptions)
   return {
