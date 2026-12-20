@@ -30,4 +30,4 @@ GitHub dosya görünümünde PDF önizlemesi hata verebilir. MP4 dosyasını ind
 | 3:38 | Yurt dışı demo sipariş onayı |
 | 3:49 | Hesapta yurt dışı sipariş detayı |
 
-Karşılaştırma bölümlerinde önceki BursaStore referans çekimleri solda, son sürümden alınan demo ekranları sağda yer alır. Filtre, stok bildirimi ve yurt dışı sipariş bölümleri örnek verilerle hazırlanmıştır.
+Karşılaştırma bölümlerinde BursaStore referans çekimleri solda, proje ekranları sağda yer alır. Ana sayfa, forma kategorisi ve arama bölümleri güncel geniş ekran çekimlerini kullanır. Filtre, stok bildirimi ve yurt dışı sipariş bölümleri örnek verilerle hazırlanmıştır.

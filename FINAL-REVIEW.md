@@ -34,7 +34,7 @@
 | Firebase | Emülatörde profil, yorum, adres, sepet, favori ve sipariş kalıcılığı sınandı. Ayrı kurallar testi altı koleksiyonda UID yalıtımını doğruladı. İki oturum testi eski sürümde favori kaybını yeniden üretti ve düzeltmeden sonra geçti. |
 | HTTP ve görseller | Üretim ve statik sunumda 536 rota kontrol edildi. Yönlendirmeler takip edildiğinde her iki sunumda 528 rota HTTP 200, sekiz geçersiz rota HTTP 404 verdi. Herkese açık SSR rotalarının ilk HTML’sinde başlık, açıklama ve Open Graph etiketleri denetlendi. 390, 820 ve 1440 pikselde 174 ekran kontrolünde yatay taşma, yüklenmeyen görünür görsel veya Vue uyarısı görülmedi. |
 | Bağımlılık uyumu | Node.js 22.12.0’da SVGO’nun ESM ve CommonJS çıkışları ile PostCSS üzerinden SVG optimizasyonu önceki çıktıyla eşleşti. Archiver dosya deseniyle doğru girdiyi seçti ve ZIP’ten çıkarılan içeriğin kaynakla aynı olduğu doğrulandı. |
-| Teslim | 4:04 videoda hedefin önceki referans görüntüleri güncel demo ekranlarıyla karşılaştırılıyor. Filtre, stok bildirimi ve yurt dışı sipariş akışı gösteriliyor. Galeride son sürümden üç ekran boyutunda 174 görüntü var. Kısa rapor bir A4 sayfa. |
+| Teslim | 4:04 videoda hedef ile demo ekranları yan yana gösteriliyor. Ana sayfa, forma kategorisi ve aramada geniş referans çekimleri kullanılıyor. Filtre, stok bildirimi ve yurt dışı sipariş akışı gösteriliyor. Galeride üç ekran boyutunda 174 görüntü var. Kısa rapor bir A4 sayfa. |
 
 [Karşılaştırma galerisi](teslim/karsilastirma/README.md) · [Demo videosunu indir](teslim/BURSASTORE-DEMO.mp4?raw=true) · [Kısa raporu oku](teslim/KISA-RAPOR.md) · [PDF’yi indir](teslim/KISA-RAPOR.pdf?raw=true)
 
