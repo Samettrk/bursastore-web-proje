@@ -14,10 +14,10 @@ GitHub dosya görünümünde PDF önizlemesi hata verebilir. MP4 dosyasını ind
 
 | Başlangıç | Bölüm |
 | --- | --- |
-| 0:00 | Kategori ve arama |
+| 0:00 | Ana sayfa, kategori ve arama |
 | 0:40 | Ürün, beden ve forma baskısı |
 | 1:13 | Mini sepet, sepet özeti ve giriş |
 | 1:53 | Teslimat adresi ve kargo |
-| 2:27 | Simüle ödeme, sipariş onayı ve hesap detayı |
+| 2:27 | Ödeme ekranı, demo sipariş onayı ve hesap detayı |
 
-Her bölümde canlı BursaStore referansı solda, eğitim projesi sağda görünür. Canlı tarafta boş sepet, giriş ve herkese açık teslimat bilgileri kullanılır. Ödeme, sipariş onayı ve sipariş kaydı demo hesabında gösterilir.
+Karşılaştırma bölümlerinde canlı BursaStore'un tarayıcı görüntüsü solda, eğitim projesi sağda yer alır. Arama, ürün seçimi ve dolu sepetten sonra canlı teslimat ve ödeme sayfaları tam kadraj gösterilir. Kargo seçenekleri ve kart formu ayrıca yakın planda verilir. Sipariş onayı ve sipariş kaydı demo hesabında gösterilir.

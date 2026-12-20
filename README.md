@@ -97,4 +97,4 @@ Chrome yerine yüklü Edge için `$env:PLAYWRIGHT_CHANNEL = 'msedge'`. Rota ve e
 
 ## Bilinen kapsam sınırları
 
-Videoda canlı hedefin giriş ve Forma ekranından alınan kesitler projeyle yan yana gösterilir. Yerel demo ürün geçmişinden ve hızlı önizlemeden başlayıp simüle siparişe ilerler. Son bakılanlar sekmenin oturumunda, demo bülten tercihi tarayıcıda tutulur. Canlı hedefin ödeme sonrası ve tüm hesap durumları için karşılaştırma kaydı bulunmuyor. [Kapsam ve doğrulama](REQUIREMENTS.md)
+Videoda canlı mağazanın ana sayfadan ödeme formuna kadar olan ekranları eğitim projesiyle yan yana gösterilir. Sipariş onayı ve hesapta sipariş detayı demo hesabında gösterilir. Son bakılanlar sekmenin oturumunda, demo bülten tercihi tarayıcıda tutulur. [Kapsam ve doğrulama](REQUIREMENTS.md)

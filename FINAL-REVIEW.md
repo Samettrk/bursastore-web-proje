@@ -12,7 +12,7 @@ Son denetimde PDF’nin yedi sayfası, BursaStore’un herkese açık vitrin, ka
 | Arama ve oturum penceresi | Masaüstünde ve mobilde öneri seçimi paneli kapatıyor. Rota değişiminde erken açılan pencerenin kapanmasına yol açan zamanlama giderildi. |
 | Kargo ve sipariş | Bilgi sayfası sipariş ekranındaki iki kargo seçeneğiyle uyumlu. Hesap sayfaları başlık ve açıklama aldı. Sipariş detayı kişiselleştirilmiş forma baskısını gösteriyor. |
 | Bileşenler | Favori düğmesinin `disabled` özelliği açıkça tanımlı. Sepet satırı ve ürün kartındaki molekül bağımlılıkları üst bileşenden sağlanan slotlar üzerinden kuruldu. |
-| Teslim dosyaları | Önceki yerel uygulamanın ekranları galeriden çıkarıldı. Video canlı hedeften alınan iki ekran kesitini ve güncel demo alışverişini gösteriyor. Rapor ve test sayıları yeniden doğrulandı. |
+| Teslim dosyaları | Önceki yerel uygulamanın ekranları galeriden çıkarıldı. Video, canlı mağazanın güncel tarayıcı ekranlarını ve demo alışverişini gösteriyor. Rapor ve test sayıları yeniden doğrulandı. |
 | Son Baktıklarınız | Son altı ürün, tarayıcı sekmesinin oturumu boyunca en yeni önce olacak biçimde gösteriliyor. Açık ürün listeden çıkarılıyor. Kart bilgileri yerel Express kataloğundan geliyor. |
 | Hızlı önizleme ve bülten | Önizleme beden, adet ve baskıyla sepete eklemeyi destekliyor. Ürün yükleme hatası yeniden denenebiliyor. Demo bülten tercihinin iptali sayfa yenilemesinden sonra korunuyor. |
 | Kategori menüsü ve arama | Masaüstünde alt kategoriler klavyeyle açılıyor. Escape menüyü kapatıp odağı düğmeye döndürüyor. Arama önerileri yalnızca alandaki güncel sorguyla eşleştiğinde gösteriliyor. |
@@ -28,7 +28,7 @@ Son denetimde PDF’nin yedi sayfası, BursaStore’un herkese açık vitrin, ka
 | Tarayıcı | Üretim çıktısında Chrome ile **15 senaryo geçti**. 14’ü yerel demo, biri Firebase emülatörü. Alt kategori menüsü, gecikmeli arama, önizleme ve sepet tutarı, başarısız yazmadan sonra yorum kaydı ve sipariş akışı yeniden sınandı. |
 | Firebase | Emülatörde profil, yorum, adres, sepet ve sipariş kalıcılığı sınandı. Ayrı kurallar testi altı koleksiyonda UID yalıtımını doğruladı. |
 | HTTP ve görseller | 518 rota kontrol edildi. 515 rota HTTP 200, üç geçersiz rota HTTP 404 verdi. Herkese açık 501 rotada ilk HTML, başlık, açıklama ve Open Graph etiketleri doğrulandı. 390, 820 ve 1440 piksel genişlikte 126 ekran kontrolünde bozuk görsel veya yatay taşma kaydedilmedi. |
-| Teslim | 3:20 videonun 13 bölümünde BursaStore referansı solda, demo sağda. Kategori, arama, ürün, giriş, sepet ve teslimat kesitleri ile örnek ödeme ve sipariş akışı yer alıyor. Kısa rapor bir A4 sayfa. |
+| Teslim | 3:20 videoda arama, ürün, sepet ve ödeme adımları yan yana. Canlı teslimat ve ödeme ekranları tam kadraj gösteriliyor. Sipariş onayı ve hesapta sipariş detayı demo hesabından geliyor. Kısa rapor bir A4 sayfa. |
 
 [Karşılaştırma galerisi](teslim/karsilastirma/README.md) · [Demo videosunu indir](teslim/BURSASTORE-DEMO.mp4?raw=true) · [Kısa raporu oku](teslim/KISA-RAPOR.md) · [PDF’yi indir](teslim/KISA-RAPOR.pdf?raw=true)
 
@@ -36,5 +36,5 @@ Son denetimde PDF’nin yedi sayfası, BursaStore’un herkese açık vitrin, ka
 
 - Öğretim üyesinin hedef site onayı ve özel GitHub deposuna öğretim üyesi erişimi bekleniyor. [Savunma ve onay taslağı](teslim/SAVUNMA.md)
 - Sözlü savunma, dersin teslim sonrası adımıdır.
-- Video, canlı mağazanın herkese açık ekranlarını örnekliyor. Canlı sepetin boş durumu ve teslimat rehberi, demodaki örnek ödeme ve sipariş ekranlarına bağlam sağlıyor. Hedefin tüm sayfa ve pencere durumlarının eşdeğerliği doğrulanmadı.
+- Canlı mağazada geçici test adresiyle teslimat, kargo ve ödeme formu görüntülendi. Tam sayfa çekimlerinde telefon alanı kapatıldı. Sipariş onayı ve sipariş kaydı eğitim projesinin demo oturumunda gösteriliyor.
 - `npm audit --omit=dev` 14 orta önem dereceli bağımlılık kaydı raporladı. Bazı kayıtlar için önerilen Nuxt 4 yükseltmesi, dersin Nuxt 3 şartıyla çakışıyor.
