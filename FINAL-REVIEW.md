@@ -29,8 +29,8 @@ Ders belgesinin yedi sayfası ve teslim dosyaları, temiz bir kurulumda incelend
 | Express ve katalog | 16 GET ucu, CORS, 400/404, fiyat sırası, filtre ve sayfalama geçti. 353 etkin ve 76 arşiv ürünü ile 1.871 yerel WebP dosyası doğrulandı. |
 | Tarayıcı | Üretim çıktısında Chrome ile **17 Playwright testi geçti**. 16’sı yerel tarayıcı testi, biri Firebase emülatörü testiydi. Yeni senaryolar kimlik sayfalarının ilk HTML’indeki SEO etiketlerini, giriş yönlendirmesini ve Firebase oturum yükleme hatasını doğruladı. |
 | Firebase | Emülatörde profil, yorum, adres, sepet ve sipariş kalıcılığı sınandı. Ayrı kurallar testi altı koleksiyonda UID yalıtımını doğruladı. |
-| HTTP ve görseller | 535 rota kontrol edildi. 527 rota HTTP 200, sekiz geçersiz rota HTTP 404 verdi. 511 başarılı herkese açık rota ve sekiz hata ekranının ilk HTML’inde başlık, açıklama ve Open Graph etiketleri doğrulandı. Önceki galeri denetimi 390, 820 ve 1440 piksel genişlikteki 147 kareyi kapsadı. |
-| Teslim | 3:20 videoda arama, ürün, sepet ve ödeme adımları yan yana. Canlı teslimat ve ödeme ekranları tam kadraj gösteriliyor. Sipariş onayı ve hesapta sipariş detayı demo hesabından geliyor. Kısa rapor bir A4 sayfa. |
+| HTTP ve görseller | 536 rota kontrol edildi. 528 rota HTTP 200, sekiz geçersiz rota HTTP 404 verdi. Önceki SEO kontrolünde 511 başarılı herkese açık rota ve sekiz hata ekranının ilk HTML’i incelendi. Güncel galerideki 174 görüntü 390, 820 ve 1440 piksel genişlikte doğrulandı. |
+| Teslim | 4:04 videoda hedefin önceki referans görüntüleri güncel demo ekranlarıyla karşılaştırılıyor. Filtre, stok bildirimi ve yurt dışı sipariş akışı gösteriliyor. Galeride son sürümden üç ekran boyutunda 174 görüntü var. Kısa rapor bir A4 sayfa. |
 
 [Karşılaştırma galerisi](teslim/karsilastirma/README.md) · [Demo videosunu indir](teslim/BURSASTORE-DEMO.mp4?raw=true) · [Kısa raporu oku](teslim/KISA-RAPOR.md) · [PDF’yi indir](teslim/KISA-RAPOR.pdf?raw=true)
 

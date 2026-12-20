@@ -1,6 +1,8 @@
 # BursaStore Demo karşılaştırma galerisi
 
-## Canlı hedef ve yerel proje
+## BursaStore referans çekimleri ve güncel proje
+
+Canlı mağaza görüntüleri önceki karşılaştırma çekimlerindendir. Proje ekranları son sürümde yeniden alındı.
 
 ### Üye girişi
 
@@ -13,6 +15,22 @@
 ![Hedef ve proje ürün sayısı ile sıralama denetimleri yan yana](kategori-karsilastirmasi.jpg)
 
 [Canlı BursaStore Forma kategorisi](https://www.bursastore.com/forma)
+
+## Son sürümden filtre, stok ve yurt dışı kargo
+
+Filtre ve stok pencereleri ile yurt dışı örnek siparişin adres, kargo, ödeme, onay ve hesap adımları.
+
+| Ekran | Mobil | Tablet | Masaüstü |
+| --- | --- | --- | --- |
+| Filtre çekmecesi | [390 px](goruntuler/390-new-kategori-forma-filtre-paneli.jpg) | [820 px](goruntuler/820-new-kategori-forma-filtre-paneli.jpg) | [1440 px](goruntuler/1440-new-kategori-forma-filtre-paneli.jpg) |
+| Videolu ve yeni ürünler | [390 px](goruntuler/390-new-kategori-forma-tag-videolu-2Cyeni.jpg) | [820 px](goruntuler/820-new-kategori-forma-tag-videolu-2Cyeni.jpg) | [1440 px](goruntuler/1440-new-kategori-forma-tag-videolu-2Cyeni.jpg) |
+| Tükenen beden için stok bildirimi | [390 px](goruntuler/390-new-urun-uluabat-mavi-forma-stok-bildirimi.jpg) | [820 px](goruntuler/820-new-urun-uluabat-mavi-forma-stok-bildirimi.jpg) | [1440 px](goruntuler/1440-new-urun-uluabat-mavi-forma-stok-bildirimi.jpg) |
+| Hesapta stok bildirimi | [390 px](goruntuler/390-new-hesabim-stok-bildirimlerim.jpg) | [820 px](goruntuler/820-new-hesabim-stok-bildirimlerim.jpg) | [1440 px](goruntuler/1440-new-hesabim-stok-bildirimlerim.jpg) |
+| Yurt dışı adres formu | [390 px](goruntuler/390-new-siparis-teslimat-yurt-disi-adres.jpg) | [820 px](goruntuler/820-new-siparis-teslimat-yurt-disi-adres.jpg) | [1440 px](goruntuler/1440-new-siparis-teslimat-yurt-disi-adres.jpg) |
+| Yurt dışı kargo seçimi | [390 px](goruntuler/390-new-siparis-kargo-yurt-disi.jpg) | [820 px](goruntuler/820-new-siparis-kargo-yurt-disi.jpg) | [1440 px](goruntuler/1440-new-siparis-kargo-yurt-disi.jpg) |
+| Ödemede yurt dışı kargo ücreti | [390 px](goruntuler/390-new-siparis-odeme-yurt-disi.jpg) | [820 px](goruntuler/820-new-siparis-odeme-yurt-disi.jpg) | [1440 px](goruntuler/1440-new-siparis-odeme-yurt-disi.jpg) |
+| Yurt dışı demo sipariş onayı | [390 px](goruntuler/390-new-siparis-sonuc-id-yurt-disi.jpg) | [820 px](goruntuler/820-new-siparis-sonuc-id-yurt-disi.jpg) | [1440 px](goruntuler/1440-new-siparis-sonuc-id-yurt-disi.jpg) |
+| Yurt dışı sipariş detayı | [390 px](goruntuler/390-new-hesabim-siparislerim-id-yurt-disi.jpg) | [820 px](goruntuler/820-new-hesabim-siparislerim-id-yurt-disi.jpg) | [1440 px](goruntuler/1440-new-hesabim-siparislerim-id-yurt-disi.jpg) |
 
 ## Proje ekranları
 
@@ -75,4 +93,4 @@ Aşağıdaki görüntüler proje içindeki demo hesabında alındı. Sipariş, a
 | Ödeme | [390 px](goruntuler/390-new-siparis-odeme.jpg) | [820 px](goruntuler/820-new-siparis-odeme.jpg) | [1440 px](goruntuler/1440-new-siparis-odeme.jpg) |
 | Sipariş onayı | [390 px](goruntuler/390-new-siparis-sonuc-id.jpg) | [820 px](goruntuler/820-new-siparis-sonuc-id.jpg) | [1440 px](goruntuler/1440-new-siparis-sonuc-id.jpg) |
 
-[535 HTTP rota kaydı](routes.json) · [147 ekranın denetim verileri](visual.json) · [HTML galerisinin kaynak dosyası](index.html) · [Teslim dosyaları](../README.md)
+[536 HTTP rota kaydı](routes.json) · [174 ekranın denetim verileri](visual.json) · [HTML galerisinin kaynak dosyası](index.html) · [Teslim dosyaları](../README.md)

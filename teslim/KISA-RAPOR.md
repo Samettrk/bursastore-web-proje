@@ -18,7 +18,7 @@ Codex ve Claude Code, gereksinim denetimi, bileşen ve veri düzeltmeleri, testl
 
 ## Doğrulama ve teslim
 
-Temiz kurulum, strict TypeScript, SSR derlemesi, statik üretim ve 16 Express ucu doğrulandı. Playwright’ta **17 test geçti**. Bunların 16’sı yerel tarayıcı testi, biri Firebase emülatörü testiydi. 519 rotanın ilk HTML’inde SEO etiketleri doğrulandı. Galeride 147 ekran görüntüsü bulunur. Video, canlı mağazayı ödeme formuna kadar projeyle karşılaştırır ve örnek sipariş onayıyla devam eder. [Doğrulama ayrıntıları](../FINAL-REVIEW.md)
+Temiz kurulum, strict TypeScript, SSR ve statik derlemeler ile 16 Express ucu doğrulandı. Son sürümde 19 Playwright testi geçti. 4:04 video ve 174 ekranlık galeri filtre çekmecesini, stok bildirimini ve adres seçiminden sipariş kaydına kadar yurt dışı kargo demosunu gösterir. [Doğrulama ayrıntıları](../FINAL-REVIEW.md)
 
 ## Ders tesliminde açık kalanlar
 

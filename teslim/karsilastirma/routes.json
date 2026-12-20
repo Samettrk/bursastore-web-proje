@@ -59,21 +59,21 @@
     "route": "/giris",
     "new": {
       "status": 200,
-      "title": "BursaStore Demo"
+      "title": "Üye Girişi | BursaStore Demo"
     }
   },
   {
     "route": "/uye-ol",
     "new": {
       "status": 200,
-      "title": "BursaStore Demo"
+      "title": "Üye Ol | BursaStore Demo"
     }
   },
   {
     "route": "/sifremi-unuttum",
     "new": {
       "status": 200,
-      "title": "BursaStore Demo"
+      "title": "Şifremi Unuttum | BursaStore Demo"
     }
   },
   {
@@ -3690,6 +3690,13 @@
   },
   {
     "route": "/hesabim/iade-taleplerim",
+    "new": {
+      "status": 200,
+      "title": "BursaStore Demo"
+    }
+  },
+  {
+    "route": "/hesabim/stok-bildirimlerim",
     "new": {
       "status": 200,
       "title": "BursaStore Demo"

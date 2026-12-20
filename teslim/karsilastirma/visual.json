@@ -77,17 +77,6 @@
     "screenshot": "390-new-sepet.jpg"
   },
   {
-    "route": "/favorilerim",
-    "finalRoute": "/favorilerim",
-    "site": "new",
-    "width": 390,
-    "height": 844,
-    "documentWidth": 390,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "390-new-favorilerim.jpg"
-  },
-  {
     "route": "/giris",
     "finalRoute": "/giris",
     "site": "new",
@@ -407,28 +396,6 @@
     "screenshot": "390-new-markalar-yesil-hat.jpg"
   },
   {
-    "route": "/siparis/kargo",
-    "finalRoute": "/siparis/kargo",
-    "site": "new",
-    "width": 390,
-    "height": 844,
-    "documentWidth": 390,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "390-new-siparis-kargo.jpg"
-  },
-  {
-    "route": "/hesabim/yorumlarim",
-    "finalRoute": "/hesabim/yorumlarim",
-    "site": "new",
-    "width": 390,
-    "height": 844,
-    "documentWidth": 390,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "390-new-hesabim-yorumlarim.jpg"
-  },
-  {
     "route": "/kullanim-kosullari",
     "finalRoute": "/kullanim-kosullari",
     "site": "new",
@@ -460,6 +427,224 @@
     "imageErrors": [],
     "status": 200,
     "screenshot": "390-new-kategori-aksesuar-futbol-topu.jpg"
+  },
+  {
+    "route": "/kategori/forma#filtre-paneli",
+    "finalRoute": "/kategori/forma",
+    "label": "Filtre çekmecesi",
+    "site": "new",
+    "width": 390,
+    "height": 844,
+    "documentWidth": 390,
+    "imageErrors": [],
+    "status": 200,
+    "screenshot": "390-new-kategori-forma-filtre-paneli.jpg"
+  },
+  {
+    "route": "/kategori/forma?tag=videolu%2Cyeni",
+    "finalRoute": "/kategori/forma?tag=videolu,yeni",
+    "label": "Videolu ve yeni ürünler",
+    "site": "new",
+    "width": 390,
+    "height": 844,
+    "documentWidth": 390,
+    "imageErrors": [],
+    "status": 200,
+    "screenshot": "390-new-kategori-forma-tag-videolu-2Cyeni.jpg"
+  },
+  {
+    "route": "/urun/uluabat-mavi-forma#stok-bildirimi",
+    "finalRoute": "/urun/uluabat-mavi-forma",
+    "label": "Tükenen beden için stok bildirimi",
+    "site": "new",
+    "width": 390,
+    "height": 844,
+    "documentWidth": 390,
+    "imageErrors": [],
+    "status": 200,
+    "screenshot": "390-new-urun-uluabat-mavi-forma-stok-bildirimi.jpg"
+  },
+  {
+    "route": "/hesabim/stok-bildirimlerim",
+    "finalRoute": "/hesabim/stok-bildirimlerim",
+    "label": "Hesapta stok bildirimi",
+    "site": "new",
+    "width": 390,
+    "height": 844,
+    "documentWidth": 390,
+    "imageErrors": [],
+    "status": 200,
+    "screenshot": "390-new-hesabim-stok-bildirimlerim.jpg"
+  },
+  {
+    "route": "/favorilerim",
+    "finalRoute": "/favorilerim",
+    "site": "new",
+    "width": 390,
+    "height": 844,
+    "documentWidth": 390,
+    "imageErrors": [],
+    "status": 200,
+    "screenshot": "390-new-favorilerim.jpg"
+  },
+  {
+    "route": "/hesabim/yorumlarim",
+    "finalRoute": "/hesabim/yorumlarim",
+    "site": "new",
+    "width": 390,
+    "height": 844,
+    "documentWidth": 390,
+    "imageErrors": [],
+    "status": 200,
+    "screenshot": "390-new-hesabim-yorumlarim.jpg"
+  },
+  {
+    "route": "/hesabim/bilgilerim",
+    "finalRoute": "/hesabim/bilgilerim",
+    "site": "new",
+    "width": 390,
+    "height": 844,
+    "documentWidth": 390,
+    "imageErrors": [],
+    "status": 200,
+    "screenshot": "390-new-hesabim-bilgilerim.jpg"
+  },
+  {
+    "route": "/hesabim/adreslerim",
+    "finalRoute": "/hesabim/adreslerim",
+    "site": "new",
+    "width": 390,
+    "height": 844,
+    "documentWidth": 390,
+    "imageErrors": [],
+    "status": 200,
+    "screenshot": "390-new-hesabim-adreslerim.jpg"
+  },
+  {
+    "route": "/siparis/teslimat",
+    "finalRoute": "/siparis/teslimat",
+    "site": "new",
+    "width": 390,
+    "height": 844,
+    "documentWidth": 390,
+    "imageErrors": [],
+    "status": 200,
+    "screenshot": "390-new-siparis-teslimat.jpg"
+  },
+  {
+    "route": "/siparis/kargo",
+    "finalRoute": "/siparis/kargo",
+    "site": "new",
+    "width": 390,
+    "height": 844,
+    "documentWidth": 390,
+    "imageErrors": [],
+    "status": 200,
+    "screenshot": "390-new-siparis-kargo.jpg"
+  },
+  {
+    "route": "/siparis/odeme",
+    "finalRoute": "/siparis/odeme",
+    "site": "new",
+    "width": 390,
+    "height": 844,
+    "documentWidth": 390,
+    "imageErrors": [],
+    "status": 200,
+    "screenshot": "390-new-siparis-odeme.jpg"
+  },
+  {
+    "route": "/siparis/sonuc/[id]",
+    "finalRoute": "/siparis/sonuc/BS-955D9E1F",
+    "site": "new",
+    "width": 390,
+    "height": 844,
+    "documentWidth": 390,
+    "imageErrors": [],
+    "status": 200,
+    "screenshot": "390-new-siparis-sonuc-id.jpg"
+  },
+  {
+    "route": "/hesabim/siparislerim/[id]",
+    "finalRoute": "/hesabim/siparislerim/BS-955D9E1F",
+    "site": "new",
+    "width": 390,
+    "height": 844,
+    "documentWidth": 390,
+    "imageErrors": [],
+    "status": 200,
+    "screenshot": "390-new-hesabim-siparislerim-id.jpg"
+  },
+  {
+    "route": "/hesabim/siparislerim",
+    "finalRoute": "/hesabim/siparislerim",
+    "site": "new",
+    "width": 390,
+    "height": 844,
+    "documentWidth": 390,
+    "imageErrors": [],
+    "status": 200,
+    "screenshot": "390-new-hesabim-siparislerim.jpg"
+  },
+  {
+    "route": "/siparis/teslimat#yurt-disi-adres",
+    "finalRoute": "/siparis/teslimat",
+    "label": "Yurt dışı adres formu",
+    "site": "new",
+    "width": 390,
+    "height": 844,
+    "documentWidth": 390,
+    "imageErrors": [],
+    "status": 200,
+    "screenshot": "390-new-siparis-teslimat-yurt-disi-adres.jpg"
+  },
+  {
+    "route": "/siparis/kargo#yurt-disi",
+    "finalRoute": "/siparis/kargo",
+    "label": "Yurt dışı kargo seçimi",
+    "site": "new",
+    "width": 390,
+    "height": 844,
+    "documentWidth": 390,
+    "imageErrors": [],
+    "status": 200,
+    "screenshot": "390-new-siparis-kargo-yurt-disi.jpg"
+  },
+  {
+    "route": "/siparis/odeme#yurt-disi",
+    "finalRoute": "/siparis/odeme",
+    "label": "Ödemede yurt dışı kargo ücreti",
+    "site": "new",
+    "width": 390,
+    "height": 844,
+    "documentWidth": 390,
+    "imageErrors": [],
+    "status": 200,
+    "screenshot": "390-new-siparis-odeme-yurt-disi.jpg"
+  },
+  {
+    "route": "/siparis/sonuc/[id]#yurt-disi",
+    "finalRoute": "/siparis/sonuc/BS-DC5D179F",
+    "label": "Yurt dışı demo sipariş onayı",
+    "site": "new",
+    "width": 390,
+    "height": 844,
+    "documentWidth": 390,
+    "imageErrors": [],
+    "status": 200,
+    "screenshot": "390-new-siparis-sonuc-id-yurt-disi.jpg"
+  },
+  {
+    "route": "/hesabim/siparislerim/[id]#yurt-disi",
+    "finalRoute": "/hesabim/siparislerim/BS-DC5D179F",
+    "label": "Yurt dışı sipariş detayı",
+    "site": "new",
+    "width": 390,
+    "height": 844,
+    "documentWidth": 390,
+    "imageErrors": [],
+    "status": 200,
+    "screenshot": "390-new-hesabim-siparislerim-id-yurt-disi.jpg"
   },
   {
     "route": "/",
@@ -537,17 +722,6 @@
     "imageErrors": [],
     "status": 200,
     "screenshot": "820-new-sepet.jpg"
-  },
-  {
-    "route": "/favorilerim",
-    "finalRoute": "/favorilerim",
-    "site": "new",
-    "width": 820,
-    "height": 1180,
-    "documentWidth": 820,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "820-new-favorilerim.jpg"
   },
   {
     "route": "/giris",
@@ -869,28 +1043,6 @@
     "screenshot": "820-new-markalar-yesil-hat.jpg"
   },
   {
-    "route": "/siparis/kargo",
-    "finalRoute": "/siparis/kargo",
-    "site": "new",
-    "width": 820,
-    "height": 1180,
-    "documentWidth": 820,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "820-new-siparis-kargo.jpg"
-  },
-  {
-    "route": "/hesabim/yorumlarim",
-    "finalRoute": "/hesabim/yorumlarim",
-    "site": "new",
-    "width": 820,
-    "height": 1180,
-    "documentWidth": 820,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "820-new-hesabim-yorumlarim.jpg"
-  },
-  {
     "route": "/kullanim-kosullari",
     "finalRoute": "/kullanim-kosullari",
     "site": "new",
@@ -922,6 +1074,224 @@
     "imageErrors": [],
     "status": 200,
     "screenshot": "820-new-kategori-aksesuar-futbol-topu.jpg"
+  },
+  {
+    "route": "/kategori/forma#filtre-paneli",
+    "finalRoute": "/kategori/forma",
+    "label": "Filtre çekmecesi",
+    "site": "new",
+    "width": 820,
+    "height": 1180,
+    "documentWidth": 820,
+    "imageErrors": [],
+    "status": 200,
+    "screenshot": "820-new-kategori-forma-filtre-paneli.jpg"
+  },
+  {
+    "route": "/kategori/forma?tag=videolu%2Cyeni",
+    "finalRoute": "/kategori/forma?tag=videolu,yeni",
+    "label": "Videolu ve yeni ürünler",
+    "site": "new",
+    "width": 820,
+    "height": 1180,
+    "documentWidth": 820,
+    "imageErrors": [],
+    "status": 200,
+    "screenshot": "820-new-kategori-forma-tag-videolu-2Cyeni.jpg"
+  },
+  {
+    "route": "/urun/uluabat-mavi-forma#stok-bildirimi",
+    "finalRoute": "/urun/uluabat-mavi-forma",
+    "label": "Tükenen beden için stok bildirimi",
+    "site": "new",
+    "width": 820,
+    "height": 1180,
+    "documentWidth": 820,
+    "imageErrors": [],
+    "status": 200,
+    "screenshot": "820-new-urun-uluabat-mavi-forma-stok-bildirimi.jpg"
+  },
+  {
+    "route": "/hesabim/stok-bildirimlerim",
+    "finalRoute": "/hesabim/stok-bildirimlerim",
+    "label": "Hesapta stok bildirimi",
+    "site": "new",
+    "width": 820,
+    "height": 1180,
+    "documentWidth": 820,
+    "imageErrors": [],
+    "status": 200,
+    "screenshot": "820-new-hesabim-stok-bildirimlerim.jpg"
+  },
+  {
+    "route": "/favorilerim",
+    "finalRoute": "/favorilerim",
+    "site": "new",
+    "width": 820,
+    "height": 1180,
+    "documentWidth": 820,
+    "imageErrors": [],
+    "status": 200,
+    "screenshot": "820-new-favorilerim.jpg"
+  },
+  {
+    "route": "/hesabim/yorumlarim",
+    "finalRoute": "/hesabim/yorumlarim",
+    "site": "new",
+    "width": 820,
+    "height": 1180,
+    "documentWidth": 820,
+    "imageErrors": [],
+    "status": 200,
+    "screenshot": "820-new-hesabim-yorumlarim.jpg"
+  },
+  {
+    "route": "/hesabim/bilgilerim",
+    "finalRoute": "/hesabim/bilgilerim",
+    "site": "new",
+    "width": 820,
+    "height": 1180,
+    "documentWidth": 820,
+    "imageErrors": [],
+    "status": 200,
+    "screenshot": "820-new-hesabim-bilgilerim.jpg"
+  },
+  {
+    "route": "/hesabim/adreslerim",
+    "finalRoute": "/hesabim/adreslerim",
+    "site": "new",
+    "width": 820,
+    "height": 1180,
+    "documentWidth": 820,
+    "imageErrors": [],
+    "status": 200,
+    "screenshot": "820-new-hesabim-adreslerim.jpg"
+  },
+  {
+    "route": "/siparis/teslimat",
+    "finalRoute": "/siparis/teslimat",
+    "site": "new",
+    "width": 820,
+    "height": 1180,
+    "documentWidth": 820,
+    "imageErrors": [],
+    "status": 200,
+    "screenshot": "820-new-siparis-teslimat.jpg"
+  },
+  {
+    "route": "/siparis/kargo",
+    "finalRoute": "/siparis/kargo",
+    "site": "new",
+    "width": 820,
+    "height": 1180,
+    "documentWidth": 820,
+    "imageErrors": [],
+    "status": 200,
+    "screenshot": "820-new-siparis-kargo.jpg"
+  },
+  {
+    "route": "/siparis/odeme",
+    "finalRoute": "/siparis/odeme",
+    "site": "new",
+    "width": 820,
+    "height": 1180,
+    "documentWidth": 820,
+    "imageErrors": [],
+    "status": 200,
+    "screenshot": "820-new-siparis-odeme.jpg"
+  },
+  {
+    "route": "/siparis/sonuc/[id]",
+    "finalRoute": "/siparis/sonuc/BS-51163B1A",
+    "site": "new",
+    "width": 820,
+    "height": 1180,
+    "documentWidth": 820,
+    "imageErrors": [],
+    "status": 200,
+    "screenshot": "820-new-siparis-sonuc-id.jpg"
+  },
+  {
+    "route": "/hesabim/siparislerim/[id]",
+    "finalRoute": "/hesabim/siparislerim/BS-51163B1A",
+    "site": "new",
+    "width": 820,
+    "height": 1180,
+    "documentWidth": 820,
+    "imageErrors": [],
+    "status": 200,
+    "screenshot": "820-new-hesabim-siparislerim-id.jpg"
+  },
+  {
+    "route": "/hesabim/siparislerim",
+    "finalRoute": "/hesabim/siparislerim",
+    "site": "new",
+    "width": 820,
+    "height": 1180,
+    "documentWidth": 820,
+    "imageErrors": [],
+    "status": 200,
+    "screenshot": "820-new-hesabim-siparislerim.jpg"
+  },
+  {
+    "route": "/siparis/teslimat#yurt-disi-adres",
+    "finalRoute": "/siparis/teslimat",
+    "label": "Yurt dışı adres formu",
+    "site": "new",
+    "width": 820,
+    "height": 1180,
+    "documentWidth": 820,
+    "imageErrors": [],
+    "status": 200,
+    "screenshot": "820-new-siparis-teslimat-yurt-disi-adres.jpg"
+  },
+  {
+    "route": "/siparis/kargo#yurt-disi",
+    "finalRoute": "/siparis/kargo",
+    "label": "Yurt dışı kargo seçimi",
+    "site": "new",
+    "width": 820,
+    "height": 1180,
+    "documentWidth": 820,
+    "imageErrors": [],
+    "status": 200,
+    "screenshot": "820-new-siparis-kargo-yurt-disi.jpg"
+  },
+  {
+    "route": "/siparis/odeme#yurt-disi",
+    "finalRoute": "/siparis/odeme",
+    "label": "Ödemede yurt dışı kargo ücreti",
+    "site": "new",
+    "width": 820,
+    "height": 1180,
+    "documentWidth": 820,
+    "imageErrors": [],
+    "status": 200,
+    "screenshot": "820-new-siparis-odeme-yurt-disi.jpg"
+  },
+  {
+    "route": "/siparis/sonuc/[id]#yurt-disi",
+    "finalRoute": "/siparis/sonuc/BS-6776F615",
+    "label": "Yurt dışı demo sipariş onayı",
+    "site": "new",
+    "width": 820,
+    "height": 1180,
+    "documentWidth": 820,
+    "imageErrors": [],
+    "status": 200,
+    "screenshot": "820-new-siparis-sonuc-id-yurt-disi.jpg"
+  },
+  {
+    "route": "/hesabim/siparislerim/[id]#yurt-disi",
+    "finalRoute": "/hesabim/siparislerim/BS-6776F615",
+    "label": "Yurt dışı sipariş detayı",
+    "site": "new",
+    "width": 820,
+    "height": 1180,
+    "documentWidth": 820,
+    "imageErrors": [],
+    "status": 200,
+    "screenshot": "820-new-hesabim-siparislerim-id-yurt-disi.jpg"
   },
   {
     "route": "/",
@@ -999,17 +1369,6 @@
     "imageErrors": [],
     "status": 200,
     "screenshot": "1440-new-sepet.jpg"
-  },
-  {
-    "route": "/favorilerim",
-    "finalRoute": "/favorilerim",
-    "site": "new",
-    "width": 1440,
-    "height": 900,
-    "documentWidth": 1440,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "1440-new-favorilerim.jpg"
   },
   {
     "route": "/giris",
@@ -1331,28 +1690,6 @@
     "screenshot": "1440-new-markalar-yesil-hat.jpg"
   },
   {
-    "route": "/siparis/kargo",
-    "finalRoute": "/siparis/kargo",
-    "site": "new",
-    "width": 1440,
-    "height": 900,
-    "documentWidth": 1440,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "1440-new-siparis-kargo.jpg"
-  },
-  {
-    "route": "/hesabim/yorumlarim",
-    "finalRoute": "/hesabim/yorumlarim",
-    "site": "new",
-    "width": 1440,
-    "height": 900,
-    "documentWidth": 1440,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "1440-new-hesabim-yorumlarim.jpg"
-  },
-  {
     "route": "/kullanim-kosullari",
     "finalRoute": "/kullanim-kosullari",
     "site": "new",
@@ -1386,158 +1723,74 @@
     "screenshot": "1440-new-kategori-aksesuar-futbol-topu.jpg"
   },
   {
-    "route": "/hesabim/bilgilerim",
-    "finalRoute": "/hesabim/bilgilerim",
+    "route": "/kategori/forma#filtre-paneli",
+    "finalRoute": "/kategori/forma",
+    "label": "Filtre çekmecesi",
     "site": "new",
-    "width": 390,
-    "height": 844,
-    "documentWidth": 390,
+    "width": 1440,
+    "height": 900,
+    "documentWidth": 1440,
     "imageErrors": [],
     "status": 200,
-    "screenshot": "390-new-hesabim-bilgilerim.jpg"
+    "screenshot": "1440-new-kategori-forma-filtre-paneli.jpg"
   },
   {
-    "route": "/hesabim/adreslerim",
-    "finalRoute": "/hesabim/adreslerim",
+    "route": "/kategori/forma?tag=videolu%2Cyeni",
+    "finalRoute": "/kategori/forma?tag=videolu,yeni",
+    "label": "Videolu ve yeni ürünler",
     "site": "new",
-    "width": 390,
-    "height": 844,
-    "documentWidth": 390,
+    "width": 1440,
+    "height": 900,
+    "documentWidth": 1440,
     "imageErrors": [],
     "status": 200,
-    "screenshot": "390-new-hesabim-adreslerim.jpg"
+    "screenshot": "1440-new-kategori-forma-tag-videolu-2Cyeni.jpg"
   },
   {
-    "route": "/siparis/teslimat",
-    "finalRoute": "/siparis/teslimat",
+    "route": "/urun/uluabat-mavi-forma#stok-bildirimi",
+    "finalRoute": "/urun/uluabat-mavi-forma",
+    "label": "Tükenen beden için stok bildirimi",
     "site": "new",
-    "width": 390,
-    "height": 844,
-    "documentWidth": 390,
+    "width": 1440,
+    "height": 900,
+    "documentWidth": 1440,
     "imageErrors": [],
     "status": 200,
-    "screenshot": "390-new-siparis-teslimat.jpg"
+    "screenshot": "1440-new-urun-uluabat-mavi-forma-stok-bildirimi.jpg"
   },
   {
-    "route": "/siparis/odeme",
-    "finalRoute": "/siparis/odeme",
+    "route": "/hesabim/stok-bildirimlerim",
+    "finalRoute": "/hesabim/stok-bildirimlerim",
+    "label": "Hesapta stok bildirimi",
     "site": "new",
-    "width": 390,
-    "height": 844,
-    "documentWidth": 390,
+    "width": 1440,
+    "height": 900,
+    "documentWidth": 1440,
     "imageErrors": [],
     "status": 200,
-    "screenshot": "390-new-siparis-odeme.jpg"
+    "screenshot": "1440-new-hesabim-stok-bildirimlerim.jpg"
   },
   {
-    "route": "/siparis/sonuc/[id]",
-    "finalRoute": "/siparis/sonuc/BS-87041E20",
+    "route": "/favorilerim",
+    "finalRoute": "/favorilerim",
     "site": "new",
-    "width": 390,
-    "height": 844,
-    "documentWidth": 390,
+    "width": 1440,
+    "height": 900,
+    "documentWidth": 1440,
     "imageErrors": [],
     "status": 200,
-    "screenshot": "390-new-siparis-sonuc-id.jpg"
+    "screenshot": "1440-new-favorilerim.jpg"
   },
   {
-    "route": "/hesabim/siparislerim/[id]",
-    "finalRoute": "/hesabim/siparislerim/BS-87041E20",
+    "route": "/hesabim/yorumlarim",
+    "finalRoute": "/hesabim/yorumlarim",
     "site": "new",
-    "width": 390,
-    "height": 844,
-    "documentWidth": 390,
+    "width": 1440,
+    "height": 900,
+    "documentWidth": 1440,
     "imageErrors": [],
     "status": 200,
-    "screenshot": "390-new-hesabim-siparislerim-id.jpg"
-  },
-  {
-    "route": "/hesabim/siparislerim",
-    "finalRoute": "/hesabim/siparislerim",
-    "site": "new",
-    "width": 390,
-    "height": 844,
-    "documentWidth": 390,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "390-new-hesabim-siparislerim.jpg"
-  },
-  {
-    "route": "/hesabim/bilgilerim",
-    "finalRoute": "/hesabim/bilgilerim",
-    "site": "new",
-    "width": 820,
-    "height": 1180,
-    "documentWidth": 820,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "820-new-hesabim-bilgilerim.jpg"
-  },
-  {
-    "route": "/hesabim/adreslerim",
-    "finalRoute": "/hesabim/adreslerim",
-    "site": "new",
-    "width": 820,
-    "height": 1180,
-    "documentWidth": 820,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "820-new-hesabim-adreslerim.jpg"
-  },
-  {
-    "route": "/siparis/teslimat",
-    "finalRoute": "/siparis/teslimat",
-    "site": "new",
-    "width": 820,
-    "height": 1180,
-    "documentWidth": 820,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "820-new-siparis-teslimat.jpg"
-  },
-  {
-    "route": "/siparis/odeme",
-    "finalRoute": "/siparis/odeme",
-    "site": "new",
-    "width": 820,
-    "height": 1180,
-    "documentWidth": 820,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "820-new-siparis-odeme.jpg"
-  },
-  {
-    "route": "/siparis/sonuc/[id]",
-    "finalRoute": "/siparis/sonuc/BS-99F2D550",
-    "site": "new",
-    "width": 820,
-    "height": 1180,
-    "documentWidth": 820,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "820-new-siparis-sonuc-id.jpg"
-  },
-  {
-    "route": "/hesabim/siparislerim/[id]",
-    "finalRoute": "/hesabim/siparislerim/BS-99F2D550",
-    "site": "new",
-    "width": 820,
-    "height": 1180,
-    "documentWidth": 820,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "820-new-hesabim-siparislerim-id.jpg"
-  },
-  {
-    "route": "/hesabim/siparislerim",
-    "finalRoute": "/hesabim/siparislerim",
-    "site": "new",
-    "width": 820,
-    "height": 1180,
-    "documentWidth": 820,
-    "imageErrors": [],
-    "status": 200,
-    "screenshot": "820-new-hesabim-siparislerim.jpg"
+    "screenshot": "1440-new-hesabim-yorumlarim.jpg"
   },
   {
     "route": "/hesabim/bilgilerim",
@@ -1573,6 +1826,17 @@
     "screenshot": "1440-new-siparis-teslimat.jpg"
   },
   {
+    "route": "/siparis/kargo",
+    "finalRoute": "/siparis/kargo",
+    "site": "new",
+    "width": 1440,
+    "height": 900,
+    "documentWidth": 1440,
+    "imageErrors": [],
+    "status": 200,
+    "screenshot": "1440-new-siparis-kargo.jpg"
+  },
+  {
     "route": "/siparis/odeme",
     "finalRoute": "/siparis/odeme",
     "site": "new",
@@ -1585,7 +1849,7 @@
   },
   {
     "route": "/siparis/sonuc/[id]",
-    "finalRoute": "/siparis/sonuc/BS-D3483FEA",
+    "finalRoute": "/siparis/sonuc/BS-C0F0EDB3",
     "site": "new",
     "width": 1440,
     "height": 900,
@@ -1596,7 +1860,7 @@
   },
   {
     "route": "/hesabim/siparislerim/[id]",
-    "finalRoute": "/hesabim/siparislerim/BS-D3483FEA",
+    "finalRoute": "/hesabim/siparislerim/BS-C0F0EDB3",
     "site": "new",
     "width": 1440,
     "height": 900,
@@ -1615,5 +1879,65 @@
     "imageErrors": [],
     "status": 200,
     "screenshot": "1440-new-hesabim-siparislerim.jpg"
+  },
+  {
+    "route": "/siparis/teslimat#yurt-disi-adres",
+    "finalRoute": "/siparis/teslimat",
+    "label": "Yurt dışı adres formu",
+    "site": "new",
+    "width": 1440,
+    "height": 900,
+    "documentWidth": 1440,
+    "imageErrors": [],
+    "status": 200,
+    "screenshot": "1440-new-siparis-teslimat-yurt-disi-adres.jpg"
+  },
+  {
+    "route": "/siparis/kargo#yurt-disi",
+    "finalRoute": "/siparis/kargo",
+    "label": "Yurt dışı kargo seçimi",
+    "site": "new",
+    "width": 1440,
+    "height": 900,
+    "documentWidth": 1440,
+    "imageErrors": [],
+    "status": 200,
+    "screenshot": "1440-new-siparis-kargo-yurt-disi.jpg"
+  },
+  {
+    "route": "/siparis/odeme#yurt-disi",
+    "finalRoute": "/siparis/odeme",
+    "label": "Ödemede yurt dışı kargo ücreti",
+    "site": "new",
+    "width": 1440,
+    "height": 900,
+    "documentWidth": 1440,
+    "imageErrors": [],
+    "status": 200,
+    "screenshot": "1440-new-siparis-odeme-yurt-disi.jpg"
+  },
+  {
+    "route": "/siparis/sonuc/[id]#yurt-disi",
+    "finalRoute": "/siparis/sonuc/BS-7085DC71",
+    "label": "Yurt dışı demo sipariş onayı",
+    "site": "new",
+    "width": 1440,
+    "height": 900,
+    "documentWidth": 1440,
+    "imageErrors": [],
+    "status": 200,
+    "screenshot": "1440-new-siparis-sonuc-id-yurt-disi.jpg"
+  },
+  {
+    "route": "/hesabim/siparislerim/[id]#yurt-disi",
+    "finalRoute": "/hesabim/siparislerim/BS-7085DC71",
+    "label": "Yurt dışı sipariş detayı",
+    "site": "new",
+    "width": 1440,
+    "height": 900,
+    "documentWidth": 1440,
+    "imageErrors": [],
+    "status": 200,
+    "screenshot": "1440-new-hesabim-siparislerim-id-yurt-disi.jpg"
   }
 ]
