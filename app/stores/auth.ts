@@ -58,35 +58,37 @@ export const useAuthStore = defineStore('auth', () => {
 
   // Kayıtlı satırlar ürünün kopyasını taşır. Katalogda ad, adres veya fiyat değişince ürün numarasına göre yenilenir.
   async function refreshProducts() {
+    const uid = activeIdentity
     const ids = [...new Set([...cart.lines, ...orders.orders.flatMap(order => order.lines)].map(line => line.product.id))]
     if (!ids.length) return
     // Katalog yanıt vermezse kayıtlı bilgiler kullanılır.
     const result = await $fetch<PageResult<ProductCard>>('/api/products', { query:{ ids:ids.join(','), limit:ids.length } }).catch(() => null)
-    if (!result) return
+    if (!result || uid !== activeIdentity) return
     const current = new Map(result.items.map(item => [item.id, item]))
-    let changed = false
+    const changed = new Set<'cart' | 'orders'>()
     syncing = true
     try {
       for (const { product } of cart.lines) {
         const item = current.get(product.id)
         if (!item || (item.slug === product.slug && item.name === product.name && item.price === product.price)) continue
         Object.assign(product, { slug:item.slug, name:item.name, price:item.price, color:item.color, images:[item.image] })
-        changed = true
+        changed.add('cart')
       }
       // Geçmiş siparişte satın alınan ad ve fiyat korunur, yalnızca bağlantı ve görsel güncellenir.
       for (const { product } of orders.orders.flatMap(order => order.lines)) {
         const item = current.get(product.id)
         if (!item || item.slug === product.slug) continue
         Object.assign(product, { slug:item.slug, images:[item.image] })
-        changed = true
+        changed.add('orders')
       }
     } finally { syncing = false }
-    if (changed) persist()
+    if (changed.size) persist(...changed)
   }
 
   async function attach(identity: Identity, mergeGuest: boolean, registration?: Registration) {
     const stored = await driver.load(identity)
     const incoming = stored.cart ?? guestCart
+    const savedFavorites = stored.favorites ?? []
     const visitor = mergeGuest ? [...cart.lines] : []
     const visitorFavorites = mergeGuest ? [...favorites.ids] : []
     const visitorCoupon = mergeGuest ? cart.coupon : ''
@@ -109,14 +111,18 @@ export const useAuthStore = defineStore('auth', () => {
       cart.lines = [...incoming.lines, ...visitor.filter(line => !incoming.lines.some(other => other.key === line.key))]
       cart.coupon = incoming.coupon || visitorCoupon
       cart.giftWrap = incoming.giftWrap || visitorGiftWrap
-      favorites.ids = [...new Set([...(stored.favorites ?? []), ...visitorFavorites])]
+      favorites.ids = [...new Set([...savedFavorites, ...visitorFavorites])]
       if (mergeGuest) {
         writeLocal('guest-cart', guestCart)
         writeLocal('guest-favorites', [])
       }
     } finally { syncing = false }
     restoreError.value = ''
-    persist()
+    const changed: (keyof CustomerData)[] = []
+    if (!stored.profile || stored.profile.email !== identity.email || stored.profile.id !== identity.id) changed.push('profile')
+    if (cart.lines.length !== incoming.lines.length || cart.coupon !== incoming.coupon || cart.giftWrap !== incoming.giftWrap) changed.push('cart')
+    if (favorites.ids.length !== savedFavorites.length) changed.push('favorites')
+    if (changed.length) persist(...changed)
     void refreshProducts()
   }
 
@@ -133,7 +139,7 @@ export const useAuthStore = defineStore('auth', () => {
     await initialization
   }
 
-  function persist() {
+  function persist(...fields: (keyof CustomerData)[]) {
     if (syncing) return
     if (!profile.value) {
       if (ready.value && import.meta.client) {
@@ -143,9 +149,11 @@ export const useAuthStore = defineStore('auth', () => {
       return
     }
     const id = activeIdentity
+    if (!id) return
     queue = queue.then(async () => {
       if (profile.value && activeIdentity === id) {
-        await driver.write(snapshot(profile.value))
+        const data = snapshot(profile.value)
+        await driver.write(id, Object.fromEntries(fields.map(field => [field, data[field]])))
         failure.value = ''
       }
     }).catch(() => { failure.value = 'Hesap değişiklikleri kaydedilemedi.' })
@@ -170,7 +178,7 @@ export const useAuthStore = defineStore('auth', () => {
     const saved = queue.then(async () => {
       if (!profile.value || activeIdentity !== id) return null
       const data = snapshot(profile.value)
-      await driver.write({ ...data, orders:[order, ...data.orders], cart:afterOrder(data.cart, order) })
+      await driver.write(id, { orders:[order, ...data.orders], cart:afterOrder(data.cart, order) })
       if (activeIdentity !== id) return null
       const basket = afterOrder(currentBasket(), order)
       syncing = true
@@ -216,15 +224,15 @@ export const useAuthStore = defineStore('auth', () => {
     try { setGuest() } finally { syncing = false }
   }
   async function updateProfile(details: Pick<UserProfile, 'firstName' | 'lastName' | 'phone' | 'birthDate' | 'permissions'>) {
-    return commitAccountChange(data => ({ ...data, profile: { ...data.profile, ...details } }),
-      data => { profile.value = data.profile }, 'Profil değişiklikleri kaydedilemedi.')
+    return commitAccountChange('profile', current => ({ ...current, ...details }),
+      value => { profile.value = value }, 'Profil değişiklikleri kaydedilemedi.')
   }
-  function commitAccountChange(update: (data: CustomerData) => CustomerData, apply: (data: CustomerData) => void, errorMessage: string) {
+  function commitAccountChange<Field extends keyof CustomerData>(field: Field, update: (current: CustomerData[Field]) => CustomerData[Field], apply: (value: CustomerData[Field]) => void, errorMessage: string) {
     const uid = activeIdentity
     const saved = queue.then(async () => {
       if (!uid || !profile.value || activeIdentity !== uid) return false
-      const next = update(snapshot(profile.value))
-      await driver.write(next)
+      const next = update(snapshot(profile.value)[field])
+      await driver.write(uid, { [field]:next })
       if (activeIdentity !== uid) return false
       syncing = true
       try {
@@ -240,21 +248,21 @@ export const useAuthStore = defineStore('auth', () => {
     return saved
   }
   function commitAddresses(update: (current: Address[]) => Address[]) {
-    return commitAccountChange(data => ({ ...data, addresses:update(data.addresses) }), data => { addresses.value = data.addresses }, 'Adres değişiklikleri kaydedilemedi.')
+    return commitAccountChange('addresses', update, value => { addresses.value = value }, 'Adres değişiklikleri kaydedilemedi.')
   }
   function createSupportTicket(details: Omit<SupportTicket, 'id' | 'createdAt'>) {
     const ticket = { ...details, id:crypto.randomUUID(), createdAt:new Date().toISOString() }
-    return commitAccountChange(data => ({ ...data, supportTickets:[ticket, ...data.supportTickets] }), data => { supportTickets.value = data.supportTickets }, 'Destek talebi kaydedilemedi.')
+    return commitAccountChange('supportTickets', current => [ticket, ...current],
+      value => { supportTickets.value = value }, 'Destek talebi kaydedilemedi.')
   }
   function setStockAlert(alert: StockAlert, enabled: boolean) {
-    return commitAccountChange(data => {
-      const remaining = data.stockAlerts.filter(item => item.productId !== alert.productId || item.size !== alert.size)
-      return { ...data, stockAlerts:enabled ? [alert, ...remaining] : remaining }
-    }, data => { stockAlerts.value = data.stockAlerts }, 'Stok bildirimi değiştirilemedi.')
+    return commitAccountChange('stockAlerts', current => {
+      const remaining = current.filter(item => item.productId !== alert.productId || item.size !== alert.size)
+      return enabled ? [alert, ...remaining] : remaining
+    }, value => { stockAlerts.value = value }, 'Stok bildirimi değiştirilemedi.')
   }
   function commitReviews(update: (current: CustomerReview[]) => CustomerReview[], errorMessage: string) {
-    return commitAccountChange(data => ({ ...data, reviews: update(data.reviews) }),
-      data => { orders.reviews = data.reviews }, errorMessage)
+    return commitAccountChange('reviews', update, value => { orders.reviews = value }, errorMessage)
   }
   function addReview(details: Omit<CustomerReview, 'id' | 'date'>) {
     const review = { ...details, id: crypto.randomUUID(), date: new Date().toISOString() }
@@ -285,7 +293,13 @@ export const useAuthStore = defineStore('auth', () => {
     syncing = true
     try { setGuest() } finally { syncing = false }
   }
-  watch([profile, addresses, () => cart.lines, () => cart.coupon, () => cart.giftWrap, () => favorites.ids, () => orders.orders, () => orders.reviews], persist, { deep: true, flush: 'sync' })
+  const watchOptions = { deep:true, flush:'sync' } as const
+  watch(profile, () => persist('profile'), watchOptions)
+  watch(addresses, () => persist('addresses'), watchOptions)
+  watch([() => cart.lines, () => cart.coupon, () => cart.giftWrap], () => persist('cart'), watchOptions)
+  watch(() => favorites.ids, () => persist('favorites'), watchOptions)
+  watch(() => orders.orders, () => persist('orders'), watchOptions)
+  watch(() => orders.reviews, () => persist('reviews'), watchOptions)
   return {
     profile, addresses, supportTickets, createSupportTicket, stockAlerts, setStockAlert, ready, mode, restoreError, failure, init, setDriver, login, register, loginDemo, logout, updateProfile, placeOrder, saveAddress,
     removeAddress, addReview, removeReview, deleteAccount, reset: (email: string) => driver.reset(email),

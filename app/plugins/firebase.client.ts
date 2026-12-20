@@ -75,12 +75,20 @@ export default defineNuxtPlugin(async () => {
           ...Object.fromEntries(documents.flatMap((snapshot, index) => snapshot.exists() ? [[fields[index], snapshot.data().value]] : []))
         }
       },
-      async write(data) {
-        const id = data.profile.id
+      async write(id, changes) {
         if (auth.currentUser?.uid !== id) throw Error('Oturum değişti.')
         const batch = writeBatch(db)
-        batch.set(root(id), { ...data.profile, supportTickets:data.supportTickets, stockAlerts:data.stockAlerts })
-        for (const field of fields) batch.set(detail(id, field), { value: data[field] })
+        const { profile, supportTickets, stockAlerts } = changes
+        if (profile || supportTickets !== undefined || stockAlerts !== undefined) {
+          const account = { ...profile, id,
+            ...(supportTickets !== undefined ? { supportTickets } : {}),
+            ...(stockAlerts !== undefined ? { stockAlerts } : {}) }
+          batch.set(root(id), account, { merge:true })
+        }
+        for (const field of fields) {
+          const value = changes[field]
+          if (value !== undefined) batch.set(detail(id, field), { value })
+        }
         await batch.commit()
       }
     }

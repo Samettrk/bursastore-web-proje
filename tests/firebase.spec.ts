@@ -1,35 +1,48 @@
-import { test, expect } from '@playwright/test'
+import { test, expect, type Page } from '@playwright/test'
 
-test('Firebase oturumu, profil ve sipariş tarayıcı yenilemesinden sonra geri yüklenir', async ({page}) => {
-  test.skip(!process.env.FIREBASE_WEB_URL,'Firebase etkin web sunucusunun adresi verilmelidir.')
-  test.setTimeout(120000)
-  page.setDefaultTimeout(15000)
-  const cloudExpect = expect.configure({timeout:30000})
-  const email = 'firebase-' + crypto.randomUUID().slice(0,10) + '@example.test'
+const password = 'Example2026!'
+const firebaseExpect = expect.configure({timeout:30000})
+
+async function register(page: Page, email: string) {
   await page.goto('/uye-ol')
   await page.locator('html[data-shop-ready=true]').waitFor()
   await page.getByLabel('Ad',{exact:true}).fill('Deniz')
   await page.getByLabel('Soyad',{exact:true}).fill('Firebase')
   await page.getByLabel('E-posta',{exact:true}).fill(email)
-  await page.getByLabel('Şifre',{exact:true}).fill('Example2026!')
-  await page.getByLabel('Şifre Tekrar').fill('Example2026!')
+  await page.getByLabel('Şifre',{exact:true}).fill(password)
+  await page.getByLabel('Şifre Tekrar').fill(password)
   await page.getByLabel('Doğum Tarihi').fill('2000-01-02')
   await page.getByLabel('Cep Telefonu').fill('5550000016')
   await page.getByLabel('Kampanyalar için e-posta tercihi').check()
   await page.getByLabel('Üyelik koşullarını kabul ediyorum.').check()
   await page.getByRole('button',{name:'Üye Ol',exact:true}).click()
-  await cloudExpect(page.getByRole('heading',{name:'Merhaba Deniz'})).toBeVisible()
+  await firebaseExpect(page.getByRole('heading',{name:'Merhaba Deniz'})).toBeVisible()
+}
+
+async function removeAccount(page: Page) {
+  await page.goto('/hesabim/bilgilerim')
+  await page.getByRole('button',{name:'Hesabımı Sil'}).click()
+  await page.getByRole('dialog').getByLabel('Mevcut Şifre').fill(password)
+  await page.getByRole('button',{name:'Silmeyi Onayla'}).click()
+  await firebaseExpect(page).toHaveURL(/\/$/)
+}
+
+test('Firebase oturumu, profil ve sipariş tarayıcı yenilemesinden sonra geri yüklenir', async ({page}) => {
+  test.skip(!process.env.FIREBASE_WEB_URL,'Firebase etkin web sunucusunun adresi verilmelidir.')
+  test.setTimeout(120000)
+  page.setDefaultTimeout(15000)
+  await register(page, 'firebase-' + crypto.randomUUID().slice(0,10) + '@example.test')
   await page.getByRole('link',{name:'Üyelik Bilgilerim'}).click()
-  await cloudExpect(page).toHaveURL(/\/hesabim\/bilgilerim$/)
+  await firebaseExpect(page).toHaveURL(/\/hesabim\/bilgilerim$/)
   await page.reload()
-  await cloudExpect(page.getByLabel('Telefon',{exact:true})).toHaveValue('5550000016')
-  await cloudExpect(page.getByLabel('Doğum Tarihi')).toHaveValue('2000-01-02')
-  await cloudExpect(page.getByLabel('E-posta bildirim izni')).toBeChecked()
+  await firebaseExpect(page.getByLabel('Telefon',{exact:true})).toHaveValue('5550000016')
+  await firebaseExpect(page.getByLabel('Doğum Tarihi')).toHaveValue('2000-01-02')
+  await firebaseExpect(page.getByLabel('E-posta bildirim izni')).toBeChecked()
   await page.getByLabel('Telefon',{exact:true}).fill('5550000099')
   await page.getByRole('button',{name:'Bilgileri Kaydet'}).click()
-  await cloudExpect(page.getByText('Profil güncellendi.',{exact:true})).toBeVisible()
+  await firebaseExpect(page.getByText('Profil güncellendi.',{exact:true})).toBeVisible()
   await page.reload()
-  await cloudExpect(page.getByLabel('Telefon',{exact:true})).toHaveValue('5550000099')
+  await firebaseExpect(page.getByLabel('Telefon',{exact:true})).toHaveValue('5550000099')
   await page.getByRole('link',{name:'Destek Taleplerim',exact:true}).click()
   await page.getByRole('button',{name:'Yeni Talep Oluştur'}).click()
   const ticket = page.getByRole('dialog',{name:'Yeni Destek Talebi'})
@@ -38,7 +51,7 @@ test('Firebase oturumu, profil ve sipariş tarayıcı yenilemesinden sonra geri 
   await ticket.getByRole('button',{name:'Talebi Kaydet'}).click()
   await expect(ticket).toBeHidden()
   await page.reload()
-  await cloudExpect(page.getByRole('heading',{name:'Örnek destek isteği'})).toBeVisible()
+  await firebaseExpect(page.getByRole('heading',{name:'Örnek destek isteği'})).toBeVisible()
   await page.goto('/urun/uluabat-mavi-forma')
   await page.locator('html[data-shop-ready=true]').waitFor()
   await page.getByRole('button',{name:'Gelince Haber Ver'}).click()
@@ -46,18 +59,18 @@ test('Firebase oturumu, profil ve sipariş tarayıcı yenilemesinden sonra geri 
   await alert.getByRole('combobox',{name:'Stok beklenen beden',exact:true}).selectOption('2XL')
   await alert.getByRole('button',{name:'Bildirimi Kaydet'}).click()
   await alert.getByRole('link',{name:'Stok Bildirimlerim'}).click()
-  await cloudExpect(page.getByText('Beden · 2XL')).toBeVisible()
+  await firebaseExpect(page.getByText('Beden · 2XL')).toBeVisible()
   await page.reload()
-  await cloudExpect(page.getByText('Stok bekleniyor')).toBeVisible()
+  await firebaseExpect(page.getByText('Stok bekleniyor')).toBeVisible()
   await page.getByRole('button',{name:'Bildirimi Kaldır'}).click()
-  await cloudExpect(page.getByText('Takip ettiğiniz ürün yok')).toBeVisible()
+  await firebaseExpect(page.getByText('Takip ettiğiniz ürün yok')).toBeVisible()
   await page.goto('/urun/kis-orgusu-yun-atki-yesil-beyaz')
-  await cloudExpect(page.getByRole('button',{name:'Yorumu Kaydet'})).toBeEnabled()
+  await firebaseExpect(page.getByRole('button',{name:'Yorumu Kaydet'})).toBeEnabled()
   await page.getByLabel('Yorumunuz').fill('Firebase üzerinde saklanan örnek değerlendirme.')
   await page.getByRole('button',{name:'Yorumu Kaydet'}).click()
-  await cloudExpect(page.getByText('Firebase üzerinde saklanan örnek değerlendirme.',{exact:true})).toBeVisible()
+  await firebaseExpect(page.getByText('Firebase üzerinde saklanan örnek değerlendirme.',{exact:true})).toBeVisible()
   await page.reload()
-  await cloudExpect(page.getByText('Firebase üzerinde saklanan örnek değerlendirme.',{exact:true})).toBeVisible()
+  await firebaseExpect(page.getByText('Firebase üzerinde saklanan örnek değerlendirme.',{exact:true})).toBeVisible()
   await page.getByRole('button',{name:'Sepete Ekle',exact:true}).click()
   await page.getByRole('dialog',{name:'Sepetim'}).getByRole('link',{name:'Sepete Git'}).click()
   await page.getByRole('link',{name:'Siparişi Tamamla'}).click()
@@ -100,16 +113,63 @@ test('Firebase oturumu, profil ve sipariş tarayıcı yenilemesinden sonra geri 
   await expect(page.getByText('Taksit Vade Farkı')).toBeVisible()
   await page.getByLabel(/Mesafeli Satış Sözleşmesini okudum/).check()
   await page.getByRole('button',{name:'Siparişi Onayla'}).click()
-  await cloudExpect(page.getByRole('heading',{name:'Siparişiniz Alındı'})).toBeVisible()
+  await firebaseExpect(page.getByRole('heading',{name:'Siparişiniz Alındı'})).toBeVisible()
   await page.reload()
-  await cloudExpect(page.getByRole('link',{name:'Sipariş Detayı'})).toBeVisible()
+  await firebaseExpect(page.getByRole('link',{name:'Sipariş Detayı'})).toBeVisible()
   await page.getByRole('link',{name:'Sipariş Detayı'}).click()
   await expect(page.getByRole('heading',{name:'Test Adresi'})).toBeVisible()
   await expect(page.getByRole('heading',{name:'Deneme Fatura'})).toBeVisible()
   await expect(page.getByText('Kurumsal fatura · Örnek Şirket')).toBeVisible()
-  await page.goto('/hesabim/bilgilerim')
-  await page.getByRole('button',{name:'Hesabımı Sil'}).click()
-  await page.getByRole('dialog').getByLabel('Mevcut Şifre').fill('Example2026!')
-  await page.getByRole('button',{name:'Silmeyi Onayla'}).click()
-  await cloudExpect(page).toHaveURL(/\/$/)
+  await removeAccount(page)
+})
+
+test('Firebase’de ikinci oturumun sepet kaydı ilk oturumun favorisini korur', async ({page, browser, baseURL}) => {
+  test.skip(!process.env.FIREBASE_WEB_URL,'Firebase etkin web sunucusunun adresi verilmelidir.')
+  test.setTimeout(120000)
+  page.setDefaultTimeout(15000)
+  const email = 'firebase-iki-oturum-' + crypto.randomUUID() + '@example.test'
+  const product = '/urun/kis-orgusu-yun-atki-yesil-beyaz'
+  const second = await browser.newPage({baseURL, locale:'tr-TR'})
+  second.setDefaultTimeout(15000)
+
+  async function signIn(session: Page) {
+    await session.goto('/giris')
+    await session.locator('html[data-shop-ready=true]').waitFor()
+    await session.getByLabel('E-posta',{exact:true}).fill(email)
+    await session.getByLabel('Şifre',{exact:true}).fill(password)
+    await session.getByRole('button',{name:'Giriş Yap',exact:true}).click()
+    await firebaseExpect(session).toHaveURL(/\/hesabim$/)
+  }
+
+  async function signOut(session: Page) {
+    await session.getByRole('button',{name:'Hesabım',exact:true}).click()
+    await session.getByRole('button',{name:'Çıkış Yap',exact:true}).click()
+    await firebaseExpect(session).toHaveURL(/\/$/)
+  }
+
+  await register(page, email)
+  try {
+    await signIn(second)
+    await second.goto(product)
+    await firebaseExpect(second.locator('.detail-columns').getByRole('button',{name:'Favorilere ekle'})).toBeEnabled()
+
+    await page.goto(product)
+    await page.locator('.detail-columns').getByRole('button',{name:'Favorilere ekle'}).click()
+    await signOut(page)
+    await signIn(page)
+    await page.goto('/favorilerim')
+    await firebaseExpect(page.locator(`main a[href="${product}"]`).first()).toBeVisible()
+
+    await second.locator('.detail-columns').getByRole('button',{name:'Sepete Ekle',exact:true}).click()
+    await second.getByRole('dialog',{name:'Sepetim'}).getByRole('link',{name:'Sepete Git'}).click()
+    await signOut(second)
+
+    await page.goto('/sepet')
+    await firebaseExpect(page.locator(`main a[href="${product}"]`).first()).toBeVisible()
+    await page.goto('/favorilerim')
+    await firebaseExpect(page.locator(`main a[href="${product}"]`).first()).toBeVisible()
+  } finally {
+    await second.close()
+    await removeAccount(page)
+  }
 })

@@ -66,8 +66,10 @@ export function demoAccountDriver(): AccountDriver {
       setSession(null)
     },
     async load(user) { return readLocal<Partial<CustomerData>>('customer:' + user.id, {}) },
-    async write(data) {
-      if (!writeLocal('customer:' + data.profile.id, data)) throw Error('Tarayıcı depolaması kullanılamıyor.')
+    async write(uid, changes) {
+      const key = 'customer:' + uid
+      const saved = readLocal<Partial<CustomerData>>(key, {})
+      if (!writeLocal(key, { ...saved, ...changes })) throw Error('Tarayıcı depolaması kullanılamıyor.')
     }
   }
 }
