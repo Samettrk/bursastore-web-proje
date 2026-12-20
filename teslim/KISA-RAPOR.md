@@ -20,7 +20,9 @@ Codex ve Claude Code, gereksinim denetimi, bileşen ve veri düzeltmeleri, testl
 
 ## Doğrulama ve teslim
 
-Temiz kurulum, strict TypeScript, SSR ve statik derlemeler ile 16 Express ucu doğrulandı. Son sürümde 20 Playwright testi geçti. 4:04 video ve 174 ekranlık galeri filtre çekmecesini, stok bildirimini ve adres seçiminden sipariş kaydına kadar yurt dışı kargo demosunu gösterir. [Doğrulama ayrıntıları](../FINAL-REVIEW.md)
+Temiz kurulum, Node.js 22.12.0 ile strict TypeScript, 16 Express ucu ve 536 rota doğrulandı. SSR ve statik çıktılarda Playwright testleri 20/20 geçti. 4 dakika 4 saniyelik video ile 174 ekranlık galeri filtre, stok bildirimi ve yurt dışı sipariş demosunu gösterir. [Doğrulama ayrıntıları](../FINAL-REVIEW.md)
+
+Bağımlılık uyarıları 14’ten 4’e düştü. Kalan dört orta önem dereceli kayıt için npm Nuxt 4.7.1 öneriyor. Dersin Nuxt 3 şartı nedeniyle 3.21.11 korundu. Yüksek ve kritik kayıt sayısı 0. [Bağımlılık denetimi](../FINAL-REVIEW.md#bağımlılık-denetimi)
 
 ## Ders tesliminde açık kalanlar
 

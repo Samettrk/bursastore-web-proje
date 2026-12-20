@@ -4,7 +4,7 @@
 
 ## Kurulum
 
-Node.js 22.12 veya üzeri ve npm gerekir. Doğrulama Node.js 26 ve Chrome ile yapıldı. `.env.example` varsayılan değerleri gösterir. Yerel mod için bir `.env` oluşturmanız gerekmez.
+Node.js 22.12 veya üzeri ve npm gerekir. Son derleme ve sunum denetimi Node.js 22.12.0, tarayıcı testleri Chrome ile yapıldı. `.env.example` varsayılan değerleri gösterir. Yerel mod için bir `.env` oluşturmanız gerekmez.
 
 ```powershell
 npm ci
@@ -105,7 +105,7 @@ npm run test:e2e -- --project firebase
 
 Firebase testi geçici bir örnek hesap oluşturup akış sonunda siler. Masaüstü senaryoları yerel demo modunda çalıştırılır.
 
-- [PDF gereksinim denetimi](REQUIREMENTS.md) ve [nihai doğrulama sonuçları](FINAL-REVIEW.md)
+- [PDF gereksinim denetimi](REQUIREMENTS.md) · [Nihai doğrulama sonuçları](FINAL-REVIEW.md) · [Nuxt 3 bağımlılık denetimi](FINAL-REVIEW.md#bağımlılık-denetimi)
 - [Teslim dosyaları](teslim/README.md) · [Kısa raporu oku](teslim/KISA-RAPOR.md) · [PDF’yi indir](teslim/KISA-RAPOR.pdf?raw=true) · [Demo videosunu indir](teslim/BURSASTORE-DEMO.mp4?raw=true) · [Karşılaştırma galerisi](teslim/karsilastirma/README.md)
 - [Aşama günlüğü](PROGRESS.md), [yapay zekâ günlüğü](AI-LOG.md) ve [savunma ile onay isteği taslağı](teslim/SAVUNMA.md)
 - [Özel GitHub deposu](https://github.com/Samettrk/bursastore-web-proje). Öğretim üyesi erişimini depo sahibi verir. Hedef onayı ve sözlü savunma dersin teslim adımlarıdır.

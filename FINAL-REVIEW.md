@@ -1,6 +1,6 @@
 # BursaStore Demo · Nihai denetim
 
-Ders belgesinin yedi sayfası ve teslim dosyaları incelendi. Firebase’de aynı hesabın iki oturumunda yapılan sepet ve favori değişiklikleri, Nuxt’un üretim ve statik çıktılarında yeniden sınandı. [PDF gereksinim tablosu](REQUIREMENTS.md)
+20 Aralık 2026 tarihli teslim denetimi, ders belgesinin yedi sayfasını ve temiz kurulumdan üretilen BursaStore Demo’yu kapsar. Yerel alışveriş ile Firebase emülatörü akışları, Nuxt’un üretim ve statik çıktılarında yeniden sınandı. [PDF gereksinim tablosu](REQUIREMENTS.md)
 
 ## Düzeltilen hatalar
 
@@ -22,23 +22,31 @@ Ders belgesinin yedi sayfası ve teslim dosyaları incelendi. Firebase’de ayn�
 | Kimlik sayfalarının SEO etiketleri | Giriş, kayıt ve şifre sıfırlama sayfaları ilk HTML’de sayfaya özel başlık, açıklama ve Open Graph etiketleri sunuyor. Sunucu çıktısı Firebase ayarlarını çalışma anında okuyor. `nuxt generate` üç sayfayı da statik HTML olarak üretiyor. |
 | Firebase oturum yükleme hatası | Firebase oturumu yüklenemediğinde sepet, mini sepet ve kimlik formları hata mesajı gösteriyor. Korumalı rotadan girişe yönlendirilirken dönüş adresi korunuyor. |
 | İki oturumda sepet ve favoriler | Sepet ve favori değişiklikleri kendi Firestore belgelerine yazılıyor. Sipariş oluşturma ve sepetten düşme tek Firestore yazma grubu olarak kaydediliyor. Aynı hesapla iki ayrı tarayıcı oturumu açıldığında sepet ve favori kayıtları sayfa yenilemesinden sonra birlikte görüldü. |
+| Tiplerin konumu | Demo hesap, katalog filtresi, form alan adı, bilgi sayfası ve arayüz katmanı tipleri `app/types` altında toplandı. Uygulamadaki 39 adlandırılmış tip bildirimi bu dizinde. Açık `any` bulunmadı. |
 
 ## Son doğrulama
 
 | Denetim | Sonuç |
 | --- | --- |
-| Kurulum ve derleme | Temiz kopyada `npm ci` doğrulandı. Son sürümde 85 Vue dosyasının bileşen denetimi, strict TypeScript, `nuxt generate` ve `nuxt build` başarılı. Statik çıktıda on bilgi ve üç kimlik sayfası HTML olarak üretildi. |
+| Kurulum ve derleme | Temiz kopyada `npm ci` tamamlandı. Node.js 22.12.0 ile 85 Vue dosyası, strict TypeScript, `nuxt build` ve `nuxt generate` doğrulandı. Statik çıktıda on bilgi ve üç kimlik sayfası HTML olarak üretildi. |
 | Express ve katalog | 16 GET ucu, CORS, 400/404, fiyat sırası, filtre ve sayfalama geçti. 353 etkin ve 76 arşiv ürünü ile 1.871 yerel WebP dosyası doğrulandı. |
-| Tarayıcı | Üretim çıktısında Chrome ile **20 Playwright testi geçti**. 18’i yerel demo, ikisi Firebase emülatörü senaryosuydu. İki Firebase senaryosu statik çıktıda da geçti. Statik sunumda 404 ekranı ve geçerli adreslere doğrudan giriş ayrıca sınandı. |
+| Tarayıcı | Chrome ile **SSR’de 20/20 ve statik çıktıda 20/20 Playwright testi** geçti. Her koşuda 18 yerel demo ve iki Firebase emülatörü senaryosu çalıştı. Arama, filtre, oturum, sepet, adres, yurt içi ve yurt dışı sipariş, hata ekranları ve hesap akışları sınandı. |
 | Firebase | Emülatörde profil, yorum, adres, sepet, favori ve sipariş kalıcılığı sınandı. Ayrı kurallar testi altı koleksiyonda UID yalıtımını doğruladı. İki oturum testi eski sürümde favori kaybını yeniden üretti ve düzeltmeden sonra geçti. |
-| HTTP ve görseller | Üretim ve statik sunumda 536 rota kontrol edildi. Yönlendirmeler takip edildiğinde her iki sunumda 528 rota HTTP 200, sekiz geçersiz rota HTTP 404 verdi. Önceki SEO kontrolünde 511 başarılı herkese açık rota ve sekiz hata ekranının ilk HTML’i incelendi. Güncel galerideki 174 görüntü 390, 820 ve 1440 piksel genişlikte doğrulandı. |
+| HTTP ve görseller | Üretim ve statik sunumda 536 rota kontrol edildi. Yönlendirmeler takip edildiğinde her iki sunumda 528 rota HTTP 200, sekiz geçersiz rota HTTP 404 verdi. Herkese açık SSR rotalarının ilk HTML’sinde başlık, açıklama ve Open Graph etiketleri denetlendi. 390, 820 ve 1440 pikselde 174 ekran kontrolünde yatay taşma, yüklenmeyen görünür görsel veya Vue uyarısı görülmedi. |
+| Bağımlılık uyumu | Node.js 22.12.0’da SVGO’nun ESM ve CommonJS çıkışları ile PostCSS üzerinden SVG optimizasyonu önceki çıktıyla eşleşti. Archiver dosya deseniyle doğru girdiyi seçti ve ZIP’ten çıkarılan içeriğin kaynakla aynı olduğu doğrulandı. |
 | Teslim | 4:04 videoda hedefin önceki referans görüntüleri güncel demo ekranlarıyla karşılaştırılıyor. Filtre, stok bildirimi ve yurt dışı sipariş akışı gösteriliyor. Galeride son sürümden üç ekran boyutunda 174 görüntü var. Kısa rapor bir A4 sayfa. |
 
 [Karşılaştırma galerisi](teslim/karsilastirma/README.md) · [Demo videosunu indir](teslim/BURSASTORE-DEMO.mp4?raw=true) · [Kısa raporu oku](teslim/KISA-RAPOR.md) · [PDF’yi indir](teslim/KISA-RAPOR.pdf?raw=true)
+
+## Bağımlılık denetimi
+
+`npm audit --omit=dev` sonucu 14 orta önem dereceli paket kaydından 4’e düştü. Tam `npm audit` de 4 orta önem dereceli kayıt bildirdi. Her iki sonuçta yüksek ve kritik kayıt sayısı 0. `archiver@8.0.0` altında `readdir-glob` 4.0.0’a, `svgo@4.1.0` altında `css-select` 7.0.0’a ve `css-what` 8.1.0’a sabitlendi. Böylece arşivleme ve SVG işleme zincirlerine bağlı 10 kayıt giderildi. [Bağımlılık kısıtları](package.json) · [npm overrides belgeleri](https://docs.npmjs.com/cli/v11/configuring-npm/package-json#overrides)
+
+Kalan kayıtlar `nuxt`, `@nuxt/nitro-server`, `@nuxt/schema` ve `@nuxt/vite-builder` paketlerine ait. Denetim tarihinde npm’in `3x` etiketi 3.21.11’i gösteriyordu ve dört kayıt için de önerilen çözüm Nuxt 4.7.1’e yükseltmekti. Ders belgesi Nuxt 3’ü zorunlu tuttuğu için Nuxt 3.21.11 korundu. Nuxt çekirdeği ile ona bağlı iç paketleri aynı sürüm hattında tutmak için bu paketlere ayrı ayrı Nuxt 4 sürümü zorlanmadı. [Nuxt 3.21.11 sürümü](https://github.com/nuxt/nuxt/releases/tag/v3.21.11) · [Nuxt 4.7.1 sürümü](https://github.com/nuxt/nuxt/releases/tag/v4.7.1)
 
 ## Açık teslim maddeleri
 
 - Öğretim üyesinin hedef site onayı ve özel GitHub deposuna erişimi bu denetimde doğrulanamadı. [Savunma ve onay taslağı](teslim/SAVUNMA.md)
 - Sözlü savunma, dersin teslim sonrası adımıdır.
 - Hedef mağazayla eşdeğerlik, gereksinim tablosunda belirtilen ekran ve akışlarla sınırlı. Sipariş onayı ve sipariş kaydı eğitim projesinin demo oturumunda gösteriliyor.
-- `npm audit --omit=dev` 14 orta önem dereceli bağımlılık kaydı raporladı. Kayıtların bir bölümü için npm’in önerdiği Nuxt 4 yükseltmesi dersin Nuxt 3 şartıyla çakışıyor. Yüksek ve kritik kayıt sayısı 0.
+- Bu denetimde Firebase Auth ve Firestore yerel emülatörlerde sınandı. Bulut ortamı doğrulaması önceki denetime aittir.
