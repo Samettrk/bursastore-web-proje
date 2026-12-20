@@ -20,7 +20,7 @@ Codex ve Claude Code, gereksinim denetimi, bileşen ve veri düzeltmeleri, testl
 
 ## Doğrulama ve teslim
 
-Temiz kurulum, Node.js 22.12.0 ile strict TypeScript, 16 tipli Express ucu ve 536 rota doğrulandı. SSR ve statik çıktılarda Playwright testleri 21/21 geçti. 4 dakika 4 saniyelik videoda hedef sitenin logoları ve ürün görselleri maskeli. Video ve 174 ekranlık galeri alışveriş akışını gösterir. [Doğrulama ayrıntıları](../FINAL-REVIEW.md)
+Temiz kurulum, Node.js 22.12.0 ile strict TypeScript, 16 tipli Express ucu ve 536 rota doğrulandı. SSR ve statik çıktılarda Playwright testleri 22/22 geçti. 4 dakika 4 saniyelik videoda hedef sitenin logoları ve ürün görselleri maskeli. Video ve 174 ekranlık galeri alışveriş akışını gösterir. [Doğrulama ayrıntıları](../FINAL-REVIEW.md)
 
 Bağımlılık uyarıları 14’ten 4’e düştü. Kalan dört orta önem dereceli kayıt için npm Nuxt 4.7.1 öneriyor. Dersin Nuxt 3 şartı nedeniyle 3.21.11 korundu. Yüksek ve kritik kayıt sayısı 0. [Bağımlılık denetimi](../FINAL-REVIEW.md#bağımlılık-denetimi)
 

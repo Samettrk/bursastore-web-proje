@@ -90,6 +90,9 @@ export const useAuthStore = defineStore('auth', () => {
     const incoming = stored.cart ?? guestCart
     const savedFavorites = stored.favorites ?? []
     const visitor = mergeGuest ? [...cart.lines] : []
+    const mergedLines = cart.mergeGuestLines(incoming.lines, visitor)
+    const mergedCart = mergedLines.length !== incoming.lines.length
+      || mergedLines.some((line, index) => line !== incoming.lines[index])
     const visitorFavorites = mergeGuest ? [...favorites.ids] : []
     const visitorCoupon = mergeGuest ? cart.coupon : ''
     const visitorGiftWrap = mergeGuest && cart.giftWrap
@@ -108,7 +111,7 @@ export const useAuthStore = defineStore('auth', () => {
       stockAlerts.value = stored.stockAlerts ?? []
       orders.orders = stored.orders ?? []
       orders.reviews = stored.reviews ?? []
-      cart.lines = [...incoming.lines, ...visitor.filter(line => !incoming.lines.some(other => other.key === line.key))]
+      cart.lines = mergedLines
       cart.coupon = incoming.coupon || visitorCoupon
       cart.giftWrap = incoming.giftWrap || visitorGiftWrap
       favorites.ids = [...new Set([...savedFavorites, ...visitorFavorites])]
@@ -119,7 +122,7 @@ export const useAuthStore = defineStore('auth', () => {
     restoreError.value = ''
     const changed: (keyof Omit<CustomerData, 'favorites'>)[] = []
     if (!stored.profile || stored.profile.email !== identity.email || stored.profile.id !== identity.id) changed.push('profile')
-    if (cart.lines.length !== incoming.lines.length || cart.coupon !== incoming.coupon || cart.giftWrap !== incoming.giftWrap) changed.push('cart')
+    if (mergedCart || cart.coupon !== incoming.coupon || cart.giftWrap !== incoming.giftWrap) changed.push('cart')
     if (changed.length) persist(...changed)
     if (visitorFavorites.length) {
       const added = visitorFavorites.filter(id => !savedFavorites.includes(id))

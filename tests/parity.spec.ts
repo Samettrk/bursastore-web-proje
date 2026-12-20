@@ -113,6 +113,18 @@ test('hesap menüsü ve ödeme adımları yerleşimden gelir', async ({page}) =>
 })
 
 test('kayıtlı sepet ve sipariş, katalogda değişen ürünü numarasıyla bulur', async ({page}) => {
+  async function openAndRefreshProducts(path: string) {
+    const [response] = await Promise.all([
+      page.waitForResponse(response => {
+        const url = new URL(response.url())
+        return url.pathname === '/api/products' && url.searchParams.has('ids')
+      }),
+      page.goto(path)
+    ])
+    expect(response.ok()).toBe(true)
+    expect(await response.finished()).toBeNull()
+  }
+
   await page.goto('/urun/ipekyolu-krem-forma')
   await page.locator('html[data-shop-ready=true]').waitFor()
   await page.getByRole('button',{name:'M',exact:true}).click()
@@ -123,7 +135,7 @@ test('kayıtlı sepet ve sipariş, katalogda değişen ürünü numarasıyla bul
     Object.assign(cart.lines[0].product, { slug:'eski-adres', name:'Eski Ad', price:1, images:['/images/products/eski-adres-1.webp'] })
     localStorage.setItem(key, JSON.stringify(cart))
   })
-  await page.goto('/sepet')
+  await openAndRefreshProducts('/sepet')
   const main = page.getByRole('main')
   await expect(main.getByRole('link',{name:'İpekyolu Krem Forma'}).last()).toHaveAttribute('href','/urun/ipekyolu-krem-forma')
   await expect(main.getByText('Eski Ad')).toHaveCount(0)
@@ -137,8 +149,41 @@ test('kayıtlı sepet ve sipariş, katalogda değişen ürünü numarasıyla bul
     Object.assign(account.orders[0].lines[0].product, { slug:'eski-adres', name:'Satın Alınan Ad' })
     localStorage.setItem(key, JSON.stringify(account))
   })
-  await page.goto('/hesabim/siparislerim/BS-DEMO-001')
+  await openAndRefreshProducts('/hesabim/siparislerim/BS-DEMO-001')
   await expect(page.getByRole('link',{name:'Satın Alınan Ad'})).toHaveAttribute('href','/urun/uluabat-mavi-forma')
+})
+
+test('girişte misafir ve hesap sepetindeki aynı ürün stok sınırında birleşir', async ({page}) => {
+  const product = '/urun/cift-yon-sal-atki-yesil'
+  const signIn = async () => {
+    await page.goto('/giris')
+    await page.getByRole('button',{name:'Demo Kullanıcı ile Giriş'}).click()
+    await expect(page).toHaveURL(/\/hesabim$/)
+  }
+  const add = async () => {
+    await page.goto(product)
+    await page.locator('.detail-columns').getByRole('button',{name:'Sepete Ekle',exact:true}).click()
+    await expect(page.getByRole('dialog',{name:'Sepetim'})).toBeVisible()
+  }
+
+  await signIn()
+  await add()
+  await page.getByRole('dialog',{name:'Sepetim'}).getByRole('link',{name:'Sepete Git'}).click()
+  await expect(page.getByRole('spinbutton',{name:'Adet'})).toHaveValue('1')
+  await page.getByRole('button',{name:'Hesabım',exact:true}).click()
+  await page.getByRole('button',{name:'Çıkış Yap',exact:true}).click()
+  await expect(page).toHaveURL(/\/$/)
+
+  await add()
+  await page.getByRole('dialog',{name:'Sepetim'}).getByRole('button',{name:'Artır'}).click()
+  await signIn()
+  await page.goto('/sepet')
+  const quantity = page.getByRole('spinbutton',{name:'Adet'})
+  await expect(quantity).toHaveCount(1)
+  await expect(quantity).toHaveValue('2')
+  await expect(page.getByRole('main').getByRole('button',{name:'Artır'})).toBeDisabled()
+  await page.reload()
+  await expect(quantity).toHaveValue('2')
 })
 
 test('renk ailesi, hızlı sepet, sepet temizleme ve demo iade', async ({page}) => {

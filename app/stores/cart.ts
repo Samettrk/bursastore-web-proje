@@ -36,6 +36,20 @@ export const useCartStore = defineStore('cart', () => {
     const otherQuantity = lines.value.filter(item => item.key !== line.key && item.product.id === line.product.id && item.size === line.size).reduce((sum, item) => sum + item.quantity, 0)
     return Math.max(1, line.max - otherQuantity)
   }
+
+  function mergeGuestLines(saved: CartItem[], visitor: CartItem[]) {
+    const merged = [...saved]
+    for (const line of visitor) {
+      const used = merged.filter(item => item.product.id === line.product.id && item.size === line.size)
+        .reduce((sum, item) => sum + item.quantity, 0)
+      const quantity = Math.min(line.quantity, line.max - used)
+      if (quantity <= 0) continue
+      const index = merged.findIndex(item => item.key === line.key)
+      if (index === -1) merged.push({ ...line, quantity })
+      else merged[index] = { ...line, quantity: merged[index]!.quantity + quantity }
+    }
+    return merged
+  }
   function update(key: string, quantity: number) {
     const line = lines.value.find(item => item.key === key)
     if (!line || !Number.isInteger(quantity) || quantity < 1) return
@@ -50,5 +64,5 @@ export const useCartStore = defineStore('cart', () => {
     coupon.value = code
     return true
   }
-  return { lines, coupon, giftWrap, ready, count, subtotal, discount, total, shippingRemaining, quantityLimit, add, update, remove, clear, applyCoupon }
+  return { lines, coupon, giftWrap, ready, count, subtotal, discount, total, shippingRemaining, quantityLimit, mergeGuestLines, add, update, remove, clear, applyCoupon }
 })

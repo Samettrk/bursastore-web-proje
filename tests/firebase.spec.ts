@@ -4,7 +4,7 @@ const password = 'Example2026!'
 const firebaseExpect = expect.configure({timeout:30000})
 
 async function register(page: Page, email: string) {
-  await page.goto('/uye-ol')
+  await page.goto('/uye-ol',{waitUntil:'domcontentloaded'})
   await page.locator('html[data-shop-ready=true]').waitFor()
   await page.getByLabel('Ad',{exact:true}).fill('Deniz')
   await page.getByLabel('Soyad',{exact:true}).fill('Firebase')
@@ -21,9 +21,13 @@ async function register(page: Page, email: string) {
 
 async function removeAccount(page: Page) {
   await page.goto('/hesabim/bilgilerim')
-  await page.getByRole('button',{name:'Hesabımı Sil'}).click()
-  await page.getByRole('dialog').getByLabel('Mevcut Şifre').fill(password)
-  await page.getByRole('button',{name:'Silmeyi Onayla'}).click()
+  await page.locator('html[data-shop-ready=true]').waitFor()
+  const removeButton = page.getByRole('button',{name:'Hesabımı Sil',exact:true})
+  await firebaseExpect(removeButton).toBeVisible()
+  await removeButton.press('Enter')
+  const dialog = page.getByRole('dialog',{name:'Hesabı Sil'})
+  await dialog.getByLabel('Mevcut Şifre').fill(password)
+  await dialog.getByRole('button',{name:'Silmeyi Onayla'}).click()
   await firebaseExpect(page).toHaveURL(/\/$/)
 }
 
