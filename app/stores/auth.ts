@@ -1,7 +1,7 @@
 import { ref, watch } from 'vue'
 import { defineStore } from 'pinia'
 import { demoOrder } from '~/data/demo-order'
-import type { Address, Credentials, CustomerReview, Order, Registration, SupportTicket, UserProfile } from '~/types/customer'
+import type { Address, Credentials, CustomerReview, Order, Registration, StockAlert, SupportTicket, UserProfile } from '~/types/customer'
 import type { AccountDriver, CustomerData, Identity } from '~/types/session'
 import type { PageResult, ProductCard } from '~/types/catalog'
 import { demoAccountDriver, demoCredentials } from '~/utils/demo-account'
@@ -24,6 +24,7 @@ export const useAuthStore = defineStore('auth', () => {
   const profile = ref<UserProfile | null>(null)
   const addresses = ref<Address[]>([])
   const supportTickets = ref<SupportTicket[]>([])
+  const stockAlerts = ref<StockAlert[]>([])
   const ready = ref(false)
   const mode = ref('local')
   const restoreError = ref('')
@@ -44,6 +45,7 @@ export const useAuthStore = defineStore('auth', () => {
     profile.value = null
     addresses.value = []
     supportTickets.value = []
+    stockAlerts.value = []
     orders.orders = []
     orders.reviews = []
     const saved = readLocal('guest-cart', guestCart)
@@ -101,6 +103,7 @@ export const useAuthStore = defineStore('auth', () => {
       }
       addresses.value = stored.addresses ?? []
       supportTickets.value = stored.supportTickets ?? []
+      stockAlerts.value = stored.stockAlerts ?? []
       orders.orders = stored.orders ?? []
       orders.reviews = stored.reviews ?? []
       cart.lines = [...incoming.lines, ...visitor.filter(line => !incoming.lines.some(other => other.key === line.key))]
@@ -155,7 +158,7 @@ export const useAuthStore = defineStore('auth', () => {
   function snapshot(user: UserProfile): CustomerData {
     return JSON.parse(JSON.stringify({
       profile:user, addresses:addresses.value, cart:currentBasket(), favorites:favorites.ids,
-      orders:orders.orders, reviews:orders.reviews, supportTickets:supportTickets.value
+      orders:orders.orders, reviews:orders.reviews, supportTickets:supportTickets.value, stockAlerts:stockAlerts.value
     })) as CustomerData
   }
 
@@ -243,6 +246,12 @@ export const useAuthStore = defineStore('auth', () => {
     const ticket = { ...details, id:crypto.randomUUID(), createdAt:new Date().toISOString() }
     return commitAccountChange(data => ({ ...data, supportTickets:[ticket, ...data.supportTickets] }), data => { supportTickets.value = data.supportTickets }, 'Destek talebi kaydedilemedi.')
   }
+  function setStockAlert(alert: StockAlert, enabled: boolean) {
+    return commitAccountChange(data => {
+      const remaining = data.stockAlerts.filter(item => item.productId !== alert.productId || item.size !== alert.size)
+      return { ...data, stockAlerts:enabled ? [alert, ...remaining] : remaining }
+    }, data => { stockAlerts.value = data.stockAlerts }, 'Stok bildirimi değiştirilemedi.')
+  }
   function commitReviews(update: (current: CustomerReview[]) => CustomerReview[], errorMessage: string) {
     return commitAccountChange(data => ({ ...data, reviews: update(data.reviews) }),
       data => { orders.reviews = data.reviews }, errorMessage)
@@ -278,7 +287,7 @@ export const useAuthStore = defineStore('auth', () => {
   }
   watch([profile, addresses, () => cart.lines, () => cart.coupon, () => cart.giftWrap, () => favorites.ids, () => orders.orders, () => orders.reviews], persist, { deep: true, flush: 'sync' })
   return {
-    profile, addresses, supportTickets, createSupportTicket, ready, mode, restoreError, failure, init, setDriver, login, register, loginDemo, logout, updateProfile, placeOrder, saveAddress,
+    profile, addresses, supportTickets, createSupportTicket, stockAlerts, setStockAlert, ready, mode, restoreError, failure, init, setDriver, login, register, loginDemo, logout, updateProfile, placeOrder, saveAddress,
     removeAddress, addReview, removeReview, deleteAccount, reset: (email: string) => driver.reset(email),
     completeReset: (email: string, code: string, next: string) => driver.completeReset?.(email, code, next), password: (current: string, next: string) => driver.password(current, next)
   }

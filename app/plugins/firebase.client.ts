@@ -67,10 +67,11 @@ export default defineNuxtPlugin(async () => {
       async load(user) {
         const [profile, ...documents] = await Promise.all([getDoc(root(user.id)), ...fields.map(field => getDoc(detail(user.id, field)))])
         const account = profile.data() as CustomerProfileDocument | undefined
-        const { supportTickets, ...profileData } = account ?? {}
+        const { supportTickets, stockAlerts, ...profileData } = account ?? {}
         return {
           profile: account ? profileData as CustomerProfileDocument : undefined,
           supportTickets,
+          stockAlerts,
           ...Object.fromEntries(documents.flatMap((snapshot, index) => snapshot.exists() ? [[fields[index], snapshot.data().value]] : []))
         }
       },
@@ -78,7 +79,7 @@ export default defineNuxtPlugin(async () => {
         const id = data.profile.id
         if (auth.currentUser?.uid !== id) throw Error('Oturum değişti.')
         const batch = writeBatch(db)
-        batch.set(root(id), { ...data.profile, supportTickets:data.supportTickets })
+        batch.set(root(id), { ...data.profile, supportTickets:data.supportTickets, stockAlerts:data.stockAlerts })
         for (const field of fields) batch.set(detail(id, field), { value: data[field] })
         await batch.commit()
       }

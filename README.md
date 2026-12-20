@@ -19,6 +19,10 @@ npm run dev
 
 Mağaza [localhost:3000](http://127.0.0.1:3000), Express sağlık ucu [localhost:3001/api/health](http://127.0.0.1:3001/api/health). Site girdilerinde sentetik örnek bilgiler kullanın. Yerel veya emülatör modunda **Demo Kullanıcı ile Giriş** seçeneği bir örnek adres ve teslim edilmiş örnek sipariş ekler. Demo adresi `demo@bursastore.example`, parola `BursaDemo2026!`. Kayıt sayfasında ayrıca farklı örnek hesaplar açılabilir.
 
+Kategori ve arama ekranlarında **Filtrele** düğmesi ürün sonuçlarının üstündedir. Beden, sezon ve fiyat filtreleriyle birlikte birden fazla ürün etiketi seçilebilir. **Videolu Ürünler** etiketi yerel tanıtım klibi olan ürünleri gösterir. Ürün detayından telefonla sipariş demosu için iletişim formu açılabilir ve tükenen beden bir demo hesaba kaydedilebilir.
+
+Yurt dışı gönderimi denemek için teslimat adımında Türkiye dışında bir ülke ve ülke kodlu örnek numara girin. Ücret ilk ürün için 590 TL, her ek ürün için 120 TL olarak simüle edilir. Türkiye içi ücretsiz kargo eşiği yurt dışı gönderimine uygulanmaz.
+
 ## Derleme ve statik çıktı
 
 Express çalışırken aşağıdaki komutları çalıştırın.
@@ -47,7 +51,7 @@ Bulut modunda kendi `.env` dosyanızı örnekten üretin. `NUXT_PUBLIC_FIREBASE_
 
 Ders için açılan `bursastore-ders-projesi` Spark projesinde e-posta/parola ve Frankfurt bölgesindeki Firestore Standard doğrulandı. Bulut yapılandırması yerel ve Git tarafından yoksayılan `.env` dosyasındadır. Özel GitHub deposunu klonlayan biri örnek ayarlarla yerel demo modunu kullanabilir.
 
-Firestore’da profil ve demo destek talepleri için temel `users/{uid}` belgesi ve `addresses`, `cart`, `favorites`, `orders`, `reviews` alt koleksiyonları vardır. Kullanıcı yalnızca kendi UID yoluna erişir. Misafir sepeti ve favorileri tarayıcıda tutulur. Firebase e-posta sıfırlaması sağlayıcı üzerinden kullanılır.
+Firestore’da profil, demo destek talepleri ve stok bildirimleri için temel `users/{uid}` belgesi ve `addresses`, `cart`, `favorites`, `orders`, `reviews` alt koleksiyonları vardır. Kullanıcı yalnızca kendi UID yoluna erişir. Stok bildirimlerinin güncel durumu hesap sayfasında görüntülenir. Misafir sepeti ve favorileri tarayıcıda tutulur. Firebase e-posta sıfırlaması sağlayıcı üzerinden kullanılır.
 
 ## Sayfa envanteri ve render modu
 
@@ -57,7 +61,7 @@ Firestore’da profil ve demo destek talepleri için temel `users/{uid}` belgesi
 | SSR | `/kargom-nerede` | İlk HTML yardım ve sorgu formunu sunar. Oturuma özel sonuç tarayıcıda hesaplanır. |
 | SSG | `/hakkimizda`, `/sik-sorulan-sorular`, `/bize-ulasin`, `/gizlilik-ve-guvenlik`, `/iade-ve-degisim`, `/uyelik-sozlesmesi`, `/kullanim-kosullari`, `/mesafeli-satis-sozlesmesi`, `/siparis-ve-teslimat`, `/kvkk` | Örnek bilgi metinleri derleme sırasında HTML olarak üretilir. İletişim formu tarayıcıda doğrulanır. |
 | SSR / statik çıktı | `/giris`, `/uye-ol`, `/sifremi-unuttum` | SEO etiketleri ve formlar ilk HTML’de yer alır. Sunucu çıktısı Firebase ayarlarını çalışma anında okur. `nuxt generate` statik HTML üretir. Oturum tarayıcıda işlenir. |
-| CSR | `/sepet`, `/favorilerim`, `/hesabim`, `/hesabim/bilgilerim`, `/hesabim/adreslerim`, `/hesabim/yorumlarim`, `/hesabim/siparislerim`, `/hesabim/siparislerim/[id]`, `/hesabim/destek-taleplerim`, `/hesabim/hediye-ceklerim`, `/hesabim/para-puanlarim`, `/hesabim/iade-taleplerim`, `/siparis/teslimat`, `/siparis/kargo`, `/siparis/odeme`, `/siparis/sonuc/[id]` | Oturum, tarayıcı sepeti, kullanıcı bilgisi veya kişisel sipariş verisi gerektirir. |
+| CSR | `/sepet`, `/favorilerim`, `/hesabim`, `/hesabim/bilgilerim`, `/hesabim/adreslerim`, `/hesabim/yorumlarim`, `/hesabim/siparislerim`, `/hesabim/siparislerim/[id]`, `/hesabim/destek-taleplerim`, `/hesabim/hediye-ceklerim`, `/hesabim/para-puanlarim`, `/hesabim/iade-taleplerim`, `/hesabim/stok-bildirimlerim`, `/siparis/teslimat`, `/siparis/kargo`, `/siparis/odeme`, `/siparis/sonuc/[id]` | Oturum, tarayıcı sepeti, kullanıcı bilgisi veya kişisel sipariş verisi gerektirir. |
 | Sistem | Bilinmeyen rota, ürün ve kategori için 404. Diğer hatalarda ortak hata görünümü. | HTTP durum kodunu koruyup ana sayfaya dönüş verir. |
 
 ## Klasörler ve API

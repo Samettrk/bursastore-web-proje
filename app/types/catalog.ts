@@ -27,6 +27,7 @@ export interface Product extends Omit<ProductCard, 'image' | 'hoverImage'> {
   description: string
   details: string[]
   images: string[]
+  video?: string
   reviews: Review[]
 }
 export interface ColorChoice { slug: string; label: string; image: string; stock: number }

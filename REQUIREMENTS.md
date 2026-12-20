@@ -33,3 +33,9 @@
 | Yardım ve bilgilendirme | Hedef alt menüsündeki bilgi ve iletişim sayfalarının proje karşılıkları incelendi. Demo bültenine aboneliği iptal etme ve tercihi yenileme sonrası koruma eklendi. [Hedef ana sayfa](https://www.bursastore.com/) · [Hedef yardım](https://www.bursastore.com/sik-sorulan-sorular) |
 
 Videoda canlı hedefin herkese açık ekranları ve oturumla açılan ödeme adımları projeyle yan yana gösterilir. Ödeme sonrasındaki ekranlar demo oturumundan alınmıştır. [Video akışı](teslim/README.md#video-akışı) · [Karşılaştırma galerisi](teslim/karsilastirma/README.md)
+
+## Sonraki kapsam güncellemesi
+
+Masaüstü ve mobil kataloglar aynı filtre çekmecesini kullanır. Videolu ürün filtresi yerel klibi olan ürünleri listeler. Ürün videosu ve telefonla sipariş pencerelerine ek olarak, tükenen ürün veya beden için hesapta stok bildirimi açılabilir. `/hesabim/stok-bildirimlerim` oturuma özel bir sayfadır. Yurt dışı adreslerinde kargo ücreti ürün adedine göre hesaplanır ve ödeme ile sipariş kaydına taşınır. Teslim videosu ve karşılaştırma galerisi ilk denetimdeki sürümü gösterir.
+
+Güncellenen sürümde TypeScript, üretim derlemesi, statik üretim, Express ve Firestore sahiplik kontrolleri geçti. Üretim çıktısında 19 Playwright testi (18 yerel, 1 Firebase emülatörü) ve 536 rota denetimi tamamlandı.

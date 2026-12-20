@@ -49,6 +49,13 @@ try {
     const params = new URLSearchParams({category, limit:'500', ...filters});
     return (await get('/products?' + params)).json();
   };
+  const videoResult = await productsFor('forma', { tag:'videolu,yeni' });
+  assert(videoResult.facets.tags.includes('videolu'));
+  assert.deepEqual(videoResult.items.map(product => product.slug), [sample]);
+  const demoVideo = products.find(product => product.slug === sample)?.video;
+  assert(demoVideo?.startsWith('/videos/') && demoVideo.endsWith('.mp4'));
+  const videoBytes = await readFile(new URL('../public' + demoVideo, import.meta.url));
+  assert.equal(videoBytes.toString('ascii', 4, 8), 'ftyp');
   for (const category of categories) {
     for (const child of category.children ?? []) {
       const path = category.slug + '/' + child.slug;

@@ -8,7 +8,7 @@ const form = reactive<{method:PaymentMethod; accepted:boolean; holder:string; in
 const { errors, validate } = useFormValidation(form)
 const working = ref(false), disclosure = ref(false)
 const saveError = ref('')
-const shippingPrice = computed(() => cart.shippingRemaining ? shippingOptions.find(option => option.id === draft.shipping.value?.id)?.price ?? 0 : 0)
+const shippingPrice = computed(() => draft.shipping.value?.price ?? 0)
 const paymentFee = computed(() => form.method === 'cash' ? 49.9 : form.method === 'demo-card' ? installmentFee(cart.total + shippingPrice.value, installmentPlans.find(plan => String(plan.count) === form.installments)?.rate ?? 0) : 0)
 const total = computed(() => Math.round((cart.total + shippingPrice.value + paymentFee.value) * 100) / 100)
 const feeLabel = computed(() => form.method === 'cash' ? 'Kapıda Ödeme Hizmet Bedeli' : 'Taksit Vade Farkı')
@@ -25,7 +25,7 @@ async function submit() {
   const order = await auth.placeOrder({
     address:{...draft.address.value},
     ...(draft.billingAddress.value ? { billingAddress:{...draft.billingAddress.value} } : {}),
-    shipping:{...draft.shipping.value,price:shippingPrice.value},
+    shipping:{...draft.shipping.value},
     lines:JSON.parse(JSON.stringify(cart.lines)) as CartItem[],
     total:total.value, method:form.method, note:draft.note.value, paymentFee:paymentFee.value, installments:form.method === 'demo-card' ? Number(form.installments) : 1
   })
@@ -69,8 +69,8 @@ async function submit() {
       <BasketSummary :shipping="shippingPrice" :payment-fee="paymentFee" :fee-label="feeLabel" />
     </div>
     <ShopDialog v-if="disclosure" title="Ön Bilgilendirme Formu" @close="disclosure = false">
-      <p>Örnek teslimat · {{ draft.shipping.value?.name }} · {{ draft.address.value?.district }} / {{ draft.address.value?.city }}</p>
-      <p v-if="draft.billingAddress.value">Örnek fatura · {{ draft.billingAddress.value.title }} · {{ draft.billingAddress.value.district }} / {{ draft.billingAddress.value.city }}</p>
+      <p v-if="draft.address.value">Örnek teslimat · {{ draft.shipping.value?.name }} · {{ addressLocation(draft.address.value) }}</p>
+      <p v-if="draft.billingAddress.value">Örnek fatura · {{ draft.billingAddress.value.title }} · {{ addressLocation(draft.billingAddress.value) }}</p>
       <BasketSummary :shipping="shippingPrice" :payment-fee="paymentFee" :fee-label="feeLabel" />
       <p>Bu işlem örnek sipariş kaydı oluşturur.</p>
     </ShopDialog>

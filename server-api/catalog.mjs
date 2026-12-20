@@ -15,7 +15,7 @@ const byId = new Map(products.map(p => [p.id, p]));
 export const lookup = slug => bySlug.get(slug);
 export const colors = slug => lookup(slug) ? relatedColors(lookup(slug), products) : null;
 
-export const card = ({ description, details, images, reviews, primaryCategory, ...product }) => ({
+export const card = ({ description, details, images, reviews, primaryCategory, video, ...product }) => ({
   ...product, image: images[0], hoverImage: images[1] ?? null
 });
 
@@ -30,7 +30,11 @@ const positive = (value, fallback) => /^\d+$/.test(text(value)) ? Math.max(1, Nu
 const minOr = (value, fallback) => text(value) && Number.isFinite(Number(value)) ? Number(value) : fallback;
 const distinct = values => [...new Set(values.filter(Boolean))];
 const sortedLabels = values => distinct(values).sort((a, b) => a.localeCompare(b, 'tr'));
-const matchesTag = (product, tag) => tag === 'indirimli' ? product.oldPrice > product.price : product.tags.includes(tag);
+const productTags = product => [
+  ...product.tags.filter(tag => tag !== 'indirimli' && tag !== 'videolu'),
+  ...(product.oldPrice > product.price ? ['indirimli'] : []),
+  ...(product.video ? ['videolu'] : [])
+];
 
 const sorters = {
   'price-asc': (a, b) => a.price - b.price,
@@ -58,7 +62,7 @@ export function queryProducts(query = {}) {
   if (ids) matches = [...new Set(ids.split(',').map(Number))].map(id => byId.get(id)).filter(Boolean);
   const brand = text(query.brand), words = normalize(query.q).split(/\s+/).filter(Boolean);
   const size = text(query.size), color = text(query.color), feature = text(query.feature);
-  const tag = text(query.tag), season = text(query.season);
+  const tags = text(query.tag).split(',').filter(Boolean), season = text(query.season);
   const min = minOr(query.min, 0), max = minOr(query.max, Infinity);
   matches = matches.filter(p => {
     if (brand && p.brand !== brand) return false;
@@ -72,14 +76,14 @@ export function queryProducts(query = {}) {
     colors: sortedLabels(matches.map(p => filterColor(p.color))),
     features: sortedLabels(matches.flatMap(p => p.features)),
     seasons: distinct(matches.map(p => p.season)).sort().reverse(),
-    tags: sortedLabels(matches.flatMap(p => matchesTag(p, 'indirimli') ? [...p.tags, 'indirimli'] : p.tags))
+    tags: sortedLabels(matches.flatMap(productTags))
   };
   matches = matches.filter(p => {
     if (p.price < min || p.price > max) return false;
     if (size && !size.split(',').some(label => p.sizes.some(s => s.label === label && s.stock > 0))) return false;
     if (color && !requestedColors.includes(p.color) && !requestedColors.includes(filterColor(p.color))) return false;
     if (season && p.season !== season) return false;
-    if (tag && !matchesTag(p, tag)) return false;
+    if (tags.length && !tags.every(tag => productTags(p).includes(tag))) return false;
     if (feature && !p.features.includes(feature)) return false;
     return query.available !== '1' || p.stock > 0;
   });

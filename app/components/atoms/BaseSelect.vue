@@ -8,6 +8,7 @@ defineProps({
   id: { type: String, default: undefined },
   placeholder: { type: String, default: '' },
   invalid: { type: Boolean, default: false },
+  disabled: { type: Boolean, default: false },
   rounded: { type: Boolean, default: false },
   ariaLabel: { type: String, default: undefined },
   describedby: { type: String, default: undefined }
@@ -21,6 +22,7 @@ const emit = defineEmits(['update:modelValue'])
       :id="id"
       class="select__field"
       :value="modelValue"
+      :disabled="disabled"
       :aria-label="ariaLabel"
       :aria-invalid="invalid ? 'true' : undefined"
       :aria-describedby="describedby"

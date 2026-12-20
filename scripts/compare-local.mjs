@@ -34,7 +34,7 @@ const products = (await Promise.all(['products','archive'].map(name=>readFile(`s
 const categoryPaths = category.flatMap(item=>[`/kategori/${item.slug}`,...(item.children ?? []).map(child=>`/kategori/${item.slug}/${child.slug}`)]);
 const brands = JSON.parse(await readFile('server-api/data/brands.json','utf8'));
 const brandPaths = brands.map(brand => `/markalar/${brand.slug}`);
-const accountPaths = ['/hesabim/siparislerim/BS-ORNEK','/hesabim/destek-taleplerim','/hesabim/hediye-ceklerim','/hesabim/para-puanlarim','/hesabim/iade-taleplerim'];
+const accountPaths = ['/hesabim/siparislerim/BS-ORNEK','/hesabim/destek-taleplerim','/hesabim/hediye-ceklerim','/hesabim/para-puanlarim','/hesabim/iade-taleplerim','/hesabim/stok-bildirimlerim'];
 const missingPaths = ['/kategori','/kategori/','/urun/bulunamayan-urun','/kategori/bulunamayan-kategori',
   '/kategori/forma/bulunamayan-alt-kategori','/markalar/bulunamayan-marka','/koleksiyon/bulunamayan-koleksiyon'];
 const shared = [

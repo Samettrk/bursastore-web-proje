@@ -1,9 +1,17 @@
 <script setup lang="ts">
-import { reactive, ref } from 'vue'
+import { onMounted, reactive, ref } from 'vue'
 usePageMeta('Bize Ulaşın','Eğitim amaçlı iletişim formu ve yardım bağlantıları.')
 const form = reactive({name:'',email:'',subject:'',body:''})
 const {errors,validate} = useFormValidation(form)
 const sent = ref(false)
+const route = useRoute()
+onMounted(() => {
+  const { urun, ad, beden } = route.query
+  if (typeof urun !== 'string' || !/^\d{1,10}$/.test(urun) || typeof ad !== 'string' || !ad.trim()) return
+  const itemSize = typeof beden === 'string' && beden.trim() ? ` · Beden ${beden.slice(0,24)}` : ''
+  form.subject = 'order'
+  form.body = `${ad.slice(0,120)} (ürün no ${urun})${itemSize} için örnek sipariş bilgisi istiyorum.`
+})
 function send() {
   sent.value = false
   if (!validate({name:()=>form.name.trim().length >= 3?'':'Adınızı yazın.',email:()=>validEmail(form.email)?'':'Geçerli bir e-posta yazın.',subject:()=>form.subject?'':'Konu seçin.',body:()=>form.body.trim().length >= 10?'':'En az 10 karakter yazın.'})) return

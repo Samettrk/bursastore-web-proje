@@ -60,7 +60,7 @@ function account() {
     <p v-if="notice" class="demo-strip"><BaseIcon name="info" :size="15" /> <span><strong>Eğitim amaçlı demo</strong> · Sepet ve ödeme simülasyondur.</span><button type="button" aria-label="Bilgiyi kapat" @click="notice = false"><BaseIcon name="close" :size="16" /></button></p>
     <div class="container utility">
       <BaseLink to="/magazalarimiz"><BaseIcon name="map-pin" :size="17" /> Mağazalarımız</BaseLink>
-      <p><BaseIcon name="truck" :size="22" /> 3.500 TL ÜZERİ ALIŞVERİŞİNİZDE ÜCRETSİZ KARGO İMKANI</p>
+      <p><BaseIcon name="truck" :size="22" /> TÜRKİYE İÇİ 3.500 TL VE ÜZERİ ÜCRETSİZ KARGO</p>
       <NuxtLink to="/kargom-nerede"><BaseIcon name="package-search" :size="17" /> Kargom Nerede?</NuxtLink>
     </div>
     <div class="container">

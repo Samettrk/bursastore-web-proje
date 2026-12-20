@@ -29,7 +29,7 @@ function setSubscription(active: boolean) {
   <footer class="footer">
     <div class="container container--narrow">
       <div class="perks">
-        <p><BaseIcon name="truck" /> 3.500 TL üzeri ücretsiz kargo</p>
+        <p><BaseIcon name="truck" /> Türkiye içi 3.500 TL ve üzeri ücretsiz kargo</p>
         <p><BaseIcon name="shield" /> Güvenli alışveriş demosu</p>
         <p><BaseIcon name="refresh" /> İade ve değişim</p>
       </div>

@@ -1,11 +1,13 @@
 <script setup lang="ts">
-import { computed, ref } from 'vue'
+import { computed, onMounted, ref } from 'vue'
 import type { Review } from '~/types/catalog'
 import type { CustomerReview } from '~/types/customer'
 const props = defineProps<{ slug: string; reviews: Review[] }>()
 const orders = useOrdersStore(), auth = useAuthStore(), ui = useUiStore()
 const rating = ref(5), comment = ref(''), error = ref('')
 const saving = ref(false)
+const mounted = ref(false)
+onMounted(() => { mounted.value = true })
 const personal = computed(() => orders.reviews.filter(item => item.slug === props.slug))
 async function send() {
   if (saving.value) return
@@ -33,12 +35,12 @@ async function send() {
     </article>
     <form class="sheet form-stack" @submit.prevent="send">
       <h3>Değerlendirme yazın</h3>
-      <fieldset class="form-stack" :disabled="saving">
+      <fieldset class="form-stack" :disabled="!mounted || saving">
         <BaseRating v-model="rating" interactive />
         <BaseLabel for="review-comment">Yorumunuz</BaseLabel><BaseTextarea id="review-comment" v-model="comment" :maxlength="400" />
       </fieldset>
       <p v-if="error" class="field-error" role="alert">{{ error }}</p>
-      <BaseButton type="submit" :loading="saving">{{ auth.profile ? 'Yorumu Kaydet' : 'Giriş Yap ve Yorumla' }}</BaseButton>
+      <BaseButton type="submit" :disabled="!mounted || !auth.ready" :loading="saving">{{ auth.profile ? 'Yorumu Kaydet' : 'Giriş Yap ve Yorumla' }}</BaseButton>
     </form>
   </section>
 </template>

@@ -7,6 +7,7 @@ export interface Address {
   title: string
   name: string
   phone: string
+  country?: string
   city: string
   district: string
   street: string
@@ -59,3 +60,4 @@ export interface Order {
 }
 export interface CustomerReview { id: string; slug: string; name: string; rating: number; comment: string; date: string }
 export interface SupportTicket { id: string; category: string; subject: string; message: string; createdAt: string }
+export interface StockAlert { productId: number; slug: string; name: string; size: string }

@@ -7,7 +7,7 @@ const auth = useAuthStore(), draft = useCheckoutDraft(), ui = useUiStore()
 const selected = ref(''), billing = ref(''), separateBilling = ref(false), message = ref(''), error = ref('')
 const editor = ref<'delivery' | 'billing' | null>(null)
 const saving = ref(false), addressError = ref('')
-const billingOptions = computed(() => auth.addresses.filter(item => item.id !== selected.value).map(item => ({ value:item.id, label:`${item.title} · ${item.district} / ${item.city}` })))
+const billingOptions = computed(() => auth.addresses.filter(item => item.id !== selected.value).map(item => ({ value:item.id, label:`${item.title} · ${addressLocation(item)}` })))
 onMounted(() => {
   draft.restore()
   selected.value = draft.address.value?.id ?? auth.addresses.find(item => item.isDefault)?.id ?? ''

@@ -24,8 +24,7 @@ function apply() {
     <div v-else-if="cart.count" class="split">
       <section class="sheet flow">
         <p class="shipping-note" role="status"><BaseIcon name="truck" :size="21" />
-          <span v-if="cart.shippingRemaining">Ücretsiz kargoya {{ money(cart.shippingRemaining) }} kaldı.</span>
-          <span v-else>Ücretsiz kargo kazandınız.</span>
+          <span>Türkiye içi · <template v-if="cart.shippingRemaining">Ücretsiz kargoya {{ money(cart.shippingRemaining) }} kaldı.</template><template v-else>Ücretsiz kargo kazandınız.</template></span>
         </p>
         <CartLine v-for="line in cart.lines" :key="line.key" :line="line" @remove="cart.remove(line.key)">
         <template #quantity><QuantityStepper :value="line.quantity" :max="cart.quantityLimit(line)" editable @change="cart.update(line.key,$event)" /></template>

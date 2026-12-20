@@ -18,7 +18,7 @@ export const information: Record<string, Information> = {
       {title:'Üyelik ücretsiz mi?',body:'Örnek üyelikte ücret alınmaz. Siparişleri, favorileri ve adresleri hesabınızda görebilirsiniz.'},
       {title:'Üye olmadan sipariş verebilir miyim?',body:'Sepeti misafir olarak oluşturabilirsiniz. Teslimat adımında bir örnek hesapla giriş yapmanız gerekir.'},
       {title:'Formaya baskı nasıl eklenir?',body:'Baskıya açık üründe isim ve numarayı yazın. Forma arka görünümündeki önizlemeyi kontrol edin.'},
-      {title:'Kargo ücreti nasıl hesaplanır?',body:'Örnek sepet ürün tutarı indirimden sonra 3.500 TL veya üzerindeyse kargo ücretsizdir.'},
+      {title:'Kargo ücreti nasıl hesaplanır?',body:'Türkiye adreslerinde indirimden sonraki ürün tutarı 3.500 TL veya üzerindeyse kargo ücretsizdir. Yurt dışı gönderimlerde örnek ücret ürün adedine göre hesaplanır.'},
       {title:'Nasıl ödeme yaparım?',body:'Örnek kart, havale ve kapıda ödeme seçenekleri demo içindir. Banka veya kart numarası girilmez.'},
       {title:'Siparişi nasıl iptal ederim?',body:'Sipariş hazırlık aşamasındaysa hesabınızdan ayrıntıyı açıp iptal işlemini onaylayın.'},
       {title:'Demo indirim kodları hangileri?',body:'Sepette BURSA10 veya TIMSAH100 kodlarından birini deneyebilirsiniz.'}
@@ -64,7 +64,8 @@ export const information: Record<string, Information> = {
   'siparis-ve-teslimat': {
     title:'Sipariş ve Teslimat',description:'Örnek kargo seçenekleri, ücretsiz gönderim eşiği ve takip.',
     sections:[
-      {title:'Kargo seçimi',body:'Adres seçildikten sonra Yurtiçi Kargo veya Mağazadan teslim seçilebilir.'},
+      {title:'Yurt içi teslimat',body:'Türkiye adreslerinde Yurtiçi Kargo veya mağazadan teslim seçilebilir. Ücretsiz kargo eşiği yalnızca Türkiye içindeki gönderimlerde geçerlidir.'},
+      {title:'Yurt dışı kargo',body:'Adres düzenleyicisinde teslimat ülkesini yazın. Yurt dışı kargo örnek ücreti ilk ürün için 590 TL, her ek ürün için 120 TL’dir. Tahmini süre 5–12 iş günüdür. Gümrük masrafları hesaplanmaz.'},
       {title:'Sipariş takibi',body:'Onay sayfasındaki numarayı hesap ayrıntısında veya Kargom Nerede sayfasında kullanın.'}
     ]
   },
