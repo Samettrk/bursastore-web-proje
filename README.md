@@ -31,7 +31,7 @@ npm run start
 
 Üretim sunucusunu başlatan `npm run start` komutu, varsa kökteki `.env` dosyasını yükler. Bilgisayardaki `.env` bulut moduna ayarlıysa demo hesabını açmak için PowerShell’de `$env:NUXT_PUBLIC_FIREBASE_MODE = 'local'` atayıp sunucuyu başlatın.
 
-Statik sürüm için `npm run generate` çalıştırın. Ardından Express’in aynı portta çalıştığı diğer terminali durdurun ve `npm run api -- --static` ile çıktıyı API ile birlikte sunun. `http://127.0.0.1:3001` adresinde bilgi sayfaları üretilmiş HTML’den, dinamik katalog ve hesap rotaları istemci geçişinden açılır. SSR gereken değerlendirme için `npm run build` çıktısını kullanın. Statik ve SSR çıktıları aynı `.output` dizinine yazılır.
+Statik sürüm için `npm run generate` çalıştırın. Ardından Express’in aynı portta çalıştığı diğer terminali durdurun ve `npm run api -- --static` ile çıktıyı API ile birlikte sunun. `http://127.0.0.1:3001` adresinde bilgi ve kimlik sayfaları üretilmiş HTML’den, dinamik katalog ve hesap rotaları istemci geçişinden açılır. SSR gereken değerlendirme için `npm run build` çıktısını kullanın. Statik ve SSR çıktıları aynı `.output` dizinine yazılır.
 
 ## Firebase modları
 
@@ -56,7 +56,8 @@ Firestore’da profil ve demo destek talepleri için temel `users/{uid}` belgesi
 | SSR | `/`, `/kategori/**`, `/urun/**`, `/arama`, `/markalar`, `/markalar/**`, `/koleksiyon/**`, `/en-cok-satanlar`, `/katalog-arsivi`, `/magazalarimiz` | Katalog ve kampanyalarda güncel Express verisi ile ilk HTML’yi sunar. |
 | SSR | `/kargom-nerede` | İlk HTML yardım ve sorgu formunu sunar. Oturuma özel sonuç tarayıcıda hesaplanır. |
 | SSG | `/hakkimizda`, `/sik-sorulan-sorular`, `/bize-ulasin`, `/gizlilik-ve-guvenlik`, `/iade-ve-degisim`, `/uyelik-sozlesmesi`, `/kullanim-kosullari`, `/mesafeli-satis-sozlesmesi`, `/siparis-ve-teslimat`, `/kvkk` | Örnek bilgi metinleri derleme sırasında HTML olarak üretilir. İletişim formu tarayıcıda doğrulanır. |
-| CSR | `/giris`, `/uye-ol`, `/sifremi-unuttum`, `/sepet`, `/favorilerim`, `/hesabim`, `/hesabim/bilgilerim`, `/hesabim/adreslerim`, `/hesabim/yorumlarim`, `/hesabim/siparislerim`, `/hesabim/siparislerim/[id]`, `/hesabim/destek-taleplerim`, `/hesabim/hediye-ceklerim`, `/hesabim/para-puanlarim`, `/hesabim/iade-taleplerim`, `/siparis/teslimat`, `/siparis/kargo`, `/siparis/odeme`, `/siparis/sonuc/[id]` | Oturum, tarayıcı sepeti, kullanıcı bilgisi veya kişisel sipariş verisi gerektirir. |
+| SSR / statik çıktı | `/giris`, `/uye-ol`, `/sifremi-unuttum` | SEO etiketleri ve formlar ilk HTML’de yer alır. Sunucu çıktısı Firebase ayarlarını çalışma anında okur. `nuxt generate` statik HTML üretir. Oturum tarayıcıda işlenir. |
+| CSR | `/sepet`, `/favorilerim`, `/hesabim`, `/hesabim/bilgilerim`, `/hesabim/adreslerim`, `/hesabim/yorumlarim`, `/hesabim/siparislerim`, `/hesabim/siparislerim/[id]`, `/hesabim/destek-taleplerim`, `/hesabim/hediye-ceklerim`, `/hesabim/para-puanlarim`, `/hesabim/iade-taleplerim`, `/siparis/teslimat`, `/siparis/kargo`, `/siparis/odeme`, `/siparis/sonuc/[id]` | Oturum, tarayıcı sepeti, kullanıcı bilgisi veya kişisel sipariş verisi gerektirir. |
 | Sistem | Bilinmeyen rota, ürün ve kategori için 404. Diğer hatalarda ortak hata görünümü. | HTTP durum kodunu koruyup ana sayfaya dönüş verir. |
 
 ## Klasörler ve API

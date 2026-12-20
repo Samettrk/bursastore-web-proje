@@ -1,6 +1,6 @@
 # BursaStore Demo · Nihai denetim
 
-Son teslim denetiminde GitHub’daki `49736ad` sürümü temiz bir çalışma ağacında kuruldu. Ders belgesinin yedi sayfası, teslim dosyaları, yerel üretim çıktısı ve Firebase emülatörü üzerinden kontrol edildi. [PDF gereksinim tablosu](REQUIREMENTS.md)
+Ders belgesinin yedi sayfası ve teslim dosyaları, temiz bir kurulumda incelendi. Son kimlik sayfası düzeltmeleri Nuxt’un sunucu ve statik çıktıları ile Firebase emülatöründe doğrulandı. [PDF gereksinim tablosu](REQUIREMENTS.md)
 
 ## Düzeltilen hatalar
 
@@ -18,16 +18,18 @@ Son teslim denetiminde GitHub’daki `49736ad` sürümü temiz bir çalışma a�
 | Kategori menüsü ve arama | Masaüstünde alt kategoriler klavyeyle açılıyor. Escape menüyü kapatıp odağı düğmeye döndürüyor. Arama önerileri yalnızca alandaki güncel sorguyla eşleştiğinde gösteriliyor. |
 | Ürün ve sepet tutarı | Seçilen adet ve forma baskısının toplamı ürün sayfası ve hızlı önizlemede gösteriliyor. Önizleme ve sepet aynı fiyat hesabını kullanıyor. |
 | Özel hesap verisi | Profil ve yorum değişiklikleri kalıcı yazma tamamlanınca ekrana işleniyor. Başarısız yorum kaydında metin korunuyor. Firebase kitaplıkları emülatör ve bulut modunda yükleniyor. |
+| Kimlik sayfalarının SEO etiketleri | Giriş, kayıt ve şifre sıfırlama sayfaları ilk HTML’de sayfaya özel başlık, açıklama ve Open Graph etiketleri sunuyor. Sunucu çıktısı Firebase ayarlarını çalışma anında okuyor. `nuxt generate` üç sayfayı da statik HTML olarak üretiyor. |
+| Firebase oturum yükleme hatası | Firebase oturumu yüklenemediğinde sepet, mini sepet ve kimlik formları hata mesajı gösteriyor. Korumalı rotadan girişe yönlendirilirken dönüş adresi korunuyor. |
 
 ## Son doğrulama
 
 | Denetim | Sonuç |
 | --- | --- |
-| Kurulum ve derleme | Temiz kopyada `npm ci`, 84 Vue dosyasının bileşen denetimi, strict TypeScript, `nuxt generate` ve `nuxt build` başarılı. On bilgi sayfası statik HTML olarak üretildi. |
+| Kurulum ve derleme | Temiz kopyada `npm ci` doğrulandı. Son sürümde 84 Vue dosyasının bileşen denetimi, strict TypeScript, `nuxt generate` ve `nuxt build` başarılı. Statik çıktıda on bilgi ve üç kimlik sayfası HTML olarak üretildi. |
 | Express ve katalog | 16 GET ucu, CORS, 400/404, fiyat sırası, filtre ve sayfalama geçti. 353 etkin ve 76 arşiv ürünü ile 1.871 yerel WebP dosyası doğrulandı. |
-| Tarayıcı | Üretim çıktısında Chrome ile **15 senaryo geçti**. 14’ü yerel demo, biri Firebase emülatörü. Alt kategori menüsü, gecikmeli arama, önizleme ve sepet tutarı, başarısız yazmadan sonra yorum kaydı ve sipariş akışı yeniden sınandı. |
+| Tarayıcı | Üretim çıktısında Chrome ile **17 Playwright testi geçti**. 16’sı yerel tarayıcı testi, biri Firebase emülatörü testiydi. Yeni senaryolar kimlik sayfalarının ilk HTML’indeki SEO etiketlerini, giriş yönlendirmesini ve Firebase oturum yükleme hatasını doğruladı. |
 | Firebase | Emülatörde profil, yorum, adres, sepet ve sipariş kalıcılığı sınandı. Ayrı kurallar testi altı koleksiyonda UID yalıtımını doğruladı. |
-| HTTP ve görseller | 535 rota kontrol edildi. 527 rota HTTP 200, sekiz geçersiz rota HTTP 404 verdi. 508 başarılı herkese açık rota ve sekiz hata ekranının ilk HTML’inde başlık, açıklama ve Open Graph etiketleri doğrulandı. 390, 820 ve 1440 piksel genişlikte 147 karede bozuk görsel ve yatay taşma denetlendi. Galerinin hesap ve ödeme ekranları örnek kullanıcıyla çekildi. |
+| HTTP ve görseller | 535 rota kontrol edildi. 527 rota HTTP 200, sekiz geçersiz rota HTTP 404 verdi. 511 başarılı herkese açık rota ve sekiz hata ekranının ilk HTML’inde başlık, açıklama ve Open Graph etiketleri doğrulandı. Önceki galeri denetimi 390, 820 ve 1440 piksel genişlikteki 147 kareyi kapsadı. |
 | Teslim | 3:20 videoda arama, ürün, sepet ve ödeme adımları yan yana. Canlı teslimat ve ödeme ekranları tam kadraj gösteriliyor. Sipariş onayı ve hesapta sipariş detayı demo hesabından geliyor. Kısa rapor bir A4 sayfa. |
 
 [Karşılaştırma galerisi](teslim/karsilastirma/README.md) · [Demo videosunu indir](teslim/BURSASTORE-DEMO.mp4?raw=true) · [Kısa raporu oku](teslim/KISA-RAPOR.md) · [PDF’yi indir](teslim/KISA-RAPOR.pdf?raw=true)

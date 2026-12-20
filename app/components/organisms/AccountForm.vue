@@ -13,7 +13,7 @@ const fieldId = (name: string) => props.prefix + '-' + name
 const label = computed(() => props.mode === 'reset' && demoCode.value ? 'Şifremi Güncelle' : ({login:'Giriş Yap',register:'Üye Ol',reset:'Sıfırlama Bağlantısı İste'})[props.mode])
 
 async function submit(demo = false) {
-  if (busy.value) return
+  if (!auth.ready || busy.value) return
   const emailRule = () => validEmail(fields.email) ? '' : 'Geçerli bir e-posta yazın.'
   const passwordRule = () => fields.password.length >= 8 ? '' : 'Şifre en az 8 karakter olmalı.'
   if (!demo && !validate({
@@ -60,6 +60,7 @@ async function submit(demo = false) {
 }
 </script>
 <template>
+  <p v-if="auth.restoreError" class="field-error" role="alert">{{ auth.restoreError }}</p>
   <nav v-if="mode !== 'reset'" class="account-options" aria-label="Üyelik işlemleri">
     <NuxtLink :to="{ path:'/giris', query:nextQuery }" :aria-current="mode === 'login' ? 'page' : undefined">Giriş Yap</NuxtLink>
     <NuxtLink :to="{ path:'/uye-ol', query:nextQuery }" :aria-current="mode === 'register' ? 'page' : undefined">Üye Ol</NuxtLink>
@@ -93,9 +94,9 @@ async function submit(demo = false) {
     </template>
     <p v-if="failure" class="field-error" role="alert">{{ failure }}</p>
     <p v-if="result" role="status">{{ result }}</p>
-    <BaseButton type="submit" :loading="busy">{{ label }}</BaseButton>
+    <BaseButton type="submit" :disabled="!auth.ready" :loading="busy">{{ label }}</BaseButton>
     <template v-if="mode === 'login'">
-      <BaseButton variant="secondary" :disabled="busy || auth.mode === 'cloud'" @click="submit(true)">Demo Kullanıcı ile Giriş</BaseButton>
+      <BaseButton variant="secondary" :disabled="!auth.ready || busy || auth.mode === 'cloud'" @click="submit(true)">Demo Kullanıcı ile Giriş</BaseButton>
       <NuxtLink :to="{ path:'/sifremi-unuttum', query:nextQuery }">Şifremi Unuttum</NuxtLink>
     </template>
     <NuxtLink v-else-if="mode === 'reset'" :to="{ path:'/giris', query:nextQuery }">Girişe Dön</NuxtLink>

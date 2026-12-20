@@ -26,6 +26,7 @@ export const useAuthStore = defineStore('auth', () => {
   const supportTickets = ref<SupportTicket[]>([])
   const ready = ref(false)
   const mode = ref('local')
+  const restoreError = ref('')
   const failure = ref('')
   const cart = useCartStore()
   const favorites = useFavoritesStore()
@@ -111,6 +112,7 @@ export const useAuthStore = defineStore('auth', () => {
         writeLocal('guest-favorites', [])
       }
     } finally { syncing = false }
+    restoreError.value = ''
     persist()
     void refreshProducts()
   }
@@ -122,7 +124,7 @@ export const useAuthStore = defineStore('auth', () => {
         const user = await driver.restore()
         if (user) await attach(user, false)
         else setGuest()
-      } catch { failure.value = 'Oturum verisi yüklenemedi.'; setGuest() }
+      } catch { restoreError.value = 'Oturum verisi yüklenemedi.'; setGuest() }
       finally { ready.value = true; cart.ready = true }
     })()
     await initialization
@@ -276,7 +278,7 @@ export const useAuthStore = defineStore('auth', () => {
   }
   watch([profile, addresses, () => cart.lines, () => cart.coupon, () => cart.giftWrap, () => favorites.ids, () => orders.orders, () => orders.reviews], persist, { deep: true, flush: 'sync' })
   return {
-    profile, addresses, supportTickets, createSupportTicket, ready, mode, failure, init, setDriver, login, register, loginDemo, logout, updateProfile, placeOrder, saveAddress,
+    profile, addresses, supportTickets, createSupportTicket, ready, mode, restoreError, failure, init, setDriver, login, register, loginDemo, logout, updateProfile, placeOrder, saveAddress,
     removeAddress, addReview, removeReview, deleteAccount, reset: (email: string) => driver.reset(email),
     completeReset: (email: string, code: string, next: string) => driver.completeReset?.(email, code, next), password: (current: string, next: string) => driver.password(current, next)
   }

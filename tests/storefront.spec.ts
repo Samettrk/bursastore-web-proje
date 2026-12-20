@@ -8,6 +8,57 @@ async function checkPage(page: Page, path: string, heading: string) {
   await expect(page.getByRole('heading',{name:heading,exact:true}).first()).toBeAttached()
 }
 
+test('kimlik sayfalarının SEO etiketleri ilk HTML’de gelir ve giriş yönlendirmesi korunur', async ({request, page}) => {
+  const pages = [
+    ['/giris', 'Üye Girişi', 'BursaStore demo hesabınıza giriş yapın.'],
+    ['/uye-ol', 'Üye Ol', 'Örnek alışveriş hesabınızı oluşturun.'],
+    ['/sifremi-unuttum', 'Şifremi Unuttum', 'Demo hesap şifrenizi sıfırlamak için bir bağlantı isteyin.']
+  ]
+  for (const [path, title, description] of pages) {
+    const response = await request.get(path)
+    expect(response.ok(), path).toBe(true)
+    const html = (await response.text()).split('</head>')[0]
+    expect(html).toContain(`<title>${title} | BursaStore Demo</title>`)
+    expect(html).toContain(`name="description" content="${description}"`)
+    expect(html).toContain(`property="og:title" content="${title}"`)
+    expect(html).toContain(`property="og:description" content="${description}"`)
+    expect(html).toContain('property="og:image"')
+  }
+
+  const hydrationErrors: string[] = []
+  page.on('console', message => { if (/hydration/i.test(message.text())) hydrationErrors.push(message.text()) })
+  const loginPath = '/giris?next=/favorilerim'
+  await checkPage(page, loginPath, 'Üye Girişi')
+  await expect(page.getByRole('link',{name:'Şifremi Unuttum'})).toHaveAttribute('href', '/sifremi-unuttum?next=/favorilerim')
+  await page.getByRole('button',{name:'Demo Kullanıcı ile Giriş'}).click()
+  await expect(page).toHaveURL(/\/favorilerim$/)
+  await page.goto(loginPath)
+  await expect(page).toHaveURL(/\/favorilerim$/)
+  expect(hydrationErrors).toEqual([])
+})
+
+test('Firebase oturumu yüklenemezse sepet ve korumalı hesap akışı hata gösterir', async ({page}) => {
+  await page.route('**/*', async route => {
+    if (route.request().resourceType() !== 'document') return route.continue()
+    const response = await route.fetch()
+    const html = await response.text()
+    // Eksik Firebase ayarlarını uygulamanın istemcide aldığı yapılandırmaya uygula.
+    const config = '<script>Object.assign(window.__NUXT__.config.public.firebase,{mode:"cloud",projectId:"",apiKey:""})</script>'
+    await route.fulfill({ response, body:html.replace('</body>', config + '</body>') })
+  })
+
+  const message = 'Oturum verisi yüklenemedi.'
+  await checkPage(page, '/sepet', 'Sepetim')
+  await expect(page.getByRole('main').getByRole('alert')).toHaveText(message)
+  await expect(page.getByText('Sepetiniz boş',{exact:true})).toHaveCount(0)
+  await page.getByRole('button',{name:'Sepet çekmecesini aç'}).click()
+  await expect(page.getByRole('dialog',{name:'Sepetim'}).getByRole('alert')).toHaveText(message)
+
+  await page.goto('/hesabim/siparislerim')
+  await expect(page).toHaveURL(/\/giris\?next=\/hesabim\/siparislerim$/)
+  await expect(page.getByRole('main').getByRole('alert')).toHaveText(message)
+})
+
 test('katalog, arama, filtre, sıralama, sayfalama ve hızlı bakış', async ({page}) => {
   await checkPage(page,'/','BursaStore Demo')
   await expect(page.getByRole('region',{name:'Kampanyalar'})).toBeVisible()

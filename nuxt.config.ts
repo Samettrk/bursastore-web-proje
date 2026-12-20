@@ -18,6 +18,9 @@ export default defineNuxtConfig({
     '/katalog-arsivi': { ssr: true },
     '/magazalarimiz': { ssr: true },
     '/kargom-nerede': { ssr: true },
+    '/giris': { ssr: true },
+    '/uye-ol': { ssr: true },
+    '/sifremi-unuttum': { ssr: true },
     '/hakkimizda': { prerender: true },
     '/sik-sorulan-sorular': { prerender: true },
     '/bize-ulasin': { prerender: true },
@@ -32,12 +35,15 @@ export default defineNuxtConfig({
     '/siparis/**': { ssr: false },
     '/hesabim': { ssr: false },
     '/hesabim/**': { ssr: false },
-    '/favorilerim': { ssr: false },
-    '/giris': { ssr: false },
-    '/uye-ol': { ssr: false },
-    '/sifremi-unuttum': { ssr: false }
+    '/favorilerim': { ssr: false }
   },
   nitro: { prerender: { crawlLinks: false, failOnError: true } },
+  hooks: {
+    'nitro:init'(nitro) {
+      // Sunucu çıktısında kimlik sayfaları çalışma anındaki Firebase ayarlarını alır.
+      if (nitro.options.static) nitro.options.prerender.routes.push('/giris', '/uye-ol', '/sifremi-unuttum')
+    }
+  },
   devtools: { enabled: false },
   components: [{ path: '~/components', pathPrefix: false }],
   css: ['@fontsource-variable/manrope', '@fontsource/bebas-neue', '~/assets/css/variables.css', '~/assets/css/base.css', '~/assets/css/shop.css'],

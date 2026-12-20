@@ -3,6 +3,7 @@ import { computed, watch } from 'vue'
 import type { Product } from '~/types/catalog'
 const ui = useUiStore()
 const cart = useCartStore()
+const auth = useAuthStore()
 const previewSlug = computed(() => ui.overlay === 'quick' ? ui.preview?.slug : undefined)
 const { data:previewProduct, status:previewStatus, execute:loadPreview, clear:clearPreview } = useFetch<Product>(
   () => '/api/products/' + encodeURIComponent(previewSlug.value ?? ''),
@@ -17,9 +18,10 @@ watch(() => router.currentRoute.value.fullPath, () => ui.show(null), { flush:'sy
 </script>
 <template>
   <ShopDialog v-if="ui.overlay === 'cart'" title="Sepetim" drawer @close="ui.show(null)">
+    <StatePanel v-if="auth.restoreError" :title="auth.restoreError" error />
     <StatePanel v-if="!cart.ready" title="Sepet yükleniyor" loading />
-    <StatePanel v-else-if="!cart.count" title="Sepetiniz boş" />
-    <template v-else>
+    <StatePanel v-else-if="!cart.count && !auth.restoreError" title="Sepetiniz boş" />
+    <template v-else-if="cart.count">
       <p aria-live="polite">Toplam {{ cart.count }} ürün</p>
       <CartLine v-for="line in cart.lines" :key="line.key" :line="line" @remove="cart.remove(line.key)">
         <template #quantity><QuantityStepper :value="line.quantity" :max="cart.quantityLimit(line)" editable @change="cart.update(line.key,$event)" /></template>

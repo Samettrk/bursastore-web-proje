@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { ref } from 'vue'
 const cart = useCartStore()
+const auth = useAuthStore()
 const ui = useUiStore()
 definePageMeta({layout:'checkout',checkoutStep:0})
 usePageMeta('Sepetim','Sepetinizdeki ürünleri düzenleyin ve örnek siparişe geçin.')
@@ -17,9 +18,10 @@ function apply() {
 <template>
   <div class="flow">
     <h1>Sepetim<span v-if="cart.count"> ({{ cart.count }})</span></h1>
+    <StatePanel v-if="auth.restoreError" :title="auth.restoreError" error />
     <StatePanel v-if="!cart.ready" title="Sepet yükleniyor" loading />
-    <StatePanel v-else-if="!cart.count" title="Sepetiniz boş"><BaseButton to="/">Alışverişe Dön</BaseButton></StatePanel>
-    <div v-else class="split">
+    <StatePanel v-else-if="!cart.count && !auth.restoreError" title="Sepetiniz boş"><BaseButton to="/">Alışverişe Dön</BaseButton></StatePanel>
+    <div v-else-if="cart.count" class="split">
       <section class="sheet flow">
         <p class="shipping-note" role="status"><BaseIcon name="truck" :size="21" />
           <span v-if="cart.shippingRemaining">Ücretsiz kargoya {{ money(cart.shippingRemaining) }} kaldı.</span>

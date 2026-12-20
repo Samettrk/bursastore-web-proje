@@ -10,13 +10,15 @@ Proje, taraftar mağazasının alışveriş akışını örnek verilerle uygular
 
 Boş sıralama listeleri bazı alt kategorilerin ürünlerini gizliyordu. Sıralı liste olmadığında kategori üyeliği kullanıldı ve boş kalan beş alt kategori için kurgusal ürün yazıldı. Filtre seçenekleri katalog verisine bağlandı. Sipariş kaydı başarısız olduğunda sepet korunuyor ve ödeme yeniden denenebiliyor. Hızlı önizleme beden ve baskı seçimiyle tamamlandı, Son Baktıklarınız bölümü ve demo bülten iptali eklendi.
 
+Giriş, kayıt ve şifre sıfırlama sayfalarının ilk HTML’ine sayfaya özel başlık, açıklama ve Open Graph etiketleri eklendi. Firebase oturumu yüklenemediğinde sepet, mini sepet ve kimlik formları hata mesajı gösteriyor. Korumalı sayfadan girişe yönlendirilirken dönüş adresi korunuyor.
+
 ## Yapay zekânın katkısı ve sınırı
 
 Codex ve Claude Code, gereksinim denetimi, bileşen ve veri düzeltmeleri, testler ve teslim dosyalarında kullanıldı. ImageGen katalog ve vitrin görsellerini üretti. Üretilen ilk akışta ürün değişince eski geçmiş kartları görünüyordu. Geçmiş isteği geçerli ürün numaralarına bağlandı, eski istekler iptal edildi ve tarayıcı testi tekrarlandı. [Yapay zekâ kullanım günlüğü](../AI-LOG.md)
 
 ## Doğrulama ve teslim
 
-Temiz kurulum, strict TypeScript, SSR derlemesi, statik üretim ve 16 Express ucu doğrulandı. Playwright’ta 14 yerel senaryo ve bir Firebase emülatörü senaryosu geçti. Galeride 147 ekran görüntüsü bulunur. Video, canlı mağazayı ödeme formuna kadar projeyle karşılaştırır ve örnek sipariş onayıyla devam eder. [Doğrulama ayrıntıları](../FINAL-REVIEW.md)
+Temiz kurulum, strict TypeScript, SSR derlemesi, statik üretim ve 16 Express ucu doğrulandı. Playwright’ta **17 test geçti**. Bunların 16’sı yerel tarayıcı testi, biri Firebase emülatörü testiydi. 519 rotanın ilk HTML’inde SEO etiketleri doğrulandı. Galeride 147 ekran görüntüsü bulunur. Video, canlı mağazayı ödeme formuna kadar projeyle karşılaştırır ve örnek sipariş onayıyla devam eder. [Doğrulama ayrıntıları](../FINAL-REVIEW.md)
 
 ## Ders tesliminde açık kalanlar
 
