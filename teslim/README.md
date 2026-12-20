@@ -4,7 +4,7 @@
 | --- | --- |
 | Kısa rapor | [GitHub’da oku](KISA-RAPOR.md) · [Tek sayfalık PDF’yi indir](KISA-RAPOR.pdf?raw=true) |
 | Demo videosu | [13 bölümlük, 3 dakika 20 saniyelik MP4’ü indir](BURSASTORE-DEMO.mp4?raw=true) |
-| Karşılaştırma galerisi | [Karşılaştırmaları ve 126 ekran görüntüsünü aç](karsilastirma/README.md) |
+| Karşılaştırma galerisi | [Karşılaştırmaları ve 147 ekran görüntüsünü aç](karsilastirma/README.md) |
 | Sözlü savunma | [Gösterim akışı ve savunma notları](SAVUNMA.md) |
 | Doğrulama | [Gereksinim tablosu](../REQUIREMENTS.md) · [Nihai denetim](../FINAL-REVIEW.md) |
 

@@ -1,6 +1,6 @@
 # BursaStore Demo · Nihai denetim
 
-Son denetimde PDF’nin yedi sayfası, BursaStore’un herkese açık vitrin, kategori, ürün, üyelik ve yardım ekranları ve yerel üretim çıktısı karşılaştırıldı. Denetim `1ec5bad` commit’inden başladı. Düzeltmeler temiz bir kopyada üretilen SSR çıktısında doğrulandı. [PDF gereksinim tablosu](REQUIREMENTS.md)
+Son teslim denetiminde GitHub’daki `49736ad` sürümü temiz bir çalışma ağacında kuruldu. Ders belgesinin yedi sayfası, teslim dosyaları, yerel üretim çıktısı ve Firebase emülatörü üzerinden kontrol edildi. [PDF gereksinim tablosu](REQUIREMENTS.md)
 
 ## Düzeltilen hatalar
 
@@ -27,14 +27,14 @@ Son denetimde PDF’nin yedi sayfası, BursaStore’un herkese açık vitrin, ka
 | Express ve katalog | 16 GET ucu, CORS, 400/404, fiyat sırası, filtre ve sayfalama geçti. 353 etkin ve 76 arşiv ürünü ile 1.871 yerel WebP dosyası doğrulandı. |
 | Tarayıcı | Üretim çıktısında Chrome ile **15 senaryo geçti**. 14’ü yerel demo, biri Firebase emülatörü. Alt kategori menüsü, gecikmeli arama, önizleme ve sepet tutarı, başarısız yazmadan sonra yorum kaydı ve sipariş akışı yeniden sınandı. |
 | Firebase | Emülatörde profil, yorum, adres, sepet ve sipariş kalıcılığı sınandı. Ayrı kurallar testi altı koleksiyonda UID yalıtımını doğruladı. |
-| HTTP ve görseller | 518 rota kontrol edildi. 515 rota HTTP 200, üç geçersiz rota HTTP 404 verdi. Herkese açık 501 rotada ilk HTML, başlık, açıklama ve Open Graph etiketleri doğrulandı. 390, 820 ve 1440 piksel genişlikte 126 ekran kontrolünde bozuk görsel veya yatay taşma kaydedilmedi. |
+| HTTP ve görseller | 535 rota kontrol edildi. 527 rota HTTP 200, sekiz geçersiz rota HTTP 404 verdi. 508 başarılı herkese açık rota ve sekiz hata ekranının ilk HTML’inde başlık, açıklama ve Open Graph etiketleri doğrulandı. 390, 820 ve 1440 piksel genişlikte 147 karede bozuk görsel ve yatay taşma denetlendi. Galerinin hesap ve ödeme ekranları örnek kullanıcıyla çekildi. |
 | Teslim | 3:20 videoda arama, ürün, sepet ve ödeme adımları yan yana. Canlı teslimat ve ödeme ekranları tam kadraj gösteriliyor. Sipariş onayı ve hesapta sipariş detayı demo hesabından geliyor. Kısa rapor bir A4 sayfa. |
 
 [Karşılaştırma galerisi](teslim/karsilastirma/README.md) · [Demo videosunu indir](teslim/BURSASTORE-DEMO.mp4?raw=true) · [Kısa raporu oku](teslim/KISA-RAPOR.md) · [PDF’yi indir](teslim/KISA-RAPOR.pdf?raw=true)
 
 ## Açık teslim maddeleri
 
-- Öğretim üyesinin hedef site onayı ve özel GitHub deposuna öğretim üyesi erişimi bekleniyor. [Savunma ve onay taslağı](teslim/SAVUNMA.md)
+- Öğretim üyesinin hedef site onayı ve özel GitHub deposuna erişimi bu denetimde doğrulanamadı. [Savunma ve onay taslağı](teslim/SAVUNMA.md)
 - Sözlü savunma, dersin teslim sonrası adımıdır.
-- Canlı mağazada geçici test adresiyle teslimat, kargo ve ödeme formu görüntülendi. Tam sayfa çekimlerinde telefon alanı kapatıldı. Sipariş onayı ve sipariş kaydı eğitim projesinin demo oturumunda gösteriliyor.
-- `npm audit --omit=dev` 14 orta önem dereceli bağımlılık kaydı raporladı. Bazı kayıtlar için önerilen Nuxt 4 yükseltmesi, dersin Nuxt 3 şartıyla çakışıyor.
+- Hedef mağazayla eşdeğerlik, gereksinim tablosunda belirtilen ekran ve akışlarla sınırlı. Sipariş onayı ve sipariş kaydı eğitim projesinin demo oturumunda gösteriliyor.
+- `npm audit --omit=dev` 14 orta önem dereceli bağımlılık kaydı raporladı. Kayıtların bir bölümü için npm’in önerdiği Nuxt 4 yükseltmesi dersin Nuxt 3 şartıyla çakışıyor. Yüksek ve kritik kayıt sayısı 0.

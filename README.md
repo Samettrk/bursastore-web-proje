@@ -81,14 +81,22 @@ Liste sorguları `q`, `category`, `brand`, `tag`, `size`, `color`, `season`, `fe
 
 ```powershell
 node server-api/smoke.mjs
-# Firebase emülatörleri çalışırken
-node scripts/verify-firebase.mjs
 node scripts/check-components.mjs
 $env:BASE_URL = 'http://127.0.0.1:3000'
 npm run test:e2e -- --project desktop
 ```
 
-Chrome yerine yüklü Edge için `$env:PLAYWRIGHT_CHANNEL = 'msedge'`. Rota ve ekran denetimi için `BASE_URL` ile çalışan üretim sunucusunun adresini ayarlayıp `node scripts/compare-local.mjs` çalıştırın. Sonuçlar `.verification/comparison` altında oluşturulur. Firebase web testi için emülatör veya bulut modundaki Nuxt adresini `FIREBASE_WEB_URL` olarak ayarlayıp `npm run test:e2e -- --project firebase` çalıştırın. Bu test geçici bir örnek hesap oluşturup akış sonunda siler. Diğer tarayıcı senaryoları yerel demo modunda çalıştırılır.
+Chrome yerine yüklü Edge için `$env:PLAYWRIGHT_CHANNEL = 'msedge'`. Rota ve ekran denetimi için `BASE_URL` ile üretim sunucusunun adresini ayarlayıp `node scripts/compare-local.mjs` çalıştırın. Sonuçlar `.verification/comparison` altında oluşturulur.
+
+Firebase denetimi için Auth ve Firestore emülatörlerini başlatın. Emülatör modundaki Nuxt uygulaması `http://127.0.0.1:3000` adresinde çalışıyorsa aşağıdaki komutları kullanın.
+
+```powershell
+node scripts/verify-firebase.mjs
+$env:FIREBASE_WEB_URL = 'http://127.0.0.1:3000'
+npm run test:e2e -- --project firebase
+```
+
+Firebase testi geçici bir örnek hesap oluşturup akış sonunda siler. Masaüstü senaryoları yerel demo modunda çalıştırılır.
 
 - [PDF gereksinim denetimi](REQUIREMENTS.md) ve [nihai doğrulama sonuçları](FINAL-REVIEW.md)
 - [Teslim dosyaları](teslim/README.md) · [Kısa raporu oku](teslim/KISA-RAPOR.md) · [PDF’yi indir](teslim/KISA-RAPOR.pdf?raw=true) · [Demo videosunu indir](teslim/BURSASTORE-DEMO.mp4?raw=true) · [Karşılaştırma galerisi](teslim/karsilastirma/README.md)
@@ -97,4 +105,4 @@ Chrome yerine yüklü Edge için `$env:PLAYWRIGHT_CHANNEL = 'msedge'`. Rota ve e
 
 ## Bilinen kapsam sınırları
 
-Videoda canlı mağazanın ana sayfadan ödeme formuna kadar olan ekranları eğitim projesiyle yan yana gösterilir. Sipariş onayı ve hesapta sipariş detayı demo hesabında gösterilir. Son bakılanlar sekmenin oturumunda, demo bülten tercihi tarayıcıda tutulur. [Kapsam ve doğrulama](REQUIREMENTS.md)
+Hedef mağazayla karşılaştırma, gereksinim tablosunda listelenen ekran ve akışlarla sınırlı. Sipariş onayı ve hesapta sipariş detayı örnek sipariş üzerinden gösterilir. Son bakılanlar sekmenin oturumunda, demo bülten tercihi tarayıcıda tutulur. [Kapsam ve doğrulama](REQUIREMENTS.md)

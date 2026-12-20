@@ -12,12 +12,12 @@ Boş sıralama listeleri bazı alt kategorilerin ürünlerini gizliyordu. Sıral
 
 ## Yapay zekânın katkısı ve sınırı
 
-Codex gereksinim denetimi, bileşen ve veri düzeltmeleri, testler ve teslim dosyalarında kullanıldı. ImageGen katalog ve vitrin fotoğraflarının örneklerini üretti. İlk uygulamada ürün geçişi sırasında eski geçmiş kartları görünüyordu. Geçmiş isteği geçerli ürün numaralarına bağlandı, eski istekler iptal edildi ve tarayıcı testi tekrarlandı. [Yapay zekâ kullanım günlüğü](../AI-LOG.md)
+Codex ve Claude Code, gereksinim denetimi, bileşen ve veri düzeltmeleri, testler ve teslim dosyalarında kullanıldı. ImageGen katalog ve vitrin görsellerini üretti. Üretilen ilk akışta ürün değişince eski geçmiş kartları görünüyordu. Geçmiş isteği geçerli ürün numaralarına bağlandı, eski istekler iptal edildi ve tarayıcı testi tekrarlandı. [Yapay zekâ kullanım günlüğü](../AI-LOG.md)
 
 ## Doğrulama ve teslim
 
-Temiz kurulum, strict TypeScript, SSR derlemesi, statik üretim, 16 Express ucu ve 15 Playwright senaryosu geçti. Bir senaryo Firebase emülatöründe çalıştı. 3 dakika 20 saniyelik videonun 13 bölümünde canlı BursaStore referansı ve demo yan yana görünür. Karşılaştırma kategori, arama, ürün, giriş, sepet ve teslimatı kapsar. Ödeme ve sipariş onayı demo hesabında gösterilir. [Doğrulama ayrıntıları](../FINAL-REVIEW.md)
+Temiz kurulum, strict TypeScript, SSR derlemesi, statik üretim ve 16 Express ucu doğrulandı. Playwright’ta 14 yerel senaryo ve bir Firebase emülatörü senaryosu geçti. Galeride 147 ekran görüntüsü bulunur. Video, canlı mağazayı ödeme formuna kadar projeyle karşılaştırır ve örnek sipariş onayıyla devam eder. [Doğrulama ayrıntıları](../FINAL-REVIEW.md)
 
 ## Ders tesliminde açık kalanlar
 
-Öğretim üyesinin hedef onayı ve özel depoya erişimi bekleniyor. Öğrenci sözlü savunmayı teslimden sonra yapacak. Canlı ödeme sonrası ve oturuma özel durumların tamamı doğrulanmadı.
+Hedef site onayı ve öğretim üyesinin özel depoya erişimi bu denetimde doğrulanamadı. Sözlü savunma teslimden sonra öğrenci tarafından yapılır. Canlı mağazayla karşılaştırma, gereksinim tablosunda listelenen ekran ve akışlarla sınırlı.
