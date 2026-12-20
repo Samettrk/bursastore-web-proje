@@ -6,7 +6,7 @@
 | Demo videosu | [20 bölümlük, 4 dakika 4 saniyelik MP4’ü indir](BURSASTORE-DEMO.mp4?raw=true) |
 | Karşılaştırma galerisi | [Karşılaştırmaları ve 174 ekran görüntüsünü aç](karsilastirma/README.md) |
 | Sözlü savunma | [Gösterim akışı ve savunma notları](SAVUNMA.md) |
-| Doğrulama | SSR ve statik çıktıda 20/20 Playwright senaryosu geçti. [Gereksinim tablosu](../REQUIREMENTS.md) · [Nihai denetim](../FINAL-REVIEW.md) · [Kalan dört bağımlılık kaydı](../FINAL-REVIEW.md#bağımlılık-denetimi) |
+| Doğrulama | SSR ve statik çıktıda 21/21 Playwright senaryosu geçti. İki oturumun favori ekleme ve çıkarma işlemleri de sınandı. [Gereksinim tablosu](../REQUIREMENTS.md) · [Nihai denetim](../FINAL-REVIEW.md) · [Kalan dört bağımlılık kaydı](../FINAL-REVIEW.md#bağımlılık-denetimi) |
 
 GitHub dosya görünümünde PDF önizlemesi hata verebilir. MP4 dosyasını indirdikten sonra bilgisayarınızın video oynatıcısında açabilirsiniz. Depoyu klonladıktan sonra `teslim/karsilastirma/index.html` dosyasını tarayıcıda açarak etkileşimli galeriyi kullanabilirsiniz.
 
@@ -30,4 +30,4 @@ GitHub dosya görünümünde PDF önizlemesi hata verebilir. MP4 dosyasını ind
 | 3:38 | Yurt dışı demo sipariş onayı |
 | 3:49 | Hesapta yurt dışı sipariş detayı |
 
-Karşılaştırma bölümlerinde BursaStore referans çekimleri solda, proje ekranları sağda yer alır. Ana sayfa, forma kategorisi ve arama bölümleri güncel geniş ekran çekimlerini kullanır. Filtre, stok bildirimi ve yurt dışı sipariş bölümleri örnek verilerle hazırlanmıştır.
+Karşılaştırma bölümlerinde BursaStore referans çekimleri solda, proje ekranları sağda yer alır. Ana sayfa, forma kategorisi ve arama bölümlerindeki resmi logolar ile ürün görselleri maskelidir. Filtre, stok bildirimi ve yurt dışı sipariş bölümleri örnek verilerle hazırlanmıştır.

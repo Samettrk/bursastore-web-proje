@@ -4,7 +4,7 @@
 
 ## Kurulum
 
-Node.js 22.12 veya üzeri ve npm gerekir. Son derleme ve sunum denetimi Node.js 22.12.0, tarayıcı testleri Chrome ile yapıldı. `.env.example` varsayılan değerleri gösterir. Yerel mod için bir `.env` oluşturmanız gerekmez.
+Node.js 22.12 veya üzeri ve npm gerekir. Kurulumda bağımlılıkların sürüm uyarılarını önlemek için Node.js 24.12 veya üzerini kullanın. Son derleme ve sunum denetimi Node.js 22.12.0, tarayıcı testleri Chrome ile yapıldı. `.env.example` varsayılan değerleri gösterir. Yerel mod için bir `.env` oluşturmanız gerekmez.
 
 ```powershell
 npm ci
@@ -69,6 +69,7 @@ Firestore’da profil, demo destek talepleri ve stok bildirimleri için temel `u
 - `app/components/atoms`, `molecules` ve `organisms` arayüz katmanlarını içerir. Dört `app/layouts` düzeni slot tabanlıdır. `app/pages` sayfa rotalarını ve veri yüklemeyi içerir.
 - `app/types` katalog, kimlik, sepet ve sipariş sözleşmelerini içerir. `app/stores`, `app/composables` ve `app/middleware` uygulamanın durumunu, paylaşılan davranışını ve rota korumalarını içerir.
 - `server-api/data` katalog JSON dosyalarını ve vitrin sıralarını içerir. `server-api/app.mjs` Express API’yi sunar. `server/api/[...path].ts` Nuxt içinden aynı kök altında bir vekil sunar.
+- Express uçlarının yanıt sözleşmeleri `app/types/catalog.ts` içinde tanımlıdır. `npm run typecheck` katalog JSON verisini ve Express yanıtlarını da denetler.
 - `public/images` yerel WebP katalog, kampanya ve kapak görsellerini içerir. Metin ve görsel adreslerini Express yerel JSON dosyalarından okur.
 
 | GET yolu (`/api` altında) | İşlev |

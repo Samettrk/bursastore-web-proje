@@ -22,7 +22,8 @@
 | Kimlik sayfalarının SEO etiketleri | Giriş, kayıt ve şifre sıfırlama sayfaları ilk HTML’de sayfaya özel başlık, açıklama ve Open Graph etiketleri sunuyor. Sunucu çıktısı Firebase ayarlarını çalışma anında okuyor. `nuxt generate` üç sayfayı da statik HTML olarak üretiyor. |
 | Firebase oturum yükleme hatası | Firebase oturumu yüklenemediğinde sepet, mini sepet ve kimlik formları hata mesajı gösteriyor. Korumalı rotadan girişe yönlendirilirken dönüş adresi korunuyor. |
 | İki oturumda sepet ve favoriler | Sepet ve favori değişiklikleri kendi Firestore belgelerine yazılıyor. Sipariş oluşturma ve sepetten düşme tek Firestore yazma grubu olarak kaydediliyor. Aynı hesapla iki ayrı tarayıcı oturumu açıldığında sepet ve favori kayıtları sayfa yenilemesinden sonra birlikte görüldü. |
-| Tiplerin konumu | Demo hesap, katalog filtresi, form alan adı, bilgi sayfası ve arayüz katmanı tipleri `app/types` altında toplandı. Uygulamadaki 39 adlandırılmış tip bildirimi bu dizinde. Açık `any` bulunmadı. |
+| Aynı anda açık iki oturumda favoriler | Firestore işlemi güncel kayda ürün bazındaki ekleme ve çıkarma değişikliklerini uygular. İki oturumun aynı favori belgesine yaptığı değişiklikler yeniden yükleme sonrasında sınandı. |
+| Tiplerin konumu | Uygulama tipleri `app/types` altında yer alır. Express’in 16 katalog ucunun yanıt sözleşmesi `app/types/catalog.ts` içindedir ve `npm run typecheck` ile denetlenir. |
 
 ## Son doğrulama
 
@@ -30,7 +31,7 @@
 | --- | --- |
 | Kurulum ve derleme | Temiz kopyada `npm ci` tamamlandı. Node.js 22.12.0 ile 85 Vue dosyası, strict TypeScript, `nuxt build` ve `nuxt generate` doğrulandı. Statik çıktıda on bilgi ve üç kimlik sayfası HTML olarak üretildi. |
 | Express ve katalog | 16 GET ucu, CORS, 400/404, fiyat sırası, filtre ve sayfalama geçti. 353 etkin ve 76 arşiv ürünü ile 1.871 yerel WebP dosyası doğrulandı. |
-| Tarayıcı | Chrome ile **SSR’de 20/20 ve statik çıktıda 20/20 Playwright testi** geçti. Her koşuda 18 yerel demo ve iki Firebase emülatörü senaryosu çalıştı. Arama, filtre, oturum, sepet, adres, yurt içi ve yurt dışı sipariş, hata ekranları ve hesap akışları sınandı. |
+| Tarayıcı | Chrome ile **SSR’de 21/21 ve statik çıktıda 21/21 Playwright testi** geçti. Her koşuda 18 yerel demo ve üç Firebase emülatörü senaryosu çalıştı. Arama, filtre, oturum, sepet, adres, yurt içi ve yurt dışı sipariş, hata ekranları ve hesap akışları sınandı. |
 | Firebase | Emülatörde profil, yorum, adres, sepet, favori ve sipariş kalıcılığı sınandı. Ayrı kurallar testi altı koleksiyonda UID yalıtımını doğruladı. İki oturum testi eski sürümde favori kaybını yeniden üretti ve düzeltmeden sonra geçti. |
 | HTTP ve görseller | Üretim ve statik sunumda 536 rota kontrol edildi. Yönlendirmeler takip edildiğinde her iki sunumda 528 rota HTTP 200, sekiz geçersiz rota HTTP 404 verdi. Herkese açık SSR rotalarının ilk HTML’sinde başlık, açıklama ve Open Graph etiketleri denetlendi. 390, 820 ve 1440 pikselde 174 ekran kontrolünde yatay taşma, yüklenmeyen görünür görsel veya Vue uyarısı görülmedi. |
 | Bağımlılık uyumu | Node.js 22.12.0’da SVGO’nun ESM ve CommonJS çıkışları ile PostCSS üzerinden SVG optimizasyonu önceki çıktıyla eşleşti. Archiver dosya deseniyle doğru girdiyi seçti ve ZIP’ten çıkarılan içeriğin kaynakla aynı olduğu doğrulandı. |
