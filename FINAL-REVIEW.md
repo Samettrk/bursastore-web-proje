@@ -1,6 +1,6 @@
 # BursaStore Demo · Nihai denetim
 
-Ders belgesinin yedi sayfası ve teslim dosyaları incelendi. Statik sunumdaki 404 düzeltmesi, Nuxt’un üretim ve statik çıktılarıyla yeniden sınandı. [PDF gereksinim tablosu](REQUIREMENTS.md)
+Ders belgesinin yedi sayfası ve teslim dosyaları incelendi. Firebase’de aynı hesabın iki oturumunda yapılan sepet ve favori değişiklikleri, Nuxt’un üretim ve statik çıktılarında yeniden sınandı. [PDF gereksinim tablosu](REQUIREMENTS.md)
 
 ## Düzeltilen hatalar
 
@@ -21,6 +21,7 @@ Ders belgesinin yedi sayfası ve teslim dosyaları incelendi. Statik sunumdaki 4
 | Özel hesap verisi | Profil ve yorum değişiklikleri kalıcı yazma tamamlanınca ekrana işleniyor. Başarısız yorum kaydında metin korunuyor. Firebase kitaplıkları emülatör ve bulut modunda yükleniyor. |
 | Kimlik sayfalarının SEO etiketleri | Giriş, kayıt ve şifre sıfırlama sayfaları ilk HTML’de sayfaya özel başlık, açıklama ve Open Graph etiketleri sunuyor. Sunucu çıktısı Firebase ayarlarını çalışma anında okuyor. `nuxt generate` üç sayfayı da statik HTML olarak üretiyor. |
 | Firebase oturum yükleme hatası | Firebase oturumu yüklenemediğinde sepet, mini sepet ve kimlik formları hata mesajı gösteriyor. Korumalı rotadan girişe yönlendirilirken dönüş adresi korunuyor. |
+| İki oturumda sepet ve favoriler | Sepet ve favori değişiklikleri kendi Firestore belgelerine yazılıyor. Sipariş oluşturma ve sepetten düşme tek Firestore yazma grubu olarak kaydediliyor. Aynı hesapla iki ayrı tarayıcı oturumu açıldığında sepet ve favori kayıtları sayfa yenilemesinden sonra birlikte görüldü. |
 
 ## Son doğrulama
 
@@ -28,8 +29,8 @@ Ders belgesinin yedi sayfası ve teslim dosyaları incelendi. Statik sunumdaki 4
 | --- | --- |
 | Kurulum ve derleme | Temiz kopyada `npm ci` doğrulandı. Son sürümde 85 Vue dosyasının bileşen denetimi, strict TypeScript, `nuxt generate` ve `nuxt build` başarılı. Statik çıktıda on bilgi ve üç kimlik sayfası HTML olarak üretildi. |
 | Express ve katalog | 16 GET ucu, CORS, 400/404, fiyat sırası, filtre ve sayfalama geçti. 353 etkin ve 76 arşiv ürünü ile 1.871 yerel WebP dosyası doğrulandı. |
-| Tarayıcı | Üretim çıktısında Chrome ile **19 Playwright testi geçti**. 18’i yerel demo, biri Firebase emülatörü senaryosuydu. Statik sunumda 404 ekranı ve geçerli adreslere doğrudan giriş ayrıca sınandı. |
-| Firebase | Emülatörde profil, yorum, adres, sepet ve sipariş kalıcılığı sınandı. Ayrı kurallar testi altı koleksiyonda UID yalıtımını doğruladı. |
+| Tarayıcı | Üretim çıktısında Chrome ile **20 Playwright testi geçti**. 18’i yerel demo, ikisi Firebase emülatörü senaryosuydu. İki Firebase senaryosu statik çıktıda da geçti. Statik sunumda 404 ekranı ve geçerli adreslere doğrudan giriş ayrıca sınandı. |
+| Firebase | Emülatörde profil, yorum, adres, sepet, favori ve sipariş kalıcılığı sınandı. Ayrı kurallar testi altı koleksiyonda UID yalıtımını doğruladı. İki oturum testi eski sürümde favori kaybını yeniden üretti ve düzeltmeden sonra geçti. |
 | HTTP ve görseller | Üretim ve statik sunumda 536 rota kontrol edildi. Yönlendirmeler takip edildiğinde her iki sunumda 528 rota HTTP 200, sekiz geçersiz rota HTTP 404 verdi. Önceki SEO kontrolünde 511 başarılı herkese açık rota ve sekiz hata ekranının ilk HTML’i incelendi. Güncel galerideki 174 görüntü 390, 820 ve 1440 piksel genişlikte doğrulandı. |
 | Teslim | 4:04 videoda hedefin önceki referans görüntüleri güncel demo ekranlarıyla karşılaştırılıyor. Filtre, stok bildirimi ve yurt dışı sipariş akışı gösteriliyor. Galeride son sürümden üç ekran boyutunda 174 görüntü var. Kısa rapor bir A4 sayfa. |
 

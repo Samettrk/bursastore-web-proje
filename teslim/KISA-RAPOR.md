@@ -12,13 +12,15 @@ Boş sıralama listeleri bazı alt kategorilerin ürünlerini gizliyordu. Sıral
 
 Giriş, kayıt ve şifre sıfırlama sayfalarının ilk HTML’ine sayfaya özel başlık, açıklama ve Open Graph etiketleri eklendi. Firebase oturumu yüklenemediğinde sepet, mini sepet ve kimlik formları hata mesajı gösteriyor. Korumalı sayfadan girişe yönlendirilirken dönüş adresi korunuyor.
 
+İki açık oturumda sepet güncellemesinin favorileri silebildiği görüldü. Sepet ve favori yazmaları ayrıldı ve her iki kaydın da sayfa yenilemesinden sonra korunduğu emülatörde doğrulandı.
+
 ## Yapay zekânın katkısı ve sınırı
 
 Codex ve Claude Code, gereksinim denetimi, bileşen ve veri düzeltmeleri, testler ve teslim dosyalarında kullanıldı. ImageGen katalog ve vitrin görsellerini üretti. Üretilen ilk akışta ürün değişince eski geçmiş kartları görünüyordu. Geçmiş isteği geçerli ürün numaralarına bağlandı, eski istekler iptal edildi ve tarayıcı testi tekrarlandı. [Yapay zekâ kullanım günlüğü](../AI-LOG.md)
 
 ## Doğrulama ve teslim
 
-Temiz kurulum, strict TypeScript, SSR ve statik derlemeler ile 16 Express ucu doğrulandı. Son sürümde 19 Playwright testi geçti. 4:04 video ve 174 ekranlık galeri filtre çekmecesini, stok bildirimini ve adres seçiminden sipariş kaydına kadar yurt dışı kargo demosunu gösterir. [Doğrulama ayrıntıları](../FINAL-REVIEW.md)
+Temiz kurulum, strict TypeScript, SSR ve statik derlemeler ile 16 Express ucu doğrulandı. Son sürümde 20 Playwright testi geçti. 4:04 video ve 174 ekranlık galeri filtre çekmecesini, stok bildirimini ve adres seçiminden sipariş kaydına kadar yurt dışı kargo demosunu gösterir. [Doğrulama ayrıntıları](../FINAL-REVIEW.md)
 
 ## Ders tesliminde açık kalanlar
 
