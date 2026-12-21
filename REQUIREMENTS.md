@@ -6,7 +6,7 @@
 | --- | --- | --- |
 | 1–2 | Vue 3 Composition API, Nuxt 3, Vue Router, strict TypeScript, Pinia, Express, Firebase ve Atomic Design | 85 Vue dosyası ve strict TypeScript doğrulandı. |
 | 2 | Hedef site ve öğretim üyesi onayı | Hedef BursaStore. Yazılı öğretim üyesi onayı bu denetimde doğrulanamadı. [Onay isteği taslağı](teslim/SAVUNMA.md) |
-| 2 | Eğitim amaçlı arayüz ve örnek katalog | Ödeme, kargo ve stok simüle edilir. Ürün adları, açıklamaları ve fiyatları kurgudur. Yerel görseller arasında özgün örnek çekimler ve beş yeni örnek ürünün paylaştığı temsilî görsel bulunur. |
+| 2 | Eğitim amaçlı arayüz ve örnek katalog | Ödeme, kargo ve stok simüle edilir. Ürün adları, açıklamaları ve fiyatları kurgudur. Yerel katalogda bebek kundağı, yenidoğan seti, bebek önlüğü, örgü eldiven ve futbol topu için yapay zekâyla üretilmiş özgün ürün görselleri bulunur. |
 | 2–3 | 15 sayfa, 4 layout, 15 atom, 12 molekül, 8 organizma | 30 sayfa dosyası, 4 layout, 16 atom, 15 molekül ve 18 organizma. |
 | 3 | 5 store, 6 composable, 3 middleware, 4 dinamik/iç içe rota | 6 store, 7 composable, 3 middleware. Ürün, kategori, koleksiyon, marka, hesap siparişi ve sipariş sonucu dinamik rotalara örnektir. |
 | 3 | 12 Express ucu, en az 2 uçta sorgu seçenekleri, 4 Firestore koleksiyonu | 16 Express ucu ve 6 Firestore koleksiyonu. Ürün listesi ve arama filtreleme, sıralama ve sayfalama destekler. |

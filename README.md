@@ -1,6 +1,6 @@
 # BursaStore Demo · Web Programlama
 
-[BursaStore](https://www.bursastore.com/), çok kategorili bir taraftar mağazası, sezon koleksiyonları, ürün varyantları, kişiselleştirme ve sipariş akışı sunduğu için seçildi. Eğitim projesinde 429 kurgusal ürün, 15 ana kategori, 37 alt kategori ve sekiz kurgu marka bulunur. Katalog ve kapaklarda yapay zekâ üretimi fotoğraf örnekleri, beş yeni katalog kaydında ise ortak temsilî görsel kullanılır. Ödeme, takip ve kargo işlemleri simülasyondur.
+[BursaStore](https://www.bursastore.com/), çok kategorili bir taraftar mağazası, sezon koleksiyonları, ürün varyantları, kişiselleştirme ve sipariş akışı sunduğu için seçildi. Eğitim projesinde 429 kurgusal ürün, 15 ana kategori, 37 alt kategori ve sekiz kurgu marka bulunur. Katalog ve kapaklarda yapay zekâyla üretilmiş özgün ürün görselleri kullanılır. Bebek kundağı, yenidoğan seti, bebek önlüğü, örgü eldiven ve futbol topu için ürüne uygun ayrı görseller bulunur. Ödeme, takip ve kargo işlemleri simülasyondur.
 
 ## Kurulum
 
